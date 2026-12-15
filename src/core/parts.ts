@@ -5,6 +5,7 @@
 import * as T from "three"
 import type { Asset, Group } from "../../catalog"
 import { partId, assertAcyclic } from "../../model"
+import { groupChainMatrix } from "../geometry/stack"
 
 export type Part = NonNullable<Asset["parts"]>[number]
 export type Vec3 = [number, number, number]
@@ -188,8 +189,19 @@ function setRotation(p: Part, q: T.Quaternion): Part {
 export function pivotWorld(p: Part) {
     return new T.Vector3(...p.at)
 }
+/** Group transform of a part's parent chain, or undefined when every ancestor has the identity transform. */
+export function parentMatrix(a: Asset, p: Part) {
+    if (!p.group) return undefined
+    const m = groupChainMatrix(a.groups, p.group)
+    return m.equals(new T.Matrix4()) ? undefined : m
+}
+/** Move parts by a model-space delta. Parts inside transformed groups get the delta in their group's local frame. */
 export function translate(a: Asset, partIds: string[], delta: Vec3): Asset {
-    return mapParts(a, partIds, (p) => ({ ...p, at: p.at.map((v, k) => clampAxis(v + delta[k])) as Vec3 }))
+    return mapParts(a, partIds, (p) => {
+        const m = parentMatrix(a, p)
+        const d = m ? new T.Vector3(...delta).applyMatrix3(new T.Matrix3().setFromMatrix4(m).invert()).toArray() : delta
+        return { ...p, at: p.at.map((v, k) => clampAxis(v + d[k])) as Vec3 }
+    })
 }
 export function setPosition(a: Asset, id: string, at: Vec3): Asset {
     return mapParts(a, [id], (p) => ({ ...p, at: at.map(clampAxis) as Vec3 }))
@@ -199,9 +211,18 @@ export function setPosition(a: Asset, id: string, at: Vec3): Asset {
  */
 export function rotate(a: Asset, partIds: string[], q: T.Quaternion, center?: T.Vector3): Asset {
     return mapParts(a, partIds, (p) => {
+        const m = parentMatrix(a, p)
+        let local = q,
+            c = center
+        if (m) {
+            // Express the model-space rotation in the group's frame: q' = g^-1 q g, centre mapped into the group.
+            const g = new T.Quaternion().setFromRotationMatrix(new T.Matrix4().extractRotation(m))
+            local = g.clone().invert().multiply(q).multiply(g)
+            c = center?.clone().applyMatrix4(m.clone().invert())
+        }
         const at = new T.Vector3(...p.at)
-        if (center) at.sub(center).applyQuaternion(q).add(center)
-        const rot = new T.Quaternion().setFromEuler(rotationOf(p)).premultiply(q)
+        if (c) at.sub(c).applyQuaternion(local).add(c)
+        const rot = new T.Quaternion().setFromEuler(rotationOf(p)).premultiply(local)
         return setRotation({ ...p, at: vec(at) }, rot)
     })
 }
@@ -212,7 +233,10 @@ export function setRotationEuler(a: Asset, id: string, euler: Vec3): Asset {
 export function scale(a: Asset, partIds: string[], factor: Vec3, center?: T.Vector3): Asset {
     return mapParts(a, partIds, (p) => {
         const at = new T.Vector3(...p.at)
-        if (center) at.sub(center).multiply(new T.Vector3(...factor)).add(center)
+        if (center)
+            at.sub(center)
+                .multiply(new T.Vector3(...factor))
+                .add(center)
         const size = (p.size ?? [1, 1, 1]).map((v, k) => clampSize(v * factor[k])) as Vec3
         return { ...p, at: vec(at), size }
     })
@@ -245,7 +269,9 @@ export function align(a: Asset, partIds: string[], axis: Axis, mode: "min" | "ce
 /** Equal gaps between neighbouring boxes along an axis. The two outer parts stay in place. */
 export function distribute(a: Asset, partIds: string[], axis: Axis, bounds: Bounds): Asset {
     const k = AX[axis]
-    const items = partIds.flatMap((id) => (bounds.get(id) ? [{ id, b: bounds.get(id)! }] : [])).sort((x, y) => x.b.min.getComponent(k) - y.b.min.getComponent(k))
+    const items = partIds
+        .flatMap((id) => (bounds.get(id) ? [{ id, b: bounds.get(id)! }] : []))
+        .sort((x, y) => x.b.min.getComponent(k) - y.b.min.getComponent(k))
     if (items.length < 3) return a
     const total = items.reduce((n, i) => n + i.b.max.getComponent(k) - i.b.min.getComponent(k), 0)
     const span = items.at(-1)!.b.max.getComponent(k) - items[0].b.min.getComponent(k)
@@ -279,7 +305,12 @@ export function setPivot(a: Asset, id: string, point: T.Vector3): Asset {
     return mapParts(a, [id], (p) => {
         const r = new T.Quaternion().setFromEuler(rotationOf(p))
         const old = new T.Vector3(...(p.pivot ?? [0, 0, 0]))
-        const next = old.clone().add(point.clone().sub(new T.Vector3(...p.at)).applyQuaternion(r.invert()))
+        const next = old.clone().add(
+            point
+                .clone()
+                .sub(new T.Vector3(...p.at))
+                .applyQuaternion(r.invert())
+        )
         const zero = next.lengthSq() < 1e-14
         return stripUndefined({ ...p, at: vec(point), pivot: zero ? undefined : vec(next) })
     })
@@ -303,7 +334,8 @@ export function copies(p: Part): { at: Vec3; q: T.Quaternion; mirrored: boolean 
                 t = sweep >= Math.PI * 2 - 1e-6 ? (sweep * j) / count : count > 1 ? (sweep * j) / (count - 1) : 0
             const axis = new T.Vector3(...({ x: [1, 0, 0], y: [0, 1, 0], z: [0, 0, 1] } as const)[p.radialAxis ?? "y"])
             const turn = new T.Quaternion().setFromAxisAngle(axis, t)
-            pos.applyQuaternion(turn)
+            const centre = new T.Vector3(...(p.radialCenter ?? [0, 0, 0]))
+            pos.sub(centre).applyQuaternion(turn).add(centre)
             q = turn.multiply(q)
         } else pos.addScaledVector(new T.Vector3(...(p.step ?? [1.2, 0, 0])), j)
         // Convert back to an at value for the same pivot.
@@ -326,7 +358,18 @@ export function applyArray(a: Asset, id: string): { asset: Asset; ids: string[] 
     const created: Part[] = list.map((c, j) => {
         const nid = j === 0 ? id : freshId(tmp)
         const part = setRotation(
-            stripUndefined({ ...p, id: nid, at: c.at, repeat: undefined, step: undefined, radial: undefined, radialAxis: undefined, arc: undefined, name: p.name && j ? p.name + " " + (j + 1) : p.name }),
+            stripUndefined({
+                ...p,
+                id: nid,
+                at: c.at,
+                repeat: undefined,
+                step: undefined,
+                radial: undefined,
+                radialAxis: undefined,
+                radialCenter: undefined,
+                arc: undefined,
+                name: p.name && j ? p.name + " " + (j + 1) : p.name,
+            }),
             c.q
         )
         tmp = { ...tmp, parts: [...tmp.parts!, part] }
@@ -354,7 +397,10 @@ export function applyMirror(a: Asset, id: string): { asset: Asset; ids: string[]
     const pivot = p.pivot ? ([-p.pivot[0], p.pivot[1], p.pivot[2]] as Vec3) : undefined
     const base = stripUndefined({ ...p, mirror: undefined, mirrorAxis: undefined, mirrorOffset: undefined })
     const nid = freshId(b)
-    const copy = setRotation(stripUndefined({ ...base, id: nid, at: vec(at), pivot, name: p.name ? (p.name + " mirror").slice(0, 48) : undefined }), new T.Quaternion().setFromRotationMatrix(R2))
+    const copy = setRotation(
+        stripUndefined({ ...base, id: nid, at: vec(at), pivot, name: p.name ? (p.name + " mirror").slice(0, 48) : undefined }),
+        new T.Quaternion().setFromRotationMatrix(R2)
+    )
     const parts = [...b.parts!]
     parts.splice(i, 1, base, copy)
     return { asset: { ...b, parts }, ids: [id, nid] }

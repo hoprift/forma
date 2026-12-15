@@ -49,6 +49,8 @@ import { runtimeOps } from "./runtime-ops"
 import { batchOps } from "./batch-ops"
 import { efficiencyOps } from "./efficiency-ops"
 import { racingOps } from "./racing-ops"
+import { workflowOps } from "./workflow-ops"
+import { modelingOps } from "./modeling-ops"
 
 export type Op = {
     description: string
@@ -553,7 +555,7 @@ export function compactDiff(d: ReturnType<typeof recipeDiff>) {
     }
 }
 // Feature modules register their ops here so every surface (browser, CLI, MCP) sees one registry.
-Object.assign(ops, variantOps, sceneOps, runtimeOps, batchOps, efficiencyOps, racingOps)
+Object.assign(ops, variantOps, sceneOps, runtimeOps, batchOps, efficiencyOps, racingOps, workflowOps, modelingOps)
 
 /** Call an op by name with validation. Used by the dev server API, CLI and MCP. */
 /**

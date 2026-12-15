@@ -24,6 +24,8 @@ export type Settings = {
     recent: string[]
     confirmClose: boolean
     perfOverlay: boolean
+    /** Viewport layout: perspective, technical ortho views or quad view. */
+    viewLayout: "persp" | "front" | "right" | "top" | "quad"
 }
 const KEY = "forma.settings"
 const defaults: Settings = {
@@ -44,6 +46,7 @@ const defaults: Settings = {
     recent: [],
     confirmClose: true,
     perfOverlay: false,
+    viewLayout: "persp",
 }
 function load(): Settings {
     try {

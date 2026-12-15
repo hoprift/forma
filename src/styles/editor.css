@@ -1890,3 +1890,140 @@ button.mig-kpi {
 .mig-hint {
     color: var(--text-dim);
 }
+
+/* ---------- Edit mode, technical views, quad view ---------- */
+.edit-panel {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    max-width: calc(100% - 140px);
+    bottom: 60px;
+}
+.edit-panel .ep-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+.edit-panel button,
+.edit-panel select {
+    height: 26px;
+    padding: 0 8px;
+    border-radius: var(--radius);
+    background: var(--panel-2);
+    border: 1px solid var(--line-strong);
+    color: inherit;
+    font: inherit;
+    font-size: 12px;
+}
+.edit-panel button:hover {
+    border-color: var(--accent);
+}
+.edit-panel button.primary {
+    background: var(--accent);
+    color: #111;
+}
+.edit-panel code {
+    font-size: 11px;
+    color: var(--muted);
+}
+.edit-panel label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+}
+.mv-text.active {
+    color: var(--accent);
+    box-shadow: inset 0 -2px 0 var(--accent);
+}
+.mv-quad {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+}
+.mv-quad:has(span:nth-child(4))::before,
+.mv-quad:has(span:nth-child(4))::after {
+    content: "";
+    position: absolute;
+    background: var(--line-strong);
+}
+.mv-quad:has(span:nth-child(4))::before {
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+}
+.mv-quad:has(span:nth-child(4))::after {
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+}
+.mv-quad span {
+    position: absolute;
+    font: 500 11px var(--mono);
+    color: var(--muted);
+    background: #0008;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+.in-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.in-mod-card {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 4px 6px 6px;
+    background: var(--panel-2);
+}
+.in-mod-card.off {
+    opacity: 0.55;
+}
+.in-mod-card.error {
+    border-color: #e5484d;
+}
+.in-mod-card header {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.in-mod-card header strong {
+    flex: 1;
+    font-size: 12px;
+}
+.in-mod-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: center;
+}
+.in-mod-fields select {
+    max-width: 100%;
+}
+.in-mod-card .warn {
+    color: #ff8a80;
+}
+.in-text.short {
+    width: 48px;
+}
+/* Number fields inside wrapping rows need a floor, otherwise flex shrinks them to their label. */
+.in-mod-fields > .ui-num {
+    flex: 1 1 110px;
+    min-width: 110px;
+}
+.in-stack > .ui-num {
+    flex: none;
+}
+.edit-panel .ui-num {
+    flex: 0 0 112px;
+    width: 112px;
+    height: 26px;
+}
+.edit-panel .ui-num input {
+    width: 100% !important;
+    height: 100% !important;
+}

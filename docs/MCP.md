@@ -90,6 +90,7 @@ Die sechs ursprünglichen Tools `assets_search`, `assets_describe`, `assets_vali
 | `racing_import` | ✓ | ✓ | Kandidaten aus `library/Racing-*.md`, geprüft gegen das Racing Game (nur lesend). Ohne `apply` nur Vorschau. Überschreibt nie bestehende Mappings. |
 | `racing_readiness` | ✓ | ✓ | Bereitschaft je Strecke: Abdeckung, Status, fehlende Referenzen, ungültige Revisionen, doppelte Aliase, fehlende Freigaben (`production`), fehlende GLBs (`package`). `report: "md"\|"json"`. |
 | `runtime_track_pack` | ✓ | ✓ | Track-Pack für eine oder mehrere Strecken, inkrementell, deterministisch, `production` pinnt freigegebene Revisionen ([RUNTIME.md](RUNTIME.md)). |
+| `assets_model` | ✓ | ✓ | Modellier-Schritte auf einem Asset (`ref`) oder Rezept (`asset`): `addMesh`, `convert`, `mesh` (Auswahl plus Extrude, Inset, Loop Cut, Bridge, Merge, Dissolve, Delete, Bevel, Flip, Subdivide, Move mit Proportional Editing), `addModifier`, `updateModifier`, `removeModifier`, `moveModifier`, `applyModifier`, `constraints`, `group`. Antwort: Dreiecke, Maße, Kernel-Bericht, Auswahl, Log, geänderte Teile; `full: true` mit Rezept. Speichert nie. |
 
 Nur im Browser: `library_state`, `assets_meta`, `budgets`, `scene_list`, `scene_get`, `scene_save`.
 
@@ -152,6 +153,130 @@ Antworten werden verkleinert:
 { "op": "assets_check", "a": { "tags": ["rio-crates"] } }
 { "op": "runtime_export", "a": { "tags": ["rio-crates"], "dir": "crates" } }
 ```
+
+## Modellieren mit wenig Kontext (0.6.0)
+
+Diese Ops gibt es in allen Modi. Im Ultra-Modus laufen sie über `forma {op, a, max?}`.
+
+### Forma Script
+
+Eine parametrische Kurzsprache, die serverseitig zu einem normalen Rezept kompiliert wird. Die vollständige Referenz liefert `{"op":"help","a":{"op":"script"}}` (rund 700 Tokens).
+
+- Ein Befehl pro Zeile oder getrennt durch `;`. `//` leitet einen Kommentar ein. `$name` setzt einen Parameter ein.
+- Zahlen dürfen Ausdrücke sein (`.4*2`).
+- **Winkel sind im Script Grad.** Im Rezept stehen weiterhin Radiant.
+- Kopfzeilen: `new`, `name`, `colors`, `style`, `surface`, `seed`, `dims`.
+- Primitive: `box`, `bevel`, `cyl`, `cone`, `sphere`, `pipe`, `link`, `lathe`, `extrude`, dazu alle Generator-Arten.
+- Fehler nennen die Zeile, zum Beispiel `line 4 (wheel#w r=x): …`.
+
+```text
+new Market Cart
+colors #c8402f #f2e6c8 #2b2f36
+box#frame size=1.3,.07,.72 at=0,.36,0 c=2
+planks#bed n=6 len=1.36 w=.11 gap=.014 at=0,.395,0
+wheel#w r=.3 w=.07 spokes=8 axis=z at=.2,.3,.43 mirror=z
+legs#stand w=.12 d=.6 h=.33 t=.04 at=-.55,0,0
+handle#bar w=.6 h=.32 r=.016 dir=z at=-.66,.5,0 yaw=-90
+```
+
+### Komponenten
+
+Die eingebauten Komponenten sind `wheel`, `planks`, `legs`, `post`, `bolts`, `window`, `roof`, `handle`, `railing` und `tube`.
+
+- Jede Komponente erzeugt normale, editierbare Bauteile mit Farbslots in einer eigenen Gruppe. Die Bauteil-IDs lauten `<instanz>-<teil>`.
+- Platzierung: `at`, `s`, `yaw`, `mirror=x|z` sowie Instanzen mit `rep` und `step`.
+- Speichichen und Bolzenkränze nutzen das neue Bauteilfeld `radialCenter`. Damit kreisen sie um eine versetzte Nabe statt um den Ursprung.
+- `planks` hat standardmäßig keine Fase (12 statt 108 Dreiecke je Brett). `bevel=1` schaltet sie ein.
+
+Eigene Komponenten verwaltet `components`:
+
+- `{action:"save", name, script, params}` übernimmt ein Script mit `$`-Parametern.
+- `{action:"save", name, s, sel}` übernimmt eine Auswahl aus einer Session, verschoben auf ihren Bodenpunkt.
+- Komponenten liegen versioniert und unveränderlich unter `library/components/<name>.<version>.json`. Eine neue Version braucht `expectedVersion`, sonst antwortet die Op mit `CONFLICT`.
+- Danach ist der Name in jedem Script ein Befehl.
+
+### Semantische Bearbeitung
+
+Selektoren:
+
+- Gruppennamen in Einzahl, Mehrzahl oder auf Deutsch (`wheels`, `räder`, `beine`, `dach`)
+- Bauteil-IDs (`#w-tyre`), Muster (`roof*`) und Typen (`type:box`)
+- `sel` für die gespeicherte Auswahl, `all` für alles, Kommas für Vereinigungen
+
+Befehle:
+
+- `scale`, `move`, `moveto`, `turn`, `color`, `set`, `remove`
+- `replace roof with roof type=shed`
+- `align wheels ground`, `align lamp on post`, `align a x center to b`
+- `mirror`, `array`, `dup`, `hide`/`show`, `select`, `group … as`
+
+### Session und `model`
+
+Ein Aufruf erledigt Laden, Bearbeiten, Prüfen, Rendern, Speichern und Export:
+
+```json
+{ "op": "model", "a": { "s": "cart", "from": "<id>", "script": "scale wheels 1.2\nalign wheels ground", "check": true, "render": "diff", "save": true } }
+```
+
+Die Session hält serverseitig Entwurf, Basisrevision, Auswahl, Referenzen, Verlauf und 20 Undo-Schritte. Sie wird unter `FORMA_SESSIONS` (Standard `output/sessions`) gespeichert und übersteht einen Neustart.
+
+- `from`: eine Asset-ID, Alias oder Referenz, oder `"new"`.
+- Weitere Eingaben: `undo: n`, `dryRun`, `full: true` (das ganze Rezept), `export: "glb"|"runtime"`.
+- `save: true` legt eine neue Revision auf der Basisrevision an. Hat jemand anderes inzwischen gespeichert, antwortet die Op mit `CONFLICT`. Bei einem neuen Modell entsteht ein neues Asset.
+- `save: {asNew: true}` legt ein neues Asset an, statt eine Revision zu speichern.
+- `session` zeigt Status, Liste und Cache-Statistik, setzt Auswahl und Referenzen, führt ein Script ohne weitere Schritte aus und schließt Sessions.
+
+**Delta-Antworten.** Die Antwort enthält nur, was sich geändert hat:
+
+- `tris` als `[jetzt, Differenz]`
+- `size` nur bei einer Änderung
+- `parts` als `{"+":…, "-":…, "~":…}` mit zusammengefassten IDs (`w-{tyre,hub,spokes}`)
+- Probleme getrennt nach `new`, `changed`, `fixed` und `open`
+- `lods`, `saved`, `render`, `export`
+
+Die Struktur des Modells wird nur beim Laden mitgeschickt. Beispiel: `{"step":2,"tris":[1688,0],"parts":{"~":["w-{tyre,hub,spokes}"]},"status":"passed"}`.
+
+### Token-Budget und Nachladen
+
+Im Ultra-Modus nimmt jede Op `max` (Tokens). Der Server-Standard ist `FORMA_MCP_MAX_TOKENS`.
+
+- Ist eine Antwort zu groß, kürzt der Server die größte Liste und hängt `{"more":"m3","left":n}` an.
+- `{"op":"more","a":{"h":"m3"}}` liefert den Rest. Ein Handle gilt einmal, höchstens 64 sind offen.
+- `budget` begrenzt die Antwort von `model`.
+
+`help` nimmt mehrere Ops auf einmal (`{ops:[…]}`). Bereits gesendete Dokumentation meldet die Op auf derselben Verbindung nur als `known`; `again: true` erzwingt die volle Antwort. Die Schätzung nutzt Zeichen / 3,2. Sie ist eine Heuristik, keine Tokenizer-Zählung.
+
+### Automatische Kontextauswahl
+
+`{"op":"context","a":{"task":"Holzkarren mit zwei Rädern für den Markt"}}` liefert zur Aufgabe:
+
+- passende Komponenten und Generatoren
+- ähnliche gespeicherte Assets (Treffer ohne Punktzahl fallen weg)
+- Palette, Stil, Oberfläche, Typ und Dreiecksbudget
+- die Qualitätsreferenzen nach AGENTS.md: für kleine Props und Fahrzeuge die zweiten Versionen von Sole Scooter, Rio Fruit Crate und Sole Piazza Lamp, sonst Market Stall, Park Bench und Street Lamp
+
+Deutsche Aufgaben werden über Stoppwörter, ein kleines Wörterbuch und Kompositazerlegung zugeordnet.
+
+### Visuelle Differenzprüfung
+
+`render: "diff"` in `model` oder `assets_visual_diff {a, b, views?, top?}`:
+
+- Beide Fassungen werden im Rezeptraum mit gemeinsamen orthografischen Kameras gerendert.
+- Pro Ansicht liefert die Op den Anteil geänderter Pixel und die Box der Änderung.
+- Dazu kommt ein PNG mit vorher, nachher und den Änderungen in Rot für die stärksten Ansichten.
+- Änderungen bis 0,2 % gelten als unverändert.
+
+`render: "sheet"` rendert einen Kontaktbogen des Entwurfs.
+
+### Cache und Renderer
+
+Geometrie-Snapshots, Prüfungen, Bounding Boxes, Diffs und Bögen werden nach dem Hash des Rezepts zwischengespeichert:
+
+- im Speicher als LRU mit 400 Einträgen je Bereich
+- Diffs zusätzlich auf der Platte unter `FORMA_CACHE` (Standard `output/.cache`)
+- GLB-Exporte werden pro Rezept-Hash nur einmal geschrieben
+
+Der MCP-Server hält Vite-Server und Browser für Renderings 120 s warm (`FORMA_RENDER_KEEPALIVE`). Ein warmes Rendering dauert 80–250 ms, ein kaltes rund 3,4 s.
 
 ## Konflikte und Dry Run
 
@@ -217,3 +342,35 @@ Zur Einordnung:
 - Kompakt ohne die 20 Einzelprüfungen kostet 6.801 Tokens. Ultra spart dagegen 69 % und prüft dabei alle 20 Assets über alle drei LODs.
 - Die fünf `help`-Aufrufe sind mitgezählt. Sie kosten zusammen 692 Tokens; ein Agent, der die Signaturen schon kennt, spart diese.
 - Die Ausgaben enthalten zufällige UUIDs, Läufe schwanken um wenige Tokens.
+
+### Erweiterte Benchmarks (0.6.0)
+
+`npm run benchmark:workflow` misst vier Aufgaben über echte MCP-Verbindungen, jede auf einer eigenen temporären Bibliothek. Gezählt wird mit o200k_base; die Zahlen von `npm run benchmark` (oben) bleiben daneben gültig.
+
+Die Spalten: *Liste* = Tool-Liste, *Aufrufe* = vom Agenten geschriebene Tool-Aufrufe, *Antworten* = Antworten des Servers. Stand 2026-12-15.
+
+| Aufgabe | Vergleich | Liste | Aufrufe | Antworten | Gesamt | Ersparnis | ohne Liste | Calls |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Komplexes Einzelmodell: Marktkarren aus 9 Komponenten, prüfen, speichern | kompakt (describe, batch mit vollem Rezept, validate) | 2.097 | 881 | 186 | 3.164 | | | 3 |
+| | ultra (help, `model` mit Script, check, save) | 263 | 258 | 1.211 | 1.732 | **−45,3 %** | +37,7 % | 2 |
+| Überarbeitung: Räder +20 %, wieder auf den Boden, prüfen, neue Revision | kompakt (describe, batch mit 3 geänderten Teilen, validate) | 2.097 | 394 | 1.024 | 3.515 | | | 3 |
+| | ultra (help, `model` mit `scale wheels 1.2; align wheels ground`) | 263 | 85 | 403 | 751 | **−78,6 %** | −65,6 % | 2 |
+| Asset-Pack: 6 verschiedene Props, jedes prüfen, ein Laufzeitpaket | kompakt (describe, batch, 6 × validate, export) | 2.097 | 2.858 | 646 | 5.601 | | | 9 |
+| | ultra (help, 6 × `model`, export per Tag) | 263 | 969 | 2.286 | 3.518 | **−37,2 %** | −7,1 % | 8 |
+| Szene: anlegen, 12 Instanzen platzieren, prüfen | Standardmodus (44 Tools) | 10.433 | 607 | 361 | 11.401 | | | 3 |
+| | ultra | 263 | 650 | 572 | 1.485 | **−87,0 %** | +26,2 % | 4 |
+
+Zur Einordnung:
+
+- Die Ultra-Antworten enthalten jedes Mal die `help`-Dokumentation für `model` und Forma Script. Sie macht beim Einzelmodell den Großteil der 1.211 Antwort-Tokens aus. Auf einer Verbindung wird sie nur einmal gesendet. Wer mehrere Aufgaben nacheinander erledigt, zahlt sie einmal. Deshalb liegen das Einzelmodell und die Szene ohne Tool-Liste über dem Vergleich.
+- Den größten Vorteil bringen Überarbeitungen: Der Agent schreibt zwei semantische Befehle statt geänderter Bauteile und liest eine Delta-Antwort statt des Rezepts.
+- Beim Asset-Pack ist das kompakte Rezept-Patch schon dicht. Script spart vor allem bei den Aufrufen (−66 %). Die Ultra-Antworten sind länger, weil jede Prüfung alle drei LODs und die Dreiecksbudgets meldet.
+- Die Bestandsmessung `npm run benchmark` ergibt mit 0.6.0 für die 20 Kisten 8.447 → 2.169 Tokens (−74,3 %). Die Ultra-Tool-Liste ist durch die neuen Ops von 204 auf 263 Tokens gewachsen. Der Standardmodus listet jetzt 44 Tools (10.433 Tokens); `core` und `compact` sind unverändert.
+
+**Claude-Token und Kosten.** Mit Zugangsdaten zählt der Benchmark jede Aufgabe zusätzlich mit `messages.countTokens` des Anthropic SDK. Der Rahmen der Zählanfrage wird abgezogen. Daraus rechnet er US$:
+
+- Tool-Liste und Antworten zählen als Eingabe-Tokens.
+- Die Tool-Aufrufe zählen als Ausgabe-Tokens.
+- Prompt-Caching und das Denken des Modells sind nicht berücksichtigt.
+
+Das Modell wählt `--claude-model` (Standard `claude-opus-5-5`, $4 / $20 je Million Tokens). Ohne Zugangsdaten steht in der Ausgabe `claude: null` mit einem Hinweis, und es werden nur die o200k-Zahlen berichtet. Anmelden mit `ant auth login` oder `ANTHROPIC_API_KEY` setzen.

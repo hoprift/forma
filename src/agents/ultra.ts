@@ -78,7 +78,8 @@ export function minify(v: unknown): unknown {
 /** Short tool description: op names grouped, so the agent knows what exists without any schema. */
 export function ultraDescription(names: string[]) {
     return (
-        "Forma 3D prop library. Call {op, a}. op=help with a:{op} gives an op's arguments. Refs: preset kind, UUID or alias, @rev or @approved. " +
+        "Forma 3D prop library. Call {op, a, max?}. op=help a:{op|ops:[..]} gives arguments; help script = modelling language. " +
+        "Model with op model (session, deltas). max = answer token budget, rest via more {h}. Refs: preset kind, UUID or alias, @rev or @approved. " +
         "Ops: " +
         names.join(" ")
     )

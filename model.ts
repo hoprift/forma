@@ -3,6 +3,8 @@ import { custom, pipe, sources } from "./tools3d"
 import { reference } from "./originals.js"
 import { palm, broadleaf, fir } from "./vegetation.js"
 import { type Asset, preset, schema, workload } from "./catalog"
+import { needsKernel, isKernelType, evaluatePart, resolveConstraints, consumedTargets, groupChainMatrix, hasTransform } from "./src/geometry/stack"
+import { toGeometry } from "./src/geometry/mesh"
 const tau = Math.PI * 2
 export const recipes = new WeakMap<T.Mesh, Asset>()
 /** Triangle range of one editable part inside the merged geometry. Base generator geometry uses part "base". */
@@ -381,16 +383,52 @@ export function build(input: Asset, low: boolean | number = false, original = fa
                 }
         }
     if (a.groups) assertAcyclic(a.groups)
-    for (const [index, part] of (original ? [] : (a.parts ?? [])).entries()) {
+    // Modelling kernel: constraints adjust parts before placement, boolean cutters are consumed, group transforms nest.
+    const { parts: placed, errors: constraintErrors } = original ? { parts: [], errors: [] } : resolveConstraints(a.parts ?? [])
+    const consumed = consumedTargets(placed)
+    const kernelReports: { part: string; index: number; type: string; error: string }[] = []
+    const groupNodes = new Map<string, T.Group>()
+    const groupNode = (id: string | undefined): T.Group => {
+        const chainHasTransform = (gid: string | undefined): boolean => {
+            for (let at = a.groups?.find((x) => x.id === gid); at; at = a.groups?.find((x) => x.id === at!.parent)) if (hasTransform(at)) return true
+            return false
+        }
+        if (!id || !chainHasTransform(id)) return g
+        let node = groupNodes.get(id)
+        if (!node) {
+            node = new T.Group()
+            node.matrixAutoUpdate = false
+            node.matrix.copy(groupChainMatrix(a.groups, id))
+            g.add(node)
+            groupNodes.set(id, node)
+        }
+        return node
+    }
+    for (const [index, part] of placed.entries()) {
         const count = part.repeat ?? 1,
             pid = partId(part, index)
+        if (consumed.has(pid)) continue
+        let kernelGeo: T.BufferGeometry | undefined
+        if (needsKernel(part)) {
+            try {
+                const res = evaluatePart(a, placed, index)
+                for (const r of res.report) if (r.error) kernelReports.push({ part: pid, index: r.index, type: r.type, error: r.error })
+                kernelGeo = toGeometry(res.mesh)
+            } catch (e) {
+                kernelReports.push({ part: pid, index: -1, type: part.type, error: (e as Error).message })
+            }
+            // A kernel-only part without geometry is skipped; legacy primitives fall back to their plain shape.
+            if (!kernelGeo && isKernelType(part.type)) continue
+        }
+        const parentNode = groupNode(part.group)
         for (let j = 0; j < count; j++)
             for (const sign of part.mirror ? [1, -1] : [1]) {
                 const [x, y, z] = part.at,
                     [w, h, d] = part.size ?? [1, 1, 1],
                     color = typeof part.color === "string" ? part.color : a.colors[part.color ?? 0]
                 let piece: T.Mesh
-                if (part.snapshot) {
+                if (kernelGeo) piece = shape(g, j || sign < 0 ? kernelGeo.clone() : kernelGeo, color, x, y, z)
+                else if (part.snapshot) {
                     piece = build(part.snapshot)
                     piece.position.set(x, y, z)
                     piece.scale.set(w, h, d)
@@ -416,6 +454,11 @@ export function build(input: Asset, low: boolean | number = false, original = fa
                             piece = ball(color, x, y, z, 0.5)
                             piece.scale.set(w, h, d)
                             break
+                        case "mesh":
+                        case "curve":
+                        case "sweep":
+                        case "loft":
+                            throw Error("Kernel part without geometry") // unreachable: skipped above
                         default:
                             const base = preset(part.type)
                             piece = build({
@@ -435,7 +478,8 @@ export function build(input: Asset, low: boolean | number = false, original = fa
                     const sweep = ((part.arc ?? 360) * Math.PI) / 180,
                         t = sweep >= tau - 1e-6 ? (sweep * j) / count : count > 1 ? (sweep * j) / (count - 1) : 0
                     const turn = new T.Vector3(...unit[part.radialAxis ?? "y"])
-                    piece.position.applyAxisAngle(turn, t)
+                    const centre = new T.Vector3(...(part.radialCenter ?? [0, 0, 0]))
+                    piece.position.sub(centre).applyAxisAngle(turn, t).add(centre)
                     piece.rotateOnWorldAxis(turn, t)
                 } else piece.position.addScaledVector(new T.Vector3(...(part.step ?? [1.2, 0, 0])), j)
                 if (sign < 0) {
@@ -445,6 +489,10 @@ export function build(input: Asset, low: boolean | number = false, original = fa
                     mirror.position.setComponent(k, 2 * (part.mirrorOffset ?? 0))
                     mirror.add(piece)
                     g.add(mirror)
+                }
+                if (parentNode !== g) {
+                    const top = piece.parent === g ? piece : piece.parent!
+                    parentNode.add(top)
                 }
             }
     }
@@ -540,6 +588,7 @@ export function build(input: Asset, low: boolean | number = false, original = fa
         })
     )
     mesh.userData.stale = stale
+    if (kernelReports.length || constraintErrors.length) mesh.userData.kernel = { errors: kernelReports, constraints: constraintErrors }
     mesh.userData.ranges = ranges
     // First triangle of every source primitive. Lets audits tell touching primitives apart inside one part.
     mesh.userData.shapes = shapes

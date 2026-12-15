@@ -4,11 +4,17 @@ import { args, run, tools } from "./agent"
 import { ops, call } from "./src/agents/ops"
 import { toErrorPayload, FormaError } from "./src/core/errors"
 import { minify, signature, ultraDescription } from "./src/agents/ultra"
+import { withBudget } from "./src/agents/budget"
+import { scriptDoc } from "./src/agents/script"
 import fs from "node:fs"
 import { fileURLToPath } from "node:url"
 import { z } from "zod"
 process.chdir(fileURLToPath(new URL(".", import.meta.url)))
-const server = new McpServer({ name: "forma", version: "0.5.0" })
+const server = new McpServer({ name: "forma", version: "0.6.0" })
+// Keep the headless render page warm between calls of one agent connection (closed after 2 minutes idle).
+process.env.FORMA_RENDER_KEEPALIVE ??= "120000"
+/** Default token budget per answer (estimated tokens); 0 = unlimited. Ultra calls may pass their own max. */
+const MAX_TOKENS = Number(process.env.FORMA_MCP_MAX_TOKENS ?? 0)
 /**
  * FORMA_MCP_TOOLS limits discovery cost:
  *   "core"     the six original tools
@@ -33,7 +39,10 @@ const wanted = (name: string, core: boolean) =>
                 .split(",")
                 .map((s) => s.trim())
                 .includes(name))
-const text = (value: unknown, isError = false) => ({ content: [{ type: "text" as const, text: JSON.stringify(value) }], ...(isError ? { isError } : {}) })
+const text = (value: unknown, isError = false, max = MAX_TOKENS) => ({
+    content: [{ type: "text" as const, text: JSON.stringify(isError ? value : withBudget(value, max)) }],
+    ...(isError ? { isError } : {}),
+})
 const detailFlag = { detail: z.boolean().optional().describe("Full answer") }
 /** Minimal answers of the original tools in compact mode. */
 function compactOriginal(op: string, r: any): unknown {
@@ -46,6 +55,7 @@ function compactOriginal(op: string, r: any): unknown {
     return r
 }
 
+const helpSent = new Set<string>()
 if (filter === "ultra") {
     // Original tools keep their short names (search, describe, ...), registry ops their full names.
     const names = [
@@ -56,24 +66,44 @@ if (filter === "ultra") {
     ]
     server.registerTool(
         "forma",
-        { description: ultraDescription(names), inputSchema: { op: z.string(), a: z.record(z.string(), z.unknown()).optional() } },
-        async ({ op, a = {} }) => {
+        {
+            description: ultraDescription(names),
+            inputSchema: { op: z.string(), a: z.record(z.string(), z.unknown()).optional(), max: z.number().int().min(32).optional() },
+        },
+        async ({ op, a = {}, max = MAX_TOKENS }) => {
             try {
                 if (op === "help") {
-                    const name = String((a as { op?: unknown }).op ?? "")
-                    if (name in tools)
-                        return text({ d: tools[name as keyof typeof tools], a: "{id?:str,patch?:obj,components?:{id,at}[],budget?:int,lod?:int,view?:str}" })
-                    const o = ops[name]
-                    if (!o?.mcp) throw new FormaError("NOT_FOUND", "Unknown op " + name)
-                    return text({ d: o.description, a: signature(o) })
+                    // help {op} or {ops:[...]}; "script" gives the Forma Script reference. Docs already sent on this
+                    // connection come back as "known" (the agent still has them) unless again=true.
+                    const h = a as { op?: unknown; ops?: unknown; again?: boolean }
+                    const wanted = [...(Array.isArray(h.ops) ? h.ops.map(String) : []), ...(h.op ? [String(h.op)] : [])]
+                    if (!wanted.length) throw new FormaError("INVALID", "help needs op or ops")
+                    const docs: Record<string, unknown> = {}
+                    const known: string[] = []
+                    for (const name of wanted) {
+                        if (helpSent.has(name) && !h.again) {
+                            known.push(name)
+                            continue
+                        }
+                        if (name === "script") docs[name] = scriptDoc()
+                        else if (name in tools) docs[name] = { d: tools[name as keyof typeof tools], a: "{id?:str,patch?:obj,components?:{id,at}[],budget?:int,lod?:int,view?:str}" }
+                        else {
+                            const o = ops[name]
+                            if (!o?.mcp) throw new FormaError("NOT_FOUND", "Unknown op " + name)
+                            docs[name] = { d: o.description, a: signature(o) }
+                        }
+                        helpSent.add(name)
+                    }
+                    const single = wanted.length === 1 && !known.length
+                    return text(single ? docs[wanted[0]] : { ...docs, ...(known.length ? { known } : {}) }, false, max)
                 }
                 if (op in tools) {
                     const { detail, ...rest } = a as { detail?: boolean }
                     const result = await run(op, args.parse(rest))
-                    return text(minify(detail ? result : compactOriginal(op, result)))
+                    return text(minify(detail ? result : compactOriginal(op, result)), false, max)
                 }
                 if (!ops[op]?.mcp) throw new FormaError("NOT_FOUND", "Unknown op " + op + ". Ops: " + names.join(" "))
-                return text(minify(await call(op, a)))
+                return text(minify(await call(op, a)), false, max)
             } catch (e) {
                 return text(minify(toErrorPayload(e)), true)
             }

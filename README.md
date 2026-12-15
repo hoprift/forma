@@ -195,3 +195,11 @@ Alle Browsertests starten selbst einen Dev-Server auf eigenem Port (5191 bis 519
 - Das Laufzeitpaket ist ein Schnappschuss: Neue Revisionen, Aliase oder Cluster erscheinen im Spiel erst nach einem neuen `runtime_export`.
 - Cluster lassen sich im Editor nur anlegen und als neue Revision überschreiben. Zum Bearbeiten und Platzieren in Editor-Szenen gibt es noch keine Oberfläche; im Spiel geht beides über `spawn`.
 - Die Runtime-API blendet ganze Instanzen per Entfernung und Frustum aus, sortiert aber nicht nach Tiefe. Transparente Materialien gibt es in Forma ohnehin nicht.
+- Modellierungs-Kernel (0.7.0):
+  - Inset wirkt nur auf einzelne Flächen. Einen Region-Modus gibt es nicht.
+  - Ein Boolean-Ziel, das wiederholt oder gespiegelt ist, wirkt nur mit seiner ersten Kopie.
+  - Constraints setzen voraus, dass Quelle und Ziel im selben Elternraum liegen.
+  - Gizmo-Skalierung rechnet die Skalierung einer Gruppe nicht um.
+  - Der Edit-Modus arbeitet nur auf Teilen vom Typ `mesh`. Andere Teile werden vorher umgewandelt.
+  - Die Auswahl im Edit-Modus bezieht sich auf das Quell-Mesh, nicht auf das Ergebnis des Modifier-Stacks.
+  - Meshes sind auf 4.000 Vertices und 4.000 Flächen begrenzt. Das Kernel-Ergebnis eines Teils ist auf 60.000 Flächen begrenzt.

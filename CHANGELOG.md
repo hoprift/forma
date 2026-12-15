@@ -1,5 +1,78 @@
 # Changelog
 
+## 0.7.0 · 2026-12-15 · Modellierung auf Blender-Niveau
+
+Abwärtskompatibel: Bestehende Rezepte bauen unverändert. Teile ohne Modifier und ohne neue Felder laufen nicht durch den neuen Kernel. Neu im Schema sind nur optionale Felder und die Bauteiltypen `mesh`, `curve`, `sweep` und `loft`. Keine Asset-Revision wurde verändert, das Racing Game wurde nicht angefasst.
+
+### Geometrie-Kernel (`src/geometry/`)
+
+- **Polygon-Mesh** (`mesh.ts`): serialisierbare Vertex- und Polygonlisten, Triangulierung, Weld, T-Kreuzungen und Bereinigung.
+  - Bearbeitung: Extrude (Region und einzeln), Inset, Loop Cut, Bridge (zwei Flächen oder zwei Kantenschleifen), Merge (Mitte, erster, letzter, Abstand), Dissolve von Flächen, Kanten und Vertices.
+  - Proportional Editing mit sechs Abfallkurven.
+- **Booleans** (`csg.ts`): Union, Difference und Intersection über BSP. Danach folgt eine Reparatur: Weld, T-Kreuzungen, Zusammenfassen koplanarer Flächen, Bereinigung.
+- **Flächenoperationen** (`surface.ts`): Catmull-Clark-Subdivision (auch einfach), QEM-Decimate, Solidify mit gleichmäßiger Wandstärke und Rand, Mirror, Array, Smooth.
+- **Bevel** (`bevel.ts`): einzelne Kanten oder nach Winkel. Pro Kante ist eine eigene Breite möglich, dazu Segmente und ein Profil von konkav über rund bis konvex.
+- **Kurven** (`curves.ts`): Bézier mit automatischen oder eigenen Handles, Splines, Sweep mit rotationsminimierenden Frames, Twist und Taper, Rohre, Lathe mit Teilwinkel, Loft über beliebige Querschnitte.
+
+### Rezept
+
+- **Modifier-Stack je Bauteil** (`modifiers`, bis 16): Subdivision, Decimate, Solidify, Bevel, Boolean, Mirror, Array, Smooth, Weld, Triangulate. Jeder Eintrag lässt sich deaktivieren, umsortieren und nachträglich ändern. Ein fehlerhafter Modifier wird gemeldet und übersprungen.
+- Boolean-Ziele werden verbraucht, also nicht gerendert, außer bei `keep: true`.
+- **Constraints** (`constraints`, bis 8): copyLocation, copyRotation, copySize, attach (Seite, Abstand, Versatz), limitLocation, between. Sie werden in Abhängigkeitsreihenfolge aufgelöst, Zyklen werden erkannt.
+- **Hierarchien**: Gruppen haben eigene `at`, `yaw`, `pitch`, `roll` und `scale` und lassen sich verschachteln. Kinder liegen in lokalen Koordinaten und erben die Transformationen. Gizmo-Verschiebung und -Drehung rechnen in den Gruppenraum um.
+- Der Workload-Schätzer berücksichtigt Kernelkosten wie Subdivision-Stufen, Booleans und Bevels.
+
+### Studio
+
+- **Edit-Modus** (Tab) mit Vertex-, Edge- und Face-Auswahl (1/2/3), Klick- und Rechteckauswahl mit Verdeckungstest, Gizmo für Verschieben, Drehen und Skalieren, Proportional Editing mit Radius und Abfallkurve.
+- Kürzel: E, I, Strg+R, Strg+B, F, M, X, Strg+X, A, Alt+A, Strg+I, L, O, G/R/S.
+- Das Werkzeugfeld lässt sich einklappen.
+- Inspector-Abschnitte „Shape", „Modifier stack" (Karten mit an/aus, Reihenfolge, Apply, Entfernen, Flächenzahl und Laufzeit), „Constraints" und „Parent group".
+- „Convert to mesh" wandelt jedes Teil in ein editierbares Mesh um.
+- **Technische Ansichten**: orthografische Vorder-, Seiten- und Draufsicht sowie Quad-View (Strg+Alt+Q). Auswahl und Gizmo funktionieren in jedem Viewport, F rahmt alle vier Ansichten. Die Ortho-Ansichten werden ohne Nebel gerendert.
+
+### Agenten
+
+- Neue Op **`assets_model`** (CLI, MCP, Browser): Schrittfolge aus `addMesh`, `convert`, `mesh` (alle Edit-Operationen mit Auswahl), Modifier-Ops, `constraints` und `group` auf einem Asset oder Rezept. Sie speichert nie. Gespeichert wird wie bisher über `model` oder `assets_revise`.
+
+## 0.6.0 · 2026-12-15 · Token-Effizienz und KI-Workflow
+
+Abwärtskompatibel: Alle bisherigen Ops, Modi, IDs und Revisionen bleiben gültig. Neu im Rezeptschema ist nur das optionale Bauteilfeld `radialCenter`. Keine Asset-Revision wurde verändert, das Racing Game wurde nicht angefasst. Details in docs/MCP.md, Abschnitt „Modellieren mit wenig Kontext".
+
+### Modellieren
+
+- **Forma Script** (`src/agents/script.ts`): parametrische Kurzsprache, die zu einem normalen Rezept kompiliert. Sie kennt Primitive, Generatoren, Komponenten, `$`-Parameter, Rechenausdrücke und Fehler mit Zeilenangabe. Winkel werden in Grad angegeben.
+- **Komponenten** (`src/agents/components.ts`):
+  - Eingebaut: `wheel`, `planks`, `legs`, `post`, `bolts`, `window`, `roof`, `handle`, `railing`, `tube`.
+  - Eigene Komponenten werden versioniert und unveränderlich unter `library/components/` gespeichert; Op `components`.
+- **Semantische Bearbeitung** (`src/agents/semantic.ts`):
+  - Selektoren über Gruppen, Mehrzahl, deutsche Namen, IDs, Muster und Typen.
+  - Befehle `scale`, `move`, `turn`, `color`, `set`, `remove`, `replace … with`, `align … ground|on|axis`, `mirror`, `array`, `dup`.
+- Neues Bauteilfeld `radialCenter`: radiale Arrays um einen versetzten Mittelpunkt, etwa Speichen um eine Nabe.
+
+### Agenten-Workflow
+
+- **Sessions** (`src/agents/session.ts`): Entwurf, Basisrevision, Auswahl, Referenzen, Verlauf und 20 Undo-Schritte liegen serverseitig und überstehen einen Neustart. Op `session`.
+- **`model`**: Laden, Script, Prüfen, Rendern, Speichern mit erwarteter Basisrevision und Export in einem Aufruf. Konflikte, `dryRun` und `asNew` werden unterstützt.
+- **Delta-Antworten**: Die Antwort nennt nur Dreiecke mit Differenz, geänderte Teile und neue, geänderte oder behobene Probleme.
+- **Token-Budget**: `max` an jeder Ultra-Op und `FORMA_MCP_MAX_TOKENS`. Gekürzte Antworten bekommen ein Handle, den Rest liefert `more`. `help` bündelt mehrere Ops und schickt bekannte Dokumentation nicht erneut.
+- **`context`**: wählt zu einer Aufgabe, auch auf Deutsch, Komponenten, ähnliche Assets, Palette, Budget und die Qualitätsreferenzen aus AGENTS.md.
+- **Visuelle Differenzprüfung**: `assets_visual_diff` und `render: "diff"` liefern geänderte Pixel je Ansicht und ein PNG mit vorher, nachher und Änderung.
+- **Cache** (`src/core/cache.ts`): Snapshots, Prüfungen, Bounding Boxes, Diffs und Exporte werden nach Rezept-Hash zwischengespeichert. Der Renderer bleibt warm (`FORMA_RENDER_KEEPALIVE`, im MCP-Server 120 s).
+
+### Benchmarks
+
+`npm run benchmark:workflow` misst ein komplexes Einzelmodell, eine Überarbeitung, ein Asset-Pack mit 6 Props und eine Szene mit 12 Instanzen, jeweils gegen den bisherigen Weg (o200k):
+
+| Aufgabe | Bisher | Ultra | Ersparnis |
+| --- | ---: | ---: | ---: |
+| Komplexes Einzelmodell | 3.164 | 1.732 | −45,3 % |
+| Überarbeitung | 3.515 | 751 | −78,6 % |
+| Asset-Pack mit 6 Props | 5.601 | 3.518 | −37,2 % |
+| Szene mit 12 Instanzen | 11.401 | 1.485 | −87,0 % |
+
+Mit Zugangsdaten zählt der Benchmark zusätzlich Claude-Tokens (`messages.countTokens`) und rechnet US$; Modell über `--claude-model`. Die Bestandsmessung (20 Kisten) bleibt bei −74,3 %.
+
 ## 0.5.0 · 2026-12-15 · Agent Efficiency & Racing Integration
 
 Abwärtskompatibel: Bestehende IDs, Revisionen, CLI-Befehle, MCP-Tools und Modi (`core`, `compact`, Standard) bleiben gültig. Keine Asset-Revision wurde verändert oder gelöscht, nichts wurde automatisch freigegeben. Das Racing Game wurde nur gelesen.

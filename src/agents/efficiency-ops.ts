@@ -296,7 +296,7 @@ function candidates(entries: Entry[]): Features[] {
 // ---------- check ----------
 type Issue = [string, string, string]
 const LOD_WARNINGS = new Set(["ground", "floating", "bounds"])
-async function checkOne(r: Resolved, budget?: z.infer<typeof budgetOverride>) {
+export async function checkOne(r: Resolved, budget?: z.infer<typeof budgetOverride>) {
     const meta = r.preset ? undefined : readMeta(r.id)
     const audit = await auditAsset(r.asset, { assetType: meta?.assetType, budget: budget ?? meta?.budget })
     const bad = (sev: string) => sev === "error" || sev === "warning"

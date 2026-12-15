@@ -44,20 +44,47 @@ Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12
   - [ ] Review der 677 Kandidaten und Freigaben (Entscheidung des Teams, nicht automatisierbar)
   - [ ] Einbau ins Racing Game (eigener Auftrag, Schritte in docs/RACING-INTEGRATION.md)
   - [ ] Offline-Build des Spiels (`standalone.js`) um GLBs erweitern
+- [x] 12 Token-Effizienz und KI-Workflow (0.6.0)
+  - [x] Forma Script mit Parametern, Ausdrücken und Zeilenfehlern
+  - [x] 10 eingebaute Komponenten, eigene versionierte Komponenten
+  - [x] Semantische Bearbeitung mit deutschen Selektoren
+  - [x] Sessions, `model` (Erstellen, Prüfen, Rendern, Speichern, Exportieren in einem Aufruf)
+  - [x] Delta-Antworten
+  - [x] Token-Budget mit `more`
+  - [x] `context`
+  - [x] Visuelle Differenzprüfung
+  - [x] Cache, warmer Renderer
+  - [x] `npm run benchmark:workflow` (o200k; Claude-Zählung und US$ mit Zugangsdaten)
+  - [ ] Claude-Tokenzahlen mit Zugangsdaten messen und hier eintragen
+- [x] 13 Modellierung auf Blender-Niveau (0.7.0)
+  - [x] Non-destruktiver Modifier-Stack (10 Modifier, an/aus, sortieren, Apply)
+  - [x] Edit-Modus mit Vertex-, Edge- und Face-Auswahl
+  - [x] Extrude, Inset, Loop Cut, Bridge, Merge, Dissolve
+  - [x] Booleans mit Reparatur
+  - [x] Bézier-Kurven und Splines, Lathe, Sweep, Loft
+  - [x] Solidify, Subdivision, Decimate
+  - [x] Bevel für einzelne Kanten mit variabler Breite, Segmenten und Profil
+  - [x] Proportional Editing
+  - [x] Constraints
+  - [x] Verschachtelte Gruppen mit lokalen Koordinaten und vererbten Transformationen
+  - [x] Ortho-Ansichten von vorn, von der Seite und von oben sowie Quad-View
+  - [ ] Inset als Region (bisher nur einzeln)
+  - [ ] Gizmo-Skalierung in skalierten Gruppen
 
 ## Prüfergebnisse (letzter Lauf)
 
 | Prüfung | Ergebnis |
 | --- | --- |
 | `npx tsc --noEmit` | sauber |
-| `npm test` | 79/79 (davon 13 neu für 0.5.0) |
+| `npm test` | 108/108 (davon 16 neu für 0.7.0 in tests/geometry.test.ts) |
 | `npm run build` | ok, Warnung zur Größe des Hauptbundles (1,28 MB) |
 | `node check.mjs` | bestanden |
 | `node lab-check.mjs` | bestanden |
-| `npm run test:e2e` | 17/17, keine Seitenfehler |
+| `npm run test:e2e` | 17/17, keine Seitenfehler (0.7.0 erneut geprüft) |
 | `npm run test:visual` | 20/20 (5 Workspaces × 4 Auflösungen) |
 | `npm run test:perf` | 1.016 Assets, siehe docs/PERFORMANCE.md |
-| `npm run benchmark` | Tool-Liste 8.993 Tokens (Kern 1.043, kompakt 2.097, ultra 204). 20 Props: kompakt 8.363 → ultra 2.110 Tokens. Alte Testaufgabe 10.293 → 2.813 |
+| `npm run benchmark` | Tool-Liste 10.433 Tokens / 44 Tools (Kern 1.043, kompakt 2.097, ultra 263). 20 Props: kompakt 8.447 → ultra 2.169 Tokens (−74,3 %). Alte Testaufgabe 11.735 → 2.782 |
+| `npm run benchmark:workflow` | Einzelmodell −45,3 %, Überarbeitung −78,6 %, Asset-Pack −37,2 %, Szene −87,0 % (o200k) |
 | `npm run test:demo` | bestanden: 175 Props, 3 Cluster, 196 Instanzen, 20 Draw Calls, 30 GLB je einmal |
 | `npm run test:racing-demo` | bestanden: Coast 75 Instanzen / 17 Draw Calls in 95–120 ms, Monte Sole 69 / 22 in 67–74 ms, Streckenwechsel gibt Speicher frei, abgebrochene GLB → `LOAD_FAILED` → `retry()` |
 

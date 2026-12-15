@@ -15,6 +15,9 @@ import type { ModelCtx } from "./context"
 import type { AssetMeta } from "../core/meta"
 import { STATUSES } from "../core/meta"
 import { ASSET_TYPES } from "../core/budgets"
+import { ModifierStack, ConstraintList, GroupTransform, KernelShape } from "./StackPanel"
+import { isKernelType } from "../geometry/stack"
+import { meshShape } from "../core/meshops"
 
 const deg = (r: number | undefined) => +(((r ?? 0) * 180) / Math.PI).toFixed(3)
 const rad = (d: number) => (d * Math.PI) / 180
@@ -656,7 +659,19 @@ export function Inspector(props: {
                                         parts: [...withIds.parts!, { ...component(saved), id }],
                                         componentIds: P.componentIdsOf([...withIds.parts!, component(saved)]),
                                     }))
-                                } else run(() => ({ ...withIds, parts: [...withIds.parts!, partSchema.parse({ type: e.target.value, at: [0, 0, 0], id })] }))
+                                } else
+                                    run(() => ({
+                                        ...withIds,
+                                        parts: [
+                                            ...withIds.parts!,
+                                            partSchema.parse({
+                                                type: e.target.value,
+                                                at: [0, 0, 0],
+                                                id,
+                                                ...(e.target.value === "mesh" ? { mesh: meshShape("cube") } : {}),
+                                            }),
+                                        ],
+                                    }))
                                 ctx.select([id])
                             }}
                         >
@@ -822,6 +837,10 @@ export function Inspector(props: {
             {sec("Parameters", parameters())}
             {a.parts && sec("Parts", parts())}
             {a.parts && sec("Modifiers", modifiers())}
+            {single && (isKernelType(single.type) || single.type === "lathe") && sec("Shape", <KernelShape ctx={ctx} id={sel[0]} />)}
+            {single && !locked && sec("Modifier stack", <ModifierStack ctx={ctx} id={sel[0]} />)}
+            {single && !locked && sec("Constraints", <ConstraintList ctx={ctx} id={sel[0]} />)}
+            {single?.group && sec("Parent group", <GroupTransform ctx={ctx} groupId={single.group} />)}
             {sec("Appearance", appearance())}
             {sec("Metadata", metadata())}
             {sec("Geometry", geometry())}

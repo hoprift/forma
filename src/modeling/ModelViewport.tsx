@@ -34,8 +34,13 @@ import {
     Hand,
     ZoomIn,
     Expand,
+    PenTool,
+    LayoutGrid,
 } from "lucide-react"
-import { ModelEngine, type Tool, type DragResult } from "./engine"
+import { ModelEngine, type Tool, type DragResult, type Layout } from "./engine"
+import { EditPanel, initialEditUi, type EditUi } from "./EditPanel"
+import { togglePick, emptySelection } from "./meshEdit"
+import { ekey } from "../geometry/mesh"
 import type { ModelCtx } from "./context"
 import * as P from "../core/parts"
 import { useSettings, settings, type ViewMode } from "../editor/settings"
@@ -82,6 +87,11 @@ export function ModelViewport(props: {
     const [menu, setMenu] = useState<"" | "view" | "snap" | "tools">("")
     const [explode, setExplode] = useState(0)
     const [nav, setNav] = useState<"orbit" | "pan" | "zoom">("orbit")
+    const layout: Layout = s.viewLayout ?? "persp"
+    const setLayout = (viewLayout: Layout) => settings.set({ viewLayout })
+    const [editUi, setEditUi] = useState<EditUi>(initialEditUi)
+    const editRef = useRef({ ui: editUi, set: setEditUi })
+    editRef.current = { ui: editUi, set: setEditUi }
     const start = useRef<{ asset: typeof ctx.asset; ids: string[] } | undefined>(undefined)
     const latest = useRef(ctx)
     latest.current = ctx
@@ -139,6 +149,29 @@ export function ModelViewport(props: {
             },
             contextMenu: (ev, id) => onContext.current(ev, id),
             snapped: (hit) => setSnapHit(hit),
+            editPick(picked, additive) {
+                const { ui, set } = editRef.current
+                if (!picked) return additive || set({ ...ui, selection: emptySelection() })
+                set({ ...ui, selection: togglePick(ui.selection, picked, additive) })
+            },
+            editBox(sel, additive) {
+                const { ui, set } = editRef.current
+                if (!additive) return set({ ...ui, selection: sel })
+                const edges = new Map([...ui.selection.edges, ...sel.edges].map((e) => [ekey(...e), e]))
+                set({
+                    ...ui,
+                    selection: {
+                        verts: [...new Set([...ui.selection.verts, ...sel.verts])],
+                        faces: [...new Set([...ui.selection.faces, ...sel.faces])],
+                        edges: [...edges.values()],
+                    },
+                })
+            },
+            meshDrag(mesh) {
+                const c = latest.current
+                const id = c.selection[0]
+                if (id) c.change(P.updateParts(c.asset, [id], { mesh }))
+            },
         })
         ctx.engine.current = e
         e.setAsset(ctx.asset, true)
@@ -182,6 +215,31 @@ export function ModelViewport(props: {
     useEffect(() => {
         if (tool !== "measure") setMeasure([])
     }, [tool])
+    // Edit mode: hand the mesh of the single selected part and the element selection to the engine.
+    const editId = tool === "edit" && ctx.selection.length === 1 ? ctx.selection[0] : undefined
+    const editPart = editId ? P.findPart(ctx.asset, editId) : undefined
+    const editMesh = editPart?.type === "mesh" ? editPart.mesh : undefined
+    useEffect(() => {
+        // Topology changes (undo, other edits) can leave stale indices behind: keep only valid ones.
+        if (!editMesh) return
+        const s = editUi.selection,
+            nv = editMesh.v.length,
+            nf = editMesh.f.length
+        if (s.verts.some((v) => v >= nv) || s.faces.some((f) => f >= nf) || s.edges.some((e) => e[0] >= nv || e[1] >= nv))
+            setEditUi({
+                ...editUi,
+                selection: { verts: s.verts.filter((v) => v < nv), faces: s.faces.filter((f) => f < nf), edges: s.edges.filter((e) => e[0] < nv && e[1] < nv) },
+            })
+    }, [editMesh, editUi])
+    useEffect(() => {
+        setEditUi((u) => ({ ...u, selection: emptySelection() }))
+    }, [editId])
+    useEffect(() => {
+        ctx.engine.current?.setEdit(editId && editMesh ? { part: editId, mesh: editMesh, ...editUi } : undefined)
+    }, [editId, editMesh, editUi, ctx.engine, ctx.asset])
+    useEffect(() => {
+        ctx.engine.current?.setLayout(layout)
+    }, [layout, ctx.engine])
 
     const sel = ctx.selection.filter((id) => P.findPart(ctx.asset, id) && !P.effective(ctx.asset, id).locked)
     const run = (fn: () => typeof ctx.asset) => {
@@ -210,6 +268,7 @@ export function ModelViewport(props: {
                 {toolButton("rotate", "Rotate", "E", <Rotate3d />)}
                 {toolButton("scale", "Scale", "R", <Scaling />)}
                 <i />
+                {toolButton("edit", "Edit mesh", "Tab", <PenTool />)}
                 {toolButton("vertex", "Vertex", "V", <CircleDot />)}
                 {toolButton("measure", "Measure", "M", <Ruler />)}
                 {toolButton("eyedropper", "Material eyedropper", "I", <Pipette />)}
@@ -265,11 +324,31 @@ export function ModelViewport(props: {
                     )}
                 </div>
                 <i />
-                {["Perspective", "Front", "Right", "Top"].map((v) => (
-                    <button key={v} className="mv-text" title={"Frame " + v} onClick={() => ctx.engine.current?.fit(v)}>
-                        {v === "Perspective" ? "Persp" : v}
+                {(
+                    [
+                        ["persp", "Persp", "Perspective view"],
+                        ["front", "Front", "Orthographic front view"],
+                        ["right", "Right", "Orthographic side view"],
+                        ["top", "Top", "Orthographic top view"],
+                    ] as const
+                ).map(([v, text, title]) => (
+                    <button
+                        key={v}
+                        className={"mv-text" + (layout === v ? " active" : "")}
+                        aria-pressed={layout === v}
+                        title={title}
+                        onClick={() => setLayout(v)}
+                    >
+                        {text}
                     </button>
                 ))}
+                <IconButton
+                    label="Quad view"
+                    shortcut="Ctrl+Alt+Q"
+                    icon={<LayoutGrid />}
+                    active={layout === "quad"}
+                    onClick={() => setLayout(layout === "quad" ? "persp" : "quad")}
+                />
                 <i />
                 <IconButton
                     label="Wireframe"
@@ -290,7 +369,7 @@ export function ModelViewport(props: {
             </div>
             <div className="axis" ref={axis}>
                 {["X", "Y", "Z"].map((l, i) => (
-                    <button key={l} aria-label={"View along " + l} onClick={() => ctx.engine.current?.fit(["Right", "Top", "Front"][i])}>
+                    <button key={l} aria-label={"View along " + l} onClick={() => setLayout((["right", "top", "front"] as const)[i])}>
                         {l}
                     </button>
                 ))}
@@ -475,6 +554,20 @@ export function ModelViewport(props: {
                     }}
                 />
             </div>
+            {layout === "quad" && (
+                <div className="mv-quad" aria-hidden>
+                    <span style={{ left: 56, top: 48 }}>Top · Ortho</span>
+                    <span style={{ left: "calc(50% + 8px)", top: 48 }}>Perspective</span>
+                    <span style={{ left: 56, top: "calc(50% + 8px)" }}>Front · Ortho</span>
+                    <span style={{ left: "calc(50% + 8px)", top: "calc(50% + 8px)" }}>Right · Ortho</span>
+                </div>
+            )}
+            {layout !== "persp" && layout !== "quad" && (
+                <div className="mv-quad" aria-hidden>
+                    <span style={{ left: 56, top: 48 }}>{layout[0].toUpperCase() + layout.slice(1)} · Ortho</span>
+                </div>
+            )}
+            {tool === "edit" && <EditPanel ctx={ctx} ui={editUi} setUi={setEditUi} exit={() => props.setTool("select")} />}
             {tool === "vertex" && (
                 <div className="vertex mv-panel">
                     {vertex ? (

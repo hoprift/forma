@@ -494,6 +494,15 @@ export function App() {
         { id: "tool.rotate", title: "Rotate tool", group: "Tools", shortcut: "E", enabled: () => inModel, run: () => setTool("rotate") },
         { id: "tool.scale", title: "Scale tool", group: "Tools", shortcut: "R", enabled: () => inModel, run: () => setTool("scale") },
         { id: "tool.vertex", title: "Vertex tool", group: "Tools", shortcut: "V", enabled: () => inModel, run: () => setTool("vertex") },
+        { id: "tool.edit", title: "Edit mesh (edit mode)", group: "Tools", shortcut: "Tab", enabled: () => inModel && tool !== "edit", run: () => setTool("edit") },
+        {
+            id: "view.quad",
+            title: "Toggle quad view",
+            group: "View",
+            shortcut: "Ctrl+Alt+Q",
+            enabled: () => inModel,
+            run: () => settings.set({ viewLayout: s.viewLayout === "quad" ? "persp" : "quad" }),
+        },
         {
             id: "tool.measure",
             title: "Measure tape",

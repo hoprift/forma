@@ -1,4 +1,5 @@
 import { z } from "zod"
+import { partFields, groupFields } from "./src/geometry/schema"
 export const families = {
     stall: ["Market Stall", "Architecture", "#ef602c", "#fff0cb", "#33857b", 9],
     palm: ["Palm Tree", "Nature", "#49a861", "#92ce51", "#a86537", 11],
@@ -32,6 +33,10 @@ const primitive = z.strictObject({
         "link",
         "extrude",
         "lathe",
+        "mesh",
+        "curve",
+        "sweep",
+        "loft",
         "rail",
         "stand",
         "fountain",
@@ -96,6 +101,10 @@ const primitive = z.strictObject({
     // Radial array: rotation axis and swept angle in degrees. Default y / 360.
     radialAxis: z.enum(["x", "y", "z"]).optional(),
     arc: z.number().min(1).max(360).optional(),
+    // Centre of the radial array in the model frame. Default: the origin. Lets spokes or bolts circle an offset hub.
+    radialCenter: z.tuple([axis, axis, axis]).optional(),
+    // Modelling kernel (src/geometry): editable mesh, curves, sweep/loft, modifier stack and constraints.
+    ...partFields,
 })
 export const groupSchema = z.strictObject({
     id: z.string().regex(/^[A-Za-z0-9_-]{1,40}$/),
@@ -107,6 +116,8 @@ export const groupSchema = z.strictObject({
     hidden: z.boolean().optional(),
     locked: z.boolean().optional(),
     collapsed: z.boolean().optional(),
+    // Group transform, inherited by children (local coordinates for parts and nested groups).
+    ...groupFields,
 })
 export type Group = z.infer<typeof groupSchema>
 const recipe = z.strictObject({
@@ -137,10 +148,16 @@ export function workload(a: Asset): number {
         (cost[a.kind] ?? 1) +
         (a.parts ?? []).reduce(
             (total, p) =>
-                total + (p.repeat ?? 1) * (p.mirror ? 2 : 1) * (p.snapshot ? workload(p.snapshot) : (cost[p.type as Kind] ?? (p.type === "pipe" ? 2 : 1))),
+                total + (p.repeat ?? 1) * (p.mirror ? 2 : 1) * (p.snapshot ? workload(p.snapshot) : (cost[p.type as Kind] ?? (p.type === "pipe" ? 2 : 1)) * kernelCost(p)),
             0
         )
     )
+}
+/** Extra cost of the modelling kernel: curves, lofts and every active modifier (subdivision grows by 4 per level). */
+function kernelCost(p: z.infer<typeof primitive>) {
+    let c = ["mesh", "curve", "sweep", "loft"].includes(p.type) ? 2 : 1
+    for (const m of p.modifiers ?? []) if (m.enabled !== false) c *= m.type === "subdivision" ? 4 ** m.levels : m.type === "boolean" || m.type === "bevel" ? 3 : 1.5
+    return Math.ceil(c)
 }
 export function component(e: Entry) {
     return part.parse({ type: e.asset.kind === "assembly" ? "box" : e.asset.kind, at: [0, 0, 0], snapshot: e.asset, origin: e.id + "@" + e.revision })
