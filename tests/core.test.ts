@@ -10,7 +10,7 @@ import { History } from "../src/core/history"
 import * as P from "../src/core/parts"
 import { snapValue, snapAngle, snapScale, PointIndex, snapAnchors, boxAnchors } from "../src/core/snap"
 import { classify, budgetFor, DEFAULT_BUDGETS } from "../src/core/budgets"
-import { deriveTrack, matchesRule, collectionCycle } from "../src/core/meta"
+import { deriveTrack, matchesRule, collectionCycle, STARTER_COLLECTIONS } from "../src/core/meta"
 import { recipeDiff } from "../src/core/diff"
 import { geometryAudit } from "../src/quality/checks"
 import { partBounds } from "../src/modeling/bounds"
@@ -181,6 +181,15 @@ test("budgets, classification and metadata rules", () => {
     assert.ok(matchesRule({ query: "lamp bench" }, facts))
     assert.ok(!matchesRule({ status: "Approved" }, facts))
     assert.ok(collectionCycle([{ id: "a", name: "A" }, { id: "b", name: "B", parent: "a" }], "a", "b"))
+})
+
+test("starter collections group Sole lamps by track, lighting and prop size", () => {
+    const facts = { id: "x", name: "Sole Piazza Lamp", track: "Sole", assetType: "Medium Props", tags: [], status: "Draft" as const, text: "Sole Piazza Lamp" }
+    const groups = STARTER_COLLECTIONS.filter((c) => c.rule && matchesRule(c.rule, facts))
+    assert.ok(groups.some((c) => c.id === "monte-sole" && c.parent === "tracks"))
+    assert.ok(groups.some((c) => c.id === "lighting"))
+    assert.ok(groups.some((c) => c.id === "medium-props"))
+    assert.equal(groups.filter((c) => c.parent === "tracks").length, 1)
 })
 
 test("recipe diff and geometry audit", () => {

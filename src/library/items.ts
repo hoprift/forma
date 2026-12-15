@@ -78,7 +78,6 @@ export type Filter = {
     assetType?: string
     track?: string
     tag?: string
-    category?: string
     showArchived: boolean
 }
 /**
@@ -112,7 +111,6 @@ export function filterItems(items: Item[], f: Filter, ctx: { recent: string[]; m
         if (f.assetType && it.assetType !== f.assetType) return false
         if (f.track && it.track !== f.track) return false
         if (f.tag && !it.meta?.tags.includes(f.tag)) return false
-        if (f.category && families[it.asset.kind][1] !== f.category) return false
         if (fields.tag && !it.meta?.tags.some((t) => lower(t).includes(lower(fields.tag)))) return false
         if (fields.status && !lower(it.status).startsWith(lower(fields.status))) return false
         if (fields.track && !lower(it.track).includes(lower(fields.track))) return false

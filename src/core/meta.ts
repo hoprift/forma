@@ -126,7 +126,7 @@ export function deriveTrack(name: string): string | undefined {
 /** Fields an auto collection can test. Built by the caller from meta, asset and derived values. */
 export type Facts = { id: string; name: string; track?: string; assetType: string; tags: string[]; status: Status; text: string }
 export function matchesRule(rule: z.infer<typeof collectionRule>, f: Facts) {
-    if (rule.track && rule.track !== f.track) return false
+    if (rule.track && rule.track !== f.track && !(rule.track === "Monte Sole" && f.track === "Sole")) return false
     if (rule.assetType && rule.assetType !== f.assetType) return false
     if (rule.tag && !f.tags.includes(rule.tag)) return false
     if (rule.status && rule.status !== f.status) return false
@@ -154,14 +154,23 @@ export function descendants(list: Collection[], cid: string) {
     }
     return out
 }
-/** Starter collections from the brief. Auto rules use derived track and type. */
+/** Automatic groups for libraries without a saved collection tree. */
 export const STARTER_COLLECTIONS: Omit<Collection, "createdAt">[] = [
-    { id: "monte-sole", name: "Monte Sole", rule: { track: "Monte Sole" } },
-    { id: "rio", name: "Rio", rule: { track: "Rio" } },
-    { id: "hawaii", name: "Hawaii", rule: { track: "Hawaii" } },
-    { id: "leipzig", name: "Leipzig", rule: { track: "Leipzig" } },
-    { id: "architecture", name: "Architecture", rule: { assetType: "Architecture" } },
-    { id: "vegetation", name: "Vegetation", rule: { assetType: "Vegetation" } },
+    ...ASSET_TYPES.map((assetType) => ({
+        id: assetType.toLowerCase().replaceAll(" ", "-"),
+        name: assetType,
+        rule: { assetType },
+    })),
     { id: "street-furniture", name: "Street Furniture", rule: { query: "bench lamp chair table stop chevron barricade reflector" } },
-    { id: "vehicles", name: "Vehicles", rule: { assetType: "Vehicles" } },
+    { id: "lighting", name: "Lighting", rule: { query: "lamp lantern floodlight streetlight spotlight" } },
+    { id: "markets", name: "Markets & Shops", rule: { query: "market stall kiosk shop vendor" } },
+    { id: "signs", name: "Signs & Banners", rule: { query: "sign banner billboard poster" } },
+    { id: "barriers", name: "Fences & Barriers", rule: { query: "fence barrier barricade guardrail railing" } },
+    { id: "tracks", name: "Tracks" },
+    ...[...TRACKS.map(([, name]) => name), "Garage", "Savanna"].map((track) => ({
+        id: track.toLowerCase().replaceAll(" ", "-"),
+        name: track,
+        parent: "tracks",
+        rule: { track },
+    })),
 ]

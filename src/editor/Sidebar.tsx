@@ -3,7 +3,7 @@
  * auto rules) and favourites. The Outliner panel comes from src/modeling/Outliner.tsx.
  */
 import React, { useMemo, useRef, useState } from "react"
-import { Search, X, Plus, ChevronDown, ChevronRight, Folder, FolderCog, Star, SlidersHorizontal } from "lucide-react"
+import { ArrowDownAZ, Search, X, Plus, ChevronDown, ChevronRight, Folder, FolderCog, Star, SlidersHorizontal } from "lucide-react"
 import { preset, type Asset, type Entry } from "../../catalog"
 import { IconButton, Modal, useContextMenu } from "../components/controls"
 import { Thumb } from "../library/Thumb"
@@ -15,23 +15,20 @@ import { pushRecent, useSettings } from "./settings"
 type Open = (asset: Asset, entry?: Entry, newTab?: boolean) => void
 type Notify = (m: string, kind?: "info" | "error") => void
 
-/** Compact asset list (keeps the original sidebar flow: search, category, click to open). */
 export function LibraryPanel(props: { items: Item[]; activeKey?: string; open: Open; scenes: boolean; showAll(): void }) {
     const s = useSettings()
     const [query, setQuery] = useState("")
-    const [category, setCategory] = useState("All categories")
     const [sorted, setSorted] = useState(false)
     const ref = useRef<HTMLDivElement>(null)
     const list = useMemo(() => {
         const f: Filter = {
             query,
-            view: category === "Saved" ? "saved" : "all",
-            category: ["All categories", "Saved"].includes(category) ? undefined : category,
+            view: "all",
             showArchived: false,
         }
         const out = filterItems(props.items, f, { recent: s.recent }).filter((i) => (i.asset.kind === "promenade") === props.scenes)
         return sorted ? sortItems(out, "name", s.recent, "all") : out
-    }, [props.items, query, category, s.recent, props.scenes, sorted])
+    }, [props.items, query, s.recent, props.scenes, sorted])
     const v = useVirtual(list.length, 56, 1, ref)
     return (
         <div className="sb-panel">
@@ -51,14 +48,7 @@ export function LibraryPanel(props: { items: Item[]; activeKey?: string; open: O
                     onChange={(e) => setQuery(e.target.value)}
                 />
                 {query && <IconButton label="Clear" icon={<X />} onClick={() => setQuery("")} />}
-            </div>
-            <div className="sb-filter">
-                <select aria-label="Category" value={category} onChange={(e) => setCategory(e.target.value)}>
-                    {["All categories", ...(props.scenes ? [] : ["Architecture", "Nature", "Outdoor", "Urban"]), "Saved"].map((c) => (
-                        <option key={c}>{c}</option>
-                    ))}
-                </select>
-                <IconButton label="Sort alphabetically" icon={<SlidersHorizontal />} active={sorted} onClick={() => setSorted(!sorted)} />
+                <IconButton label="Sort alphabetically" icon={<ArrowDownAZ />} active={sorted} onClick={() => setSorted(!sorted)} />
             </div>
             <div className="sb-scroll" ref={ref}>
                 <div style={{ height: v.total, position: "relative" }}>
@@ -134,7 +124,7 @@ export function FavoritesPanel(props: { items: Item[]; activeKey?: string; open:
 
 type Node = ResolvedCollection & { children: Node[] }
 export function CollectionsPanel(props: { library: LibraryState; refresh(): Promise<void>; notify: Notify; active: string; show(view: Filter["view"]): void }) {
-    const [closed, setClosed] = useState<string[]>([])
+    const [closed, setClosed] = useState<string[]>(["tracks"])
     const [edit, setEdit] = useState<{ mode: "create" | "rename" | "rule"; parent?: string; c?: ResolvedCollection }>()
     const [over, setOver] = useState<string>()
     const menu = useContextMenu()

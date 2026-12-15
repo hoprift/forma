@@ -168,7 +168,6 @@ export function LibraryWorkspace(props: {
         filter.assetType && ["assetType", filter.assetType],
         filter.track && ["track", filter.track],
         filter.tag && ["tag", "#" + filter.tag],
-        filter.category && ["category", filter.category],
     ].filter(Boolean) as [keyof Filter, string][]
     if (migration)
         return (
@@ -236,12 +235,6 @@ export function LibraryWorkspace(props: {
                     <option value="">Any tag</option>
                     {tags.map((t) => (
                         <option key={t}>{t}</option>
-                    ))}
-                </select>
-                <select aria-label="Category" value={filter.category ?? ""} onChange={(e) => setF({ category: e.target.value || undefined })}>
-                    <option value="">Any category</option>
-                    {["Architecture", "Nature", "Outdoor", "Urban", "Scenes"].map((c) => (
-                        <option key={c}>{c}</option>
                     ))}
                 </select>
                 <div className="spacer" />
