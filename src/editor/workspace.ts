@@ -1,13 +1,13 @@
 /**
  * Contract between the editor shell (main.tsx / src/editor/App.tsx) and the workspaces
- * Library, Model, Variants, Quality and Scene. Workspaces receive everything through these props and never
+ * Library, Model, Variants, Quality, Scene and Generators (nodes). Workspaces receive everything through these props and never
  * reach into the shell's state directly.
  */
 import type { Asset, Entry } from "../../catalog"
 import type { AssetMeta } from "../core/meta"
 import type { LibraryState } from "../library/client"
 
-export type WorkspaceId = "library" | "model" | "variants" | "quality" | "scene"
+export type WorkspaceId = "library" | "model" | "variants" | "quality" | "scene" | "nodes"
 /** One open document tab in the shell. Unsaved changes live here, not in the workspace. */
 export type DocTab = {
     key: string

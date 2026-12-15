@@ -63,6 +63,10 @@ Szenen aus Bibliotheks-Assets: Assets aus der Liste in den Viewport ziehen, mit 
 
 Der Promenaden-Generator und die Monte-Sole-Vorschau sind weiterhin erreichbar.
 
+### Generators
+
+Prozedurale Generatoren als Node-Graphen, ähnlich Geometry Nodes: Gebäude, Fahrzeuge, Vegetation, Infrastruktur und konstruktive Details mit Parametern, Seeds und Regeln. Live-Vorschau, Varianten, Übergabe an den Modell-Workspace. Dieselben Graphen lassen sich über MCP mit `graph_edit` und `graph_run` erzeugen und bearbeiten. Details in [docs/GENERATORS.md](docs/GENERATORS.md).
+
 ## Agenten
 
 Im Projektordner ausführen. Für kleine Antworten npm im Silent-Modus verwenden.

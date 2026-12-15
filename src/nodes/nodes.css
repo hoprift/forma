@@ -1,0 +1,619 @@
+/* Generators workspace (node editor). All classes are prefixed with nd-. Uses the design tokens from style.css :root. */
+.nd-root {
+    display: grid;
+    grid-template-columns: 224px minmax(0, 1fr) 340px;
+    height: 100%;
+    min-height: 0;
+    background: var(--bg, #17191e);
+    color: var(--text, #e8ebef);
+    font-size: 12px;
+}
+.nd-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+}
+.nd-root button {
+    font: inherit;
+    color: inherit;
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 3px 7px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+.nd-root button:hover:not(:disabled) {
+    background: var(--panel-3);
+}
+.nd-root button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+.nd-root button.nd-primary {
+    background: var(--accent);
+    color: #16200b;
+    border-color: transparent;
+    font-weight: 600;
+}
+.nd-root input,
+.nd-root select {
+    font: inherit;
+    color: var(--text);
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 3px 6px;
+    min-width: 0;
+}
+.nd-root h4 {
+    margin: 0 0 8px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+}
+.nd-root h4 span {
+    display: inline-flex;
+    gap: 4px;
+    text-transform: none;
+    letter-spacing: 0;
+}
+.nd-root h5 {
+    margin: 8px 0 4px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-dim);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.nd-mono,
+.nd-root code {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    color: var(--muted);
+}
+.nd-muted {
+    color: var(--muted);
+    margin: 0 0 8px;
+    line-height: 1.4;
+}
+.nd-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex: none;
+}
+
+/* Left: generators and palette */
+.nd-left {
+    border-right: 1px solid var(--line);
+    background: var(--panel);
+    overflow-y: auto;
+    min-height: 0;
+}
+.nd-left section {
+    padding: 10px 10px 12px;
+    border-bottom: 1px solid var(--line);
+}
+.nd-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.nd-list button {
+    width: 100%;
+    background: transparent !important;
+    border-color: transparent !important;
+    text-align: left;
+    padding: 5px 6px !important;
+}
+.nd-list button:hover {
+    background: var(--hover) !important;
+}
+.nd-list button.on {
+    background: var(--panel-3) !important;
+    box-shadow: inset 2px 0 var(--accent);
+}
+.nd-list-name {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.nd-list-meta {
+    color: var(--muted);
+    font-size: 10px;
+}
+.nd-search {
+    width: 100%;
+    margin-bottom: 4px;
+    box-sizing: border-box;
+}
+.nd-cat {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+.nd-add {
+    background: transparent !important;
+    border-color: transparent !important;
+    justify-content: flex-start;
+    padding: 3px 4px !important;
+    text-align: left;
+}
+.nd-add:hover {
+    background: var(--hover) !important;
+}
+.nd-add i {
+    margin-left: auto;
+    font-style: normal;
+    color: var(--muted);
+    font-size: 10px;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+/* Centre: canvas */
+.nd-centre {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+}
+.nd-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-bottom: 1px solid var(--line);
+    background: var(--panel);
+}
+.nd-spacer {
+    flex: 1;
+}
+.nd-canvas {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    cursor: grab;
+    background-color: #14161a;
+    background-image: radial-gradient(circle, #2a2e35 1px, transparent 1px);
+    background-size: 22px 22px;
+    touch-action: none;
+    user-select: none;
+}
+.nd-canvas:active {
+    cursor: grabbing;
+}
+.nd-plane {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform-origin: 0 0;
+}
+.nd-links {
+    position: absolute;
+    left: 0;
+    top: 0;
+    overflow: visible;
+    pointer-events: none;
+}
+.nd-link {
+    fill: none;
+    stroke: #7f8794;
+    stroke-width: 2.2;
+}
+.nd-link.t-geo {
+    stroke: #5bc0be;
+}
+.nd-link.t-pts {
+    stroke: #c39bd3;
+}
+.nd-link.t-vec {
+    stroke: #6fa8dc;
+}
+.nd-link.dragging {
+    stroke: var(--accent);
+    stroke-dasharray: 5 4;
+}
+.nd-node {
+    position: absolute;
+    background: #23262d;
+    border: 1px solid #353943;
+    border-radius: 7px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    cursor: default;
+    padding-bottom: 6px;
+}
+.nd-node.sel {
+    border-color: var(--accent);
+    box-shadow:
+        0 0 0 1px var(--accent),
+        0 6px 18px rgba(0, 0, 0, 0.45);
+}
+.nd-node.muted {
+    opacity: 0.5;
+}
+.nd-node.unknown {
+    border-color: #e05a4f;
+}
+.nd-node.is-output header {
+    background: linear-gradient(90deg, rgba(187, 245, 114, 0.22), transparent);
+}
+.nd-node header {
+    height: 30px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 6px 0 10px;
+    border-bottom: 1px solid #353943;
+    border-radius: 7px 7px 0 0;
+    box-shadow: inset 3px 0 var(--cat);
+    cursor: move;
+}
+.nd-title {
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.nd-id {
+    color: var(--muted);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 10px;
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+}
+.nd-badge {
+    background: var(--panel-3);
+    border-radius: 9px;
+    padding: 0 6px;
+    font-size: 10px;
+    color: var(--text-dim);
+}
+.nd-expand {
+    padding: 0 5px !important;
+    line-height: 16px;
+    font-size: 12px;
+}
+.nd-row {
+    position: relative;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 12px;
+}
+.nd-row.nd-r-out {
+    justify-content: flex-end;
+    color: var(--text-dim);
+}
+.nd-in-name {
+    color: var(--text-dim);
+}
+.nd-in-value {
+    margin-left: auto;
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--muted);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 10px;
+}
+.nd-sock {
+    position: absolute;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #8a93a3;
+    border: 2px solid #23262d;
+    cursor: crosshair;
+}
+.nd-sock.nd-s-out {
+    right: -6px;
+}
+.nd-sock.nd-s-in {
+    left: -6px;
+}
+.nd-sock:hover {
+    transform: scale(1.35);
+}
+.nd-sock.t-geo {
+    background: #5bc0be;
+}
+.nd-sock.t-pts {
+    background: #c39bd3;
+}
+.nd-sock.t-vec {
+    background: #6fa8dc;
+}
+.nd-sock.t-bool {
+    background: #e5a65b;
+}
+.nd-sock.t-enum,
+.nd-sock.t-str {
+    background: #d4a5a5;
+}
+.nd-sock.t-color {
+    background: linear-gradient(135deg, #e07a5f, #81b29a, #6fa8dc);
+}
+.nd-hint {
+    position: absolute;
+    left: 10px;
+    bottom: 8px;
+    color: var(--muted);
+    font-size: 11px;
+    pointer-events: none;
+    background: rgba(20, 22, 26, 0.75);
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+/* Right: preview, parameters, inspector */
+.nd-right {
+    border-left: 1px solid var(--line);
+    background: var(--panel);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+.nd-preview-wrap {
+    position: relative;
+    height: 280px;
+    flex: none;
+    border-bottom: 1px solid var(--line);
+}
+.nd-preview {
+    position: absolute;
+    inset: 0;
+}
+.nd-preview canvas {
+    display: block;
+}
+.nd-stats {
+    position: absolute;
+    left: 8px;
+    bottom: 6px;
+    display: flex;
+    gap: 8px;
+    font-size: 10px;
+    color: var(--text-dim);
+    pointer-events: none;
+}
+.nd-stats span {
+    background: rgba(20, 22, 26, 0.8);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+.nd-stats .warn {
+    color: #f2cc5b;
+}
+.nd-error {
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    top: 8px;
+    background: rgba(120, 30, 26, 0.92);
+    color: #ffd9d4;
+    padding: 6px 8px;
+    border-radius: 5px;
+    font-size: 11px;
+    line-height: 1.35;
+}
+.nd-actions {
+    display: flex;
+    gap: 6px;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--line);
+    flex-wrap: wrap;
+}
+.nd-variants {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 4px;
+    padding: 6px 10px;
+    border-bottom: 1px solid var(--line);
+}
+.nd-variants button {
+    padding: 0 !important;
+    overflow: hidden;
+    aspect-ratio: 1;
+}
+.nd-variants button.on {
+    border-color: var(--accent) !important;
+}
+.nd-variants img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.nd-scroll {
+    overflow-y: auto;
+    min-height: 0;
+    flex: 1;
+}
+.nd-scroll section {
+    padding: 10px 12px 12px;
+    border-bottom: 1px solid var(--line);
+}
+.nd-seed {
+    font-size: 11px;
+    color: var(--muted);
+}
+.nd-seed input {
+    width: 64px;
+}
+.nd-pgroup h5 {
+    margin-top: 10px;
+}
+.nd-param {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 0;
+}
+.nd-param.check {
+    grid-template-columns: auto 1fr;
+}
+.nd-param-label {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+.nd-param-label i,
+.nd-param-label b {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 10px;
+    color: var(--muted);
+    font-family: "IBM Plex Mono", monospace;
+}
+.nd-param-label.ruled b {
+    color: #f2cc5b;
+}
+.nd-slider {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.nd-slider input {
+    flex: 1;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    accent-color: var(--accent);
+}
+.nd-slider output {
+    width: 38px;
+    text-align: right;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+}
+.nd-param input[type="color"],
+.nd-colorpair input[type="color"] {
+    padding: 0 !important;
+    height: 22px;
+    width: 44px;
+}
+.nd-rules {
+    margin: 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.nd-rules li {
+    position: relative;
+    line-height: 1.35;
+    padding-right: 22px;
+}
+.nd-rules li span {
+    display: block;
+    color: var(--muted);
+}
+.nd-rules li.hit code {
+    color: #f2cc5b;
+}
+.nd-rules li em {
+    font-style: normal;
+    color: #f2cc5b;
+    font-size: 11px;
+}
+.nd-rules li button {
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 1px 4px !important;
+}
+.nd-notes {
+    margin: 10px 0 0;
+    padding-left: 16px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.4;
+}
+.nd-field {
+    display: grid;
+    grid-template-columns: 92px 1fr 22px;
+    align-items: center;
+    gap: 6px;
+    margin: 3px 0;
+}
+.nd-field-name {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+.nd-field-name i {
+    font-style: normal;
+    font-size: 10px;
+    color: var(--muted);
+}
+.nd-field-actions button {
+    padding: 1px 4px !important;
+}
+.nd-chip {
+    background: rgba(91, 192, 190, 0.15);
+    color: #8fd9d7;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.nd-colorpair {
+    display: flex;
+    gap: 4px;
+    min-width: 0;
+}
+.nd-colorpair input:last-child {
+    flex: 1;
+}
+.nd-small {
+    margin-top: 6px;
+    font-size: 11px;
+}
+.nd-addrule {
+    margin: 8px 12px;
+}
+.nd-ruleform {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.nd-row-buttons {
+    display: flex;
+    gap: 6px;
+}
+.nd-pdef {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 3px 0;
+}
+.nd-pdef span {
+    flex: 1;
+    color: var(--muted);
+    font-size: 11px;
+}
+.nd-pdef button {
+    padding: 1px 4px !important;
+}

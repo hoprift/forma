@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.8.0 · 2026-12-15 · Prozedurale Generatoren und Geometry Nodes
+
+Abwärtskompatibel: Rezeptformat und bestehende Ops sind unverändert. Generatoren erzeugen normale Rezepte. Keine Asset-Revision wurde verändert.
+
+- **Node-Graphen** (`forma.graph`, `src/nodes/`): Parameter (Zahl, Ganzzahl, Schalter, Auswahl, Farbe), Ausdrücke mit sicherem Parser, Seeds, Regeln (`set`/`if`, `clamp`) mit Protokoll, Subgraphen, statische Prüfung mit Meldungen je Node und Eingang.
+- **48 Node-Typen**: Grundkörper, Geometrie (Reihe, Radial, Spiegeln, Umfärben …), Punkte und Instanzen, Komponenten, dazu Generator-Nodes für Gebäude (Baukörper, Fenster, Balkone, Geschäfte, Dächer), Fahrzeuge (Karosserien, Räder, Innenraum, Anbauteile), Vegetation (Bäume, Büsche, Blumen, Gras, Felsen), Infrastruktur (Gehwege, Leitplanken, Zäune, Brücken, Stromleitungen) und Details (Rahmen, Befestigungen, Fugen, Verkleidungen, Fasen).
+- **13 eingebaute Generatoren** mit Regeln, die Varianten konstruktiv stimmig und unter 48 Teilen halten.
+- **Node-Editor** (Workspace Generators, `Alt+6`) mit Live-Vorschau in Studio-Licht, Parametern, Regeln, Inspector, Varianten, Übergabe an den Modell-Workspace und Speichern als Asset-Entwurf.
+- **Versionierung und Teilen**: `library/generators/<name>.<version>.json` (unveränderlich, `expectedVersion`), geteilte Ordner über `FORMA_GENERATOR_PATH`, Import und Export als Datei.
+- **Ops** `graph_nodes`, `graph_list`, `graph_get`, `graph_edit`, `graph_run`, `graph_save` für MCP, CLI und Browser-API. Dokumentation in [docs/GENERATORS.md](docs/GENERATORS.md).
+- Layout: Die Hauptfläche behält ihre Spalte, auch wenn die linke Seitenleiste fehlt.
+
 ## 0.7.0 · 2026-12-15 · Modellierung auf Blender-Niveau
 
 Abwärtskompatibel: Bestehende Rezepte bauen unverändert. Teile ohne Modifier und ohne neue Felder laufen nicht durch den neuen Kernel. Neu im Schema sind nur optionale Felder und die Bauteiltypen `mesh`, `curve`, `sweep` und `loft`. Keine Asset-Revision wurde verändert, das Racing Game wurde nicht angefasst.

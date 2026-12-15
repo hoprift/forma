@@ -70,6 +70,14 @@ Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12
   - [x] Ortho-Ansichten von vorn, von der Seite und von oben sowie Quad-View
   - [ ] Inset als Region (bisher nur einzeln)
   - [ ] Gizmo-Skalierung in skalierten Gruppen
+- [x] 14 Prozedurale Generatoren und Geometry Nodes (0.8.0)
+  - [x] Format `forma.graph` mit Parametern, Regeln, Ausdrücken und Seeds; ein Auswerter für Editor und Agenten (`src/nodes/`)
+  - [x] Visueller Node-Editor (Workspace Generators): Palette, Verbinden, Inspector, Live-Vorschau, Varianten, Undo
+  - [x] 48 Node-Typen, davon 24 für Gebäude, Fahrzeuge, Vegetation, Infrastruktur und Details
+  - [x] 13 eingebaute Generatoren mit regelbasierten Abhängigkeiten und Teilebudget
+  - [x] Versionierte Generatoren in `library/generators/`, geteilte Ordner über `FORMA_GENERATOR_PATH`, Import und Export
+  - [x] Ops `graph_nodes`, `graph_list`, `graph_get`, `graph_edit`, `graph_run`, `graph_save` (MCP, CLI, Browser)
+  - [ ] Eingebaute Generatoren mit den Referenz-Props vergleichen und erzeugte Assets gestalterisch überarbeiten, bevor sie freigegeben werden
 
 ## Prüfergebnisse (letzter Lauf)
 

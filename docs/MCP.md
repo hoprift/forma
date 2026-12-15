@@ -91,6 +91,12 @@ Die sechs ursprünglichen Tools `assets_search`, `assets_describe`, `assets_vali
 | `racing_readiness` | ✓ | ✓ | Bereitschaft je Strecke: Abdeckung, Status, fehlende Referenzen, ungültige Revisionen, doppelte Aliase, fehlende Freigaben (`production`), fehlende GLBs (`package`). `report: "md"\|"json"`. |
 | `runtime_track_pack` | ✓ | ✓ | Track-Pack für eine oder mehrere Strecken, inkrementell, deterministisch, `production` pinnt freigegebene Revisionen ([RUNTIME.md](RUNTIME.md)). |
 | `assets_model` | ✓ | ✓ | Modellier-Schritte auf einem Asset (`ref`) oder Rezept (`asset`): `addMesh`, `convert`, `mesh` (Auswahl plus Extrude, Inset, Loop Cut, Bridge, Merge, Dissolve, Delete, Bevel, Flip, Subdivide, Move mit Proportional Editing), `addModifier`, `updateModifier`, `removeModifier`, `moveModifier`, `applyModifier`, `constraints`, `group`. Antwort: Dreiecke, Maße, Kernel-Bericht, Auswahl, Log, geänderte Teile; `full: true` mit Rezept. Speichert nie. |
+| `graph_nodes` | ✓ | ✓ | Node-Katalog der Generatoren, kompakt eine Zeile je Typ; `detail: true` mit allen Sockets ([GENERATORS.md](GENERATORS.md)). |
+| `graph_list` | ✓ | ✓ | Eingebaute, lokale und geteilte (`FORMA_GENERATOR_PATH`) Generatoren. |
+| `graph_get` | ✓ | ✓ | Generator lesen, `out` schreibt ihn zum Teilen in eine Datei. |
+| `graph_edit` | ✓ | ✓ | Node-Graph mit kleinen Operationen ändern und prüfen (`add`, `link`, `set`, `param`, `rule` …), optional auswerten. Speichert nie. |
+| `graph_run` | ✓ | ✓ | Generator mit Parametern und Seed auswerten: Rezept, ausgelöste Regeln, Teile je Node; `variants`, `save` als Entwurf oder Revision. |
+| `graph_save` | ✓ | ✓ | Neue unveränderliche Generator-Version (`graph` oder `file`), Fork per `name`, `expectedVersion`, `dryRun`. |
 
 Nur im Browser: `library_state`, `assets_meta`, `budgets`, `scene_list`, `scene_get`, `scene_save`.
 
