@@ -78,13 +78,26 @@ Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12
   - [x] Versionierte Generatoren in `library/generators/`, geteilte Ordner über `FORMA_GENERATOR_PATH`, Import und Export
   - [x] Ops `graph_nodes`, `graph_list`, `graph_get`, `graph_edit`, `graph_run`, `graph_save` (MCP, CLI, Browser)
   - [ ] Eingebaute Generatoren mit den Referenz-Props vergleichen und erzeugte Assets gestalterisch überarbeiten, bevor sie freigegeben werden
+- [x] 15 Welten für spielbare Maps (0.9.0)
+  - [x] Format `forma.world` (1 Einheit = 1 m, Raster, Spieler-Referenz, Budget) mit Revisionen unter `worlds/`
+  - [x] Blockout, modulares Bausystem mit Sockets, Grid-Snapping, mehrstöckige Gebäude, Treppen, Dächer
+  - [x] Collider, Kollisionsansicht, Spieler-Referenzmodell, Gameplay-Marker
+  - [x] Workspace World (`Alt+7`) mit Outliner, Werkzeugen, Stockwerk-Schnitt, Inspector und Live-Validierung
+  - [x] KI-Ops `world_create` … `world_export` mit kompakten Antworten, Übersicht, Ausschnitten, Validierung, Vorschau und Spielpaket
+  - [ ] Play-Modus mit First- und Third-Person-Kamera
+  - [ ] Physik mit Rapier auf Basis von `colliders.json`
+  - [ ] NavMesh statt Navigationsgraph
+  - [ ] Interaktive Objekte (Türen öffnen, Schalter, Aufzüge)
+  - [ ] Hot Reload der Welt im laufenden Spiel und Game SDK
+  - [ ] Nicht rechtwinklige Räume und Gelände
+  - [ ] `world_preview` und Workspace in `test:e2e` und `test:visual` aufnehmen
 
 ## Prüfergebnisse (letzter Lauf)
 
 | Prüfung | Ergebnis |
 | --- | --- |
 | `npx tsc --noEmit` | sauber |
-| `npm test` | 108/108 (davon 16 neu für 0.7.0 in tests/geometry.test.ts) |
+| `npm test` | 126/126 (davon 10 neu für 0.9.0 in tests/worlds.test.ts) |
 | `npm run build` | ok, Warnung zur Größe des Hauptbundles (1,28 MB) |
 | `node check.mjs` | bestanden |
 | `node lab-check.mjs` | bestanden |

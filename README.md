@@ -67,6 +67,10 @@ Der Promenaden-Generator und die Monte-Sole-Vorschau sind weiterhin erreichbar.
 
 Prozedurale Generatoren als Node-Graphen, ähnlich Geometry Nodes: Gebäude, Fahrzeuge, Vegetation, Infrastruktur und konstruktive Details mit Parametern, Seeds und Regeln. Live-Vorschau, Varianten, Übergabe an den Modell-Workspace. Dieselben Graphen lassen sich über MCP mit `graph_edit` und `graph_run` erzeugen und bearbeiten. Details in [docs/GENERATORS.md](docs/GENERATORS.md).
 
+### World
+
+Begehbare Umgebungen im Format `forma.world` (1 Einheit = 1 m): Räume, Gebäude mit Stockwerken, Treppen und Dächern, Blockout, modulare Bauteile mit Sockets, Möbel und Bibliotheks-Props, Collider und Gameplay-Marker. Werkzeuge mit Raster-Snapping, Kollisionsansicht, Stockwerk-Schnitt, Spieler-Referenzfigur und Live-Validierung (Maßstab, Erreichbarkeit, Kollisionen, Budget). Vorlagen für Arena, Haus, Wohnung, Büro, Straße, Dorf und Dungeon. Export als Spielpaket mit GLB, Collidern, Markern und Navigationsgraph. Agenten bauen ganze Umgebungen mit `world_create`, `world_building`, `world_room`, `world_connect`, `world_furnish` und lesen sie kompakt über `world_outline`. Details in [docs/WORLDS.md](docs/WORLDS.md).
+
 ## Agenten
 
 Im Projektordner ausführen. Für kleine Antworten npm im Silent-Modus verwenden.
@@ -170,7 +174,7 @@ Die Vegetationsgeneratoren sind aus dem benachbarten Racing-Projekt übernommen 
 
 | Befehl | Inhalt |
 | --- | --- |
-| `npm test` | 79 Unit-Tests: Geometrie, GLB-Rückimport, Versionierung, Budgets, Audit, LOD, Varianten, Szenen, Aliase, Cluster, Runtime-API, Deltas, MCP-Katalog, Kompakt- und Ultra-Modus, Familien, Ähnlichkeit, Stapelprüfung, Alias-Backfill, Mapping-Registry, Import, Readiness, Track-Packs, inkrementeller Export |
+| `npm test` | 126 Unit-Tests: Welten (Format, Kit, Generatoren, Validierung, Sockets, GLB, Ops), Geometrie, GLB-Rückimport, Versionierung, Budgets, Audit, LOD, Varianten, Szenen, Aliase, Cluster, Runtime-API, Deltas, MCP-Katalog, Kompakt- und Ultra-Modus, Familien, Ähnlichkeit, Stapelprüfung, Alias-Backfill, Mapping-Registry, Import, Readiness, Track-Packs, inkrementeller Export |
 | `npm run build` | Typprüfung und Frontend-Build |
 | `node check.mjs` | Grundablauf im Browser: Suche, Parameter, Speichern, Neuladen, Export, Custom Model |
 | `node lab-check.mjs` | Quality, LOD, Monte Sole, Spielvorschau, Suche, Vertex-Bearbeitung, ZIP |
@@ -191,7 +195,8 @@ Alle Browsertests starten selbst einen Dev-Server auf eigenem Port (5191 bis 519
 - Die Prüfungen auf Z-Fighting, verdeckte Flächen, Überlappung und schwebende Teile sind Heuristiken. Sie ersetzen keine Sichtprüfung nach AGENTS.md.
 - Ausblenden und Isolieren wirken nur im Viewport. Export und Audit enthalten immer das ganze Modell.
 - Eigene Varianten-Presets, Entwürfe und Einstellungen liegen im Browserprofil und werden nicht zwischen Rechnern oder Browsern geteilt. CLI und MCP kennen nur die eingebauten Varianten-Presets.
-- Der Szenenboden ist eine Ebene auf Höhe 0. Ein Geländemodell gibt es nicht.
+- Der Szenen- und Weltboden ist eine Ebene. Ein Geländemodell gibt es nicht.
+- Welten haben noch keinen Play-Modus, keine Physik-Engine und kein NavMesh. Räume sind achsparallele Rechtecke.
 - Vorschau, Batch-Vorschau und Bildberichte über CLI/MCP brauchen Edge (Windows) oder Playwright Chromium.
 - Das Hauptbundle ist 1,28 MB groß (363 kB gzip). Vite warnt deshalb beim Build.
 - Performancezahlen stammen aus einem Headless-Browser mit Software-Rendering und sind Größenordnungen.

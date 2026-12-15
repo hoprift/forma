@@ -144,6 +144,26 @@ Gleiches Revisionsprinzip wie die Bibliothek. `revision` im Dokument ist die ges
 
 `ref` verweist auf ein Asset: `{asset, mode, revision?}`. `asset` ist eine Preset-ID oder Asset-UUID. `mode` ist `latest` (Standard), `pinned` (feste Revision, `revision` Pflicht) oder `approved` (freigegebene Revision). Pfade und Streuregeln bleiben Regeln und werden beim Laden deterministisch erzeugt. `scene_edit` mit `bake` wandelt sie in normale Instanzen um.
 
+## Welten · `worlds/<id>.<revision>.json`
+
+Gleiches Revisionsprinzip wie Szenen (`FORMA_WORLDS` lenkt den Ordner um). 1 Einheit = 1 m, Y oben, Norden −Z. Ausführlich in [WORLDS.md](WORLDS.md).
+
+| Feld | Inhalt |
+| --- | --- |
+| `format`, `version`, `id`, `name`, `revision` | Kennung (`"forma.world"`) |
+| `settings` | `grid` (0,5), `wall` (0,2), `slab` (0,2), `player {height, radius, step, slope, eye}`, `budget {triangles, drawCalls, colliders}`, `roomLights` |
+| `buildings` | `{id, name, type, min, size, y, storeys, storeyHeight, facade, roof {type, material, pitch, overhang, ridge}, entrance}` |
+| `rooms` | `{id, name, fn, building?, level, min, size, y, height, floor, wall, ceilingMaterial, floorSlab, ceiling, open[], openings[], voids[]}`; Öffnung `{id, side, kind, at, width, height, sill}` |
+| `modules` | `{id, kind, position, yaw, size [w,h,d], material, level, building?, openings, steps?, roofType?, collider}` |
+| `blocks` | `{id, name?, shape, position, yaw, size, material, steps?, level, collider}` |
+| `props` | `{id, kit \| ref, position, yaw, size?, scale, material?, room?, level, collider}`; genau eines von `kit` und `ref` |
+| `markers` | `{id, kind, name?, position, yaw, size?, room?, tags?, data?}` |
+| `colliders` | `{id, shape, position (Mitte), size, yaw, trigger}` |
+| `connections` | `{id, a, b, kind, via[]}` |
+| `ground`, `environment`, `materials` | Bodenfläche und -material, Licht wie Szenen, eigene Materialien zusätzlich zur Standardpalette |
+
+Ein Spielpaket (`forma.world.pack`) enthält `world.json`, `world.glb`, `props.glb`, `colliders.json`, `markers.json`, `lights.json`, `nav.json`, optional `preview.png` und `manifest.json`.
+
 ## Varianten-Presets
 
 Eigene Presets liegen im Browser unter `localStorage["forma.variantPresets"]`: Name, Paletten (je drei Hexfarben), Materialien, Oberflächen, Stile, Größen- und Proportionstendenz, Standardstärke. Ergebnisse sind immer normale Rezepte.

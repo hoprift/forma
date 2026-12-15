@@ -1,0 +1,73 @@
+/* World workspace. Builds on the scene workspace classes (sc-*); prefix wd-. */
+.wd-root {
+    grid-template-columns: 272px minmax(0, 1fr) 320px;
+}
+.wd-viewport {
+    cursor: default;
+}
+.wd-viewport:not(.tool-select):not(.tool-rotate) {
+    cursor: crosshair;
+}
+.wd-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.wd-new {
+    display: flex;
+    gap: 6px;
+    padding: 0 8px 6px;
+}
+.wd-new select {
+    flex: 1;
+    min-width: 0;
+}
+.wd-tool-opts {
+    gap: 6px;
+}
+.wd-tool-opts .sc-vec {
+    width: 220px;
+}
+.wd-tool-opts select {
+    max-width: 130px;
+}
+.wd-group-head {
+    font-weight: 600;
+    gap: 4px;
+}
+.wd-level {
+    padding: 3px 0 1px 30px;
+    font-size: 10px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+.wd-opening {
+    display: grid;
+    grid-template-columns: 22px 64px 40px 1fr 1fr 1fr 24px;
+    align-items: center;
+    gap: 3px;
+    margin-bottom: 4px;
+}
+.wd-opening .sc-num span {
+    min-width: 0;
+}
+.wd-levels {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.wd-level-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.wd-issue {
+    all: unset;
+    cursor: pointer;
+    display: block;
+    line-height: 1.35;
+}
+.wd-issue:hover {
+    text-decoration: underline;
+}

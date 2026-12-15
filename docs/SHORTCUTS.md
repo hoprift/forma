@@ -6,7 +6,7 @@ Alle Kürzel stehen auch in der Befehlspalette (Ctrl+K) und in der Übersicht (S
 
 | Kürzel | Aktion |
 | --- | --- |
-| Alt+1 … Alt+5 | Workspace Library, Model, Variants, Quality, Scene |
+| Alt+1 … Alt+7 | Workspace Library, Model, Variants, Quality, Scene, Generators, World |
 | Ctrl+K | Befehlspalette |
 | Shift+? | Übersicht der Kürzel |
 | Ctrl+, | Einstellungen |
@@ -79,3 +79,18 @@ Die Kürzel wirken, wenn der Viewport den Fokus hat.
 | Delete, Backspace | Auswahl löschen |
 | Esc | Ziehen abbrechen, Pfadpunkt verwerfen, Kamerafahrt stoppen, Auswahl aufheben |
 | Shift+Ziehen | Rechteckauswahl |
+
+## World
+
+| Kürzel | Aktion |
+| --- | --- |
+| W / E | Auswählen und verschieben / drehen |
+| B / R | Block / Raum zeichnen |
+| G | Snapping ein/aus |
+| C | Kollisionsansicht |
+| P | Spieler-Referenz |
+| F | Auswahl einrahmen |
+| Ctrl+D | Duplizieren |
+| Entf | Löschen |
+| Esc | Werkzeug und Auswahl zurücksetzen |
+| Ctrl+S | Welt als neue Revision speichern |

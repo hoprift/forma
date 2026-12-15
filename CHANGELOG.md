@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.9.0 · 2026-12-15 · Welten für spielbare Maps
+
+Abwärtskompatibel: Assets, Szenen, Generatoren und alle bestehenden Ops sind unverändert. Keine Asset-Revision wurde verändert, das Racing Game wurde nicht angefasst.
+
+- **Format `forma.world`** (`src/worlds/schema.ts`): 1 Einheit = 1 m, Raster, Spieler-Referenz, Budget, Gebäude mit Stockwerken und Dächern, Räume mit Öffnungen und Aussparungen, modulare Bauteile, Blockout, Möbel und Bibliotheks-Props, Marker, Collider. Unveränderliche Revisionen unter `worlds/` (`FORMA_WORLDS`).
+- **Kit-Compiler** (`kit.ts`): Wände je Wandlinie zusammengeführt und an Öffnungen geschnitten, Tür- und Fensterrahmen, Glas, Böden und Decken mit Treppenlöchern, Sattel-, Pult- und Flachdächer, Treppen, Geländer, 38 Kit-Möbel, Raumlichter und Collider (Boxen, Zylinder, konvexe Rampen, Trigger).
+- **Sockets** (`sockets.ts`): Module docken an Kanten und Ecken von Modulen und Räumen an, sonst an das Raster.
+- **Generatoren** (`generate.ts`): Räume mit Anbau, Türen und Fenstern; Gebäude nach Typ mit Flur, Treppen und Raumaufteilung; Verbindungen per Tür, Korridor oder Weg; Möblierung nach Raumfunktion; Vorlagen Arena, Haus, Wohnung, Büro, Straße, Dorf, Dungeon. Deterministisch über Seeds.
+- **Analyse** (`analyze.ts`): Navigationsgraph und Erreichbarkeit, kompakte Übersicht, Ausschnitte, Validierung (Maßstab, Kollisionen, Erreichbarkeit, schwebende Teile, Budget).
+- **Workspace World** (`Alt+7`): Outliner, Werkzeuge für Block, Raum, Gebäude, Modul, Prop, Marker, Collider und Spielerfigur, Raster-Snapping, Gizmo, Kollisionsansicht, Stockwerk-Schnitt, Inspector, Live-Validierung, Undo, Speichern, ZIP-Export.
+- **Ops** `world_create`, `world_list`, `world_get`, `world_save`, `world_edit`, `world_generate`, `world_room`, `world_building`, `world_connect`, `world_furnish`, `world_region`, `world_outline`, `world_validate`, `world_preview`, `world_export`. Schreibende Ops antworten kompakt; `world_outline` braucht etwa 5 bis 7 % der Dokumentgröße.
+- **Export** `forma.world.pack`: `world.glb` mit Stockwerk- und Material-`extras`, `props.glb`, Collider, Marker, Lichter, Navigationsgraph, Vorschau, Manifest.
+- 10 neue Tests in `tests/worlds.test.ts`. Dokumentation in [docs/WORLDS.md](docs/WORLDS.md).
+
 ## 0.8.0 · 2026-12-15 · Prozedurale Generatoren und Geometry Nodes
 
 Abwärtskompatibel: Rezeptformat und bestehende Ops sind unverändert. Generatoren erzeugen normale Rezepte. Keine Asset-Revision wurde verändert.

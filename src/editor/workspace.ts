@@ -7,7 +7,7 @@ import type { Asset, Entry } from "../../catalog"
 import type { AssetMeta } from "../core/meta"
 import type { LibraryState } from "../library/client"
 
-export type WorkspaceId = "library" | "model" | "variants" | "quality" | "scene" | "nodes"
+export type WorkspaceId = "library" | "model" | "variants" | "quality" | "scene" | "nodes" | "world"
 /** One open document tab in the shell. Unsaved changes live here, not in the workspace. */
 export type DocTab = {
     key: string

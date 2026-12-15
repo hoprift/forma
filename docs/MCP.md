@@ -97,8 +97,21 @@ Die sechs ursprünglichen Tools `assets_search`, `assets_describe`, `assets_vali
 | `graph_edit` | ✓ | ✓ | Node-Graph mit kleinen Operationen ändern und prüfen (`add`, `link`, `set`, `param`, `rule` …), optional auswerten. Speichert nie. |
 | `graph_run` | ✓ | ✓ | Generator mit Parametern und Seed auswerten: Rezept, ausgelöste Regeln, Teile je Node; `variants`, `save` als Entwurf oder Revision. |
 | `graph_save` | ✓ | ✓ | Neue unveränderliche Generator-Version (`graph` oder `file`), Fork per `name`, `expectedVersion`, `dryRun`. |
+| `world_create` | ✓ | ✓ | Neue Welt (`forma.world`), optional aus Vorlage `arena`, `house`, `apartment`, `office`, `street`, `village`, `dungeon` mit `params` ([WORLDS.md](WORLDS.md)). |
+| `world_list` | ✓ | ✓ | Gespeicherte Welten mit Zählungen. |
+| `world_edit` | ✓ | ✓ | Stapel kleiner Änderungen, alles oder nichts; `snap` richtet Module an Sockets und Raster aus. |
+| `world_generate` | ✓ | ✓ | Vorlage in eine bestehende Welt setzen (`origin`, `seed`, `count`, `storeys`, `furnish`). |
+| `world_room` | ✓ | ✓ | Raum per `min`, `center` oder `attach`, mit Türen, Fenstern und optional Möbeln. |
+| `world_building` | ✓ | ✓ | Gebäude mit Stockwerken, Raumaufteilung nach Typ, Treppen, Fenstern, Eingang und Dach. |
+| `world_connect` | ✓ | ✓ | Tür, Korridor oder Weg zwischen Räumen, Gebäuden, Markern, Punkten oder `outside`. |
+| `world_furnish` | ✓ | ✓ | Räume nach Funktion möblieren, Türen, Treppen, Marker und Laufwege bleiben frei. |
+| `world_region` | ✓ | ✓ | Ausschnitt lesen (Rechteck, Stockwerke, Räume, Gebäude, Felder) oder darauf beschränkt ändern. |
+| `world_outline` | ✓ | ✓ | Kompakte Übersicht: eine Zeile je Raum, etwa 5 bis 7 % der Dokumentgröße. |
+| `world_validate` | ✓ | ✓ | Maßstab, Kollisionen, Erreichbarkeit, schwebende Teile, fehlende Assets, Budget. |
+| `world_preview` | ✓ |  | Kontaktbogen-PNG (Iso, Draufsicht, Grundrisse, Augenhöhe, Raum, Kollision). |
+| `world_export` | ✓ |  | Spielpaket `forma.world.pack` in einen Ordner, optional ZIP. |
 
-Nur im Browser: `library_state`, `assets_meta`, `budgets`, `scene_list`, `scene_get`, `scene_save`.
+Nur im Browser: `library_state`, `assets_meta`, `budgets`, `scene_list`, `scene_get`, `scene_save`, `world_get`, `world_save`.
 
 Die Registry-Ops sind auf allen drei Wegen gleich: `npm run studio -- <op> '<json>'`, `POST /api/forma/<op>` und MCP. Schreibende Ops prüfen Revisionen bzw. ETags und kennen `dryRun`.
 

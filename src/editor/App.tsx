@@ -29,6 +29,7 @@ import {
     ShieldAlert,
     Circle,
     Workflow,
+    Building2,
 } from "lucide-react"
 import { kinds, preset, families, workload, type Asset, type Entry } from "../../catalog"
 import { build } from "../../model"
@@ -58,6 +59,7 @@ const VariantsWorkspace = lazy(() => import("../variants/VariantsWorkspace").the
 const QualityWorkspace = lazy(() => import("../quality/QualityWorkspace").then((m) => ({ default: m.QualityWorkspace })))
 const SceneWorkspace = lazy(() => import("../scenes/SceneWorkspace").then((m) => ({ default: m.SceneWorkspace })))
 const NodesWorkspace = lazy(() => import("../nodes/NodesWorkspace").then((m) => ({ default: m.NodesWorkspace })))
+const WorldWorkspace = lazy(() => import("../worlds/WorldWorkspace").then((m) => ({ default: m.WorldWorkspace })))
 
 export function download(data: Blob | string, name: string) {
     const link = document.createElement("a")
@@ -73,6 +75,7 @@ const WORKSPACES: { id: WorkspaceId; label: string; icon: React.ReactNode; key: 
     { id: "quality", label: "Quality", icon: <FlaskConical />, key: "Alt+4" },
     { id: "scene", label: "Scene", icon: <MapIcon />, key: "Alt+5" },
     { id: "nodes", label: "Generators", icon: <Workflow />, key: "Alt+6" },
+    { id: "world", label: "World", icon: <Building2 />, key: "Alt+7" },
 ]
 const EMPTY: LibraryState = { entries: [], meta: {}, collections: [], summary: {} }
 const firstAsset = () => preset(kinds.filter((k) => k !== "assembly")[0])
@@ -598,7 +601,7 @@ export function App() {
             const c = findCommand(latest.current, e)
             if (!c || (typing && !c.global)) return
             // Workspaces with their own undo stack (scene editor) handle Ctrl+Z themselves.
-            if ((c.id === "edit.undo" || c.id === "edit.redo" || c.id === "file.save") && ["scene", "nodes"].includes(settings.get().workspace)) return
+            if ((c.id === "edit.undo" || c.id === "edit.redo" || c.id === "file.save") && ["scene", "nodes", "world"].includes(settings.get().workspace)) return
             if (c.id.startsWith("edit.") && !["edit.undo", "edit.redo"].includes(c.id) && settings.get().workspace !== "model") return
             e.preventDefault()
             c.run()
@@ -669,7 +672,7 @@ export function App() {
         active: true,
     }
     const dirty = isDirty(doc)
-    const leftOpen = !s.zen && !s.left.collapsed && !wide && workspace !== "nodes"
+    const leftOpen = !s.zen && !s.left.collapsed && !wide && workspace !== "nodes" && workspace !== "world"
     const rightOpen = !s.zen && !s.right.collapsed && !wide && workspace === "model"
     const status = metrics.warnings.length ? "Review" : "Valid"
     const over = metrics.budget > 0 && metrics.triangles > metrics.budget
@@ -861,7 +864,7 @@ export function App() {
                         </div>
                     )}
                     <Suspense fallback={<div className="ws loading">Loading workspace…</div>}>
-                        {(["variants", "quality", "scene", "nodes"] as const).map((w) =>
+                        {(["variants", "quality", "scene", "nodes", "world"] as const).map((w) =>
                             visited.has(w) && workspace === w ? (
                                 <div className="ws" key={w}>
                                     {w === "variants" ? (
@@ -870,6 +873,8 @@ export function App() {
                                         <QualityWorkspace {...wsProps} close={() => go("model")} />
                                     ) : w === "scene" ? (
                                         <SceneWorkspace {...wsProps} />
+                                    ) : w === "world" ? (
+                                        <WorldWorkspace {...wsProps} />
                                     ) : (
                                         <NodesWorkspace {...wsProps} />
                                     )}

@@ -13,7 +13,7 @@ import { App } from "./src/editor/App"
 
 if (location.pathname === "/render")
     ready.then(async () => {
-        const { scenePreview } = await import("./src/scenes/preview")
-        Object.assign(window, { preview, contactSheet, labeledSheet, visualDiff, scenePreview })
+        const [{ scenePreview }, { worldPreview }] = await Promise.all([import("./src/scenes/preview"), import("./src/worlds/preview")])
+        Object.assign(window, { preview, contactSheet, labeledSheet, visualDiff, scenePreview, worldPreview })
     })
 else createRoot(document.getElementById("root")!).render(<App />)

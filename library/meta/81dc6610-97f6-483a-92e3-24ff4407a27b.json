@@ -1,0 +1,22 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "81dc6610-97f6-483a-92e3-24ff4407a27b",
+  "etag": 1,
+  "tags": [
+    "garage",
+    "racing"
+  ],
+  "collections": [],
+  "source": "Forma Garage",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vierpunktkäfig mit Kreuzstrebe und Dachholmen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T19:20:14.202Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T19:20:14.179Z",
+  "updatedAt": "2026-12-15T19:20:14.226Z"
+}

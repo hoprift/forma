@@ -1,0 +1,507 @@
+/**
+ * Versioned world format "forma.world": a playable level made of rooms, buildings, modular kit pieces, blockout
+ * shapes, props, gameplay markers and colliders.
+ *
+ * Scale: 1 Three.js unit = 1 metre, y is up, the ground is y = 0. Rotations are yaw angles in radians around +y.
+ * Rooms are axis-aligned rectangles in world space (min corner + size on x/z). Their walls, floors, ceilings,
+ * openings, stairs and roofs are not stored as geometry: kit.ts compiles them deterministically, so a world file stays
+ * small enough for agents to read and edit.
+ *
+ * Only format, id and name are required. Every other field has a default. Unknown keys are dropped on parse.
+ */
+import { z } from "zod"
+import { FormaError } from "../core/errors"
+import { assetRef, environment, sid, type AssetRef } from "../scenes/schema"
+
+export const WORLD_FORMAT = "forma.world"
+export const WORLD_VERSION = 1
+export { sid }
+
+const num = z.number().finite()
+const coord = num.min(-100000).max(100000)
+export const vec3 = z.tuple([coord, coord, coord])
+export const vec2 = z.tuple([coord, coord])
+const size2 = z.tuple([num.min(0.05).max(2000), num.min(0.05).max(2000)])
+const size3 = z.tuple([num.min(0.01).max(2000), num.min(0.01).max(2000), num.min(0.01).max(2000)])
+export type Vec3 = [number, number, number]
+export type Vec2 = [number, number]
+
+/** Material slot name, resolved against DEFAULT_MATERIALS and world.materials. */
+export const matName = z.string().regex(/^[a-z][a-z0-9_]{0,31}$/, "Material names use a-z, 0-9 and _")
+export const material = z.object({
+    color: z.string().regex(/^#[0-9a-fA-F]{6}$/),
+    roughness: num.min(0).max(1).default(0.85),
+    metalness: num.min(0).max(1).default(0),
+    opacity: num.min(0.05).max(1).default(1),
+})
+export type Material = z.infer<typeof material>
+/** Built-in palette. A world can override or add slots in world.materials. */
+export const DEFAULT_MATERIALS: Record<string, Material> = {
+    blockout: { color: "#b9bec6", roughness: 0.9, metalness: 0, opacity: 1 },
+    blockout_alt: { color: "#8d96a3", roughness: 0.9, metalness: 0, opacity: 1 },
+    plaster: { color: "#e7e1d5", roughness: 0.92, metalness: 0, opacity: 1 },
+    facade: { color: "#d9c7a6", roughness: 0.9, metalness: 0, opacity: 1 },
+    brick: { color: "#a2553f", roughness: 0.9, metalness: 0, opacity: 1 },
+    concrete: { color: "#9b9b96", roughness: 0.95, metalness: 0, opacity: 1 },
+    stone: { color: "#8d877c", roughness: 0.95, metalness: 0, opacity: 1 },
+    wood: { color: "#a8743f", roughness: 0.8, metalness: 0, opacity: 1 },
+    wood_dark: { color: "#6a4a2f", roughness: 0.78, metalness: 0, opacity: 1 },
+    parquet: { color: "#b8864f", roughness: 0.7, metalness: 0, opacity: 1 },
+    tile: { color: "#d5dcde", roughness: 0.45, metalness: 0, opacity: 1 },
+    carpet: { color: "#6f7d8f", roughness: 1, metalness: 0, opacity: 1 },
+    fabric: { color: "#4f6788", roughness: 1, metalness: 0, opacity: 1 },
+    fabric_warm: { color: "#a4553a", roughness: 1, metalness: 0, opacity: 1 },
+    linen: { color: "#ece8de", roughness: 1, metalness: 0, opacity: 1 },
+    metal: { color: "#70777e", roughness: 0.45, metalness: 0.6, opacity: 1 },
+    steel_dark: { color: "#3e4348", roughness: 0.5, metalness: 0.5, opacity: 1 },
+    ceramic: { color: "#f3f4f2", roughness: 0.25, metalness: 0, opacity: 1 },
+    glass: { color: "#9cc5d6", roughness: 0.08, metalness: 0.1, opacity: 0.38 },
+    roof_tile: { color: "#8c3b2c", roughness: 0.85, metalness: 0, opacity: 1 },
+    roof_slate: { color: "#4a5058", roughness: 0.8, metalness: 0, opacity: 1 },
+    grass: { color: "#6b8e47", roughness: 1, metalness: 0, opacity: 1 },
+    asphalt: { color: "#3c3e42", roughness: 0.95, metalness: 0, opacity: 1 },
+    paving: { color: "#b5ada0", roughness: 0.92, metalness: 0, opacity: 1 },
+    sand: { color: "#d8c49a", roughness: 1, metalness: 0, opacity: 1 },
+    water: { color: "#3f7fa3", roughness: 0.1, metalness: 0.1, opacity: 0.7 },
+    accent: { color: "#d98b2b", roughness: 0.6, metalness: 0, opacity: 1 },
+}
+
+export const SIDES = ["n", "e", "s", "w"] as const
+export type Side = (typeof SIDES)[number]
+export const ROOM_FUNCTIONS = [
+    "generic",
+    "living",
+    "kitchen",
+    "dining",
+    "bedroom",
+    "bathroom",
+    "office",
+    "meeting",
+    "hall",
+    "corridor",
+    "stair",
+    "shop",
+    "storage",
+    "classroom",
+    "workshop",
+    "lobby",
+    "cell",
+] as const
+export type RoomFunction = (typeof ROOM_FUNCTIONS)[number]
+
+export const opening = z.object({
+    id: sid,
+    side: z.enum(SIDES),
+    kind: z.enum(["door", "window", "arch"]).default("door"),
+    /** Centre of the opening along the side, measured from the side's start (min x for n/s, min z for e/w). */
+    at: num.min(0).max(2000),
+    width: num.min(0.2).max(50).default(1),
+    height: num.min(0.2).max(30).default(2.1),
+    /** Bottom of the opening above the room floor. Doors and arches use 0. */
+    sill: num.min(0).max(30).default(0),
+})
+export type Opening = z.infer<typeof opening>
+export const rect = z.object({ min: vec2, size: size2 })
+export type Rect = z.infer<typeof rect>
+
+export const room = z.object({
+    id: sid,
+    name: z.string().trim().max(48).optional(),
+    fn: z.enum(ROOM_FUNCTIONS).default("generic"),
+    building: sid.optional(),
+    /** Storey index inside the building (0 = ground floor). Used for floor visibility and outlines. */
+    level: z.number().int().min(-10).max(200).default(0),
+    /** Corner with the smallest x and z. */
+    min: vec2,
+    /** Inner size along x and z, measured between wall centre lines. */
+    size: size2,
+    /** Top of the floor. */
+    y: coord.default(0),
+    /** Clear height from floor to ceiling. */
+    height: num.min(1).max(60).default(2.8),
+    floor: matName.default("parquet"),
+    wall: matName.default("plaster"),
+    ceilingMaterial: matName.default("plaster"),
+    /** Draw a floor slab below y. */
+    floorSlab: z.boolean().default(true),
+    /** Draw a ceiling slab above y + height. Buildings switch it off below the top storey (the next floor covers it). */
+    ceiling: z.boolean().default(true),
+    /** Sides without wall (open plan, galleries). */
+    open: z.array(z.enum(SIDES)).max(4).default([]),
+    openings: z.array(opening).max(64).default([]),
+    /** Holes in the floor slab (stairwells). */
+    voids: z.array(rect).max(8).default([]),
+})
+export type Room = z.infer<typeof room>
+
+export const roof = z.object({
+    type: z.enum(["flat", "gable", "shed", "none"]).default("flat"),
+    material: matName.default("roof_tile"),
+    /** Pitch in degrees for gable and shed roofs. */
+    pitch: num.min(5).max(60).default(32),
+    overhang: num.min(0).max(3).default(0.35),
+    /** Gable ridge direction: along the longer side ("auto"), x or z. */
+    ridge: z.enum(["auto", "x", "z"]).default("auto"),
+})
+export const BUILDING_TYPES = ["house", "apartment", "office", "shop", "warehouse", "tower", "school", "custom"] as const
+export const building = z.object({
+    id: sid,
+    name: z.string().trim().min(1).max(48),
+    type: z.enum(BUILDING_TYPES).default("custom"),
+    min: vec2,
+    size: size2,
+    /** Ground floor top. */
+    y: coord.default(0.15),
+    storeys: z.number().int().min(1).max(60).default(1),
+    /** Floor-to-floor height (clear height + slab). */
+    storeyHeight: num.min(2.2).max(20).default(3),
+    facade: matName.default("facade"),
+    roof: roof.default({ type: "flat", material: "roof_tile", pitch: 32, overhang: 0.35, ridge: "auto" }),
+    entrance: z.enum(SIDES).default("s"),
+})
+export type Building = z.infer<typeof building>
+
+export const MODULE_KINDS = ["wall", "floor", "ceiling", "door", "window", "stairs", "roof", "column", "railing", "ramp", "beam"] as const
+export type ModuleKind = (typeof MODULE_KINDS)[number]
+/**
+ * A modular kit piece. position is the centre of the piece's bottom face. size = [width (local x), height, depth (local z)].
+ * Walls run along local x. Stairs and ramps rise towards local -z (their "up" end). Sockets: see sockets.ts.
+ */
+export const kitModule = z.object({
+    id: sid,
+    kind: z.enum(MODULE_KINDS),
+    position: vec3,
+    yaw: num.min(-20).max(20).default(0),
+    size: size3,
+    material: matName.optional(),
+    level: z.number().int().min(-10).max(200).optional(),
+    building: sid.optional(),
+    /** Wall openings (wall modules only). at is measured from the wall's local -x end. */
+    openings: z.array(opening.omit({ side: true })).max(16).default([]),
+    /** Stairs: number of risers (default from height / 0.175). Roof: "gable" | "shed" | "flat". */
+    steps: z.number().int().min(1).max(200).optional(),
+    roofType: z.enum(["gable", "shed", "flat"]).optional(),
+    collider: z.enum(["auto", "none"]).default("auto"),
+})
+export type KitModule = z.infer<typeof kitModule>
+
+export const BLOCK_SHAPES = ["box", "cylinder", "ramp", "stairs", "wedge"] as const
+/** Blockout primitive. position = centre of the bottom face. Ramps/stairs/wedges rise towards local -z. */
+export const block = z.object({
+    id: sid,
+    name: z.string().trim().max(48).optional(),
+    shape: z.enum(BLOCK_SHAPES).default("box"),
+    position: vec3,
+    yaw: num.min(-20).max(20).default(0),
+    size: size3,
+    material: matName.default("blockout"),
+    steps: z.number().int().min(1).max(200).optional(),
+    level: z.number().int().min(-10).max(200).optional(),
+    collider: z.enum(["auto", "none"]).default("auto"),
+})
+export type Block = z.infer<typeof block>
+
+export const FURNITURE = [
+    "bed",
+    "bed_single",
+    "nightstand",
+    "wardrobe",
+    "desk",
+    "chair",
+    "office_chair",
+    "table",
+    "dining_table",
+    "sofa",
+    "armchair",
+    "coffee_table",
+    "shelf",
+    "tv_stand",
+    "counter",
+    "stove",
+    "fridge",
+    "sink",
+    "toilet",
+    "shower",
+    "bathtub",
+    "washbasin",
+    "rug",
+    "plant",
+    "cabinet",
+    "crate_stack",
+    "workbench",
+    "locker",
+    "shop_shelf",
+    "checkout",
+    "reception",
+    "bench_indoor",
+    "lamp_floor",
+    "whiteboard",
+    "meeting_table",
+    "pallet",
+    "barrel",
+    "cot",
+] as const
+export type Furniture = (typeof FURNITURE)[number]
+/** Placed object: built-in kit furniture (kit) or a library asset / preset (ref). position = bottom centre. */
+export const prop = z.object({
+    id: sid,
+    kit: z.enum(FURNITURE).optional(),
+    ref: assetRef.optional(),
+    position: vec3,
+    yaw: num.min(-20).max(20).default(0),
+    /** Kit furniture: [w, h, d] override. Library assets: uniform scale in scale. */
+    size: size3.optional(),
+    scale: num.min(0.05).max(50).default(1),
+    /** Kit furniture: main material slot override. */
+    material: matName.optional(),
+    room: sid.optional(),
+    level: z.number().int().min(-10).max(200).optional(),
+    collider: z.enum(["auto", "none"]).default("auto"),
+})
+export type Prop = z.infer<typeof prop>
+
+export const MARKER_KINDS = ["spawn", "npc", "checkpoint", "interact", "trigger", "item", "waypoint"] as const
+export type MarkerKind = (typeof MARKER_KINDS)[number]
+export const marker = z.object({
+    id: sid,
+    kind: z.enum(MARKER_KINDS),
+    name: z.string().trim().max(48).optional(),
+    /** Feet position (bottom), not eye height. */
+    position: vec3,
+    yaw: num.min(-20).max(20).default(0),
+    /** Trigger zones: box size centred above position. */
+    size: size3.optional(),
+    room: sid.optional(),
+    tags: z.array(z.string().max(32)).max(16).optional(),
+    data: z.record(z.string().max(32), z.union([z.string().max(200), num, z.boolean()])).optional(),
+})
+export type Marker = z.infer<typeof marker>
+
+/** Manually authored collider. position = centre. box: size = full extents; sphere: size[0] = radius; capsule: size[0] = radius, size[1] = total height. */
+export const collider = z.object({
+    id: sid,
+    name: z.string().trim().max(48).optional(),
+    shape: z.enum(["box", "sphere", "capsule"]).default("box"),
+    position: vec3,
+    yaw: num.min(-20).max(20).default(0),
+    size: size3,
+    trigger: z.boolean().default(false),
+    level: z.number().int().min(-10).max(200).optional(),
+})
+export type ManualCollider = z.infer<typeof collider>
+
+export const connection = z.object({
+    id: sid,
+    a: z.string().max(64),
+    b: z.string().max(64),
+    kind: z.enum(["door", "corridor", "stairs", "path"]),
+    /** Elements created for this connection (rooms, openings as room:opening, modules, blocks). */
+    via: z.array(z.string().max(140)).max(32).default([]),
+})
+export type Connection = z.infer<typeof connection>
+
+export const player = z.object({
+    height: num.min(0.5).max(5).default(1.8),
+    radius: num.min(0.1).max(2).default(0.3),
+    /** Highest step the character controller climbs without jumping. */
+    step: num.min(0.05).max(1).default(0.3),
+    /** Steepest walkable ramp in degrees. */
+    slope: num.min(5).max(70).default(40),
+    eye: num.min(0.3).max(5).default(1.65),
+})
+export const settings = z.object({
+    /** Snap grid in metres. */
+    grid: num.min(0.001).max(10).default(0.5),
+    /** Wall thickness. */
+    wall: num.min(0.02).max(2).default(0.2),
+    /** Floor and ceiling slab thickness. */
+    slab: num.min(0.02).max(2).default(0.2),
+    player: player.default({ height: 1.8, radius: 0.3, step: 0.3, slope: 40, eye: 1.65 }),
+    budget: z
+        .object({
+            triangles: z.number().int().min(1000).default(400000),
+            drawCalls: z.number().int().min(1).default(400),
+            colliders: z.number().int().min(1).default(8000),
+        })
+        .default({ triangles: 400000, drawCalls: 400, colliders: 8000 }),
+    /** Generate a point light under every ceiling (exported in lights.json). */
+    roomLights: z.boolean().default(true),
+})
+export type Settings = z.infer<typeof settings>
+export const ground = z.object({
+    size: z.tuple([num.min(1).max(20000), num.min(1).max(20000)]).default([160, 160]),
+    center: vec2.default([0, 0]),
+    material: matName.default("grass"),
+    visible: z.boolean().default(true),
+})
+
+export const worldSchema = z.object({
+    format: z.literal(WORLD_FORMAT),
+    version: z.number().int().min(1).default(WORLD_VERSION),
+    id: sid,
+    name: z.string().trim().min(1).max(64),
+    /** Saved revision this document is based on. 0 = never saved. */
+    revision: z.number().int().nonnegative().default(0),
+    units: z.literal("m").default("m"),
+    settings: settings.prefault({}),
+    materials: z.record(matName, material).default({}),
+    ground: ground.prefault({}),
+    environment: environment.default({ preset: "day", shadows: "low", fog: { enabled: true, density: 0.006 } }),
+    buildings: z.array(building).max(500).default([]),
+    rooms: z.array(room).max(5000).default([]),
+    modules: z.array(kitModule).max(20000).default([]),
+    blocks: z.array(block).max(20000).default([]),
+    props: z.array(prop).max(20000).default([]),
+    markers: z.array(marker).max(5000).default([]),
+    colliders: z.array(collider).max(5000).default([]),
+    connections: z.array(connection).max(5000).default([]),
+})
+export type World = z.infer<typeof worldSchema>
+export type Collection = "buildings" | "rooms" | "modules" | "blocks" | "props" | "markers" | "colliders" | "connections"
+export const COLLECTIONS: Collection[] = ["buildings", "rooms", "modules", "blocks", "props", "markers", "colliders", "connections"]
+const ITEM: Record<Collection, z.ZodTypeAny> = {
+    buildings: building,
+    rooms: room,
+    modules: kitModule,
+    blocks: block,
+    props: prop,
+    markers: marker,
+    colliders: collider,
+    connections: connection,
+}
+
+export function parseWorld(input: unknown): World {
+    const w = worldSchema.parse(input)
+    for (const p of w.props)
+        if (!p.kit === !p.ref) throw new FormaError("INVALID", "Prop " + p.id + " needs exactly one of kit or ref")
+    return w
+}
+export function emptyWorld(name = "Untitled world", id = newWorldId()): World {
+    return parseWorld({ format: WORLD_FORMAT, version: WORLD_VERSION, id, name })
+}
+export function newWorldId() {
+    const g = globalThis.crypto
+    const raw = g?.randomUUID ? g.randomUUID().replace(/-/g, "") : Math.random().toString(36).slice(2) + Date.now().toString(36)
+    return "world_" + raw.slice(0, 10)
+}
+/** All element IDs in use (all collections plus room openings as room:opening). */
+export function usedIds(w: World) {
+    const ids = new Set<string>()
+    for (const c of COLLECTIONS) for (const e of w[c] as { id: string }[]) ids.add(e.id)
+    return ids
+}
+/** Next free readable ID: prefix + counter (r1, r2, ...). */
+export function nextId(w: World | Set<string>, prefix: string) {
+    const used = w instanceof Set ? w : usedIds(w)
+    let n = 1
+    while (used.has(prefix + n)) n++
+    const id = prefix + n
+    used.add(id)
+    return id
+}
+export const mat = (w: World, name: string): Material => w.materials[name] ?? DEFAULT_MATERIALS[name] ?? DEFAULT_MATERIALS.blockout
+
+// ---------- Edits ----------
+const coll = z.enum(COLLECTIONS as [Collection, ...Collection[]])
+export const worldEdit = z.discriminatedUnion("op", [
+    z.object({ op: z.literal("add"), coll, item: z.record(z.string(), z.unknown()) }),
+    z.object({ op: z.literal("update"), coll, id: sid, patch: z.record(z.string(), z.unknown()) }),
+    z.object({ op: z.literal("remove"), coll, id: sid }),
+    z.object({ op: z.literal("add_opening"), room: sid, opening: z.record(z.string(), z.unknown()) }),
+    z.object({ op: z.literal("update_opening"), room: sid, id: sid, patch: z.record(z.string(), z.unknown()) }),
+    z.object({ op: z.literal("remove_opening"), room: sid, id: sid }),
+    z.object({ op: z.literal("set_settings"), settings: z.record(z.string(), z.unknown()) }),
+    z.object({ op: z.literal("set_ground"), ground: z.record(z.string(), z.unknown()) }),
+    z.object({ op: z.literal("set_environment"), environment: z.record(z.string(), z.unknown()) }),
+    z.object({ op: z.literal("set_material"), name: matName, material: material.nullable() }),
+    z.object({ op: z.literal("rename"), name: z.string().trim().min(1).max(64) }),
+])
+export type WorldEdit = z.infer<typeof worldEdit>
+
+/** Apply edits immutably. Throws FormaError (NOT_FOUND / INVALID / CONFLICT) and leaves the input untouched. */
+export function applyWorldEdits(w: World, edits: WorldEdit[]): World {
+    const next = structuredClone(w)
+    for (const e of edits) {
+        if (e.op === "add") {
+            const list = next[e.coll] as { id: string }[]
+            const used = usedIds(next)
+            const item = { ...e.item } as { id?: string }
+            if (item.id !== undefined && used.has(item.id)) throw new FormaError("CONFLICT", "ID " + item.id + " is already used")
+            item.id ??= nextId(used, PREFIX[e.coll])
+            list.push(parseItem(e.coll, item))
+        } else if (e.op === "update") {
+            const list = next[e.coll] as { id: string }[]
+            const i = list.findIndex((x) => x.id === e.id)
+            if (i < 0) throw new FormaError("NOT_FOUND", "Unknown " + e.coll.replace(/s$/, "") + " " + e.id)
+            list[i] = parseItem(e.coll, { ...list[i], ...e.patch, id: e.id })
+        } else if (e.op === "remove") {
+            const list = next[e.coll] as { id: string }[]
+            const i = list.findIndex((x) => x.id === e.id)
+            if (i < 0) throw new FormaError("NOT_FOUND", "Unknown " + e.coll.replace(/s$/, "") + " " + e.id)
+            list.splice(i, 1)
+            if (e.coll === "buildings") {
+                // Removing a building removes its rooms and kit pieces.
+                next.rooms = next.rooms.filter((r) => r.building !== e.id)
+                next.modules = next.modules.filter((m) => m.building !== e.id)
+            }
+        } else if (e.op === "add_opening" || e.op === "update_opening" || e.op === "remove_opening") {
+            const r = next.rooms.find((x) => x.id === e.room)
+            if (!r) throw new FormaError("NOT_FOUND", "Unknown room " + e.room)
+            if (e.op === "add_opening") {
+                const o = { ...e.opening } as { id?: string }
+                o.id ??= nextId(new Set(r.openings.map((x) => x.id)), "o")
+                if (r.openings.some((x) => x.id === o.id)) throw new FormaError("CONFLICT", "Opening " + o.id + " already exists in " + r.id)
+                r.openings.push(opening.parse(o))
+            } else {
+                const i = r.openings.findIndex((x) => x.id === e.id)
+                if (i < 0) throw new FormaError("NOT_FOUND", "Unknown opening " + e.room + ":" + e.id)
+                if (e.op === "remove_opening") r.openings.splice(i, 1)
+                else r.openings[i] = opening.parse({ ...r.openings[i], ...e.patch, id: e.id })
+            }
+        } else if (e.op === "set_settings") Object.assign(next, { settings: settings.parse({ ...next.settings, ...e.settings }) })
+        else if (e.op === "set_ground") Object.assign(next, { ground: ground.parse({ ...next.ground, ...e.ground }) })
+        else if (e.op === "set_environment") Object.assign(next, { environment: environment.parse({ ...next.environment, ...e.environment }) })
+        else if (e.op === "set_material") {
+            if (e.material) next.materials[e.name] = e.material
+            else delete next.materials[e.name]
+        } else if (e.op === "rename") next.name = e.name
+    }
+    return parseWorld(next)
+}
+export const PREFIX: Record<Collection, string> = {
+    buildings: "b",
+    rooms: "r",
+    modules: "m",
+    blocks: "k",
+    props: "p",
+    markers: "mk",
+    colliders: "c",
+    connections: "cx",
+}
+function parseItem(c: Collection, item: unknown): { id: string } {
+    const r = ITEM[c].safeParse(item)
+    if (!r.success) {
+        const issue = r.error.issues[0]
+        throw new FormaError("INVALID", c.replace(/s$/, "") + " " + ((item as { id?: string }).id ?? "") + ": " + issue.path.join(".") + " " + issue.message)
+    }
+    return r.data as { id: string }
+}
+
+export type { AssetRef }
+/** Room geometry helpers shared by kit, generators and analysis. */
+export const roomRect = (r: Pick<Room, "min" | "size">) => ({ x0: r.min[0], z0: r.min[1], x1: r.min[0] + r.size[0], z1: r.min[1] + r.size[1] })
+/** Side line of a room: axis the side runs along, fixed coordinate, start and end. */
+export function sideLine(r: Pick<Room, "min" | "size">, side: Side) {
+    const { x0, z0, x1, z1 } = roomRect(r)
+    if (side === "n") return { along: "x" as const, fixed: z0, a: x0, b: x1 }
+    if (side === "s") return { along: "x" as const, fixed: z1, a: x0, b: x1 }
+    if (side === "w") return { along: "z" as const, fixed: x0, a: z0, b: z1 }
+    return { along: "z" as const, fixed: x1, a: z0, b: z1 }
+}
+export const sideLength = (r: Pick<Room, "size">, side: Side) => (side === "n" || side === "s" ? r.size[0] : r.size[1])
+/** Outward normal of a side on the x/z plane. */
+export const SIDE_NORMAL: Record<Side, Vec2> = { n: [0, -1], s: [0, 1], w: [-1, 0], e: [1, 0] }
+export const OPPOSITE: Record<Side, Side> = { n: "s", s: "n", e: "w", w: "e" }
+/** Round to millimetres (keeps generated files free of float noise). */
+export const mm = (v: number) => Math.round(v * 1000) / 1000
+export const snapTo = (v: number, grid: number) => mm(Math.round(v / grid) * grid)

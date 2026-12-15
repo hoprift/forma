@@ -1,7 +1,7 @@
 import { defineConfig } from "vite"
 import { list, save } from "./library.ts"
 export default defineConfig({
-    server: { host: "127.0.0.1", watch: { ignored: ["**/library/**", "**/output/**", "**/scenes/**"] } },
+    server: { host: "127.0.0.1", watch: { ignored: ["**/library/**", "**/output/**", "**/scenes/**", "**/worlds/**"] } },
     plugins: [
         {
             name: "library",
