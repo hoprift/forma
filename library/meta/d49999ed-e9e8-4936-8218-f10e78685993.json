@@ -1,0 +1,22 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d49999ed-e9e8-4936-8218-f10e78685993",
+  "etag": 2,
+  "tags": [
+    "Racing",
+    "Red Mesa",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "districts/mesa-frontier.js",
+  "track": "Red Mesa",
+  "style": "Western",
+  "favorite": false,
+  "status": "Approved",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T16:09:32.002Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T16:09:31.950Z",
+  "updatedAt": "2026-12-15T16:09:32.020Z"
+}

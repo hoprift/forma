@@ -1,0 +1,287 @@
+{
+  "id": "a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          1.27,
+          0
+        ],
+        "size": [
+          0.65,
+          0.82,
+          0.39
+        ],
+        "color": 0,
+        "name": "Shirt",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.69,
+          0
+        ],
+        "size": [
+          0.38,
+          0.09,
+          0.31
+        ],
+        "color": "#fff0da",
+        "name": "Collar"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.16,
+          0.19
+        ],
+        "size": [
+          0.63,
+          0.1,
+          0.03
+        ],
+        "color": "#fff0da",
+        "name": "Stripe"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          1.94,
+          0
+        ],
+        "size": [
+          0.45,
+          0.48,
+          0.44
+        ],
+        "color": 1,
+        "name": "Face",
+        "segments": 1
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.19,
+          -0.04
+        ],
+        "size": [
+          0.73,
+          0.54,
+          0.74
+        ],
+        "color": 2,
+        "name": "Curls"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.98,
+          0.22
+        ],
+        "size": [
+          0.46,
+          0.1,
+          0.06
+        ],
+        "color": 2,
+        "name": "Shades"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.19,
+        "at": [
+          0.21,
+          0.46,
+          0
+        ],
+        "size": [
+          0.24,
+          1,
+          0.28
+        ],
+        "color": 2,
+        "name": "Leg"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.29,
+          0.09,
+          0.07
+        ],
+        "size": [
+          0.28,
+          0.18,
+          0.42
+        ],
+        "color": "#fff0da",
+        "name": "Sneaker"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.43,
+          1.48,
+          0
+        ],
+        "size": [
+          0.32,
+          0.24,
+          0.31
+        ],
+        "color": 0,
+        "name": "Sleeve",
+        "group": "left"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.69,
+          1.48,
+          0
+        ],
+        "size": [
+          0.36,
+          0.18,
+          0.2
+        ],
+        "color": 1,
+        "name": "Arm",
+        "group": "left"
+      },
+      {
+        "type": "box",
+        "roll": 0.39,
+        "at": [
+          -0.92,
+          1.67,
+          0.04
+        ],
+        "size": [
+          0.18,
+          0.51,
+          0.21
+        ],
+        "color": 1,
+        "name": "Forearm",
+        "group": "left"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.03,
+          1.91,
+          0.04
+        ],
+        "size": [
+          0.27,
+          0.29,
+          0.25
+        ],
+        "color": 1,
+        "name": "Hand",
+        "group": "left"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.43,
+          1.48,
+          0
+        ],
+        "size": [
+          0.32,
+          0.24,
+          0.31
+        ],
+        "color": 0,
+        "name": "Sleeve",
+        "group": "right"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.69,
+          1.48,
+          0
+        ],
+        "size": [
+          0.36,
+          0.18,
+          0.2
+        ],
+        "color": 1,
+        "name": "Arm",
+        "group": "right"
+      },
+      {
+        "type": "box",
+        "roll": -0.39,
+        "at": [
+          0.92,
+          1.67,
+          0.04
+        ],
+        "size": [
+          0.18,
+          0.51,
+          0.21
+        ],
+        "color": 1,
+        "name": "Forearm",
+        "group": "right"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.03,
+          1.91,
+          0.04
+        ],
+        "size": [
+          0.27,
+          0.29,
+          0.25
+        ],
+        "color": 1,
+        "name": "Hand",
+        "group": "right"
+      }
+    ],
+    "groups": [
+      {
+        "id": "left",
+        "name": "left"
+      },
+      {
+        "id": "right",
+        "name": "right"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Coast Dancer Azure",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#16bfff",
+      "#61332d",
+      "#202245"
+    ]
+  }
+}

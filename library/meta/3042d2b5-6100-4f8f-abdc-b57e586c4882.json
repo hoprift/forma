@@ -1,0 +1,22 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3042d2b5-6100-4f8f-abdc-b57e586c4882",
+  "etag": 2,
+  "tags": [
+    "Racing",
+    "Neon Coast",
+    "coast2"
+  ],
+  "collections": [],
+  "source": "districts/coast-buildings.js",
+  "track": "Neon Coast",
+  "style": "Neon",
+  "favorite": false,
+  "status": "Approved",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T15:54:55.673Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T15:54:55.646Z",
+  "updatedAt": "2026-12-15T15:54:55.684Z"
+}

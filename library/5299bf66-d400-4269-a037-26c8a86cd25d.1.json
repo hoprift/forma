@@ -1,0 +1,67 @@
+{
+  "id": "5299bf66-d400-4269-a037-26c8a86cd25d",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.63,
+          0
+        ],
+        "size": [
+          3.8,
+          1.26,
+          4
+        ],
+        "color": 2,
+        "name": "Guideway"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.83,
+          0
+        ],
+        "size": [
+          3.91,
+          0.24,
+          4
+        ],
+        "color": 0,
+        "name": "Glow"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1,
+          1.32,
+          0
+        ],
+        "size": [
+          0.22,
+          0.25,
+          4
+        ],
+        "color": 1,
+        "name": "Rail"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Skytrain Beam",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#33ffdb",
+      "#fff0da",
+      "#202245"
+    ]
+  }
+}

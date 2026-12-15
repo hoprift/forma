@@ -1,0 +1,83 @@
+{
+  "id": "4559f211-cf10-4eab-9384-62706a966492",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.75,
+          0
+        ],
+        "size": [
+          1.75,
+          19.5,
+          2
+        ],
+        "color": 2,
+        "name": "Pier"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          18.75,
+          0
+        ],
+        "size": [
+          3.6,
+          1.4,
+          2.4
+        ],
+        "color": 1,
+        "name": "Cap"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          18,
+          0
+        ],
+        "size": [
+          1.94,
+          0.37,
+          2.15
+        ],
+        "color": 0,
+        "name": "Collar"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.68,
+        "at": [
+          1.08,
+          17.92,
+          0
+        ],
+        "size": [
+          0.44,
+          1.66,
+          1.6
+        ],
+        "color": 1,
+        "name": "Brace"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Skytrain Pier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff2866",
+      "#fff0da",
+      "#887e9b"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "3ae938b1-98b2-4472-819d-5fa91087346c",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.45,
+          0.96,
+          0
+        ],
+        "size": [
+          0.34,
+          2.28,
+          0.34
+        ],
+        "color": 0,
+        "name": "Posts"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.75,
+          0
+        ],
+        "size": [
+          5.73,
+          0.29,
+          0.34
+        ],
+        "color": 2,
+        "name": "Cross beam"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.45,
+          1.76,
+          0
+        ],
+        "size": [
+          0.51,
+          0.4,
+          0.51
+        ],
+        "color": 1,
+        "name": "Lashing"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Mesa Hitching Rail",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#71402c",
+      "#ffdb8d",
+      "#4f2924"
+    ]
+  }
+}

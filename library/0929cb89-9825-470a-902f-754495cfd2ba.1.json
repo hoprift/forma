@@ -1,0 +1,36 @@
+{
+  "id": "0929cb89-9825-470a-902f-754495cfd2ba",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Foam"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Sea Spray",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#c9faff",
+      "#fff0da",
+      "#202245"
+    ]
+  }
+}

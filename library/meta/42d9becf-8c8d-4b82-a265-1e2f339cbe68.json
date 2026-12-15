@@ -1,0 +1,22 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "42d9becf-8c8d-4b82-a265-1e2f339cbe68",
+  "etag": 2,
+  "tags": [
+    "Racing",
+    "Neon Coast",
+    "coast2"
+  ],
+  "collections": [],
+  "source": "districts/coast-nature.js",
+  "track": "Neon Coast",
+  "style": "Neon",
+  "favorite": false,
+  "status": "Approved",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T15:54:56.608Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T15:54:56.585Z",
+  "updatedAt": "2026-12-15T15:54:56.618Z"
+}

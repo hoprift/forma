@@ -1,0 +1,235 @@
+{
+  "id": "c12c78f4-a8f0-4482-91bc-d6014490ae60",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.7,
+          5,
+          -2.7
+        ],
+        "size": [
+          0.59,
+          12,
+          0.59
+        ],
+        "color": 1,
+        "name": "Oak posts"
+      },
+      {
+        "type": "box",
+        "roll": -0.46,
+        "at": [
+          0,
+          5.5,
+          -2.9800000000000004
+        ],
+        "size": [
+          0.44,
+          11.92,
+          0.28
+        ],
+        "color": 0,
+        "name": "Truss"
+      },
+      {
+        "type": "box",
+        "roll": 0.46,
+        "at": [
+          0,
+          5.5,
+          -2.42
+        ],
+        "size": [
+          0.44,
+          11.92,
+          0.28
+        ],
+        "color": 0,
+        "name": "Truss"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.7,
+          5,
+          2.7
+        ],
+        "size": [
+          0.59,
+          12,
+          0.59
+        ],
+        "color": 1,
+        "name": "Oak posts"
+      },
+      {
+        "type": "box",
+        "roll": -0.46,
+        "at": [
+          0,
+          5.5,
+          2.42
+        ],
+        "size": [
+          0.44,
+          11.92,
+          0.28
+        ],
+        "color": 0,
+        "name": "Truss"
+      },
+      {
+        "type": "box",
+        "roll": 0.46,
+        "at": [
+          0,
+          5.5,
+          2.9800000000000004
+        ],
+        "size": [
+          0.44,
+          11.92,
+          0.28
+        ],
+        "color": 0,
+        "name": "Truss"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          11,
+          0
+        ],
+        "size": [
+          8.85,
+          0.54,
+          8.85
+        ],
+        "color": 1,
+        "name": "Floor"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          14.6,
+          0
+        ],
+        "size": [
+          8.56,
+          6.88,
+          8.56
+        ],
+        "color": 0,
+        "name": "Tank"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          0,
+          1.93,
+          0
+        ],
+        "at": [
+          0,
+          11.74,
+          0
+        ],
+        "size": [
+          8.73,
+          0.25,
+          8.73
+        ],
+        "color": "#34222a",
+        "name": "Hoops"
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          19.65,
+          0
+        ],
+        "size": [
+          10.2,
+          3.65,
+          10.2
+        ],
+        "color": 2,
+        "name": "Roof"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          21.44,
+          0
+        ],
+        "size": [
+          0.38,
+          1.12,
+          0.38
+        ],
+        "color": 1,
+        "name": "Finial"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.67,
+          5.55,
+          3.79
+        ],
+        "size": [
+          0.17,
+          11.4,
+          0.18
+        ],
+        "color": 1,
+        "name": "Ladder"
+      },
+      {
+        "type": "box",
+        "repeat": 14,
+        "step": [
+          0,
+          0.77,
+          0
+        ],
+        "at": [
+          0,
+          0.54,
+          3.8
+        ],
+        "size": [
+          1.5,
+          0.15,
+          0.18
+        ],
+        "color": 0,
+        "name": "Rungs"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Mesa Prairie Water Tower",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ac5628",
+      "#552e27",
+      "#547b76"
+    ]
+  }
+}

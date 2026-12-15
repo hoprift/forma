@@ -1,0 +1,98 @@
+{
+  "id": "77ca5483-bf36-479f-9603-03ea8226272b",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          0.46,
+          0
+        ],
+        "size": [
+          1.84,
+          0.92,
+          4
+        ],
+        "color": 2,
+        "name": "Stone",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.91,
+          0
+        ],
+        "size": [
+          1.6,
+          0.12,
+          3.77
+        ],
+        "color": "#202245",
+        "name": "Soil"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1.38,
+          -1.17
+        ],
+        "size": [
+          1.8,
+          1.52,
+          1.9
+        ],
+        "color": 0,
+        "name": "Topiary"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1.38,
+          0
+        ],
+        "size": [
+          1.8,
+          1.52,
+          1.9
+        ],
+        "color": 1,
+        "name": "Topiary"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1.38,
+          1.17
+        ],
+        "size": [
+          1.8,
+          1.52,
+          1.9
+        ],
+        "color": 0,
+        "name": "Topiary"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Boulevard Planter",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#218979",
+      "#50c489",
+      "#fff0da"
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "id": "f5b274aa-cc1f-4ce3-b701-a7adecf64dec",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.048,
+          0
+        ],
+        "size": [
+          3.36,
+          0.1,
+          1.66
+        ],
+        "color": "#202245",
+        "name": "Base"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          0.76,
+          0
+        ],
+        "size": [
+          1.1,
+          1.54,
+          1.52
+        ],
+        "color": 0,
+        "name": "Housing",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          1.91,
+          0
+        ],
+        "size": [
+          1.2,
+          1.14,
+          1.6
+        ],
+        "color": 2,
+        "name": "Console",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0.62,
+          2,
+          0
+        ],
+        "size": [
+          0.08,
+          0.54,
+          1.22
+        ],
+        "color": "#202245",
+        "name": "Display"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.67,
+          2,
+          0
+        ],
+        "size": [
+          0.06,
+          0.17,
+          0.77
+        ],
+        "color": 1,
+        "name": "Digits"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.48,
+          0.98
+        ],
+        "size": [
+          0.22,
+          1.56,
+          0.18
+        ],
+        "color": "#202245",
+        "name": "Nozzle"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.14,
+          0.87
+        ],
+        "size": [
+          0.22,
+          0.18,
+          0.38
+        ],
+        "color": "#202245",
+        "name": "Cradle"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.72,
+          0.84
+        ],
+        "size": [
+          0.17,
+          0.16,
+          0.41
+        ],
+        "color": "#202245",
+        "name": "Hose"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -1.5,
+          0.62,
+          0
+        ],
+        "size": [
+          0.24,
+          1.24,
+          0.24
+        ],
+        "color": "#ffc235",
+        "name": "Bollard"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -1.5,
+          1.04,
+          0
+        ],
+        "size": [
+          0.26,
+          0.14,
+          0.26
+        ],
+        "color": 2,
+        "name": "Reflector"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          1.5,
+          0.62,
+          0
+        ],
+        "size": [
+          0.24,
+          1.24,
+          0.24
+        ],
+        "color": "#ffc235",
+        "name": "Bollard"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          1.5,
+          1.04,
+          0
+        ],
+        "size": [
+          0.26,
+          0.14,
+          0.26
+        ],
+        "color": 2,
+        "name": "Reflector"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Fuel Pump",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff2866",
+      "#33ffdb",
+      "#fff0da"
+    ]
+  }
+}

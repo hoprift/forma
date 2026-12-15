@@ -1,0 +1,458 @@
+{
+  "id": "036785c6-b23e-4adc-8352-926900c56912",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -28,
+          -1.47,
+          0
+        ],
+        "size": [
+          26,
+          3,
+          22.94
+        ],
+        "color": "#dbae9c",
+        "name": "Promenade"
+      },
+      {
+        "type": "box",
+        "at": [
+          -15.2,
+          0.09,
+          0
+        ],
+        "size": [
+          0.4,
+          0.19,
+          22.9
+        ],
+        "color": 2,
+        "name": "Curb"
+      },
+      {
+        "type": "box",
+        "at": [
+          -33,
+          7.15,
+          0
+        ],
+        "size": [
+          14,
+          14.3,
+          21.8
+        ],
+        "color": 0,
+        "name": "Stucco"
+      },
+      {
+        "type": "box",
+        "at": [
+          -25.88,
+          2,
+          0
+        ],
+        "size": [
+          0.3,
+          4,
+          21.4
+        ],
+        "color": "#226488",
+        "name": "Storefront"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          0,
+          -4.85
+        ],
+        "at": [
+          -25.55,
+          2,
+          9.7
+        ],
+        "size": [
+          0.56,
+          4.1,
+          0.38
+        ],
+        "color": 2,
+        "name": "Mullion"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          0,
+          0,
+          -2.44
+        ],
+        "roll": -0.19,
+        "at": [
+          -24.4,
+          4,
+          9.76
+        ],
+        "size": [
+          3.85,
+          0.45,
+          1.22
+        ],
+        "color": 1,
+        "name": "Canvas stripe"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          0,
+          0,
+          -2.44
+        ],
+        "roll": -0.19,
+        "at": [
+          -24.4,
+          4,
+          8.54
+        ],
+        "size": [
+          3.85,
+          0.45,
+          1.22
+        ],
+        "color": 2,
+        "name": "Canvas stripe"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.86,
+          6.4,
+          7
+        ],
+        "size": [
+          0.32,
+          1.84,
+          5.55
+        ],
+        "color": "#226488",
+        "name": "Tinted glazing"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.86,
+          6.4,
+          0
+        ],
+        "size": [
+          0.32,
+          1.84,
+          5.55
+        ],
+        "color": "#226488",
+        "name": "Tinted glazing"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.86,
+          6.4,
+          -7
+        ],
+        "size": [
+          0.32,
+          1.84,
+          5.55
+        ],
+        "color": "#226488",
+        "name": "Tinted glazing"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.64,
+          5.29,
+          0
+        ],
+        "size": [
+          1.46,
+          0.24,
+          22.1
+        ],
+        "color": 2,
+        "name": "Balcony"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -24.96,
+          5.45,
+          0
+        ],
+        "size": [
+          0.14,
+          0.16,
+          22
+        ],
+        "color": 1,
+        "name": "Window rail"
+      },
+      {
+        "type": "box",
+        "at": [
+          -33,
+          14.3,
+          0
+        ],
+        "size": [
+          14.7,
+          0.58,
+          22.6
+        ],
+        "color": 2,
+        "name": "Parapet"
+      },
+      {
+        "type": "box",
+        "at": [
+          -33,
+          14.700000000000001,
+          0
+        ],
+        "size": [
+          14.55,
+          0.29,
+          22.5
+        ],
+        "color": 1,
+        "name": "Crown"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -26.4,
+          8.15,
+          -7
+        ],
+        "size": [
+          5.2,
+          16.3,
+          5.2
+        ],
+        "color": 0,
+        "name": "Corner tower"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -26.4,
+          6.4,
+          -7
+        ],
+        "size": [
+          5.32,
+          1.35,
+          5.32
+        ],
+        "color": "#226488",
+        "name": "Curved glazing"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -26.4,
+          16.3,
+          -7
+        ],
+        "size": [
+          5.84,
+          0.44,
+          5.84
+        ],
+        "color": 1,
+        "name": "Tower cap"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -30,
+          6.4,
+          10.92
+        ],
+        "size": [
+          3.8,
+          1.78,
+          0.16
+        ],
+        "color": "#226488",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -36,
+          6.4,
+          10.92
+        ],
+        "size": [
+          3.8,
+          1.78,
+          0.16
+        ],
+        "color": "#226488",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -33,
+          5.29,
+          11
+        ],
+        "size": [
+          14.1,
+          0.2,
+          0.44
+        ],
+        "color": 2,
+        "name": "Cornice"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -30,
+          6.4,
+          -10.92
+        ],
+        "size": [
+          3.8,
+          1.78,
+          0.16
+        ],
+        "color": "#226488",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -36,
+          6.4,
+          -10.92
+        ],
+        "size": [
+          3.8,
+          1.78,
+          0.16
+        ],
+        "color": "#226488",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -33,
+          5.29,
+          -11
+        ],
+        "size": [
+          14.1,
+          0.2,
+          0.44
+        ],
+        "color": 2,
+        "name": "Cornice"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Ocean Sun",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffdf96",
+      "#24dfff",
+      "#fff0da"
+    ]
+  }
+}
