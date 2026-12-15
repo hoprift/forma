@@ -1,6 +1,6 @@
 # Forma Major Upgrade – Fortschritt
 
-Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12-15.
+Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12-15 (0.5.0).
 
 ## Ausgangslage
 
@@ -32,21 +32,34 @@ Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12
 - [x] 8 Architektur: Module, Worker, Caching, Lazy Loading
 - [x] 9 Tests und Doku: Unit, Playwright-E2E, Visual QA, Performance, Dokumentation
 - [x] 10 Runtime & AI Efficiency (0.4.0): Aliase, Runtime-API `createForma`/`spawn`, Prop-Cluster, Kompaktmodus mit `assets_batch` und Deltas, Demo-Szene
+- [x] 11 Agent Efficiency & Racing Integration (0.5.0)
+  - [x] `assets_outline`, `assets_family`, `assets_similar`, `assets_check`, `assets_sheet`
+  - [x] `FORMA_MCP_TOOLS=ultra` mit Benchmark (20 Props: −74,8 % gegen kompakt)
+  - [x] Alias-Backfill (Dry Run, `planHash`, explizites Übernehmen), in der Produktionsbibliothek **nicht** angewandt
+  - [x] Racing-Mapping-Registry (`library/racing/mappings.json`), Import der Racing-Notizen als Kandidaten, in der Produktionsbibliothek **nicht** angewandt
+  - [x] Migrations-Dashboard im Library-Workspace (Filter, Abdeckung, Status, JSON/CSV)
+  - [x] Track-Packs, inkrementeller Export mit Cache, `production` pinnt freigegebene Revisionen
+  - [x] `createForma`: `preload`, `preloadTrack`, `has`, `props`, Fortschritt, Fehler mit Retry, `clear`/`release`
+  - [x] Readiness-Prüfung und -Bericht (docs/MIGRATION-READINESS.md), Integrationsdemo `demo/racing/`, Anleitung docs/RACING-INTEGRATION.md
+  - [ ] Review der 677 Kandidaten und Freigaben (Entscheidung des Teams, nicht automatisierbar)
+  - [ ] Einbau ins Racing Game (eigener Auftrag, Schritte in docs/RACING-INTEGRATION.md)
+  - [ ] Offline-Build des Spiels (`standalone.js`) um GLBs erweitern
 
 ## Prüfergebnisse (letzter Lauf)
 
 | Prüfung | Ergebnis |
 | --- | --- |
 | `npx tsc --noEmit` | sauber |
-| `npm test` | 65/65 |
+| `npm test` | 79/79 (davon 13 neu für 0.5.0) |
 | `npm run build` | ok, Warnung zur Größe des Hauptbundles (1,28 MB) |
 | `node check.mjs` | bestanden |
 | `node lab-check.mjs` | bestanden |
 | `npm run test:e2e` | 17/17, keine Seitenfehler |
 | `npm run test:visual` | 20/20 (5 Workspaces × 4 Auflösungen) |
 | `npm run test:perf` | 1.016 Assets, siehe docs/PERFORMANCE.md |
-| `npm run benchmark` | Tool-Liste 6.077 Tokens (Kern 1.043, kompakt 2.038). Testaufgabe 7.376 → 2.756 Tokens |
+| `npm run benchmark` | Tool-Liste 8.993 Tokens (Kern 1.043, kompakt 2.097, ultra 204). 20 Props: kompakt 8.363 → ultra 2.110 Tokens. Alte Testaufgabe 10.293 → 2.813 |
 | `npm run test:demo` | bestanden: 175 Props, 3 Cluster, 196 Instanzen, 20 Draw Calls, 30 GLB je einmal |
+| `npm run test:racing-demo` | bestanden: Coast 75 Instanzen / 17 Draw Calls in 95–120 ms, Monte Sole 69 / 22 in 67–74 ms, Streckenwechsel gibt Speicher frei, abgebrochene GLB → `LOAD_FAILED` → `retry()` |
 
 ## Bekannte Grenzen
 

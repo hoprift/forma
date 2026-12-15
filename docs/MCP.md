@@ -79,8 +79,21 @@ Die sechs ursprünglichen Tools `assets_search`, `assets_describe`, `assets_vali
 | `cluster_save` | ✓ | ✓ | Prop-Cluster als neue Revision speichern (Asset-Referenzen mit relativer Transformation). |
 | `cluster_get`, `cluster_list` | ✓ | ✓ | Cluster lesen. |
 | `runtime_export` | ✓ | ✓ | Eigenständiges Three.js-Laufzeitpaket für `forma.spawn()` schreiben ([RUNTIME.md](RUNTIME.md)). |
+| `assets_outline` | ✓ | ✓ | Kompakte Übersicht statt Rezept: Maße, Dreiecke, Farbslots, Gruppen, Bauteile als Läufe (`"p0-7 cylinder"`). `parts`/`partFields` wählen einzelne Teile und Felder, `fields` die Ausgabefelder, `full: true` liefert zusätzlich das Rezept. Bis 50 Referenzen. |
+| `assets_family` | ✓ | ✓ | Mehrere unabhängige Assets aus einer Basis (Preset, Asset, Alias): `shared` gilt für alle, `variants` je Asset, `axes` bildet das Kreuzprodukt (z. B. `{"width":[0.9,1.1],"colors.0":["#a00","#0a0"]}`). `nameTemplate` (`{i}`, `{width}`, `{colors.0#}`), `aliasPrefix`, `tags`, `baseRevision`, `budget`, `dryRun`. Läuft über `assets_batch`: alles oder nichts. |
+| `assets_similar` | ✓ | ✓ | Lokale, deterministische Ähnlichkeit (Name, Maße, Bauteil-Mix, Typ, Tags, Generator, Strecke). Ohne externe Dienste. `to` (Asset) oder `query`/`size`/`tags`/`track`. Antwort `[[id, name, score, alias?]]`. |
+| `assets_check` | ✓ | ✓ | Stapelprüfung: Audit, Geometrie, Bodenkontakt, Budget, alle drei LODs. Standard: Zählungen und gruppierte Probleme `[[befund, schwere, beispiel, [assets]]]`; `detail: true` liefert alles. Auswahl per `ids` und/oder `tags`. |
+| `assets_sheet` | ✓ |  | Beschrifteter Kontaktbogen vieler Assets in Studio-Licht und -Material: Zeilen = Assets, Spalten = Ansichten, Referenzen oben (REF). Gleicher Maßstab, außer `normalize`. Antwort: Pfad und Zusammenfassung. |
+| `assets_alias_backfill` | ✓ | ✓ | Fehlende Aliase vorschlagen (Dry Run mit `planHash`, `report` als Datei). Übernahme nur mit `apply: true` und dem `planHash` des Dry Runs. Bestehende Aliase bleiben, Kollisionen werden deterministisch nummeriert (älteres Asset zuerst). Ändert keine Revision. |
+| `racing_mappings` | ✓ | ✓ | Mapping-Registry filtern (track, status, source, confidence, missing, asset, query), Abdeckungszahlen; `report: "json"\|"csv"` schreibt einen Bericht. |
+| `racing_mapping_save` | ✓ | ✓ | Mappings anlegen, ändern (`null` löscht ein Feld) oder entfernen. `expectedEtag`, `dryRun`, alles oder nichts. |
+| `racing_import` | ✓ | ✓ | Kandidaten aus `library/Racing-*.md`, geprüft gegen das Racing Game (nur lesend). Ohne `apply` nur Vorschau. Überschreibt nie bestehende Mappings. |
+| `racing_readiness` | ✓ | ✓ | Bereitschaft je Strecke: Abdeckung, Status, fehlende Referenzen, ungültige Revisionen, doppelte Aliase, fehlende Freigaben (`production`), fehlende GLBs (`package`). `report: "md"\|"json"`. |
+| `runtime_track_pack` | ✓ | ✓ | Track-Pack für eine oder mehrere Strecken, inkrementell, deterministisch, `production` pinnt freigegebene Revisionen ([RUNTIME.md](RUNTIME.md)). |
 
 Nur im Browser: `library_state`, `assets_meta`, `budgets`, `scene_list`, `scene_get`, `scene_save`.
+
+Die Registry-Ops sind auf allen drei Wegen gleich: `npm run studio -- <op> '<json>'`, `POST /api/forma/<op>` und MCP. Schreibende Ops prüfen Revisionen bzw. ETags und kennen `dryRun`.
 
 ## Aliase
 
@@ -123,19 +136,37 @@ Delta-Regeln (`src/core/delta.ts`):
 
 `assets_revise` bleibt unverändert: `patch` ersetzt dort Felder der obersten Ebene vollständig.
 
+## Ultra-Modus
+
+`FORMA_MCP_TOOLS=ultra` meldet ein einziges Tool `forma {op, a}`. Die Beschreibung nennt nur die Op-Namen. Die Eingaben einer Op liefert `{"op":"help","a":{"op":"assets_family"}}` als kompakte Signatur (`{base:str,shared?:obj,variants?:{name?:str,alias?:str,patch?:obj}[],…}`).
+
+Antworten werden verkleinert:
+- Zahlen auf drei Stellen gerundet.
+- Leere Felder, `null` und `false` fallen weg.
+- Listen von `{id, revision, triangles, alias}` werden zu `[alias ?? id, revision, triangles]`.
+
+`detail: true` liefert wie in den anderen Modi die volle Antwort. Die ursprünglichen Tools heißen hier `search`, `describe`, `validate`, `variant`, `export`, `preview`. Die Modi `core`, `compact` und der Standardmodus bleiben unverändert.
+
+```json
+{ "op": "assets_family", "a": { "base": "rio-fruit-crate", "shared": { "seed": 7 }, "axes": { "width": [0.8, 1, 1.2], "colors.1": ["#e0452b", "#f2b630"] }, "aliasPrefix": "rio-crate", "tags": ["rio-crates"] } }
+{ "op": "assets_check", "a": { "tags": ["rio-crates"] } }
+{ "op": "runtime_export", "a": { "tags": ["rio-crates"], "dir": "crates" } }
+```
+
 ## Konflikte und Dry Run
 
 Schreibende Operationen verlangen die Revision bzw. den ETag, auf dem die Änderung beruht. Ist inzwischen eine neuere Revision gespeichert (Editor, anderer Agent), antwortet die Operation mit `CONFLICT` und schreibt nichts. Revisionsdateien werden mit dem Flag `wx` angelegt und nie überschrieben. `dryRun: true` validiert und liefert das Ergebnis ohne Schreibzugriff.
 
 ## Token-Messung
 
-`npm run benchmark` misst mit o200k_base nur die serialisierten MCP-Nutzlasten. Systemanweisungen, Bilder und modellinterne Verarbeitung sind nicht enthalten. Stand 2026-12-15:
+`npm run benchmark` misst mit o200k_base nur die serialisierten MCP-Nutzlasten. Systemanweisungen, Bilder und modellinterne Verarbeitung sind nicht enthalten. Stand 2026-12-15 (0.5.0):
 
 | Messung | Tokens |
 | --- | --- |
-| Tool-Liste, alle 27 Tools | 6.077 |
+| Tool-Liste, alle 38 Tools (0.5.0) | 8.993 |
 | Tool-Liste, `FORMA_MCP_TOOLS=core` (6 Tools, wie bisher) | 1.043 |
-| Tool-Liste, `FORMA_MCP_TOOLS=compact` (9 Tools) | 2.038 |
+| Tool-Liste, `FORMA_MCP_TOOLS=compact` (9 Tools) | 2.097 |
+| Tool-Liste, `FORMA_MCP_TOOLS=ultra` (1 Tool) | 204 |
 | Teuerstes Tool-Schema (`assets_variations`) | 507 |
 
 | Aufruf | Anfrage | Antwort |
@@ -160,9 +191,29 @@ Die erste Fassung der erweiterten Tool-Liste kostete 21.237 Tokens. Große, frei
 | | Vorher: Standardmodus, bisherige Tools | Nachher: `FORMA_MCP_TOOLS=compact` |
 | --- | --- | --- |
 | Aufrufe | 10 (search, describe, 5 × variant, 2 × revise, export) | 5 (search, describe, 2 × batch, export) |
-| Tool-Liste | 6.077 | 2.038 |
-| Anfragen und Antworten | 1.299 | 718 |
-| Gesamt | 7.376 | 2.756 (−63 %) |
+| Tool-Liste | 8.993 (0.4.0: 6.077) | 2.097 |
+| Anfragen und Antworten | 1.300 | 716 |
+| Gesamt | 10.293 | 2.813 (−73 %) |
 | Ohne Tool-Liste | | −45 % |
 
 Die Antworten enthalten zufällige UUIDs, deshalb schwanken die Zahlen zwischen Läufen um wenige Tokens. Mit `FORMA_MCP_TOOLS=core` wäre die Tool-Liste vorher 1.043 Tokens, dort fehlt aber `assets_revise`: Die Aufgabe ließe sich nur durch fünf weitere neue Assets statt zweier Revisionen lösen.
+
+### 20 verwandte Props: kompakt (0.4.0) gegen ultra (0.5.0)
+
+Aufgabe: eine Basis finden und ansehen, 20 Kisten-Varianten anlegen (gemeinsames Delta plus je Variante Breite und Fruchtfarbe), alle 20 prüfen, ein Laufzeitpaket exportieren. Basis ist Rio Fruit Crate, Budget 1.200 Dreiecke. Jede Messung läuft auf einer eigenen temporären Bibliothekskopie.
+
+| | Kompakt: search, describe, batch, 20 × validate, export | Ultra: 5 × help, similar, outline, family (Achsen, Alias-Präfix, Tag), check per Tag, export per Tag |
+| --- | ---: | ---: |
+| Tool-Liste | 2.097 | 204 (−90 %) |
+| Eingaben | 2.698 | 363 (−87 %) |
+| Ausgaben | 3.568 | 1.543 (−57 %) |
+| **Gesamt** | **8.363** | **2.110 (−74,8 %)** |
+| Ohne Tool-Liste | 6.266 | 1.906 (−69,6 %) |
+| Aufrufe | 24 | 10 |
+
+Zur Einordnung:
+
+- Ultra mit 20 einzeln aufgezählten Varianten und 20 UUIDs, also ohne Achsen und ohne Tag-Auswahl: 4.074 Tokens (−51,3 %). Der größte Teil der Ersparnis kommt aus den neuen Ops, nicht aus der Kompression.
+- Kompakt ohne die 20 Einzelprüfungen kostet 6.801 Tokens. Ultra spart dagegen 69 % und prüft dabei alle 20 Assets über alle drei LODs.
+- Die fünf `help`-Aufrufe sind mitgezählt. Sie kosten zusammen 692 Tokens; ein Agent, der die Signaturen schon kennt, spart diese.
+- Die Ausgaben enthalten zufällige UUIDs, Läufe schwanken um wenige Tokens.

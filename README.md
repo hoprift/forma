@@ -111,8 +111,9 @@ Die sechs ursprünglichen Tools `assets_search`, `assets_describe`, `assets_vali
 | `FORMA_LIBRARY` | Bibliotheksordner, Standard `library/` |
 | `FORMA_SCENES` | Szenenordner, Standard `scenes/` |
 | `FORMA_OUTPUT` | Ausgabeordner, Standard `output/` |
-| `FORMA_MCP_TOOLS` | `core`, `compact` oder kommagetrennte Toolnamen |
+| `FORMA_MCP_TOOLS` | `core`, `compact`, `ultra` (ein Tool `forma {op, a}`) oder kommagetrennte Toolnamen |
 | `FORMA_MCP_COMPACT` | `1`: minimale Antworten bei jeder Tool-Auswahl |
+| `FORMA_RACING_DIR` | Ordner des Racing Game für `racing_import`, Standard `../racing` (nur gelesen) |
 | `FORMA_CHECK_URL` | Browsertests gegen einen laufenden Server statt eines eigenen |
 
 ## Runtime-API, Aliase und Cluster
@@ -130,6 +131,10 @@ forma.dispose()
 ```
 
 Jede Geometrie wird einmal geladen und mit LOD und Instancing aus `runtime.js` gezeichnet. Die Demo in `demo/runtime/` (`npm run demo`) baut eine Promenade mit 175 Props und drei Clustern nur über diese API. Details in [docs/RUNTIME.md](docs/RUNTIME.md).
+
+## Racing-Migration
+
+Library → **Racing migration** zeigt die Mapping-Registry: welche Props des Racing Game auf welche Forma-Assets zeigen, je Strecke mit Abdeckung, Status (`imported` bis `verified`, `legacy-removed`), Konfidenz und Problemen. Dort lassen sich die Notizen `library/Racing-*.md` als Kandidaten importieren (erst Vorschau), Status setzen und JSON/CSV exportieren. `runtime_track_pack` schreibt daraus ein Paket je Strecke; `createForma(...).preloadTrack("Coast")` lädt es im Spiel. Die Demo in `demo/racing/` (`npm run demo:racing:build`, `npm run demo:racing`) zeigt den Ablauf mit zwei Strecken. Anleitung für das Spiel: [docs/RACING-INTEGRATION.md](docs/RACING-INTEGRATION.md), aktueller Stand: [docs/MIGRATION-READINESS.md](docs/MIGRATION-READINESS.md).
 
 ## Three.js
 
@@ -161,7 +166,7 @@ Die Vegetationsgeneratoren sind aus dem benachbarten Racing-Projekt übernommen 
 
 | Befehl | Inhalt |
 | --- | --- |
-| `npm test` | 65 Unit-Tests: Geometrie, GLB-Rückimport, Versionierung, Budgets, Audit, LOD, Varianten, Szenen, Aliase, Cluster, Runtime-API, Deltas, MCP-Katalog und Kompaktmodus |
+| `npm test` | 79 Unit-Tests: Geometrie, GLB-Rückimport, Versionierung, Budgets, Audit, LOD, Varianten, Szenen, Aliase, Cluster, Runtime-API, Deltas, MCP-Katalog, Kompakt- und Ultra-Modus, Familien, Ähnlichkeit, Stapelprüfung, Alias-Backfill, Mapping-Registry, Import, Readiness, Track-Packs, inkrementeller Export |
 | `npm run build` | Typprüfung und Frontend-Build |
 | `node check.mjs` | Grundablauf im Browser: Suche, Parameter, Speichern, Neuladen, Export, Custom Model |
 | `node lab-check.mjs` | Quality, LOD, Monte Sole, Spielvorschau, Suche, Vertex-Bearbeitung, ZIP |
@@ -169,9 +174,10 @@ Die Vegetationsgeneratoren sind aus dem benachbarten Racing-Projekt übernommen 
 | `npm run test:visual` | Screenshots aller Workspaces bei vier Auflösungen mit Layoutprüfung nach output/visual/ |
 | `npm run test:perf` | Bibliothek mit 1.000 Assets |
 | `npm run test:demo` | Runtime-Demo im Browser: mindestens 100 Props, Cluster, Draw Calls, jede GLB einmal |
+| `npm run test:racing-demo` | Racing-Demo im Browser: Laden je Strecke, Mehrfachinstanzen, Streckenwechsel mit Freigabe, Fehler und Retry |
 | `npm run benchmark` | Token-Messung der MCP-Nutzlasten und Vorher/Nachher-Vergleich des Kompaktmodus |
 
-Alle Browsertests starten selbst einen Dev-Server auf eigenem Port (5191 bis 5197) mit einer Kopie der Bibliothek in einem temporären Ordner. Die echte Bibliothek bleibt unverändert. Ein Server auf Port 5181 wird nicht benötigt.
+Alle Browsertests starten selbst einen Dev-Server auf eigenem Port (5191 bis 5198) mit einer Kopie der Bibliothek in einem temporären Ordner. Die echte Bibliothek bleibt unverändert. Ein Server auf Port 5181 wird nicht benötigt.
 
 ## Grenzen
 

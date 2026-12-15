@@ -1,5 +1,56 @@
 # Changelog
 
+## 0.5.0 · 2026-12-15 · Agent Efficiency & Racing Integration
+
+Abwärtskompatibel: Bestehende IDs, Revisionen, CLI-Befehle, MCP-Tools und Modi (`core`, `compact`, Standard) bleiben gültig. Keine Asset-Revision wurde verändert oder gelöscht, nichts wurde automatisch freigegeben. Das Racing Game wurde nur gelesen.
+
+### Agenten-Effizienz
+
+- `assets_outline`: kompakte Übersicht (Maße, Dreiecke, Farbslots, Gruppen, Bauteile als Läufe) mit Auswahl einzelner Teile und Felder; das Rezept nur mit `full: true`.
+- `assets_family`: viele unabhängige Assets aus einer Basis mit gemeinsamem Delta, Varianten-Deltas und Achsen (Kreuzprodukt), Namensvorlage, Alias-Präfix, Tags, `baseRevision`, `dryRun`. Läuft über `assets_batch` (alles oder nichts).
+- `assets_similar`: lokale, deterministische Ähnlichkeitssuche ohne externe Dienste.
+- `assets_check`: Stapelprüfung über Audit, Bodenkontakt, Budget und alle drei LODs, Probleme gruppiert; Auswahl per IDs oder Tags.
+- `assets_sheet`: beschrifteter Kontaktbogen vieler Assets mit Referenzzeilen und mehreren Ansichten.
+- `assets_batch` und `runtime_export` nehmen `tags` bzw. `baseRevision`; Fehlermeldungen von `assets_batch` nennen den ersten Fehler direkt.
+- `FORMA_MCP_TOOLS=ultra`: ein Tool `forma {op, a}`, Signaturen über `help`, verkleinerte Antworten. Tool-Liste 204 statt 2.097 Tokens.
+- Benchmark mit 20 verwandten Props: kompakt 8.363 → ultra 2.110 Tokens (−74,8 %), 24 → 10 Aufrufe. Mit einzeln aufgezählten Varianten ohne Achsen −51,3 %.
+
+### Racing-Integration
+
+- Alias-Backfill `assets_alias_backfill`: Dry Run mit `planHash` und Bericht. Übernahme nur explizit und mit diesem Hash. Kollisionen werden deterministisch nummeriert, manuelle Aliase bleiben, es entstehen keine Revisionen. **Nicht** auf die Produktionsbibliothek angewandt.
+- Mapping-Registry `library/racing/mappings.json`:
+  - getrennt von den Rezepten, mit ETag
+  - Ops: `racing_mappings`, `racing_mapping_save`, `racing_import`
+  - Status `imported` bis `verified` und `legacy-removed`, Klassen `static`, `animated`, `interactive`, `collision`, Konfidenz
+  - Low-confidence-Treffer können nie `verified` werden
+  - Der Import der Racing-Notizen ergibt 677 Kandidaten. Er wurde **nicht** in der Produktionsbibliothek ausgeführt.
+- Migrations-Dashboard im Library-Workspace: Filter nach Strecke, Quelle, Status und fehlenden Referenzen; Abdeckung je Strecke; Statuswechsel; Import mit Vorschau; JSON- und CSV-Export.
+- `racing_readiness`: Bereitschaft je Strecke prüfen auf fehlende Referenzen, ungültige Revisionen, doppelte Aliase, fehlende Freigaben und fehlende GLBs. Bericht als Markdown oder JSON.
+
+### Runtime
+
+- `runtime_track_pack`: Pakete je Strecke, gemeinsame Assets einmal, Cluster-Abhängigkeiten aufgelöst, deterministische Manifeste (`forma.json` mit `tracks`, `track-<slug>.json`). `production: true` pinnt nur freigegebene Revisionen.
+- Inkrementeller Export für `runtime_export` und Track-Packs:
+  - Cache `.forma-cache.json` mit Eingabe-Hashes; unveränderte GLBs werden übersprungen
+  - Bericht `added`, `changed`, `unchanged`, `obsolete`, `removed`
+  - `prune` löscht nur Dateien, die frühere Exporte geschrieben haben
+  - 582 Assets / 1.770 Dateien: Erstexport 3,9 s, zweiter Lauf 0,34 s
+- `createForma`:
+  - neu: `preload`, `preloadTrack`, `has`, `props`, `tracks`, `track`, `retry`, `failed`, `clear`, `release`
+  - Fortschritt über `onProgress`, Fehler als `FormaError` (`UNKNOWN_NAME`, `UNKNOWN_TRACK`, `LOAD_FAILED`, `MANIFEST_FAILED`, `DISPOSED`), Wiederholungen mit Backoff
+  - Mapping-Transformationen werden beim Spawnen angewandt
+  - Geometrie, die erst nach `dispose()` eintrifft, wird freigegeben
+  - `spawn`, `move`, `remove`, `update`, `stats`, Instancing und LOD bleiben unverändert
+
+### Demo, Tests, Doku
+
+- `demo/racing/`: eigenständige Integrationsdemo mit zwei Strecken, Fortschrittsbalken, Mehrfachinstanzen und Streckenwechsel. Prüfung `npm run test:racing-demo`.
+- 13 neue Unit-Tests (`tests/agent05.test.ts`), alle auf temporären Bibliotheken; MCP-Katalogtest erweitert. `npm test` 79/79.
+- Neue Doku:
+  - docs/RACING-INTEGRATION.md: Schritte für das Spiel
+  - docs/MIGRATION-READINESS.md: Stand der Migration
+- Erweitert: docs/MCP.md, docs/RUNTIME.md, docs/DATA-FORMATS.md, README, TASKS.md.
+
 ## 0.4.0 · 2026-12-15 · Runtime & AI Efficiency
 
 Abwärtskompatibel: Bestehende IDs, Revisionen, CLI-Befehle und MCP-Tools bleiben gültig. Bestehende Asset-Revisionen wurden nicht verändert, das Racing Game ebenfalls nicht.
