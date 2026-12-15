@@ -11,6 +11,15 @@ import { list, save } from "./library"
 import { run } from "./agent"
 import { Client } from "@modelcontextprotocol/sdk/client/index.js"
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js"
+
+test("recipe frame retains the original height of a separately exported moving part", () => {
+    const m = build({ ...preset("assembly"), width: 1, height: 1, depth: 1, parts: [{ type: "box", at: [2, 6, -3], size: [4, 2, 1] }] })
+    assert.deepEqual(m.userData.frame.slice(12, 15), [-2, -5, 3])
+    assert.equal(m.geometry.boundingBox!.min.y, 0)
+    m.geometry.dispose()
+    m.material.dispose()
+})
+
 for (const k of kinds)
     test(k + " geometry and GLB round trip", async () => {
         const a = preset(k),

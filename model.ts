@@ -504,10 +504,11 @@ export function build(input: Asset, low: boolean | number = false, original = fa
         geo.setAttribute(name, new T.Float32BufferAttribute(list, 3))
     geo.computeBoundingBox()
     const b = geo.boundingBox!,
-        center = b.getCenter(new T.Vector3())
-    geo.translate(-center.x, -b.min.y, -center.z)
+        center = b.getCenter(new T.Vector3()),
+        floor = b.min.y // translate also updates the bounding box in place
+    geo.translate(-center.x, -floor, -center.z)
     // Maps recipe coordinates (part.at) to mesh coordinates. Used by the editor for gizmos and snapping.
-    const frame = new T.Matrix4().makeTranslation(-center.x, -b.min.y, -center.z).multiply(g.matrixWorld)
+    const frame = new T.Matrix4().makeTranslation(-center.x, -floor, -center.z).multiply(g.matrixWorld)
     const pos = geo.attributes.position
     let stale = 0
     for (const edit of a.edits ?? []) {
