@@ -20,7 +20,7 @@ const SCOOTER = "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed"
 const CRATE = "e41b94f0"
 const LAMP = "86a048e8"
 
-/** Copy of the real library with only the files these tests need (fast) and redirected output. */
+/** Copy of the real library with only the files these tests need (fast) and redirected output and scenes. */
 function sandbox() {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "forma-rt-"))
     const lib = path.join(dir, "library")
@@ -28,9 +28,10 @@ function sandbox() {
     for (const f of fs.readdirSync("library")) if ([SCOOTER, CRATE, LAMP].some((p) => f.startsWith(p)) && f.endsWith(".json")) fs.copyFileSync(path.join("library", f), path.join(lib, f))
     for (const f of fs.readdirSync("library/meta"))
         if ([SCOOTER, CRATE, LAMP].some((p) => f.startsWith(p))) fs.copyFileSync(path.join("library/meta", f), path.join(lib, "meta", f))
-    const prev = { lib: process.env.FORMA_LIBRARY, out: process.env.FORMA_OUTPUT }
+    const prev = { lib: process.env.FORMA_LIBRARY, out: process.env.FORMA_OUTPUT, scenes: process.env.FORMA_SCENES }
     process.env.FORMA_LIBRARY = lib
     process.env.FORMA_OUTPUT = path.join(dir, "output")
+    process.env.FORMA_SCENES = path.join(dir, "scenes")
     const ids = Object.fromEntries(
         [CRATE, LAMP].map((p) => [p, fs.readdirSync(lib).find((f) => f.startsWith(p))!.split(".")[0]])
     ) as Record<string, string>
@@ -45,6 +46,8 @@ function sandbox() {
             else process.env.FORMA_LIBRARY = prev.lib
             if (prev.out === undefined) delete process.env.FORMA_OUTPUT
             else process.env.FORMA_OUTPUT = prev.out
+            if (prev.scenes === undefined) delete process.env.FORMA_SCENES
+            else process.env.FORMA_SCENES = prev.scenes
             fs.rmSync(dir, { recursive: true, force: true })
         },
     }
