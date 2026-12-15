@@ -216,3 +216,7 @@ Gemessen am 2026-12-15 auf dem Entwicklungsrechner, Headless-Edge mit Software-R
 | `preloadTrack("Monte Sole")`, 23 Assets, 69 GLBs, nach Wechsel | 67 ms, alte Strecke freigegeben |
 
 Die Ladezeiten gelten für einen lokalen Server. Über das Netz bestimmen Dateigröße und Latenz die Zeit; die Zahl der Anfragen ist 3 × Assets der Strecke.
+
+## Weltpakete
+
+Für `forma.world.pack` liefert der Terrain-Export die Three.js-Module `forma-world.js` und `forma-terrain.js`. Siehe [Laden, Streaming und Freigabe](TERRAIN.md#sicherung-und-spielintegration).

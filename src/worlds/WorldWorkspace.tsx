@@ -77,120 +77,25 @@ import { FURNITURE_DEFS } from "./furniture"
 import { snapModule } from "./sockets"
 import { roomAt, validateWorld, type Validation } from "./analyze"
 import { worldPack, packZip } from "./export"
-import { WorldView, type Sel, type ViewState } from "./view"
+import { settle } from "../terrain/edits"
+import { Mountain, PersonStanding as WalkIcon, Map as MapIcon } from "lucide-react"
+import { TerrainPanel, Minimap, type TerrainHandlers } from "../terrain/TerrainPanel"
+import { DEFAULT_TERRAIN_VIEW } from "../terrain/scene"
+import { fetchBlobs, uploadBlobs, installBrowserEnv, primeGenerators } from "../terrain/client"
+import terrainSource from "../../forma-terrain.js?raw"
+import worldSource from "../../forma-world.js?raw"
+import { WorldView, type Hover, type PerfStats, type Sel, type ViewState } from "./view"
+import { Check, fmt, IB, Num, Row, Section, Select, Vec } from "./controls"
 
-type Tool = "select" | "rotate" | "block" | "room" | "building" | "module" | "prop" | "marker" | "collider" | "player"
+type Tool = "terrain" | "select" | "rotate" | "block" | "room" | "building" | "module" | "prop" | "marker" | "collider" | "player"
 type Saved = { id: string; revision: number }
 type Summary = { id: string; name: string; revision: number; rooms: number; buildings: number; props: number }
 const DRAFT_KEY = "forma.worldDraft"
 let memory: { world: World; saved: Saved | null; sel: Sel } | undefined
 
-const fmt = (n: number, digits = 3) => (Number.isFinite(n) ? String(+n.toFixed(digits)) : "")
 const deg = (r: number) => (r * 180) / Math.PI
 const rad = (d: number) => (d * Math.PI) / 180
 const MATERIALS = Object.keys(DEFAULT_MATERIALS)
-
-// ---------- Small controls ----------
-function Num(p: { label?: string; value: number; onChange(v: number): void; step?: number; digits?: number; min?: number; max?: number; title?: string }) {
-    const [text, setText] = useState(fmt(p.value, p.digits))
-    const [editing, setEditing] = useState(false)
-    useEffect(() => {
-        if (!editing) setText(fmt(p.value, p.digits))
-    }, [p.value, p.digits, editing])
-    const clamp = (v: number) => Math.min(p.max ?? Infinity, Math.max(p.min ?? -Infinity, v))
-    const commit = () => {
-        const v = Number(text.replace(",", "."))
-        if (Number.isFinite(v) && clamp(v) !== p.value) p.onChange(clamp(v))
-        else setText(fmt(p.value, p.digits))
-    }
-    return (
-        <label className="sc-num" title={p.title}>
-            {p.label && <span>{p.label}</span>}
-            <input
-                value={text}
-                inputMode="decimal"
-                onFocus={(e) => (setEditing(true), e.currentTarget.select())}
-                onBlur={() => (setEditing(false), commit())}
-                onChange={(e) => setText(e.target.value)}
-                onKeyDown={(e) => {
-                    e.stopPropagation()
-                    if (e.key === "Enter") e.currentTarget.blur()
-                    else if (e.key === "ArrowUp" || e.key === "ArrowDown") {
-                        e.preventDefault()
-                        const v = clamp(+(p.value + (e.key === "ArrowUp" ? 1 : -1) * (p.step ?? 0.1) * (e.shiftKey ? 10 : 1)).toFixed(6))
-                        setText(fmt(v, p.digits))
-                        p.onChange(v)
-                    }
-                }}
-            />
-        </label>
-    )
-}
-function Vec({ value, onChange, step, labels = "XYZ" }: { value: number[]; onChange(v: number[]): void; step?: number; labels?: string }) {
-    return (
-        <div className="sc-vec">
-            {value.map((v, i) => (
-                <Num key={i} label={labels[i]} value={v} step={step} onChange={(n) => onChange(value.map((x, j) => (j === i ? n : x)))} />
-            ))}
-        </div>
-    )
-}
-function Row({ label, children }: { label: string; children: ReactNode }) {
-    return (
-        <div className="sc-row">
-            <span className="sc-row-label">{label}</span>
-            <div className="sc-row-body">{children}</div>
-        </div>
-    )
-}
-function Check({ label, value, onChange, title }: { label: string; value: boolean; onChange(v: boolean): void; title?: string }) {
-    return (
-        <label className="sc-check" title={title}>
-            <input type="checkbox" checked={value} onChange={(e) => onChange(e.target.checked)} />
-            {label}
-        </label>
-    )
-}
-function Select<T extends string>({ value, options, onChange, title }: { value: NoInfer<T>; options: readonly T[]; onChange(v: NoInfer<T>): void; title?: string }) {
-    return (
-        <select className="sc-input" value={value} title={title} onChange={(e) => onChange(e.target.value as T)} onKeyDown={(e) => e.stopPropagation()}>
-            {options.map((o) => (
-                <option key={o} value={o}>
-                    {o}
-                </option>
-            ))}
-        </select>
-    )
-}
-function IB(p: { icon: ReactNode; label: string; onClick(): void; active?: boolean; disabled?: boolean; shortcut?: string; danger?: boolean; text?: string }) {
-    return (
-        <button
-            type="button"
-            className={"sc-ib" + (p.active ? " is-active" : "") + (p.danger ? " is-danger" : "") + (p.text ? " has-text" : "")}
-            title={p.label + (p.shortcut ? " (" + p.shortcut + ")" : "")}
-            aria-label={p.label}
-            aria-pressed={p.active}
-            disabled={p.disabled}
-            onClick={p.onClick}
-        >
-            {p.icon}
-            {p.text && <span>{p.text}</span>}
-        </button>
-    )
-}
-function Section({ title, children, open: initial = true }: { title: string; children: ReactNode; open?: boolean }) {
-    const [open, setOpen] = useState(initial)
-    return (
-        <section className="sc-section">
-            <div className="sc-group-head">
-                <button type="button" className="sc-section-toggle" onClick={() => setOpen(!open)}>
-                    {open ? <ChevronDown size={13} /> : <ChevronRight size={13} />} {title}
-                </button>
-            </div>
-            {open && <div className="sc-section-body">{children}</div>}
-        </section>
-    )
-}
 
 // ---------- Workspace ----------
 export function WorldWorkspace(props: WorkspaceProps) {
@@ -209,6 +114,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
     const [roomFn, setRoomFn] = useState<(typeof ROOM_FUNCTIONS)[number]>("living")
     const [buildingType, setBuildingType] = useState<(typeof BUILDING_TYPES)[number]>("house")
     const [moduleKind, setModuleKind] = useState<ModuleKind>("wall")
+    const [libraryProp, setLibraryProp] = useState("")
     const [kit, setKit] = useState<Furniture>("table")
     const [markerKind, setMarkerKind] = useState<MarkerKind>("spawn")
     const [view, setView] = useState<ViewState>({ collision: false, player: false, markers: true, hidden: [], snap: true, covers: true })
@@ -219,11 +125,46 @@ export function WorldWorkspace(props: WorkspaceProps) {
     const [draft, setDraft] = useState<{ world: World; saved: Saved | null } | null>(null)
     const hostRef = useRef<HTMLDivElement>(null)
     const viewRef = useRef<WorldView | null>(null)
+    const notify = props.notify
+    const handlers = useRef<TerrainHandlers>({})
+    const [tv, setTv] = useState(DEFAULT_TERRAIN_VIEW)
+    const [perf, setPerf] = useState(false)
+    const [stats, setStats] = useState<PerfStats>()
+    const [walking, setWalking] = useState(false)
+    const [top, setTop] = useState(false)
+    const [loaded, setLoaded] = useState<World>()
+    const ready = !world.terrain || loaded === world
+    const [hover, setHover] = useState<Hover>()
+    const probe = useRef<Hover | undefined>(undefined)
+    const terrainMode = tool === "terrain"
+    useEffect(() => {
+        installBrowserEnv(
+            () => props.library.entries.map((e) => e.id),
+            (m) => notify(m, "error")
+        )
+    }, [props.library.entries, notify])
+    useEffect(() => {
+        if (!props.active) {
+            viewRef.current?.setWalk(false)
+            return
+        }
+        if (!terrainMode && !perf) return
+        const timer = setInterval(() => {
+            if (terrainMode) setHover(probe.current)
+            if (perf) setStats(viewRef.current?.perf)
+        }, 180)
+        return () => clearInterval(timer)
+    }, [terrainMode, perf, props.active])
+    useEffect(() => viewRef.current?.setTerrainView(tv), [tv])
+    useEffect(() => {
+        if (!terrainMode) handlers.current = {}
+    }, [terrainMode])
     const toolRef = useRef<Tool>(tool)
     toolRef.current = tool
     const dirty = savedJson !== JSON.stringify(world)
     const levels = useMemo(() => [...new Set(world.rooms.map((r) => r.level))].sort((a, b) => a - b), [world.rooms])
 
+    const initialMemory = useRef(memory)
     useEffect(() => {
         memory = { world, saved, sel }
     }, [world, saved, sel])
@@ -231,8 +172,16 @@ export function WorldWorkspace(props: WorkspaceProps) {
     useEffect(() => {
         const t = setTimeout(() => {
             try {
-                if (dirty) localStorage.setItem(DRAFT_KEY, JSON.stringify({ world, saved }))
-                else localStorage.removeItem(DRAFT_KEY)
+                if (dirty) {
+                    const snapshot = JSON.stringify({ world, saved })
+                    if (world.terrain) {
+                        void uploadBlobs(world.terrain)
+                            .then(() => {
+                                if (history.current === world) localStorage.setItem(DRAFT_KEY, snapshot)
+                            })
+                            .catch((e) => notify("Draft: " + String(e), "error"))
+                    } else localStorage.setItem(DRAFT_KEY, snapshot)
+                } else localStorage.removeItem(DRAFT_KEY)
             } catch {
                 /* quota */
             }
@@ -240,7 +189,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
         return () => clearTimeout(t)
     }, [world, saved, dirty])
     useEffect(() => {
-        if (memory) return
+        if (initialMemory.current) return
         try {
             const raw = localStorage.getItem(DRAFT_KEY)
             if (raw) setDraft(JSON.parse(raw))
@@ -249,7 +198,6 @@ export function WorldWorkspace(props: WorkspaceProps) {
         }
     }, [])
 
-    const notify = props.notify
     const refreshList = useCallback(() => {
         api<{ worlds: Summary[] }>("world_list")
             .then((r) => (setWorlds(r.worlds), setStoreError(undefined)))
@@ -271,14 +219,19 @@ export function WorldWorkspace(props: WorkspaceProps) {
     const edit = useCallback(
         (edits: WorldEdit[]) => {
             try {
-                history.set(applyWorldEdits(history.current, edits))
+                const next = applyWorldEdits(history.current, edits)
+                const state = viewRef.current?.terrain.state
+                if (next.terrain && state && ready && [...next.props, ...next.blocks, ...next.markers, ...next.buildings].some((el) => el.ground)) {
+                    state.update(next)
+                    history.set(settle(next, state).world)
+                } else history.set(next)
                 return true
             } catch (e) {
                 notify(String((e as Error).message), "error")
                 return false
             }
         },
-        [history, notify]
+        [history, notify, ready]
     )
     const loadDoc = (w: World, s: Saved | null) => {
         history.reset(w)
@@ -322,9 +275,17 @@ export function WorldWorkspace(props: WorkspaceProps) {
     const save = useCallback(async () => {
         setBusy(true)
         try {
-            const r = await api<{ id: string; revision: number; check: { errors: number; warnings: number } }>("world_save", { world: history.current, expectedRevision: saved?.id === history.current.id ? saved.revision : 0 })
-            const w = { ...history.current, revision: r.revision }
-            history.reset(w)
+            const snapshot = history.current
+            if (snapshot.terrain) {
+                if (!ready) throw Error("Terrain data is still loading")
+                await uploadBlobs(snapshot.terrain)
+            }
+            const r = await api<{ id: string; revision: number; check: { errors: number; warnings: number } }>("world_save", {
+                world: snapshot,
+                expectedRevision: saved?.id === snapshot.id ? saved.revision : 0,
+            })
+            const w = { ...snapshot, revision: r.revision }
+            if (history.current === snapshot) history.reset(w)
             setSaved({ id: r.id, revision: r.revision })
             setSavedJson(JSON.stringify(w))
             localStorage.removeItem(DRAFT_KEY)
@@ -335,13 +296,20 @@ export function WorldWorkspace(props: WorkspaceProps) {
         } finally {
             setBusy(false)
         }
-    }, [history, saved, notify, refreshList])
+    }, [history, saved, notify, refreshList, ready])
     const exportZip = async () => {
         setBusy(true)
         try {
             const approvals = (id: string) => props.metaOf(id)?.approvedRevision
             const viewEl = viewRef.current?.renderer.domElement
-            const pack = await worldPack(world, { entries: props.library.entries, approved: approvals, preview: viewEl?.toDataURL("image/png") })
+            if (!ready) throw Error("Terrain data is still loading")
+            const pack = await worldPack(world, {
+                terrain: world.terrain ? viewRef.current?.terrain.state : undefined,
+                runtime: { "forma-terrain.js": terrainSource, "forma-world.js": worldSource },
+                entries: props.library.entries,
+                approved: approvals,
+                preview: viewEl?.toDataURL("image/png"),
+            })
             props.download(new Blob([packZip(pack.files) as BlobPart], { type: "application/zip" }), world.name.replace(/[^\w-]+/g, "_") + "-r" + world.revision + ".zip")
         } catch (e) {
             notify(String((e as Error).message), "error")
@@ -355,6 +323,13 @@ export function WorldWorkspace(props: WorkspaceProps) {
         const host = hostRef.current
         if (!host) return
         const v = new WorldView(host, {
+            stroke: (...a) => handlers.current.stroke?.(...a),
+            point: (...a) => handlers.current.point?.(...a),
+            brushWheel: (...a) => handlers.current.wheel?.(...a),
+            probe: (h) => {
+                probe.current = h
+            },
+            walkEnded: () => setWalking(false),
             pick: (s) => setSel(s),
             place: (p, n) => placeAt(p, n),
             moved: (d, yaw) => moveSelection(d, yaw),
@@ -368,7 +343,27 @@ export function WorldWorkspace(props: WorkspaceProps) {
     }, [])
     useEffect(() => viewRef.current?.setActive(props.active), [props.active])
     useEffect(() => {
-        viewRef.current?.setWorld(world, { entries: props.library.entries, approved: (id) => props.metaOf(id)?.approvedRevision })
+        const v = viewRef.current
+        if (!v) return
+        let live = true
+        async function renderWorld(viewport: WorldView) {
+            if (world.terrain) {
+                const missing = await fetchBlobs(world.terrain)
+                if (!live) return
+                if (missing.length) throw Error("Missing terrain tiles: " + missing.length)
+                await primeGenerators(world.terrain, viewport.terrain.state).catch(() => 0)
+            }
+            if (!live) return
+            viewport.setWorld(world, { entries: props.library.entries, approved: (id) => props.metaOf(id)?.approvedRevision })
+            viewport.setSelection(sel)
+            setLoaded(world)
+        }
+        void renderWorld(v).catch((e) => {
+            if (live) notify(String(e), "error")
+        })
+        return () => {
+            live = false
+        }
     }, [world, props.library.entries]) // eslint-disable-line react-hooks/exhaustive-deps
     useEffect(() => viewRef.current?.setView(view), [view, world.settings.grid])
     useEffect(() => viewRef.current?.setSelection(sel), [sel, world])
@@ -435,7 +430,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
             if (edit([{ op: "add", coll: "modules", item: { ...m, position: snapped } }])) setSel({ coll: "modules", id })
         } else if (t === "room") {
             try {
-                const r = addRoom(w, { center: [s(p[0]), s(p[2])], size: roomSize, fn: roomFn, y: y < 0.1 ? 0.15 : y })
+                const r = addRoom(w, { center: [s(p[0]), s(p[2])], size: roomSize, fn: roomFn, y: w.terrain ? y + 0.15 : y < 0.1 ? 0.15 : y })
                 commitWorld(r.world)
                 setSel({ coll: "rooms", id: r.created.rooms[0] })
                 if (r.notes.length) notify(r.notes.join(" · "))
@@ -444,7 +439,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
             }
         } else if (t === "building") {
             try {
-                const r = addBuilding(w, { type: buildingType, center: [s(p[0]), s(p[2])], furnish: true, seed: Math.floor(Math.random() * 1000) })
+                const r = addBuilding(w, { type: buildingType, y: w.terrain ? y + 0.15 : undefined, center: [s(p[0]), s(p[2])], furnish: true, seed: Math.floor(Math.random() * 1000) })
                 commitWorld(r.world)
                 setSel({ coll: "buildings", id: r.created.buildings[0] })
                 if (r.notes.length) notify(r.notes.join(" · "))
@@ -455,10 +450,20 @@ export function WorldWorkspace(props: WorkspaceProps) {
             const id = nextId(w, "p")
             const room = roomAt(w, [p[0], y, p[2]])
             const r = w.rooms.find((x) => x.id === room)
-            if (edit([{ op: "add", coll: "props", item: { id, kit, position: [s(p[0]), y, s(p[2])], ...(r ? { room: r.id, level: r.level } : {}) } }])) setSel({ coll: "props", id })
+            if (
+                edit([
+                    {
+                        op: "add",
+                        coll: "props",
+                        item: { id, ...(libraryProp ? { ref: JSON.parse(libraryProp) } : { kit }), position: [s(p[0]), y, s(p[2])], ...(r ? { room: r.id, level: r.level } : {}) },
+                    },
+                ])
+            )
+                setSel({ coll: "props", id })
         } else if (t === "marker") {
             const id = nextId(w, markerKind === "spawn" ? "spawn" : markerKind === "checkpoint" ? "cp" : markerKind)
-            if (edit([{ op: "add", coll: "markers", item: { id, kind: markerKind, position: [s(p[0]), y, s(p[2])], ...(markerKind === "trigger" ? { size: [3, 2.5, 3] } : {}) } }])) setSel({ coll: "markers", id })
+            if (edit([{ op: "add", coll: "markers", item: { id, kind: markerKind, position: [s(p[0]), y, s(p[2])], ...(markerKind === "trigger" ? { size: [3, 2.5, 3] } : {}) } }]))
+                setSel({ coll: "markers", id })
         } else if (t === "collider") {
             const id = nextId(w, "c")
             if (edit([{ op: "add", coll: "colliders", item: { id, shape: "box", position: [s(p[0]), mm(y + 0.5), s(p[2])], size: [1, 1, 1] } }])) setSel({ coll: "colliders", id })
@@ -512,6 +517,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
         const onKey = (e: KeyboardEvent) => {
             const t = e.target as HTMLElement
             if (t && (t.tagName === "INPUT" || t.tagName === "SELECT" || t.tagName === "TEXTAREA")) return
+            if (viewRef.current?.walking || (terrainMode && handlers.current.key?.(e))) return
             const k = e.key.toLowerCase()
             if ((e.ctrlKey || e.metaKey) && k === "z") (e.preventDefault(), e.shiftKey ? history.redo() : history.undo())
             else if ((e.ctrlKey || e.metaKey) && k === "y") (e.preventDefault(), history.redo())
@@ -532,7 +538,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
         }
         window.addEventListener("keydown", onKey)
         return () => window.removeEventListener("keydown", onKey)
-    }, [props.active, history, save, duplicate, remove])
+    }, [props.active, history, save, duplicate, remove, terrainMode])
 
     // ---------- Inspector ----------
     const upd = (coll: Collection, id: string, patch: Record<string, unknown>) => edit([{ op: "update", coll, id, patch }])
@@ -540,10 +546,27 @@ export function WorldWorkspace(props: WorkspaceProps) {
         if (!sel) return worldSettings()
         const el = (world[sel.coll] as { id: string }[]).find((x) => x.id === sel.id)
         if (!el) return worldSettings()
+        const linked = el as { ground?: { offset: number; align: boolean }; room?: string }
+        const link = linked.ground
         const head = (
-            <h3 className="sc-insp-title">
-                {sel.coll.replace(/s$/, "")} <span className="sc-meta">{sel.id}</span>
-            </h3>
+            <>
+                <h3 className="sc-insp-title">
+                    {sel.coll.replace(/s$/, "")} <span className="sc-meta">{sel.id}</span>
+                </h3>
+                {world.terrain && ready && !linked.room && ["props", "blocks", "markers", "buildings"].includes(sel.coll) && (
+                    <>
+                        <Row label="Terrain">
+                            <Check label="Follow ground" value={!!link} onChange={(v) => upd(sel.coll, el.id, { ground: v ? { offset: 0, align: false } : undefined })} />
+                        </Row>
+                        {link && (
+                            <Row label="Offset (m)">
+                                <Num value={link.offset} step={0.05} onChange={(offset) => upd(sel.coll, el.id, { ground: { ...link, offset } })} />
+                                {sel.coll === "props" && <Check label="Tilt" value={link.align} onChange={(align) => upd(sel.coll, el.id, { ground: { ...link, align } })} />}
+                            </Row>
+                        )}
+                    </>
+                )}
+            </>
         )
         const actions = (
             <div className="sc-actions">
@@ -566,7 +589,13 @@ export function WorldWorkspace(props: WorkspaceProps) {
                 <>
                     {head}
                     <Row label="Name">
-                        <input className="sc-input" value={r.name ?? ""} placeholder={r.fn} onChange={(e) => upd("rooms", r.id, { name: e.target.value || undefined })} onKeyDown={(e) => e.stopPropagation()} />
+                        <input
+                            className="sc-input"
+                            value={r.name ?? ""}
+                            placeholder={r.fn}
+                            onChange={(e) => upd("rooms", r.id, { name: e.target.value || undefined })}
+                            onKeyDown={(e) => e.stopPropagation()}
+                        />
                     </Row>
                     <Row label="Function">
                         <Select value={r.fn} options={ROOM_FUNCTIONS} onChange={(fn) => upd("rooms", r.id, { fn })} />
@@ -603,7 +632,11 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         {r.openings.map((o) => (
                             <div key={o.id} className="wd-opening">
                                 <span className="sc-meta">{o.id}</span>
-                                <Select value={o.kind} options={["door", "window", "arch"] as const} onChange={(kind) => edit([{ op: "update_opening", room: r.id, id: o.id, patch: { kind, sill: kind === "window" ? 0.9 : 0 } }])} />
+                                <Select
+                                    value={o.kind}
+                                    options={["door", "window", "arch"] as const}
+                                    onChange={(kind) => edit([{ op: "update_opening", room: r.id, id: o.id, patch: { kind, sill: kind === "window" ? 0.9 : 0 } }])}
+                                />
                                 <Select value={o.side} options={SIDES} onChange={(side) => edit([{ op: "update_opening", room: r.id, id: o.id, patch: { side } }])} />
                                 <Num label="at" value={o.at} step={0.1} onChange={(at) => edit([{ op: "update_opening", room: r.id, id: o.id, patch: { at } }])} />
                                 <Num label="w" value={o.width} step={0.1} onChange={(width) => edit([{ op: "update_opening", room: r.id, id: o.id, patch: { width } }])} />
@@ -620,7 +653,13 @@ export function WorldWorkspace(props: WorkspaceProps) {
                                     onClick={() => {
                                         const side: Side = (["s", "e", "n", "w"] as Side[]).find((s) => !r.open.includes(s)) ?? "s"
                                         const len = side === "n" || side === "s" ? r.size[0] : r.size[1]
-                                        edit([{ op: "add_opening", room: r.id, opening: { side, kind, at: mm(len / 2), width: kind === "door" ? 0.9 : 1.2, height: kind === "door" ? 2.1 : 1.3, sill: kind === "door" ? 0 : 0.9 } }])
+                                        edit([
+                                            {
+                                                op: "add_opening",
+                                                room: r.id,
+                                                opening: { side, kind, at: mm(len / 2), width: kind === "door" ? 0.9 : 1.2, height: kind === "door" ? 2.1 : 1.3, sill: kind === "door" ? 0 : 0.9 },
+                                            },
+                                        ])
                                     }}
                                 >
                                     <DoorOpen size={13} /> Add {kind}
@@ -662,7 +701,19 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         </div>
                     </Row>
                     <div className="sc-actions">
-                        <button type="button" className="sc-btn" onClick={() => commitWorld(furnish(world, world.rooms.filter((r) => r.building === b.id).map((r) => r.id), { replace: true, seed: Math.floor(Math.random() * 1000) }).world)}>
+                        <button
+                            type="button"
+                            className="sc-btn"
+                            onClick={() =>
+                                commitWorld(
+                                    furnish(
+                                        world,
+                                        world.rooms.filter((r) => r.building === b.id).map((r) => r.id),
+                                        { replace: true, seed: Math.floor(Math.random() * 1000) }
+                                    ).world
+                                )
+                            }
+                        >
                             <Sofa size={13} /> Refurnish
                         </button>
                     </div>
@@ -671,7 +722,19 @@ export function WorldWorkspace(props: WorkspaceProps) {
                 </>
             )
         }
-        const e = el as { id: string; position: Vec3; yaw?: number; size?: Vec3; material?: string; kind?: string; shape?: string; collider?: "auto" | "none"; trigger?: boolean; kit?: string; ref?: { asset: string } }
+        const e = el as {
+            id: string
+            position: Vec3
+            yaw?: number
+            size?: Vec3
+            material?: string
+            kind?: string
+            shape?: string
+            collider?: "auto" | "none"
+            trigger?: boolean
+            kit?: string
+            ref?: { asset: string }
+        }
         return (
             <>
                 {head}
@@ -695,7 +758,12 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         <Num value={deg(e.yaw)} step={15} digits={1} onChange={(d) => upd(sel.coll, e.id, { yaw: mm(rad(d)) })} />
                     </Row>
                 )}
-                {(e.size || sel.coll === "props") && (
+                {e.ref && (
+                    <Row label="Scale">
+                        <Num value={(el as { scale?: number }).scale ?? 1} min={0.05} step={0.05} onChange={(scale) => upd(sel.coll, e.id, { scale })} />
+                    </Row>
+                )}
+                {!e.ref && (e.size || sel.coll === "props") && (
                     <Row label="Size">
                         <Vec value={e.size ?? (e.kit ? FURNITURE_DEFS[e.kit as Furniture].size : [1, 1, 1])} labels="WHD" step={0.1} onChange={(size) => upd(sel.coll, e.id, { size })} />
                     </Row>
@@ -740,7 +808,11 @@ export function WorldWorkspace(props: WorkspaceProps) {
                 </div>
             </Row>
             <Row label="Environment">
-                <Select value={world.environment.preset} options={Object.keys(ENVIRONMENTS) as (keyof typeof ENVIRONMENTS)[]} onChange={(preset) => edit([{ op: "set_environment", environment: { preset } }])} />
+                <Select
+                    value={world.environment.preset}
+                    options={Object.keys(ENVIRONMENTS) as (keyof typeof ENVIRONMENTS)[]}
+                    onChange={(preset) => edit([{ op: "set_environment", environment: { preset } }])}
+                />
                 <Select value={world.environment.shadows} options={["off", "low", "high"] as const} onChange={(shadows) => edit([{ op: "set_environment", environment: { shadows } }])} />
             </Row>
             <Row label="Ground">
@@ -789,7 +861,8 @@ export function WorldWorkspace(props: WorkspaceProps) {
     const selectById = (id?: string) => {
         if (!id) return
         const base = id.split(":")[0]
-        for (const c of ["rooms", "buildings", "modules", "blocks", "props", "markers", "colliders"] as Collection[]) if ((world[c] as { id: string }[]).some((x) => x.id === base)) return setSel({ coll: c, id: base })
+        for (const c of ["rooms", "buildings", "modules", "blocks", "props", "markers", "colliders"] as Collection[])
+            if ((world[c] as { id: string }[]).some((x) => x.id === base)) return setSel({ coll: c, id: base })
     }
 
     return (
@@ -858,7 +931,14 @@ export function WorldWorkspace(props: WorkspaceProps) {
                                 b.name,
                                 rooms.length,
                                 <>
-                                    {row("buildings", b.id, <><House size={12} /> {b.type}</>, 1)}
+                                    {row(
+                                        "buildings",
+                                        b.id,
+                                        <>
+                                            <House size={12} /> {b.type}
+                                        </>,
+                                        1
+                                    )}
                                     {lv.map((l) => (
                                         <div key={l}>
                                             <div className="wd-level">Storey {l}</div>
@@ -868,12 +948,45 @@ export function WorldWorkspace(props: WorkspaceProps) {
                                 </>
                             )
                         })}
-                        {group("rooms", "Rooms", free.length, free.map((r) => row("rooms", r.id, r.name ?? r.fn, 1, <span className="sc-meta">{r.id}</span>)))}
-                        {group("blocks", "Blockout", world.blocks.length, world.blocks.filter((k) => match(k.id, k.name, k.shape)).map((k) => row("blocks", k.id, k.name ?? k.shape, 1, <span className="sc-meta">{k.id}</span>)))}
-                        {group("modules", "Kit modules", world.modules.length, world.modules.filter((m) => match(m.id, m.kind)).map((m) => row("modules", m.id, m.kind, 1, <span className="sc-meta">{m.id}</span>)))}
-                        {group("props", "Props", world.props.length, world.props.filter((p) => match(p.id, p.kit, p.ref?.asset, p.room)).slice(0, 400).map((p) => row("props", p.id, p.kit ?? p.ref?.asset, 1, <span className="sc-meta">{p.room ?? p.id}</span>)))}
-                        {group("markers", "Markers", world.markers.length, world.markers.filter((m) => match(m.id, m.kind, m.name)).map((m) => row("markers", m.id, m.name ?? m.kind, 1, <span className="sc-meta">{m.id}</span>)))}
-                        {group("colliders", "Colliders", world.colliders.length, world.colliders.map((c) => row("colliders", c.id, c.name ?? c.shape + (c.trigger ? " trigger" : ""), 1, <span className="sc-meta">{c.id}</span>)))}
+                        {group(
+                            "rooms",
+                            "Rooms",
+                            free.length,
+                            free.map((r) => row("rooms", r.id, r.name ?? r.fn, 1, <span className="sc-meta">{r.id}</span>))
+                        )}
+                        {group(
+                            "blocks",
+                            "Blockout",
+                            world.blocks.length,
+                            world.blocks.filter((k) => match(k.id, k.name, k.shape)).map((k) => row("blocks", k.id, k.name ?? k.shape, 1, <span className="sc-meta">{k.id}</span>))
+                        )}
+                        {group(
+                            "modules",
+                            "Kit modules",
+                            world.modules.length,
+                            world.modules.filter((m) => match(m.id, m.kind)).map((m) => row("modules", m.id, m.kind, 1, <span className="sc-meta">{m.id}</span>))
+                        )}
+                        {group(
+                            "props",
+                            "Props",
+                            world.props.length,
+                            world.props
+                                .filter((p) => match(p.id, p.kit, p.ref?.asset, p.room))
+                                .slice(0, 400)
+                                .map((p) => row("props", p.id, p.kit ?? p.ref?.asset, 1, <span className="sc-meta">{p.room ?? p.id}</span>))
+                        )}
+                        {group(
+                            "markers",
+                            "Markers",
+                            world.markers.length,
+                            world.markers.filter((m) => match(m.id, m.kind, m.name)).map((m) => row("markers", m.id, m.name ?? m.kind, 1, <span className="sc-meta">{m.id}</span>))
+                        )}
+                        {group(
+                            "colliders",
+                            "Colliders",
+                            world.colliders.length,
+                            world.colliders.map((c) => row("colliders", c.id, c.name ?? c.shape + (c.trigger ? " trigger" : ""), 1, <span className="sc-meta">{c.id}</span>))
+                        )}
                     </div>
                 </div>
             </aside>
@@ -885,6 +998,37 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         <IB icon={<Save size={15} />} label="Save revision" shortcut="Ctrl+S" disabled={busy || (!dirty && !!saved)} onClick={save} />
                     </div>
                     <div className="sc-tb-group">
+                        <IB
+                            icon={<Mountain size={15} />}
+                            label="Terrain editor"
+                            text="Terrain"
+                            active={terrainMode}
+                            onClick={() => {
+                                setSel(undefined)
+                                setTool(terrainMode ? "select" : "terrain")
+                            }}
+                        />
+                        <IB
+                            icon={<MapIcon size={15} />}
+                            label="Top view"
+                            active={top}
+                            onClick={() => {
+                                viewRef.current?.setWalk(false)
+                                viewRef.current?.setTopView(!top)
+                                setTop(!top)
+                            }}
+                        />
+                        <IB
+                            icon={<WalkIcon size={15} />}
+                            label="Walk on terrain"
+                            active={walking}
+                            disabled={!ready}
+                            onClick={() => {
+                                viewRef.current?.setWalk(!walking)
+                                setWalking(!walking)
+                                setTop(false)
+                            }}
+                        />
                         <IB icon={<MousePointer2 size={15} />} label="Select and move" shortcut="W" active={tool === "select"} onClick={() => setTool("select")} />
                         <IB icon={<RotateCw size={15} />} label="Rotate" shortcut="E" active={tool === "rotate"} onClick={() => setTool("rotate")} />
                         <IB icon={<Box size={15} />} label="Blockout shape" shortcut="B" active={tool === "block"} onClick={() => setTool("block")} />
@@ -911,7 +1055,34 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         )}
                         {tool === "building" && <Select value={buildingType} options={BUILDING_TYPES} onChange={setBuildingType} />}
                         {tool === "module" && <Select value={moduleKind} options={MODULE_KINDS} onChange={setModuleKind} />}
-                        {tool === "prop" && <Select value={kit} options={FURNITURE} onChange={setKit} />}
+                        {tool === "prop" && (
+                            <select
+                                className="sc-input"
+                                aria-label="Prop source"
+                                value={libraryProp || kit}
+                                onChange={(e) => {
+                                    const value = e.target.value
+                                    if (value.startsWith("{")) setLibraryProp(value)
+                                    else {
+                                        setKit(value as Furniture)
+                                        setLibraryProp("")
+                                    }
+                                }}
+                            >
+                                <optgroup label="Kit">
+                                    {FURNITURE.map((k) => (
+                                        <option key={k}>{k}</option>
+                                    ))}
+                                </optgroup>
+                                <optgroup label="Library">
+                                    {props.library.entries.map((e) => (
+                                        <option key={e.id + "@" + e.revision} value={JSON.stringify({ asset: e.id, mode: "pinned", revision: e.revision })}>
+                                            {e.asset.name} r{e.revision}
+                                        </option>
+                                    ))}
+                                </optgroup>
+                            </select>
+                        )}
                         {tool === "marker" && <Select value={markerKind} options={MARKER_KINDS} onChange={setMarkerKind} />}
                     </div>
                     <div className="sc-tb-group sc-tb-right">
@@ -924,12 +1095,29 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         <IB icon={<Download size={15} />} label="Export game package (ZIP)" disabled={busy} onClick={exportZip} />
                     </div>
                 </div>
-                <div ref={hostRef} className={"sc-viewport wd-viewport tool-" + tool} tabIndex={0} />
+                <div className="tr-stage">
+                    <div ref={hostRef} className={"sc-viewport wd-viewport tool-" + tool} tabIndex={0} />
+                    {terrainMode && world.terrain && ready && <Minimap world={world} view={viewRef.current} version={viewRef.current?.terrain.state.version ?? 0} />}
+                    <div className="tr-hud">
+                        {walking && <span>WASD · Drag to look · Esc to leave</span>}
+                        {terrainMode && hover && (
+                            <span>
+                                XYZ {hover.point.map((x) => x.toFixed(1)).join(" / ")} m · {hover.slope.toFixed(1)}° {hover.material}
+                            </span>
+                        )}
+                        {perf && stats && (
+                            <span>
+                                {stats.fps} fps · {stats.calls} draws · {stats.triangles} tris · {stats.visible}/{stats.chunks} chunks · {stats.terrainMB} MB
+                            </span>
+                        )}
+                    </div>
+                </div>
                 <div className="sc-status">
                     <span>
                         {check ? (
                             <>
-                                {check.stats.triangles.toLocaleString()} tris · {check.stats.drawCalls} draws · {check.stats.colliders} colliders · {world.rooms.length} rooms · {world.props.length} props
+                                {check.stats.triangles.toLocaleString()} tris · {check.stats.drawCalls} draws · {check.stats.colliders} colliders · {world.rooms.length} rooms · {world.props.length}{" "}
+                                props
                             </>
                         ) : (
                             "…"
@@ -951,50 +1139,70 @@ export function WorldWorkspace(props: WorkspaceProps) {
                 </div>
             </main>
             <aside className="sc-right">
-                {inspector()}
-                <Section title="Storeys">
-                    {levels.length ? (
-                        <div className="wd-levels">
-                            <label className="sc-check">
-                                <input type="radio" name="cut" checked={view.cut === undefined} onChange={() => setView({ ...view, cut: undefined })} />
-                                All
-                            </label>
-                            {levels.map((l) => (
-                                <div key={l} className="wd-level-row">
-                                    <label className="sc-check" title="Cut: show this storey from above, hide everything higher">
-                                        <input type="radio" name="cut" checked={view.cut === l} onChange={() => setView({ ...view, cut: l })} />
-                                        Storey {l}
+                {terrainMode ? (
+                    <TerrainPanel
+                        key={world.id}
+                        world={world}
+                        view={viewRef.current}
+                        ready={ready}
+                        handlers={handlers}
+                        commit={commitWorld}
+                        notify={notify}
+                        entries={props.library.entries}
+                        download={props.download}
+                        tvView={tv}
+                        setTvView={setTv}
+                        perf={perf}
+                        setPerf={setPerf}
+                    />
+                ) : (
+                    <>
+                        {inspector()}
+                        <Section title="Storeys">
+                            {levels.length ? (
+                                <div className="wd-levels">
+                                    <label className="sc-check">
+                                        <input type="radio" name="cut" checked={view.cut === undefined} onChange={() => setView({ ...view, cut: undefined })} />
+                                        All
                                     </label>
-                                    <IB
-                                        icon={view.hidden.includes(l) ? <EyeOff size={13} /> : <Eye size={13} />}
-                                        label={"Show storey " + l}
-                                        active={!view.hidden.includes(l)}
-                                        onClick={() => setView({ ...view, hidden: view.hidden.includes(l) ? view.hidden.filter((x) => x !== l) : [...view.hidden, l] })}
-                                    />
+                                    {levels.map((l) => (
+                                        <div key={l} className="wd-level-row">
+                                            <label className="sc-check" title="Cut: show this storey from above, hide everything higher">
+                                                <input type="radio" name="cut" checked={view.cut === l} onChange={() => setView({ ...view, cut: l })} />
+                                                Storey {l}
+                                            </label>
+                                            <IB
+                                                icon={view.hidden.includes(l) ? <EyeOff size={13} /> : <Eye size={13} />}
+                                                label={"Show storey " + l}
+                                                active={!view.hidden.includes(l)}
+                                                onClick={() => setView({ ...view, hidden: view.hidden.includes(l) ? view.hidden.filter((x) => x !== l) : [...view.hidden, l] })}
+                                            />
+                                        </div>
+                                    ))}
                                 </div>
-                            ))}
-                        </div>
-                    ) : (
-                        <p className="sc-hint">No rooms yet.</p>
-                    )}
-                </Section>
-                <Section title={"Validation (" + issues.length + ")"} open={issues.length > 0}>
-                    {issues.length ? (
-                        <ul className="sc-issues">
-                            {issues.slice(0, 80).map((x, i) => (
-                                <li key={i} className={x.level === "error" ? "sc-error" : "sc-warn"}>
-                                    <button type="button" className="wd-issue" onClick={() => selectById(x.id)}>
-                                        <strong>{x.code}</strong> {x.message}
-                                    </button>
-                                </li>
-                            ))}
-                        </ul>
-                    ) : (
-                        <p className="sc-ok">
-                            <CircleCheck size={12} /> Reachable, to scale and within budget.
-                        </p>
-                    )}
-                </Section>
+                            ) : (
+                                <p className="sc-hint">No rooms yet.</p>
+                            )}
+                        </Section>
+                        <Section title={"Validation (" + issues.length + ")"} open={issues.length > 0}>
+                            {issues.length ? (
+                                <ul className="sc-issues">
+                                    {issues.slice(0, 80).map((x, i) => (
+                                        <li key={i} className={x.level === "error" ? "sc-error" : "sc-warn"}>
+                                            <button type="button" className="wd-issue" onClick={() => selectById(x.id)}>
+                                                <strong>{x.code}</strong> {x.message}
+                                            </button>
+                                        </li>
+                                    ))}
+                                </ul>
+                            ) : (
+                                <p className="sc-ok">
+                                    <CircleCheck size={12} /> Reachable, to scale and within budget.
+                                </p>
+                            )}
+                        </Section>
+                    </>
+                )}
             </aside>
         </div>
     )

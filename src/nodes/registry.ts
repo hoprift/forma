@@ -7,9 +7,10 @@ import { buildingNodes } from "./defs/building"
 import { vehicleNodes } from "./defs/vehicle"
 import { vegetationNodes } from "./defs/vegetation"
 import { infrastructureNodes } from "./defs/infrastructure"
+import {terrainNodes} from "./defs/terrain"
 import { detailNodes } from "./defs/details"
 
-export const NODES: Record<string, NodeDef> = Object.assign(Object.create(null), basicNodes, buildingNodes, vehicleNodes, vegetationNodes, infrastructureNodes, detailNodes)
+export const NODES: Record<string, NodeDef> = Object.assign(Object.create(null), basicNodes, buildingNodes, vehicleNodes, vegetationNodes, infrastructureNodes, detailNodes, terrainNodes)
 export const CATEGORY_ORDER = ["input", "math", "primitive", "geometry", "points", "component", "building", "vehicle", "vegetation", "infrastructure", "detail", "output"] as const
 export const CATEGORY_LABELS: Record<string, string> = {
     input: "Eingaben",

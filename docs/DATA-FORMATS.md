@@ -187,3 +187,7 @@ Der HTML-Bericht enthält dieselben Daten und optional Vorschaubilder. `findings
 | `forma.variantPresets` | Eigene Varianten-Presets |
 
 Entwürfe erzeugen nie eine Bibliotheksrevision. Hat die Bibliothek inzwischen eine neuere Revision, weist der Wiederherstellungsdialog darauf hin, und das Speichern endet im normalen Revisionskonflikt.
+
+## Terrain in forma.world
+
+Das optionale Feld `terrain` enthält Größe in Metern, Ursprung, Zellgröße, Schichten, Materialpalette, Wege, Wasser, Streuregeln, Regionen und Kameras. Die Revision verweist über Hashes auf komprimierte Rasterkacheln mit 64 × 64 Einträgen und optionale PNG-Texturen in `worlds/blobs/`. Diese Dateien gehören zum Backup. Das Spielpaket beschreibt Raster und Binärdaten separat in `terrain/manifest.json`. Siehe [Terrain](TERRAIN.md).

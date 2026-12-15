@@ -12,6 +12,7 @@
 import { z } from "zod"
 import { FormaError } from "../core/errors"
 import { assetRef, environment, sid, type AssetRef } from "../scenes/schema"
+import { terrainSchema } from "../terrain/schema"
 
 export const WORLD_FORMAT = "forma.world"
 export const WORLD_VERSION = 1
@@ -101,6 +102,12 @@ export const opening = z.object({
     sill: num.min(0).max(30).default(0),
 })
 export type Opening = z.infer<typeof opening>
+/**
+ * Terrain link: the element stands on the terrain surface (y follows sculpting and generation) with an offset in
+ * metres; align tilts library props to the surface normal. Elements without it are placed freely and never moved.
+ */
+export const groundLink = z.object({ offset: num.min(-50).max(50).default(0), align: z.boolean().default(false) })
+export type GroundLink = z.infer<typeof groundLink>
 export const rect = z.object({ min: vec2, size: size2 })
 export type Rect = z.infer<typeof rect>
 
@@ -158,6 +165,7 @@ export const building = z.object({
     facade: matName.default("facade"),
     roof: roof.default({ type: "flat", material: "roof_tile", pitch: 32, overhang: 0.35, ridge: "auto" }),
     entrance: z.enum(SIDES).default("s"),
+    ground: groundLink.optional(),
 })
 export type Building = z.infer<typeof building>
 
@@ -198,6 +206,7 @@ export const block = z.object({
     steps: z.number().int().min(1).max(200).optional(),
     level: z.number().int().min(-10).max(200).optional(),
     collider: z.enum(["auto", "none"]).default("auto"),
+    ground: groundLink.optional(),
 })
 export type Block = z.infer<typeof block>
 
@@ -257,6 +266,10 @@ export const prop = z.object({
     room: sid.optional(),
     level: z.number().int().min(-10).max(200).optional(),
     collider: z.enum(["auto", "none"]).default("auto"),
+    /** Tilt from surface alignment (radians, library props only). */
+    pitch: num.min(-1.5).max(1.5).optional(),
+    roll: num.min(-1.5).max(1.5).optional(),
+    ground: groundLink.optional(),
 })
 export type Prop = z.infer<typeof prop>
 
@@ -274,6 +287,7 @@ export const marker = z.object({
     room: sid.optional(),
     tags: z.array(z.string().max(32)).max(16).optional(),
     data: z.record(z.string().max(32), z.union([z.string().max(200), num, z.boolean()])).optional(),
+    ground: groundLink.optional(),
 })
 export type Marker = z.infer<typeof marker>
 
@@ -355,6 +369,8 @@ export const worldSchema = z.object({
     markers: z.array(marker).max(5000).default([]),
     colliders: z.array(collider).max(5000).default([]),
     connections: z.array(connection).max(5000).default([]),
+    /** Optional heightmap terrain (src/terrain/schema.ts). Without it the ground is the flat plane above. */
+    terrain: terrainSchema.optional(),
 })
 export type World = z.infer<typeof worldSchema>
 export type Collection = "buildings" | "rooms" | "modules" | "blocks" | "props" | "markers" | "colliders" | "connections"
@@ -415,6 +431,8 @@ export const worldEdit = z.discriminatedUnion("op", [
     z.object({ op: z.literal("set_environment"), environment: z.record(z.string(), z.unknown()) }),
     z.object({ op: z.literal("set_material"), name: matName, material: material.nullable() }),
     z.object({ op: z.literal("rename"), name: z.string().trim().min(1).max(64) }),
+    /** Shallow-merge terrain fields (null removes the terrain). Agents use the terrain_* ops instead. */
+    z.object({ op: z.literal("set_terrain"), terrain: z.record(z.string(), z.unknown()).nullable() }),
 ])
 export type WorldEdit = z.infer<typeof worldEdit>
 
@@ -465,6 +483,10 @@ export function applyWorldEdits(w: World, edits: WorldEdit[]): World {
             if (e.material) next.materials[e.name] = e.material
             else delete next.materials[e.name]
         } else if (e.op === "rename") next.name = e.name
+        else if (e.op === "set_terrain") {
+            if (e.terrain === null) delete next.terrain
+            else Object.assign(next, { terrain: terrainSchema.parse({ ...(next.terrain ?? {}), ...e.terrain }) })
+        }
     }
     return parseWorld(next)
 }

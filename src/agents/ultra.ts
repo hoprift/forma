@@ -53,10 +53,7 @@ const TUPLE_KEYS = new Set(["id", "revision", "alias", "triangles"])
 export function minify(v: unknown): unknown {
     if (typeof v === "number") return Number.isInteger(v) ? v : +v.toFixed(3)
     if (Array.isArray(v)) {
-        if (
-            v.length &&
-            v.every((x) => x && typeof x === "object" && !Array.isArray(x) && "id" in x && "revision" in x && Object.keys(x).every((k) => TUPLE_KEYS.has(k)))
-        ) {
+        if (v.length && v.every((x) => x && typeof x === "object" && !Array.isArray(x) && "id" in x && "revision" in x && Object.keys(x).every((k) => TUPLE_KEYS.has(k)))) {
             // With an alias the alias stands for the asset (it resolves everywhere); outline gives the UUID when needed.
             return v.map((x: Record<string, unknown>) => [x.alias ?? x.id, x.revision, x.triangles])
         }
@@ -77,10 +74,13 @@ export function minify(v: unknown): unknown {
 
 /** Short tool description: op names grouped, so the agent knows what exists without any schema. */
 export function ultraDescription(names: string[]) {
-    return (
-        "Forma 3D prop library. Call {op, a, max?}. op=help a:{op|ops:[..]} gives arguments; help script = modelling language. " +
-        "Model with op model (session, deltas). max = answer token budget, rest via more {h}. Refs: preset kind, UUID or alias, @rev or @approved. " +
-        "Ops: " +
-        names.join(" ")
-    )
+    const groups = new Map<string, string[]>()
+    for (const name of names) {
+        const split = name.indexOf("_") + 1
+        const prefix = name.slice(0, split)
+        if (!groups.has(prefix)) groups.set(prefix, [])
+        groups.get(prefix)!.push(name.slice(split))
+    }
+    const catalog = Array.from(groups, ([prefix, items]) => (prefix && items.length > 1 ? prefix + "{" + items.join(",") + "}" : prefix + items.join(" ")))
+    return "Forma 3D {op,a,max?}. help {op} or {ops:[...]}, help script for modelling. max tokens, more {h}. Refs: UUID/alias@rev. Expand prefix_{a,b} to prefix_a or prefix_b. " + catalog.join(" ")
 }

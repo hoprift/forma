@@ -9,6 +9,7 @@ import * as T from "three"
 import { CYL_SEGMENTS, type Compiled, type CompiledCollider, type Solid } from "./kit"
 import { mat as materialOf, type World, type Marker, type Vec3 } from "./schema"
 import { parseScene, SCENE_FORMAT, type Scene } from "../scenes/schema"
+import { tiltEuler } from "../terrain/placement"
 
 const COVER = new Set(["ceiling", "roof"])
 export type WorldMeshInfo = { level: number; material: string; cover: boolean; sources: string[]; faceSource: Uint32Array }
@@ -272,7 +273,7 @@ export function propsScene(w: World): Scene {
         name: w.name,
         rules: { collision: false, groundAlign: false },
         environment: w.environment,
-        instances: w.props.filter((p) => p.ref).map((p) => ({ id: p.id, ref: p.ref, position: p.position, rotation: [0, p.yaw, 0], scale: [p.scale, p.scale, p.scale] })),
+        instances: w.props.filter((p) => p.ref).map((p) => ({ id: p.id, ref: p.ref, position: p.position, rotation: tiltEuler(p.yaw, p.pitch, p.roll), scale: [p.scale, p.scale, p.scale] })),
     })
 }
 export function disposeObject(o: T.Object3D) {

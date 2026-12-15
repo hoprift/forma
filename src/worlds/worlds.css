@@ -71,3 +71,163 @@
 .wd-issue:hover {
     text-decoration: underline;
 }
+
+.tr-stage {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+}
+.tr-minimap {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    width: min(155px, 26%);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    cursor: crosshair;
+    box-shadow: 0 3px 14px #0004;
+}
+.tr-hud {
+    pointer-events: none;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: grid;
+    gap: 4px;
+    justify-items: start;
+    font: 11px monospace;
+}
+.tr-hud span {
+    padding: 5px 8px;
+    border-radius: 5px;
+    background: #141820df;
+    color: #fff;
+}
+.tr-panel {
+    min-width: 0;
+    font-size: 12px;
+}
+.tr-panel .tr-tabs,
+.tr-tools,
+.tr-swatches {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    height: auto;
+    margin: 0 0 10px;
+    padding: 4px 0;
+    overflow: visible;
+}
+.tr-panel .tr-tabs {
+    position: sticky;
+    top: -10px;
+    z-index: 2;
+    background: var(--panel);
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+}
+.tr-panel .tr-tabs button,
+.tr-tool,
+.tr-swatch,
+.tr-link {
+    font: inherit;
+    font-size: 11px;
+    color: inherit;
+    background: transparent;
+    min-width: 0;
+    padding: 6px 3px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: capitalize;
+    overflow-wrap: anywhere;
+}
+.tr-panel button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+.tr-panel .tr-tabs .on,
+.tr-panel .on,
+.tr-tool:hover,
+.tr-swatch:hover,
+.tr-link:hover {
+    background: color-mix(in srgb, var(--accent) 15%, transparent);
+    border-color: var(--accent);
+    color: var(--text);
+}
+.tr-swatch span {
+    display: block;
+    height: 22px;
+    border-radius: 3px;
+    margin: 0 3px 5px;
+}
+.tr-row,
+.tr-slot,
+.tr-rule,
+.tr-layer {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--line);
+}
+.tr-layer {
+    padding: 4px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: 5px;
+}
+.tr-layer-name,
+.tr-link,
+.tr-row span:first-child {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.tr-list {
+    margin: 6px 0;
+}
+.tr-slider,
+.tr-panel input {
+    min-width: 0;
+    accent-color: var(--accent);
+}
+.tr-hint,
+.tr-sub,
+.tr-measure {
+    color: var(--muted);
+    line-height: 1.55;
+    margin: 6px 0;
+}
+.tr-rule {
+    flex-wrap: wrap;
+}
+
+.tr-slot label.tr-file, .tr-panel label.tr-file {
+    display:inline-flex;
+    position: relative;
+    overflow: hidden;
+    padding: 4px;
+    cursor: pointer;
+}
+.tr-file input {
+    display: none;
+}
+.tr-slot span {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.tr-slot input[type="color"] {
+    width: 27px;
+    padding: 0;
+    border: none;
+    background: none;
+}
+.tr-slot input[type="number"] {
+    width: 50px;
+}

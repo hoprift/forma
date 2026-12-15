@@ -59,3 +59,15 @@ Details in [MCP.md](MCP.md).
 | Audit-Worker | 491 kB | |
 
 Variants, Quality und Scene werden erst beim ersten Öffnen geladen. Vite warnt wegen der Größe des Hauptbundles. Die Warnung ist bekannt und hat keine Funktionsfolgen.
+
+## Terrain am 15.12.2026
+
+Ein lokaler Durchlauf von `npm run benchmark:terrain` unter Node 25.8.1. Gemessen wurden Generierung, ein Batch für Platz und Region sowie eine einzelne Höhenabfrage. Zeitangaben enthalten die Speicherung. Die Tokenzahlen zählen kompakte JSON-Nutzdaten mit o200k_base ohne MCP-Hülle, Tool-Liste, Hilfetexte und Bilder. Es sind keine Claude-Abrechnungswerte.
+
+| Breite und Tiefe | Raster | Generierung | Batch | Eingabe / Ausgabe |
+| --- | --- | ---: | ---: | ---: |
+| 256 m | 257² | 975 ms | 274 ms | 158 / 163 |
+| 1024 m | 1025² | 1307 ms | 212 ms | 162 / 166 |
+| 4096 m | 1025² | 1081 ms | 166 ms | 162 / 165 |
+
+Die 4096-m-Karte nutzt 4 m Zellgröße, beide kleineren Karten 1 m. Gemessen wurde die CPU-Verarbeitung. Bildrate, GPU-Speicher und Ladezeiten im jeweiligen Spiel müssen dort separat geprüft werden.

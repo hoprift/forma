@@ -1,6 +1,6 @@
 # Forma Major Upgrade – Fortschritt
 
-Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12-15 (0.5.0).
+Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12-15 (1.0.0).
 
 ## Ausgangslage
 
@@ -92,7 +92,50 @@ Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12
   - [ ] Nicht rechtwinklige Räume und Gelände
   - [ ] `world_preview` und Workspace in `test:e2e` und `test:visual` aufnehmen
 
-## Prüfergebnisse (letzter Lauf)
+- [x] 16 Terrain- und Landschaftseditor (1.0.0) – Plan und Fortschritt unten im Abschnitt „Phase 3“
+
+## Phase 3 · Terrain & Landscape Editor (1.0.0)
+
+Ausgangslage (Analyse 2026-12-15): Phase 1 (World-Editor, `forma.world`, `world_*`, Pack-Export) ist umgesetzt. Phase 2 (Play-Modus, Physik-Engine, NavMesh, Game SDK) fehlt vollständig. Für das Terrain werden nur die nötigen Grundlagen ergänzt (Begehung, Heightfield-Collider-Export, Begehbarkeit), der Rest bleibt Phase 2.
+
+### Architekturentscheidungen
+
+- Terrain ist das optionale Feld `world.terrain` im bestehenden `forma.world`. Ohne das Feld verhält sich alles wie bisher (Boden-Ebene).
+- Das Dokument speichert nur Regeln und Verweise: Generator-Parameter, Formen (Flatten, Rampe, Stempel …), Straßen-Splines, Wasser, Vegetationsregeln. Rasterdaten (Sculpt-Deltas, Material-Painting, Schutzmaske, Löcher) liegen in 64×64-Kacheln als komprimierte, inhaltsadressierte Blobs (`worlds/blobs/<hash>.bin`). Revisionen bleiben unveränderlich, unveränderte Kacheln werden nicht dupliziert.
+- Kacheln liegen im globalen Raster (Weltkoordinate / Zellgröße), Vergrößern und Verkleinern verschiebt keine Daten.
+- Undo/Redo bleibt `History<World>`: ein Pinselstrich ändert nur die Hashes der berührten Kacheln (differenzbasiert).
+- Ein Kern für Editor, Ops, Export und Spiel: `forma-terrain.js` (Höhe, Normale, Material, Chunk-Geometrie mit LOD-Nähten). Editor und Runtime rechnen identisch.
+- Höhenkomposition (`src/terrain/compose.ts`) läuft in Node, Browser und Web Worker.
+- Vegetation nutzt `SceneContent` (GPU-Instancing, LOD) und Bibliotheks-Assets; Straßen nutzen die Catmull-Rom-Kurven aus `src/scenes/placement.ts`.
+
+### Arbeitspakete
+
+- [x] T1 Schema `world.terrain`, Kachel-Blobstore, PNG 16 Bit/RAW — src/terrain/schema.ts, tiles.ts (+ tiles-node.ts: worlds/blobs/<hash>.bin), png.ts
+- [x] T2 Noise (Simplex, fBm, Ridged, Warp), 14 Presets, Erosion (thermisch, hydraulisch), Inselmaske, Terrassen — noise.ts, generate.ts; Warp mit begrenzter Streckung, Erosion mit Pinselradius
+- [x] T3 Layer-Komposition (Generate, Sculpt, Shapes, Erosion, Paint, Roads, Foundations) mit Sichtbarkeit, Sperre, Deckkraft, Masken, Merge, Duplizieren, Zurücksetzen — compose.ts (inkrementell über geänderte Rechtecke), terrain_layer
+- [x] T4 15 Brushes mit Radius, Stärke, Härte, Falloff, Rotation, Abstand, Jitter, Höhen-/Neigungsgrenzen, Formen — brush.ts (Stroke), terrain_sculpt
+- [x] T5 Materialien: 12 Standardmaterialien, Auto-Regeln nach Höhe/Neigung, Painting-Layer, Pipette, Low-Poly- und Smooth-Modus, Splatmap-Export — Auto-Regeln, Paint-Layer, Paletten-Slots, Splat-Export (maps.ts)
+- [x] T6 Straßen/Splines (10 Typen), Höhenprofil, Brücken, Kreuzungen, Props entlang Strecken, Geländeanpassung — roads.ts + meshes.ts, terrain_road; Props entlang Straßen (foliage.ts roadProps)
+- [x] T7 Wasser: Meer, Seen, Teiche, Flüsse, Uferfarben, Wellen, Low-Poly, Wasserzonen-Export — meshes.ts (Meer, Seen, Flüsse), terrain_water, water.json
+- [x] T8 Vegetation/Biome: Regeln, Pinsel, Filter, Ausschlüsse, Seeds, Instanz-Bearbeitung, Biome-Presets — foliage.ts (deterministisch je Zelle, Filter, Ausschlüsse, Stempel, Edits), 4 Biome, Farbvariation über instanceColor (runtime.js batchLevels)
+- [x] T9 Platzierung: Boden-Snapping, Normalen, verknüpfte Objekte, Fundamente, Schwebe-/Versinkprüfung, Keller über Löcher — placement.ts (ground-Links, Neigung, Gebäude samt Räumen), Settle in world_* und terrain_*
+- [x] T10 Chunks, LOD mit Nähten, Culling, inkrementelle Updates, Worker, Performance-Overlay — Chunks/LOD/Culling/Streaming/Speicherfreigabe in forma-terrain.js; Generator-Worker und Leistungsanzeige im Editor
+- [x] T11 Editor: Terrain-Modus (Sculpt, Paint, Generate, Layers, Roads, Foliage, Water, Biomes, Settings), Minimap, Overlays, Maßband, Kameras, Begehung
+- [x] T12 Ops `terrain_*` (19) inkl. Batch, Regionen, Outline, Vorschau, Import/Export, Ultra-Modus, Token-Benchmark — 19 Ops + terrain_blobs in src/agents/terrain-ops.ts; Messwerte in docs/PERFORMANCE.md
+- [x] T13 Export `forma.world.pack` (Höhen, Splat, Chunks, Collider, Vegetation, Straßen, Wasser, Navigation) + Runtime `forma-world.js` — terrain/pack.ts, export.ts, forma-world.js (loadWorld, Streaming), inkrementell über base
+- [x] T14 Demo „Forma – Mediterranean Valley“ (512 m)
+- [x] T15 Tests, Benchmarks, Browserprüfung, Dokumentation
+
+## Prüfergebnisse Terrain 1.0.0
+
+- TypeScript und Build erfolgreich. Warnungen zur Bundle-Größe und zu Modul-Direktiven in lucide-react.
+- 134/134 Tests bestanden. Der Terrain-Browsertest prüft Pinsel, Undo/Redo, Texturimport, persistente Kacheln, Walk, ZIP und Spiel-Runtime mit und ohne Streaming.
+- Studio-Browsertests 17/17, bestehende Layout-Prüfungen 20/20. Terrain separat bei 1440 × 920 geprüft.
+- Demo `mediterranean-valley@1` mit 64 Chunks und 3.777 Vegetationsinstanzen. Welt- und Geländeanalyse ohne Meldungen. Vorschau aus vier Perspektiven geprüft.
+- Messungen für 256, 1024 und 4096 m in [PERFORMANCE.md](docs/PERFORMANCE.md). [Anleitung und Grenzen](docs/TERRAIN.md).
+- Offen für die Spielintegration bleiben vollständige Physik, NavMesh und Hot Reload. Walk ist eine Höhenprüfung. Streaming hält die CPU-Raster im Speicher.
+
+## Frühere Prüfergebnisse bis 0.9.0
 
 | Prüfung | Ergebnis |
 | --- | --- |
@@ -116,4 +159,4 @@ Siehe README, Abschnitt „Grenzen". Wichtigste offene Punkte für spätere Arbe
 - [ ] Revisionszeitpunkt in der Revisionsdatei speichern statt aus dem Dateidatum lesen.
 - [ ] `library_state` inkrementell oder seitenweise laden, statt alle Rezepte beim Start.
 - [ ] Hauptbundle weiter aufteilen (Library/Model getrennt nachladen).
-- [ ] Geländehöhe im Szenen-Editor.
+- [ ] Terrain auch im separaten Scene-Workspace verfügbar machen. Der World-Workspace unterstützt es bereits.

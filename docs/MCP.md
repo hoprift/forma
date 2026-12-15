@@ -393,3 +393,7 @@ Zur Einordnung:
 - Prompt-Caching und das Denken des Modells sind nicht berücksichtigt.
 
 Das Modell wählt `--claude-model` (Standard `claude-opus-5-5`, $4 / $20 je Million Tokens). Ohne Zugangsdaten steht in der Ausgabe `claude: null` mit einem Hinweis, und es werden nur die o200k-Zahlen berichtet. Anmelden mit `ant auth login` oder `ANTHROPIC_API_KEY` setzen.
+
+## Terrain
+
+19 Terrain-Operationen verwenden dieselbe Weltrevision wie die World-Operationen. Die Ultra-Beschreibung gruppiert Namen unter gemeinsamen Präfixen. `terrain_{outline,sample}` steht für `terrain_outline` und `terrain_sample`. Nutze `terrain_batch` mit `expectedRevision` für mehrere Schritte und lade nur benötigte Bilder oder Punkthöhen. [Beispiele und Export](TERRAIN.md).

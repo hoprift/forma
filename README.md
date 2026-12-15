@@ -69,6 +69,8 @@ Prozedurale Generatoren als Node-Graphen, ähnlich Geometry Nodes: Gebäude, Fah
 
 ### World
 
+**World → Terrain** öffnet den Landschaftseditor. Wähle **Forma – Mediterranean Valley** zum Erkunden oder erstelle mit **Generate** ein eigenes Gelände. [Terrain und Runtime](docs/TERRAIN.md) · [Agenten-Anleitung für Spielprojekte](docs/SHOOTER-AGENTS.md)
+
 Begehbare Umgebungen im Format `forma.world` (1 Einheit = 1 m): Räume, Gebäude mit Stockwerken, Treppen und Dächern, Blockout, modulare Bauteile mit Sockets, Möbel und Bibliotheks-Props, Collider und Gameplay-Marker. Werkzeuge mit Raster-Snapping, Kollisionsansicht, Stockwerk-Schnitt, Spieler-Referenzfigur und Live-Validierung (Maßstab, Erreichbarkeit, Kollisionen, Budget). Vorlagen für Arena, Haus, Wohnung, Büro, Straße, Dorf und Dungeon. Export als Spielpaket mit GLB, Collidern, Markern und Navigationsgraph. Agenten bauen ganze Umgebungen mit `world_create`, `world_building`, `world_room`, `world_connect`, `world_furnish` und lesen sie kompakt über `world_outline`. Details in [docs/WORLDS.md](docs/WORLDS.md).
 
 ## Agenten
@@ -191,14 +193,14 @@ Alle Browsertests starten selbst einen Dev-Server auf eigenem Port (5191 bis 519
 
 - Revisionszeiten stammen aus dem Änderungsdatum der Datei. In kopierten Bibliotheken (Backup, Checkout, Testkopie) zeigen sie deshalb das Kopierdatum.
 - Der Editor lädt beim Start alle Rezepte (`library_state`, bei 1.000 Assets 2,5 MB, rund 0,6 s). Das wächst linear mit der Bibliothek.
-- Jedes Modell ist ein zusammengeführtes Mesh mit Vertexfarben. Draw Calls und Materialien sind deshalb immer 1, und Materialien gibt es nur als Farben und Oberflächenprofil, nicht als Texturen.
+- Jedes Prop ist ein zusammengeführtes Mesh mit Vertexfarben. Draw Calls und Materialien sind deshalb immer 1, und Materialien gibt es nur als Farben und Oberflächenprofil, nicht als Texturen.
 - Die Prüfungen auf Z-Fighting, verdeckte Flächen, Überlappung und schwebende Teile sind Heuristiken. Sie ersetzen keine Sichtprüfung nach AGENTS.md.
 - Ausblenden und Isolieren wirken nur im Viewport. Export und Audit enthalten immer das ganze Modell.
 - Eigene Varianten-Presets, Entwürfe und Einstellungen liegen im Browserprofil und werden nicht zwischen Rechnern oder Browsern geteilt. CLI und MCP kennen nur die eingebauten Varianten-Presets.
 - Der Szenen- und Weltboden ist eine Ebene. Ein Geländemodell gibt es nicht.
 - Welten haben noch keinen Play-Modus, keine Physik-Engine und kein NavMesh. Räume sind achsparallele Rechtecke.
 - Vorschau, Batch-Vorschau und Bildberichte über CLI/MCP brauchen Edge (Windows) oder Playwright Chromium.
-- Das Hauptbundle ist 1,28 MB groß (363 kB gzip). Vite warnt deshalb beim Build.
+- Das Hauptbundle ist 1,39 MB groß (397 kB gzip). Vite warnt deshalb beim Build.
 - Performancezahlen stammen aus einem Headless-Browser mit Software-Rendering und sind Größenordnungen.
 - Die Schreib-API gibt es nur im Dev-Server. Der statische Build kann nicht speichern.
 - Das Laufzeitpaket ist ein Schnappschuss: Neue Revisionen, Aliase oder Cluster erscheinen im Spiel erst nach einem neuen `runtime_export`.

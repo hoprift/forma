@@ -110,6 +110,6 @@ Collider sind physik-neutral beschrieben und lassen sich direkt in Rapier oder e
 ## Grenzen
 
 - Räume sind achsparallele Rechtecke. Schräge Wände und runde Räume gehen nur über Module und Blöcke.
-- Kein Play-Modus, keine Physik-Engine, kein NavMesh, keine interaktiven Objekte, kein Hot Reload und kein Game SDK. Das ist die Phase 2 der Roadmap (siehe TASKS.md).
+- Walk prüft Höhen und Steigungen. Physik-Engine, NavMesh, interaktive Objekte und Hot Reload bleiben offen.
 - Die eingebauten Möbel sind einfache Kit-Geometrie für Blockout und Lesbarkeit. Für fertige Szenen werden sie durch Bibliotheks-Props ersetzt, die nach AGENTS.md gestaltet und freigegeben sind.
-- Kein Gelände: Der Boden ist eine Ebene.
+- Ohne Terrain verwendet die Welt eine Ebene. Für Landschaften, Walk, Streaming und Export siehe [Terrain](TERRAIN.md).

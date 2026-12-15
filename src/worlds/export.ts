@@ -9,7 +9,10 @@
  *   colliders.json  boxes, cylinders and convex hulls (stairs as ramps) for physics engines such as Rapier
  *   markers.json    spawn, NPC, checkpoint, interaction, item, waypoint and trigger markers
  *   lights.json     generated room lights and the environment preset
- *   nav.json        room graph: rooms with floor rectangles and portals (doors, arches, stairs) between them
+ *   nav.json        room graph: rooms with floor rectangles and portals (doors, arches, stairs) between them;
+ *                   with terrain also the walkability raster (terrain/walkable.bin)
+ *   terrain/...     heightfield, materials, chunks, meshes, vegetation, roads, water (see terrain/pack.ts)
+ * Worlds without terrain export exactly as before (pack version 1); terrain adds files and manifest fields only.
  */
 import * as T from "three"
 import { GLTFExporter } from "three/addons/exporters/GLTFExporter.js"
@@ -21,6 +24,8 @@ import { navGraph, statsOf, worldBounds } from "./analyze"
 import { compile, type CompileOptions, type Compiled } from "./kit"
 import { buildSolids, propsScene } from "./mesh"
 import type { World } from "./schema"
+import type { TerrainState } from "../terrain/compose"
+import { terrainPack } from "../terrain/pack"
 
 export const PACK_FORMAT = "forma.world.pack"
 export const PACK_VERSION = 1
@@ -83,6 +88,12 @@ export type PackOptions = CompileOptions & {
     preview?: string
     /** Extra library-prop triangles for the stats (optional). */
     propTriangles?: (p: World["props"][number]) => number | undefined
+    /** Composited terrain (required for worlds with terrain). */
+    terrain?: TerrainState
+    /** Chunk hashes of a previous export (incremental terrain export: only changed chunks are written). */
+    previousChunks?: Record<string, string>
+    /** Runtime sources shipped with terrain worlds: forma-terrain.js and forma-world.js (name -> text). */
+    runtime?: Record<string, string>
 }
 export type PackFile = { name: string; data: Uint8Array }
 /** All files of the package (caller writes them to a folder and/or zips them). */
@@ -93,11 +104,17 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     json("world.json", w)
     files.push({ name: "world.glb", data: new Uint8Array(await worldGlb(w, c)) })
     if (w.props.some((p) => p.ref)) files.push({ name: "props.glb", data: new Uint8Array(await sceneGlb(propsScene(w), opts.entries, opts.approved)) })
+    const tp = w.terrain && opts.terrain ? await terrainPack(w, opts.terrain, { previous: opts.previousChunks }) : undefined
+    if (tp) {
+        files.push(...tp.files)
+        for (const [name, text] of Object.entries(opts.runtime ?? {})) files.push({ name, data: strToU8(text) })
+        if (tp.vegetation && !opts.previousChunks) files.push({ name: "terrain/vegetation.glb", data: new Uint8Array(await sceneGlb(tp.vegetation, opts.entries, opts.approved)) })
+    }
     json("colliders.json", {
         units: "m",
         up: "y",
-        note: "c = centre, s = full size (box, cylinder), yaw around +y, tilt around local x before yaw (radians). convex: points in world space.",
-        colliders: c.colliders.map(({ auto, ...k }) => ({ ...k, ...(auto ? {} : { manual: true }) })),
+        note: "c = centre, s = full size (box, cylinder), yaw around +y, tilt around local x before yaw (radians). convex: points in world space. heightfield/trimesh: terrain (see terrain/manifest.json).",
+        colliders: [...c.colliders.map(({ auto, ...k }) => ({ ...k, ...(auto ? {} : { manual: true }) })), ...(tp?.colliders ?? [])],
     })
     json("markers.json", { units: "m", markers: w.markers })
     json("lights.json", { environment: w.environment, lights: c.lights })
@@ -107,6 +124,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         note: "Room graph for NPC navigation. Rooms carry their floor rectangle; edges carry the portal position.",
         rooms: w.rooms.map((r) => ({ id: r.id, fn: r.fn, level: r.level, y: r.y, min: r.min, size: r.size, voids: r.voids.length ? r.voids : undefined })),
         edges: g.edges,
+        ...(tp ? { terrain: { walkable: "terrain/walkable.bin", slopeLimit: tp.manifest.walkSlope, nx: tp.manifest.nx, nz: tp.manifest.nz, cell: tp.manifest.cell, origin: tp.manifest.origin } } : {}),
     })
     if (opts.preview) files.push({ name: "preview.png", data: dataUrlBytes(opts.preview) })
     const b = worldBounds(w, opts)
@@ -121,7 +139,12 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         levels: [...new Set(w.rooms.map((r) => r.level))].sort((a, b) => a - b).map((level) => ({ level, y: Math.min(...w.rooms.filter((r) => r.level === level).map((r) => r.y)) })),
         player: w.settings.player,
         files: [...files.map((f) => f.name), "manifest.json"],
-        stats,
+        stats: tp ? { ...stats, terrain: tp.stats } : stats,
+        ...(tp ? { terrain: { manifest: "terrain/manifest.json", size: w.terrain!.size, cell: w.terrain!.cell, chunks: tp.stats.chunks, ...(opts.previousChunks ? { patch: tp.manifest.patch } : {}) } } : {}),
+        dependencies: {
+            runtime: w.terrain ? ["forma-terrain.js", "forma-world.js"] : [],
+            assets: [...new Set([...w.props.flatMap((p) => (p.ref ? [p.ref.asset] : [])), ...(w.terrain?.foliage.flatMap((l) => l.assets.map((a) => a.ref.asset)) ?? []), ...(w.terrain?.roads.flatMap((r) => r.props.map((p) => p.ref.asset)) ?? [])])].map((id) => ({ id, approved: opts.approved(id) })),
+        },
         exportedAt: new Date().toISOString(),
     }
     json("manifest.json", manifest)

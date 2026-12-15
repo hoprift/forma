@@ -19,6 +19,9 @@
         "demo:racing:build": "tsx demo/racing/build.ts",
         "demo:racing": "vite demo/racing --port 5199",
         "test:racing-demo": "node tests/e2e/racing-demo.mjs",
+        "test:terrain": "node tests/e2e/terrain.mjs",
+        "demo:terrain": "tsx demo/terrain/build.ts",
+        "benchmark:terrain": "tsx benchmark-terrain.ts",
         "benchmark:workflow": "tsx benchmark-workflow.ts"
     },
     "dependencies": {

@@ -106,3 +106,7 @@ npm run studio -- graph_edit '{"new":{"name":"my.post"},"edits":[{"op":"param","
 - Der Inspector zeigt jeden Eingang als Wert, Ausdruck oder Link. ✦ macht einen Eingang zu einem Parameter.
 - Die Vorschau aktualisiert sich nach jeder Änderung. Die Teile des gewählten Nodes werden markiert. Unter der Vorschau stehen Teile (von 48), Dreiecke und Maße. **Varianten** zeigt sechs Seeds, ein Klick übernimmt den Seed. **Im Modell öffnen** übergibt das Rezept an den Modell-Workspace, **Als Asset** speichert einen Entwurf.
 - **Generator speichern** legt eine neue Version an. Eingebaute Generatoren werden dabei unter einem neuen Namen gespeichert.
+
+## Gelände
+
+Die Nodes `terrain_project` und `terrain_sample` nutzen ein lokales Generatorfeld. Verbinde einen Punkteausgang mit `terrain_project.pts` und dessen Ergebnis mit einem Instanz-Node. Y bleibt als Abstand zur Oberfläche erhalten. Über `maxSlope` lassen sich zu steile Positionen ausschließen. [Abgrenzung zur Weltabfrage](TERRAIN.md).

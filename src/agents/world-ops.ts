@@ -36,9 +36,12 @@ import { addBuilding, addRoom, connect, createWorld, furnish, generate, GENERATE
 import { outline, regionKeys, slice, validateWorld, type Region } from "../worlds/analyze"
 import { snapModule } from "../worlds/sockets"
 import { worldPack, packZip } from "../worlds/export"
+import { nodeStore } from "../terrain/tiles-node"
+import { settleWorld, terrainState } from "./terrain-session"
+import { terrainHashes } from "../terrain/tiles"
 
-const outDir = () => process.env.FORMA_OUTPUT ?? "output"
-const stamp = () => new Date().toISOString().replace(/[:.]/g, "-")
+export const outDir = () => process.env.FORMA_OUTPUT ?? "output"
+export const stamp = () => new Date().toISOString().replace(/[:.]/g, "-")
 const approvedOf = (id: string) => {
     try {
         return readMeta(id).approvedRevision
@@ -47,8 +50,9 @@ const approvedOf = (id: string) => {
     }
 }
 /** Bounds and triangles of the library assets a world uses. */
-async function libraryProps(w: World) {
-    const refs = w.props.filter((p) => p.ref).map((p) => p.ref!)
+export async function libraryProps(w: World) {
+    // Library props plus terrain vegetation and road props.
+    const refs = [...w.props.filter((p) => p.ref).map((p) => p.ref!), ...(w.terrain?.foliage.flatMap((l) => l.assets.map((a) => a.ref)) ?? []), ...(w.terrain?.roads.flatMap((r) => r.props.map((p) => p.ref)) ?? [])]
     const entries = libraryList()
     const resolved = resolveAll(refs, entries, approvedOf)
     const metrics = new Map<string, AssetMetrics>()
@@ -71,7 +75,7 @@ async function libraryProps(w: World) {
 function load(id: string, revision?: number) {
     return store.get(id, revision)
 }
-function base(id: string, expectedRevision?: number) {
+export function base(id: string, expectedRevision?: number) {
     const latest = store.latestRevision(id)
     if (!latest) throw new FormaError("NOT_FOUND", "Unknown world " + id + ". Use world_create or world_list.")
     if (expectedRevision !== undefined && latest !== expectedRevision)
@@ -80,13 +84,14 @@ function base(id: string, expectedRevision?: number) {
 }
 const compactCreated = (c: Created) => Object.fromEntries(Object.entries(c).filter(([, v]) => v.length).map(([k, v]) => [k, v.length > 24 ? [...v.slice(0, 24), "+" + (v.length - 24)] : v]))
 /** Cheap structural check after a write (library props without bounds). */
-function quickCheck(w: World) {
+export function quickCheck(w: World) {
     const v = validateWorld(w)
     const first = [...v.errors, ...v.warnings].slice(0, 5).map((x) => x.code + " " + x.message)
     return { errors: v.errors.length, warnings: v.warnings.length, ...(first.length ? { first } : {}), tris: v.stats.triangles }
 }
-function commit(before: World, r: GenResult | World, dryRun?: boolean, extra: Record<string, unknown> = {}) {
-    const world = "world" in r ? r.world : r
+export function commit(before: World, r: GenResult | World, dryRun?: boolean, extra: Record<string, unknown> = {}) {
+    // Terrain-linked objects follow the terrain (no-op without terrain or links).
+    const world = settleWorld("world" in r ? r.world : r)
     const saved = store.save(world, before.revision, dryRun)
     return {
         id: saved.id,
@@ -110,8 +115,25 @@ const regionInput = z
         ids: z.array(sid).max(500).optional(),
     })
     .describe("{min:[x,z],max:[x,z]} and/or levels:[lo,hi], rooms, buildings, ids")
-async function renderWorld(w: World, opts: Record<string, unknown>) {
+/** Terrain tile blobs a world references (base64), for the render page which has no API. */
+export function terrainBlobs(w: World): Record<string, string> | undefined {
+    const t = w.terrain
+    if (!t) return undefined
+    const s = nodeStore()
+    const out: Record<string, string> = {}
+    let bytes = 0
+    for (const h of terrainHashes(t)) {
+        if (!s.has(h)) throw new FormaError("NOT_FOUND", "Terrain tile blob " + h + " is missing")
+        const b = s.bytes(h)
+        bytes += b.length
+        out[h] = Buffer.from(b).toString("base64")
+    }
+    if (bytes > 48 * 1024 * 1024) throw new FormaError("INVALID", "Terrain tiles too large for a preview (" + Math.round(bytes / 1048576) + " MB)")
+    return out
+}
+export async function renderWorld(w: World, opts: Record<string, unknown>) {
     const lib = await libraryProps(w)
+    if (w.terrain) opts = { ...opts, blobs: terrainBlobs(w) }
     return withRenderPage(async (page) => {
         await page.waitForFunction(() => typeof (window as unknown as { worldPreview?: unknown }).worldPreview === "function", undefined, { timeout: 30000 }).catch(() => {
             throw new FormaError("UNSUPPORTED", "The /render page does not expose window.worldPreview")
@@ -410,11 +432,17 @@ export const worldOps: Record<string, Op> = {
     },
     world_export: {
         description:
-            "Game-ready package in output/world-<id>-r<rev>-<time>/: world.glb (geometry per level+material, lights, marker nodes), props.glb, colliders.json, markers.json, lights.json, nav.json, world.json, manifest.json, preview.png; zip:true adds a .zip.",
-        input: z.object({ id: sid, revision: z.number().int().positive().optional(), zip: z.boolean().optional(), preview: z.boolean().optional() }),
+            "Game-ready package in output/world-<id>-r<rev>-<time>/: world.glb (geometry per level+material, lights, marker nodes), props.glb, colliders.json, markers.json, lights.json, nav.json, world.json, manifest.json, preview.png; with terrain also terrain/ (heights, materials, chunks, terrain.glb, vegetation, roads, water, heightfield colliders). base: earlier export folder for an incremental terrain export. zip:true adds a .zip.",
+        input: z.object({ id: sid, revision: z.number().int().positive().optional(), zip: z.boolean().optional(), preview: z.boolean().optional(), base: z.string().max(400).optional().describe("Earlier export folder: terrain chunks that did not change are skipped (incremental)") }),
         mcp: true,
-        run: async (i: { id: string; revision?: number; zip?: boolean; preview?: boolean }) => {
+        run: async (i: { id: string; revision?: number; zip?: boolean; preview?: boolean; base?: string }) => {
             const w = load(i.id, i.revision)
+            let previousChunks: Record<string, string> | undefined
+            if (i.base) {
+                const mf = path.join(i.base, "terrain", "manifest.json")
+                if (!fs.existsSync(mf)) throw new FormaError("NOT_FOUND", "No terrain/manifest.json in " + i.base)
+                previousChunks = JSON.parse(fs.readFileSync(mf, "utf8")).chunks
+            }
             const lib = await libraryProps(w)
             const notes = [...lib.missing.map((m) => "Missing asset skipped: " + m)]
             let preview: string | undefined
@@ -424,11 +452,19 @@ export const worldOps: Record<string, Op> = {
                 } catch (e) {
                     notes.push("preview.png omitted: " + String((e as Error).message ?? e))
                 }
-            const pack = await worldPack(w, { entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, preview })
+            const pack = await worldPack(w, { entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, runtime: w.terrain ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
             const dir = path.join(outDir(), "world-" + w.id + "-r" + w.revision + "-" + stamp())
             fs.mkdirSync(dir, { recursive: true })
-            for (const f of pack.files) fs.writeFileSync(path.join(dir, f.name), f.data)
-            const files = pack.files.map((f) => f.name)
+            for (const f of pack.files) {
+                fs.mkdirSync(path.dirname(path.join(dir, f.name)), { recursive: true })
+                fs.writeFileSync(path.join(dir, f.name), f.data)
+            }
+            // Compact list: chunk and trimesh files are counted, not listed.
+            const many = (re: RegExp, label: string) => {
+                const n = pack.files.filter((f) => re.test(f.name)).length
+                return n ? [label + " x" + n] : []
+            }
+            const files = [...pack.files.map((f) => f.name).filter((n) => !/^terrain\/(chunks\/|trimesh_)/.test(n)), ...many(/^terrain\/chunks\//, "terrain/chunks/*.bin"), ...many(/^terrain\/trimesh_/, "terrain/trimesh_*.bin")]
             let zip: string | undefined
             if (i.zip) {
                 zip = dir + ".zip"

@@ -15,7 +15,7 @@ export async function startServer(port = 5191, prepare) {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "forma-e2e-"))
     fs.cpSync(path.join(root, "library"), path.join(dir, "library"), { recursive: true })
     if (prepare) prepare(path.join(dir, "library"))
-    const env = { ...process.env, FORMA_LIBRARY: path.join(dir, "library"), FORMA_SCENES: path.join(dir, "scenes"), FORMA_OUTPUT: path.join(dir, "output") }
+    const env = { ...process.env, FORMA_LIBRARY: path.join(dir, "library"), FORMA_WORLDS: path.join(dir,"worlds"), FORMA_SCENES: path.join(dir, "scenes"), FORMA_OUTPUT: path.join(dir, "output") }
     const vite = path.join(root, "node_modules", "vite", "bin", "vite.js")
     const child = spawn(process.execPath, [vite, "--port", String(port), "--strictPort", "--host", "127.0.0.1", "--bypass-lock"], { cwd: root, env, stdio: ["ignore", "pipe", "pipe"] })
     let log = ""

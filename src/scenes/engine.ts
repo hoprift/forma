@@ -80,7 +80,7 @@ export class GeometryCache {
 }
 
 const MISSING_KEY = "__missing__"
-type Group = { key: string; items: Item[]; matrices: T.Matrix4[]; batch?: Batch; meshes?: T.Mesh[] }
+type Group = { key: string; items: Item[]; matrices: T.Matrix4[]; batch?: Batch; meshes?: T.Mesh[]; colors?: Float32Array }
 
 /** Instanced content of one scene. */
 export class SceneContent {
@@ -151,6 +151,7 @@ export class SceneContent {
             if (existing) {
                 existing.items = list
                 list.forEach((it, i) => existing.matrices[i].copy(it.matrix))
+                if (existing.colors) list.forEach((it, i) => existing.colors!.fill(it.inst.tint ?? 1, i * 3, i * 3 + 3))
                 existing.meshes?.forEach((m, i) => m.matrix.copy(list[i].matrix))
                 continue
             }
@@ -158,8 +159,13 @@ export class SceneContent {
             const lods = geo ? geo.lods : [this.placeholder, this.placeholder, this.placeholder]
             const matrices = list.map((it) => it.matrix.clone())
             const g: Group = { key, items: list, matrices }
+            if (list.some((it) => it.inst.tint !== undefined)) {
+                g.colors = new Float32Array(list.length * 3)
+                list.forEach((it, i) => g.colors!.fill(it.inst.tint ?? 1, i * 3, i * 3 + 3))
+            }
             if (this.instancing || key === MISSING_KEY) {
                 g.batch = batchLevels(lods, matrices, near, far, cutoff, {
+                    colors: g.colors,
                     frustum: true,
                     sphere: geo ? geo.sphere : this.placeholder.geometry.boundingSphere!,
                     fade: Math.min(20, cutoff * 0.1),

@@ -474,7 +474,7 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions): Comp
         const c = at(p.position, p.yaw, lc[0], lc[1], lc[2])
         out.push({ id: id(), src: p.id, shape: "box", c: c.map(mm) as Vec3, s: sz.map(mm) as Vec3, yaw: mm(p.yaw), trigger: false, level: p.level ?? 0, auto: true })
     }
-    if (opts.ground !== false && w.ground.visible) {
+    if (opts.ground !== false && w.ground.visible && !w.terrain) {
         const g = w.ground
         out.push({ id: id(), src: "ground", shape: "box", c: [g.center[0], -0.1, g.center[1]], s: [g.size[0], 0.2, g.size[1]], yaw: 0, trigger: false, level: 0, auto: true })
     }
@@ -495,7 +495,7 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions): Comp
 /** Compile the whole world. Cheap enough to run on every edit for worlds with a few thousand elements. */
 export function compile(w: World, opts: CompileOptions = {}): Compiled {
     const solids: Solid[] = []
-    if (opts.ground !== false && w.ground.visible) {
+    if (opts.ground !== false && w.ground.visible && !w.terrain) {
         const g = w.ground
         solids.push({ kind: "box", c: [g.center[0], -0.1, g.center[1]], s: [g.size[0], 0.2, g.size[1]], yaw: 0, mat: g.material, src: "ground", level: 0, role: "ground" })
     }

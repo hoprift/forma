@@ -94,3 +94,7 @@ Die Kürzel wirken, wenn der Viewport den Fokus hat.
 | Entf | Löschen |
 | Esc | Werkzeug und Auswahl zurücksetzen |
 | Ctrl+S | Welt als neue Revision speichern |
+
+## World → Terrain
+
+Alt+7 öffnet World. Im Sculpt-Tab wählen 1–9 Werkzeuge. Strg + Mausrad oder [ und ] ändern den Radius. Shift kehrt die Wirkung um. Alt + Klick nimmt Höhe oder Material auf. Beim Zeichnen von Linien schließt Enter den Pfad ab, Rücktaste entfernt einen Punkt und Esc bricht ab. Im Walk-Modus bewegen WASD und Pfeiltasten die Kamera. Ziehen ändert die Blickrichtung. Esc beendet den Rundgang.

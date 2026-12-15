@@ -55,6 +55,8 @@ export const instance = z.object({
     group: sid.optional(),
     hidden: z.boolean().optional(),
     locked: z.boolean().optional(),
+    /** Colour multiplier (vegetation variation); 1 = unchanged. */
+    tint: num.min(0.2).max(2).optional(),
 })
 export const weighted = z.object({ ref: assetRef, weight: num.min(0).max(1000).default(1) })
 const jitter = z.object({

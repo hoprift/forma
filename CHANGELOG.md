@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 · Terrain und Landschaften
+
+- World erhält Gelände, Schichten, Pinsel, Texturprojektion, Splines, Wasser, Biome, Bibliotheks-Props, Kameras, Minimap und einen Rundgang.
+- 19 Terrain-Operationen, zwei lokale Geometry Nodes, versionierte Rasterkacheln, Three.js-Runtime und die Demo Mediterranean Valley. Flache Welten bleiben kompatibel.
+- [Bedienung, Export und Grenzen](docs/TERRAIN.md) · [Messungen](docs/PERFORMANCE.md)
+
 ## 0.9.0 · 2026-12-15 · Welten für spielbare Maps
 
 Abwärtskompatibel: Assets, Szenen, Generatoren und alle bestehenden Ops sind unverändert. Keine Asset-Revision wurde verändert, das Racing Game wurde nicht angefasst.

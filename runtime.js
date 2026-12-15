@@ -19,12 +19,15 @@ export function batchLevels(meshes, matrices, near = 24, far = 65, cutoff = 210,
         sphere = g.boundingSphere
     }
     const capacity = Math.max(1, matrices.length, options.capacity ?? 0)
+    const colors = options.colors
     const batches = meshes.map((m) => {
         const batch = new T.InstancedMesh(m.geometry, m.material, capacity)
         batch.instanceMatrix.setUsage(T.DynamicDrawUsage)
         batch.frustumCulled = false
         batch.count = 0
         batch.userData.slots = new Int32Array(capacity)
+        // Optional per-instance tint (multiplies the material colour), e.g. vegetation colour variation.
+        if (colors) batch.instanceColor = new T.InstancedBufferAttribute(new Float32Array(capacity * 3).fill(1), 3)
         root.add(batch)
         return batch
     })
@@ -52,6 +55,7 @@ export function batchLevels(meshes, matrices, near = 24, far = 65, cutoff = 210,
             if (frustumTest && !frustum.intersectsSphere(s.copy(sphere).applyMatrix4(world))) continue
             const b = batches[distance < near ? 0 : distance < far ? 1 : 2]
             b.userData.slots[b.count] = i
+            if (colors) b.instanceColor.array.set(colors.subarray(i * 3, i * 3 + 3), b.count * 3)
             if (fade > 0 && distance > cutoff - fade) {
                 const k = Math.max(0.001, (cutoff - distance) / fade)
                 b.setMatrixAt(b.count++, shrink.copy(matrix).multiply(world.makeScale(k, k, k)))
@@ -59,6 +63,7 @@ export function batchLevels(meshes, matrices, near = 24, far = 65, cutoff = 210,
         }
         for (const b of batches) {
             b.instanceMatrix.needsUpdate = true
+            if (colors) b.instanceColor.needsUpdate = true
             b.visible = b.count > 0
         }
     }

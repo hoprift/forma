@@ -9,6 +9,8 @@
  *   eye                              eye height at the first spawn marker, looking along its yaw
  *   room:<id>                        cut-away view into one room from above its corner
  *   collision                        3/4 view with collider wireframes over a ghosted world
+ *   overview                         high oblique view over a whole terrain
+ * Worlds with terrain render it with roads, water and vegetation (blobs: the tile blobs the terrain references).
  */
 import * as T from "three"
 import type { Entry } from "../../catalog"
@@ -17,8 +19,11 @@ import { SceneContent, EnvironmentRig } from "../scenes/engine"
 import { compile } from "./kit"
 import { applyLevels, buildColliders, buildMarkers, buildSolids, disposeObject, propsScene } from "./mesh"
 import { parseWorld, type World } from "./schema"
+import { TerrainScene } from "../terrain/scene"
+import { TileStore } from "../terrain/tiles"
 
-export type WorldPreviewOptions = { views?: string[]; cell?: number; cols?: number; markers?: boolean; region?: { min: [number, number]; max: [number, number] } }
+export type WorldPreviewOptions = { views?: string[]; cell?: number; cols?: number; markers?: boolean; region?: { min: [number, number]; max: [number, number] }; blobs?: Record<string, string> }
+const b64 = (s: string) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0))
 export const DEFAULT_VIEWS = ["iso_se", "iso_nw", "top", "plan:0", "eye"]
 let renderer: T.WebGLRenderer | undefined
 
@@ -44,6 +49,14 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
     const markers = opts.markers === false ? undefined : buildMarkers(w, w.settings.player.height)
     if (markers) three.add(markers)
     const colliders = views.includes("collision") ? buildColliders(c) : undefined
+    let terrain: TerrainScene | undefined
+    if (w.terrain) {
+        const store = new TileStore()
+        for (const [h, data] of Object.entries(opts.blobs ?? {})) store.putBytes(h, b64(data))
+        terrain = new TerrainScene(store)
+        terrain.setWorld(w, { entries, approved: (id) => approvals[id] })
+        three.add(terrain.root)
+    }
     const env = new EnvironmentRig(three, renderer)
     env.ground.visible = false
     const box = new T.Box3().setFromObject(geo)
@@ -55,6 +68,7 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
     })
     props.root.updateMatrixWorld(true)
     content.union(props.bounds())
+    if (terrain) content.union(terrain.bounds())
     if (opts.region) content.set(new T.Vector3(opts.region.min[0], 0, opts.region.min[1]), new T.Vector3(opts.region.max[0], Math.max(3, content.max.y), opts.region.max[1]))
     if (content.isEmpty()) content.copy(box.isEmpty() ? new T.Box3(new T.Vector3(-10, 0, -10), new T.Vector3(10, 4, 10)) : box)
     env.apply(w.environment, content)
@@ -68,6 +82,7 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
     const size = content.getSize(new T.Vector3())
     const radius = Math.max(4, size.length() / 2)
     const aspect = cell / ch
+    const baseFog = three.fog instanceof T.FogExp2 ? three.fog.density : 0
     try {
         for (let i = 0; i < views.length; i++) {
             const v = views[i]
@@ -75,9 +90,14 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
             let camera: T.Camera
             applyLevels(geo, {})
             if (colliders) colliders.removeFromParent()
-            if (v.startsWith("iso") || v === "collision") {
+            if (v === "overview") {
+                const cam = new T.PerspectiveCamera(45, aspect, 0.5, 20000)
+                cam.position.copy(center).add(new T.Vector3(0.15, 0.9, 1).normalize().multiplyScalar(radius * 1.9))
+                cam.lookAt(center)
+                camera = cam
+            } else if (v.startsWith("iso") || v === "collision") {
                 const dir = { iso_ne: [1, 0.75, -1], iso_nw: [-1, 0.75, -1], iso_se: [1, 0.75, 1], iso_sw: [-1, 0.75, 1], collision: [1, 0.8, 1] }[v as "iso_ne"] ?? [1, 0.75, 1]
-                const cam = new T.PerspectiveCamera(40, aspect, 0.1, 5000)
+                const cam = new T.PerspectiveCamera(40, aspect, 0.1, 20000)
                 cam.position.copy(center).add(new T.Vector3(...dir).normalize().multiplyScalar(radius / Math.sin((20 * Math.PI) / 180)))
                 cam.lookAt(center)
                 camera = cam
@@ -89,7 +109,7 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
                 const level = v.startsWith("plan") ? Number(v.split(":")[1] ?? 0) : undefined
                 if (level !== undefined) applyLevels(geo, { cut: level })
                 const half = Math.max(size.x / aspect, size.z) / 2 + 1.5
-                const cam = new T.OrthographicCamera(-half * aspect, half * aspect, half, -half, 0.1, 5000)
+                const cam = new T.OrthographicCamera(-half * aspect, half * aspect, half, -half, 0.1, 20000)
                 cam.position.set(center.x, content.max.y + 50, center.z + 0.001)
                 cam.up.set(0, 0, -1)
                 cam.lookAt(center.x, 0, center.z)
@@ -97,7 +117,7 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
                 if (level !== undefined) label = "plan level " + level
             } else if (v === "eye") {
                 const s = w.markers.find((m) => m.kind === "spawn")
-                const cam = new T.PerspectiveCamera(70, aspect, 0.05, 2000)
+                const cam = new T.PerspectiveCamera(70, aspect, 0.05, 6000)
                 if (s) {
                     const eye = new T.Vector3(s.position[0], s.position[1] + w.settings.player.eye, s.position[2])
                     cam.position.copy(eye)
@@ -121,10 +141,13 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
                 cam.lookAt(rc)
                 camera = cam
                 label = "room " + r.id + " (" + r.fn + ")"
-            } else throw Error("Unknown view " + v + ". Views: iso_ne iso_nw iso_se iso_sw top plan:<level> eye room:<id> collision")
+            } else throw Error("Unknown view " + v + ". Views: iso_ne iso_nw iso_se iso_sw top plan:<level> eye room:<id> collision overview")
             ;(camera as T.PerspectiveCamera).updateProjectionMatrix?.()
             camera.updateMatrixWorld()
+            // Landscape views from far away: cap the exponential fog by the camera distance so the terrain stays visible.
+            if (three.fog instanceof T.FogExp2 && terrain) three.fog.density = Math.min(baseFog, 0.45 / Math.max(1, camera.position.distanceTo(center)))
             props.update(camera)
+            if (terrain) for (let k = 0; k < 64 && (k === 0 || terrain.pending); k++) terrain.update(camera, 0)
             renderer.render(three, camera)
             if (markers) markers.visible = opts.markers !== false
             const x = (i % cols) * cell,
@@ -141,6 +164,7 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
     } finally {
         env.dispose()
         props.dispose()
+        terrain?.dispose()
         disposeObject(geo)
         if (markers) disposeObject(markers)
         if (colliders) disposeObject(colliders)
