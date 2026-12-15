@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e7eedce1-902f-403d-b767-f3ac91870c41",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "adventure.js · 222–231",
+  "track": "Lava",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lichtpaar und oberer Lichtstreifen mit Trägern an der Felswand.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:39.691Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:19.824Z",
+  "updatedAt": "2026-12-15T09:57:39.799Z"
+}

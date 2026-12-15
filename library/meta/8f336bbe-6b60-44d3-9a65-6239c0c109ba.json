@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8f336bbe-6b60-44d3-9a65-6239c0c109ba",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 254–267",
+  "track": "Jungle",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Verkaufsjoch mit beidseitigen Warenauslagen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:31.814Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:58.138Z",
+  "updatedAt": "2026-12-15T08:50:31.922Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8e1078b6-e0e9-445d-9db0-59686871338b",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "hawaii"
+  ],
+  "collections": [],
+  "source": "destinations.js · 113–125",
+  "track": "Hawaii",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Strandhütte mit separat nutzbarem Surfbrettständer",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:43.704Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:22.805Z",
+  "updatedAt": "2026-12-15T08:08:43.778Z"
+}

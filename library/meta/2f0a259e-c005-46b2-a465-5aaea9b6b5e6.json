@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2f0a259e-c005-46b2-a465-5aaea9b6b5e6",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "venues.js · 245–246",
+  "track": "Sakura",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geometrische Beschriftung P B2 mit rückseitiger Halterung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:57.224Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:10.095Z",
+  "updatedAt": "2026-12-15T09:11:57.341Z"
+}

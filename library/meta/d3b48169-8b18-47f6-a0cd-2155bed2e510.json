@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d3b48169-8b18-47f6-a0cd-2155bed2e510",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 15–29",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kompakter Turm mit Spitzdach",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:33.556Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:06.592Z",
+  "updatedAt": "2026-12-15T00:18:33.597Z"
+}

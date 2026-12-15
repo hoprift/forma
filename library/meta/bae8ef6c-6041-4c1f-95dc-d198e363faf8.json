@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "bae8ef6c-6041-4c1f-95dc-d198e363faf8",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "hotel"
+  ],
+  "collections": [],
+  "source": "venues.js · 49–54",
+  "track": "Hotel",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei Zeitzonen auf einem Wandpaneel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:34.818Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.334Z",
+  "updatedAt": "2026-12-15T07:41:34.885Z"
+}

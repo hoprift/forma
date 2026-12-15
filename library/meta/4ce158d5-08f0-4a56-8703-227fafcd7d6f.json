@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4ce158d5-08f0-4a56-8703-227fafcd7d6f",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-details.js · 186–197",
+  "track": "Rio",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kurze 14-Meter-Wandkonsole der großen Festbespannung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:51.681Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:21.533Z",
+  "updatedAt": "2026-12-15T09:57:51.811Z"
+}

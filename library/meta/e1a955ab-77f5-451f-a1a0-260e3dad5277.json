@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e1a955ab-77f5-451f-a1a0-260e3dad5277",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "action-view.js · 28–37",
+  "track": "Circuit",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sieben Tropfen am Farbklecks",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:19.248Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:03.814Z",
+  "updatedAt": "2026-12-15T08:19:19.329Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e670c1e3-e4b2-4346-a7ff-b75cc30f8d0b",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 178–183",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sieben Stufen über die gesamte Eingangsbreite.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:25.993Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:38.455Z",
+  "updatedAt": "2026-12-15T10:10:26.121Z"
+}

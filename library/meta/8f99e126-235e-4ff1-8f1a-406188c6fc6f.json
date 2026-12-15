@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8f99e126-235e-4ff1-8f1a-406188c6fc6f",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 30–41",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fünf Sheddächer mit Oberlicht und drei Verladetoren",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:03.057Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:52.045Z",
+  "updatedAt": "2026-12-15T08:35:03.199Z"
+}

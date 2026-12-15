@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "880e1948-1c0c-47ad-9676-b1b55e7a57e7",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "venues.js · 292–301",
+  "track": "Mesa",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Erzlorenwagen mit drei Ladungshaufen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:41.368Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:59.797Z",
+  "updatedAt": "2026-12-15T08:50:41.472Z"
+}

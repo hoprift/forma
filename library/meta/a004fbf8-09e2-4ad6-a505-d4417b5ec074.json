@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a004fbf8-09e2-4ad6-a505-d4417b5ec074",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "crossings.js · 118–121",
+  "track": "Mesa",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fünf gerundete Felslagen neben dem Brückenkopf.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:16.809Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:27.626Z",
+  "updatedAt": "2026-12-15T09:44:16.972Z"
+}

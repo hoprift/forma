@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "11317f2b-fef5-4340-ab74-f55da4949915",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "districts/coast2.js · 119–130",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein freitragendes Dachfeld",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:21.338Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:15.303Z",
+  "updatedAt": "2026-12-15T07:23:21.392Z"
+}

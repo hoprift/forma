@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b948e2d3-0712-4233-a6ce-205a415d5c4b",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 258–272",
+  "track": "Vegas",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Feststehende Wasserbögen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:16.122Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:09.641Z",
+  "updatedAt": "2026-12-15T07:32:16.186Z"
+}

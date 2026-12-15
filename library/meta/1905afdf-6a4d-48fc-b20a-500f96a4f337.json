@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1905afdf-6a4d-48fc-b20a-500f96a4f337",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-cascade.js · 59–70",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gerades Fahrbahnfeld",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:28.207Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.927Z",
+  "updatedAt": "2026-12-15T07:23:28.284Z"
+}

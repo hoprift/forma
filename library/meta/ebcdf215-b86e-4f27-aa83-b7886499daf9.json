@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ebcdf215-b86e-4f27-aa83-b7886499daf9",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-towers.js · 134–148",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Acht Geschosse mit seitlichen Balkonen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:41.982Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.706Z",
+  "updatedAt": "2026-12-15T00:18:42.017Z"
+}

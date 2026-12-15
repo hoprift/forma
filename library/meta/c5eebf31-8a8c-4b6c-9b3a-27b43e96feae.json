@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c5eebf31-8a8c-4b6c-9b3a-27b43e96feae",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "hawaii"
+  ],
+  "collections": [],
+  "source": "adventure.js · 96–99",
+  "track": "Hawaii",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei Bretter als statisches Hindernis der Abkürzung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:36.922Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:19.400Z",
+  "updatedAt": "2026-12-15T09:57:37.040Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1192039b-ccbb-4efd-915d-995a19e62886",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 194–199",
+  "track": "Pirate",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "4,65 Meter Ufermauer mit hölzernem Poller",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:35.403Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:57.277Z",
+  "updatedAt": "2026-12-15T08:35:35.501Z"
+}

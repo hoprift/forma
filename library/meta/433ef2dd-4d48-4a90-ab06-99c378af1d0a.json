@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "433ef2dd-4d48-4a90-ab06-99c378af1d0a",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 330–333",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Fingersteg mit Endpfosten",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:35.550Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:06.895Z",
+  "updatedAt": "2026-12-15T08:19:35.631Z"
+}

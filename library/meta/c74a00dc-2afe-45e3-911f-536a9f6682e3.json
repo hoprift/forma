@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c74a00dc-2afe-45e3-911f-536a9f6682e3",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 306–319",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein seitliches Paar Endrohre ohne Boost-Effekt.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:32.826Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:03.914Z",
+  "updatedAt": "2026-12-15T09:26:32.942Z"
+}

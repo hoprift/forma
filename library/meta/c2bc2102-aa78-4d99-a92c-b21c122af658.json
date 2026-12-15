@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c2bc2102-aa78-4d99-a92c-b21c122af658",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "events.js · 102–109",
+  "track": "Circuit",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gerades Fahrbahnteilersegment",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:45.734Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:39.510Z",
+  "updatedAt": "2026-12-15T07:50:45.808Z"
+}

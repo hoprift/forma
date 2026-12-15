@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "0fa1fb76-10a2-4114-b486-92db0380fb68",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "action-view.js · 28–45",
+  "track": "Circuit",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zwei gekreuzte weiße Nähte",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:19.846Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:03.897Z",
+  "updatedAt": "2026-12-15T08:19:19.927Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7a2ca98b-12bf-483c-83ae-6c359c7e3972",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "workshop.js · 46–55",
+  "track": "Garage",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sechs Meter Wand zwischen den Fenstergruppen mit beleuchteten Eckpfosten.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:00.212Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:35.012Z",
+  "updatedAt": "2026-12-15T10:10:00.322Z"
+}

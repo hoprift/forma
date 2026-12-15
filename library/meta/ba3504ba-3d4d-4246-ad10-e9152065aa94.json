@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ba3504ba-3d4d-4246-ad10-e9152065aa94",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 256–260",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ladebalken mit seitlich positionierter Laufkatze",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:15.767Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:53.696Z",
+  "updatedAt": "2026-12-15T08:35:15.869Z"
+}

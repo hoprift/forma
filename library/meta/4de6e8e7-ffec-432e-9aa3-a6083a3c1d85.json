@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4de6e8e7-ffec-432e-9aa3-a6083a3c1d85",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "workshop.js · 78–82",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelner markierter Reifen aus dem Viererstapel.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:01.994Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:35.243Z",
+  "updatedAt": "2026-12-15T10:10:02.103Z"
+}

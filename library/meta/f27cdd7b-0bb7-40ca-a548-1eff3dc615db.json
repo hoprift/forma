@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f27cdd7b-0bb7-40ca-a548-1eff3dc615db",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 143–149",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Acht unterschiedlich hohe Figuren eines Reliefseitenflügels.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:41.669Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:05.244Z",
+  "updatedAt": "2026-12-15T09:26:41.786Z"
+}

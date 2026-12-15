@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "794a59c9-47e3-4b55-b722-90fcf73be0c4",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "scenery.js · 88–101",
+  "track": "Coast",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rotor in Ruheposition",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:42.382Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:24.551Z",
+  "updatedAt": "2026-12-15T07:41:42.466Z"
+}

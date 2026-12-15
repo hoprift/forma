@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "20fe63c0-0f23-4399-b3b7-b56800d385f3",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "scenery.js · 196–202",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Leuchtende Bürobänder ohne Erdgeschossversatz",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:25.244Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:04.789Z",
+  "updatedAt": "2026-12-15T08:19:25.325Z"
+}

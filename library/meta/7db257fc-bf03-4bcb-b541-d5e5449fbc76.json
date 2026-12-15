@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7db257fc-bf03-4bcb-b541-d5e5449fbc76",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "destinations.js · 180–186",
+  "track": "Sakura",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vierseitige Laterne mit rotem Gitter",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:46.045Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.113Z",
+  "updatedAt": "2026-12-15T08:08:46.165Z"
+}

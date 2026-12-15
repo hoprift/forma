@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cdad98a4-f8fa-4dbd-98ff-1534732aeac4",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 196–200, 206–208",
+  "track": "Vegas",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einbausatz mit drei feststehenden Siebenern für den Spielautomaten.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:08.591Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:23.990Z",
+  "updatedAt": "2026-12-15T09:58:08.696Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "244ad2ff-31e8-46f8-8b3b-d73ef14786d4",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "track"
+  ],
+  "collections": [],
+  "source": "track.js · 134–138",
+  "track": "Track",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Pfeil zeigt nach −Z. Gabelwinkel ±0,36 rad bei Platzierung anwenden.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:45.936Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:50:00.606Z",
+  "updatedAt": "2026-12-15T08:50:46.075Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "bcd1a913-47ee-4f3f-b26e-39dacbb5ff53",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "districts/mesa.js · 108–118",
+  "track": "Mesa",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Portal mit Leitstand",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:24.328Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.001Z",
+  "updatedAt": "2026-12-15T07:23:24.390Z"
+}

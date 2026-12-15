@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "52447b6d-7974-4ede-ba14-c0e02ddbde20",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 144–153",
+  "track": "Pirate",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Treppenmodul mit Handläufen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:36.306Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.210Z",
+  "updatedAt": "2026-12-15T00:18:36.342Z"
+}

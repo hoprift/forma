@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3086819f-7554-4f6f-ac03-b87e941fd243",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 103–120",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Offene Glockenstube",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:37.670Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.551Z",
+  "updatedAt": "2026-12-15T00:18:37.706Z"
+}

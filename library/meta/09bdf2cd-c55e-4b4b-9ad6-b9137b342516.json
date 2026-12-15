@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "09bdf2cd-c55e-4b4b-9ad6-b9137b342516",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "districts/lava.js · 85–91",
+  "track": "Lava",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelstütze mit Rohrauflage",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:27.555Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:11.843Z",
+  "updatedAt": "2026-12-15T07:32:27.618Z"
+}

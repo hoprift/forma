@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a7cc383b-d02a-407e-91f5-1b77f42d58eb",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 25–29",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Separater Turmhelm mit Fahnenstange für einen Turm von zwölf Metern Durchmesser.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:19.660Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:37.637Z",
+  "updatedAt": "2026-12-15T10:10:19.768Z"
+}

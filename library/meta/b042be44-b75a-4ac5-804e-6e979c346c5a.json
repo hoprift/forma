@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b042be44-b75a-4ac5-804e-6e979c346c5a",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-bridges.js · 140–152",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lagerhaus mit Fenstern auf beiden Kanalseiten",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:59.634Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:41.383Z",
+  "updatedAt": "2026-12-15T07:50:59.704Z"
+}

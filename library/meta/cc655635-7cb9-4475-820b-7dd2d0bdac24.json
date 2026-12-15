@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cc655635-7cb9-4475-820b-7dd2d0bdac24",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 97–108",
+  "track": "Port",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Laufschienen gekürzt",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:25.186Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.212Z",
+  "updatedAt": "2026-12-15T07:23:25.240Z"
+}

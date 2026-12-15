@@ -1,0 +1,1144 @@
+{
+  "assets": {
+    "0224144f-5440-43b8-b9fc-22f18eab8109@1": {
+      "id": "0224144f-5440-43b8-b9fc-22f18eab8109",
+      "lods": [
+        "assets/0224144f-5440-43b8-b9fc-22f18eab8109-v1/lod0.glb",
+        "assets/0224144f-5440-43b8-b9fc-22f18eab8109-v1/lod1.glb",
+        "assets/0224144f-5440-43b8-b9fc-22f18eab8109-v1/lod2.glb"
+      ],
+      "name": "Coast Day Sailer",
+      "revision": 1,
+      "size": [
+        6.08,
+        7.54,
+        2.23
+      ],
+      "triangles": 1124
+    },
+    "047d3943-3c98-484d-b92a-4787f0eed94f@2": {
+      "id": "047d3943-3c98-484d-b92a-4787f0eed94f",
+      "lods": [
+        "assets/047d3943-3c98-484d-b92a-4787f0eed94f-v2/lod0.glb",
+        "assets/047d3943-3c98-484d-b92a-4787f0eed94f-v2/lod1.glb",
+        "assets/047d3943-3c98-484d-b92a-4787f0eed94f-v2/lod2.glb"
+      ],
+      "name": "Sole Cafe Chair",
+      "revision": 2,
+      "size": [
+        0.72,
+        1.31,
+        0.7
+      ],
+      "triangles": 284
+    },
+    "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2": {
+      "id": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad",
+      "lods": [
+        "assets/0568cdf7-f0f1-4929-a2a5-de3e522f46ad-v2/lod0.glb",
+        "assets/0568cdf7-f0f1-4929-a2a5-de3e522f46ad-v2/lod1.glb",
+        "assets/0568cdf7-f0f1-4929-a2a5-de3e522f46ad-v2/lod2.glb"
+      ],
+      "name": "Sole Cafe Set",
+      "revision": 2,
+      "size": [
+        4.5,
+        3.82,
+        4.5
+      ],
+      "triangles": 976
+    },
+    "103c1575-5be5-4f2d-bd00-9a7eab743777@1": {
+      "id": "103c1575-5be5-4f2d-bd00-9a7eab743777",
+      "lods": [
+        "assets/103c1575-5be5-4f2d-bd00-9a7eab743777-v1/lod0.glb",
+        "assets/103c1575-5be5-4f2d-bd00-9a7eab743777-v1/lod1.glb",
+        "assets/103c1575-5be5-4f2d-bd00-9a7eab743777-v1/lod2.glb"
+      ],
+      "name": "Coast Pearl Rotunda",
+      "revision": 1,
+      "size": [
+        18.07,
+        26.63,
+        19.33
+      ],
+      "triangles": 740
+    },
+    "11317f2b-fef5-4340-ab74-f55da4949915@1": {
+      "id": "11317f2b-fef5-4340-ab74-f55da4949915",
+      "lods": [
+        "assets/11317f2b-fef5-4340-ab74-f55da4949915-v1/lod0.glb",
+        "assets/11317f2b-fef5-4340-ab74-f55da4949915-v1/lod1.glb",
+        "assets/11317f2b-fef5-4340-ab74-f55da4949915-v1/lod2.glb"
+      ],
+      "name": "Coast Service Shelter",
+      "revision": 1,
+      "size": [
+        7.23,
+        6.7,
+        7
+      ],
+      "triangles": 136
+    },
+    "129d4549-50a1-4c28-96b5-3df0dc951025@1": {
+      "id": "129d4549-50a1-4c28-96b5-3df0dc951025",
+      "lods": [
+        "assets/129d4549-50a1-4c28-96b5-3df0dc951025-v1/lod0.glb",
+        "assets/129d4549-50a1-4c28-96b5-3df0dc951025-v1/lod1.glb",
+        "assets/129d4549-50a1-4c28-96b5-3df0dc951025-v1/lod2.glb"
+      ],
+      "name": "Sole Tricolore Pennants",
+      "revision": 1,
+      "size": [
+        34,
+        1.4,
+        0.24
+      ],
+      "triangles": 272
+    },
+    "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1": {
+      "id": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48",
+      "lods": [
+        "assets/1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48-v1/lod0.glb",
+        "assets/1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48-v1/lod1.glb",
+        "assets/1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48-v1/lod2.glb"
+      ],
+      "name": "Sole Hillside Parapet",
+      "revision": 1,
+      "size": [
+        4.93,
+        2.55,
+        1.11
+      ],
+      "triangles": 108
+    },
+    "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2": {
+      "id": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d",
+      "lods": [
+        "assets/1e3bee55-9289-4c7b-8c7e-b97dd13ed25d-v2/lod0.glb",
+        "assets/1e3bee55-9289-4c7b-8c7e-b97dd13ed25d-v2/lod1.glb",
+        "assets/1e3bee55-9289-4c7b-8c7e-b97dd13ed25d-v2/lod2.glb"
+      ],
+      "name": "Sole Road Chevron",
+      "revision": 2,
+      "size": [
+        2.56,
+        0.09,
+        1.69
+      ],
+      "triangles": 120
+    },
+    "25f2382d-efb4-4bb8-90c1-ed795b110431@1": {
+      "id": "25f2382d-efb4-4bb8-90c1-ed795b110431",
+      "lods": [
+        "assets/25f2382d-efb4-4bb8-90c1-ed795b110431-v1/lod0.glb",
+        "assets/25f2382d-efb4-4bb8-90c1-ed795b110431-v1/lod1.glb",
+        "assets/25f2382d-efb4-4bb8-90c1-ed795b110431-v1/lod2.glb"
+      ],
+      "name": "Sole Festival Fountain",
+      "revision": 1,
+      "size": [
+        17.92,
+        6.28,
+        18
+      ],
+      "triangles": 1688
+    },
+    "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1": {
+      "id": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298",
+      "lods": [
+        "assets/2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298-v1/lod0.glb",
+        "assets/2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298-v1/lod1.glb",
+        "assets/2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298-v1/lod2.glb"
+      ],
+      "name": "Sole Cable Tower",
+      "revision": 1,
+      "size": [
+        13.28,
+        35.08,
+        3.46
+      ],
+      "triangles": 400
+    },
+    "3513a1ae-9b2f-41f7-b230-be10f695c41f@1": {
+      "id": "3513a1ae-9b2f-41f7-b230-be10f695c41f",
+      "lods": [
+        "assets/3513a1ae-9b2f-41f7-b230-be10f695c41f-v1/lod0.glb",
+        "assets/3513a1ae-9b2f-41f7-b230-be10f695c41f-v1/lod1.glb",
+        "assets/3513a1ae-9b2f-41f7-b230-be10f695c41f-v1/lod2.glb"
+      ],
+      "name": "Sole Balcony",
+      "revision": 1,
+      "size": [
+        13,
+        1.22,
+        1.62
+      ],
+      "triangles": 168
+    },
+    "3571c151-3b93-4701-91bb-8b9789e6bbd6@2": {
+      "id": "3571c151-3b93-4701-91bb-8b9789e6bbd6",
+      "lods": [
+        "assets/3571c151-3b93-4701-91bb-8b9789e6bbd6-v2/lod0.glb",
+        "assets/3571c151-3b93-4701-91bb-8b9789e6bbd6-v2/lod1.glb",
+        "assets/3571c151-3b93-4701-91bb-8b9789e6bbd6-v2/lod2.glb"
+      ],
+      "name": "Sole Flower Box",
+      "revision": 2,
+      "size": [
+        1.34,
+        1.83,
+        4.23
+      ],
+      "triangles": 792
+    },
+    "38bace76-ac16-4de6-8377-177cf493d7a7@1": {
+      "id": "38bace76-ac16-4de6-8377-177cf493d7a7",
+      "lods": [
+        "assets/38bace76-ac16-4de6-8377-177cf493d7a7-v1/lod0.glb",
+        "assets/38bace76-ac16-4de6-8377-177cf493d7a7-v1/lod1.glb",
+        "assets/38bace76-ac16-4de6-8377-177cf493d7a7-v1/lod2.glb"
+      ],
+      "name": "Coast Aquarium Tunnel",
+      "revision": 1,
+      "size": [
+        34,
+        13.65,
+        5
+      ],
+      "triangles": 480
+    },
+    "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1@2": {
+      "id": "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1",
+      "lods": [
+        "assets/3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1-v2/lod0.glb",
+        "assets/3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1-v2/lod1.glb",
+        "assets/3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1-v2/lod2.glb"
+      ],
+      "name": "Neon Coast Cooler",
+      "revision": 2,
+      "size": [
+        1.79,
+        1.4,
+        1.24
+      ],
+      "triangles": 628
+    },
+    "3cdfda76-ee78-4338-8596-a3e2e559b5b9@1": {
+      "id": "3cdfda76-ee78-4338-8596-a3e2e559b5b9",
+      "lods": [
+        "assets/3cdfda76-ee78-4338-8596-a3e2e559b5b9-v1/lod0.glb",
+        "assets/3cdfda76-ee78-4338-8596-a3e2e559b5b9-v1/lod1.glb",
+        "assets/3cdfda76-ee78-4338-8596-a3e2e559b5b9-v1/lod2.glb"
+      ],
+      "name": "Coast Club Locker",
+      "revision": 1,
+      "size": [
+        4.88,
+        1.81,
+        2.49
+      ],
+      "triangles": 156
+    },
+    "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1": {
+      "id": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27",
+      "lods": [
+        "assets/433f36fa-20f2-40e9-ba5a-fec6b9b01f27-v1/lod0.glb",
+        "assets/433f36fa-20f2-40e9-ba5a-fec6b9b01f27-v1/lod1.glb",
+        "assets/433f36fa-20f2-40e9-ba5a-fec6b9b01f27-v1/lod2.glb"
+      ],
+      "name": "Mercato Roof Truss",
+      "revision": 1,
+      "size": [
+        44.5,
+        16.05,
+        9.98
+      ],
+      "triangles": 220
+    },
+    "43c05976-3bf2-48c3-b99e-8fdd987a1aa6@1": {
+      "id": "43c05976-3bf2-48c3-b99e-8fdd987a1aa6",
+      "lods": [
+        "assets/43c05976-3bf2-48c3-b99e-8fdd987a1aa6-v1/lod0.glb",
+        "assets/43c05976-3bf2-48c3-b99e-8fdd987a1aa6-v1/lod1.glb",
+        "assets/43c05976-3bf2-48c3-b99e-8fdd987a1aa6-v1/lod2.glb"
+      ],
+      "name": "Coast Bypass Hotel Bay",
+      "revision": 1,
+      "size": [
+        9.96,
+        7.11,
+        6.58
+      ],
+      "triangles": 492
+    },
+    "46cdb20f-e282-409e-9487-acd81fb83ca3@1": {
+      "id": "46cdb20f-e282-409e-9487-acd81fb83ca3",
+      "lods": [
+        "assets/46cdb20f-e282-409e-9487-acd81fb83ca3-v1/lod0.glb",
+        "assets/46cdb20f-e282-409e-9487-acd81fb83ca3-v1/lod1.glb",
+        "assets/46cdb20f-e282-409e-9487-acd81fb83ca3-v1/lod2.glb"
+      ],
+      "name": "Coast Drum Hotel",
+      "revision": 1,
+      "size": [
+        14.34,
+        43.26,
+        15.66
+      ],
+      "triangles": 820
+    },
+    "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1": {
+      "id": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791",
+      "lods": [
+        "assets/4ba0e36a-55e1-459a-8c1e-dbe0fc289791-v1/lod0.glb",
+        "assets/4ba0e36a-55e1-459a-8c1e-dbe0fc289791-v1/lod1.glb",
+        "assets/4ba0e36a-55e1-459a-8c1e-dbe0fc289791-v1/lod2.glb"
+      ],
+      "name": "Sole Lower Arcade",
+      "revision": 1,
+      "size": [
+        14.45,
+        9.56,
+        12.35
+      ],
+      "triangles": 336
+    },
+    "5af32c03-86dd-4d25-932b-d811ab8cd26b@1": {
+      "id": "5af32c03-86dd-4d25-932b-d811ab8cd26b",
+      "lods": [
+        "assets/5af32c03-86dd-4d25-932b-d811ab8cd26b-v1/lod0.glb",
+        "assets/5af32c03-86dd-4d25-932b-d811ab8cd26b-v1/lod1.glb",
+        "assets/5af32c03-86dd-4d25-932b-d811ab8cd26b-v1/lod2.glb"
+      ],
+      "name": "Coast Party Yacht",
+      "revision": 1,
+      "size": [
+        3,
+        4.7,
+        8.88
+      ],
+      "triangles": 956
+    },
+    "632beb5c-64d9-46ce-bebd-fc1a81354012@1": {
+      "id": "632beb5c-64d9-46ce-bebd-fc1a81354012",
+      "lods": [
+        "assets/632beb5c-64d9-46ce-bebd-fc1a81354012-v1/lod0.glb",
+        "assets/632beb5c-64d9-46ce-bebd-fc1a81354012-v1/lod1.glb",
+        "assets/632beb5c-64d9-46ce-bebd-fc1a81354012-v1/lod2.glb"
+      ],
+      "name": "Coast Cabana",
+      "revision": 1,
+      "size": [
+        4.32,
+        4.66,
+        4.54
+      ],
+      "triangles": 340
+    },
+    "6702cadf-75a4-4b86-92f6-985bf430c807@1": {
+      "id": "6702cadf-75a4-4b86-92f6-985bf430c807",
+      "lods": [
+        "assets/6702cadf-75a4-4b86-92f6-985bf430c807-v1/lod0.glb",
+        "assets/6702cadf-75a4-4b86-92f6-985bf430c807-v1/lod1.glb",
+        "assets/6702cadf-75a4-4b86-92f6-985bf430c807-v1/lod2.glb"
+      ],
+      "name": "Coast Jet Ski",
+      "revision": 1,
+      "size": [
+        1.01,
+        1.36,
+        2.97
+      ],
+      "triangles": 320
+    },
+    "794a59c9-47e3-4b55-b722-90fcf73be0c4@1": {
+      "id": "794a59c9-47e3-4b55-b722-90fcf73be0c4",
+      "lods": [
+        "assets/794a59c9-47e3-4b55-b722-90fcf73be0c4-v1/lod0.glb",
+        "assets/794a59c9-47e3-4b55-b722-90fcf73be0c4-v1/lod1.glb",
+        "assets/794a59c9-47e3-4b55-b722-90fcf73be0c4-v1/lod2.glb"
+      ],
+      "name": "Coast Wind Turbine",
+      "revision": 1,
+      "size": [
+        14.91,
+        25.43,
+        3.56
+      ],
+      "triangles": 312
+    },
+    "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1": {
+      "id": "7ecbc029-6b78-47f2-b299-d7db9442a6d7",
+      "lods": [
+        "assets/7ecbc029-6b78-47f2-b299-d7db9442a6d7-v1/lod0.glb",
+        "assets/7ecbc029-6b78-47f2-b299-d7db9442a6d7-v1/lod1.glb",
+        "assets/7ecbc029-6b78-47f2-b299-d7db9442a6d7-v1/lod2.glb"
+      ],
+      "name": "Sole Summit Campanile",
+      "revision": 1,
+      "size": [
+        16.17,
+        58.12,
+        17
+      ],
+      "triangles": 532
+    },
+    "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1": {
+      "id": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be",
+      "lods": [
+        "assets/7f8d07d2-6ce6-488d-a9b3-bd0f39d495be-v1/lod0.glb",
+        "assets/7f8d07d2-6ce6-488d-a9b3-bd0f39d495be-v1/lod1.glb",
+        "assets/7f8d07d2-6ce6-488d-a9b3-bd0f39d495be-v1/lod2.glb"
+      ],
+      "name": "Sole Piazza Bollard",
+      "revision": 1,
+      "size": [
+        0.54,
+        1.03,
+        0.54
+      ],
+      "triangles": 92
+    },
+    "810f152a-6b6d-4a5c-9850-601568d60e41@1": {
+      "id": "810f152a-6b6d-4a5c-9850-601568d60e41",
+      "lods": [
+        "assets/810f152a-6b6d-4a5c-9850-601568d60e41-v1/lod0.glb",
+        "assets/810f152a-6b6d-4a5c-9850-601568d60e41-v1/lod1.glb",
+        "assets/810f152a-6b6d-4a5c-9850-601568d60e41-v1/lod2.glb"
+      ],
+      "name": "Coast Pool Lounger",
+      "revision": 1,
+      "size": [
+        1.21,
+        1.46,
+        2.44
+      ],
+      "triangles": 228
+    },
+    "81588a28-4067-4096-b0db-8b61482869fb@1": {
+      "id": "81588a28-4067-4096-b0db-8b61482869fb",
+      "lods": [
+        "assets/81588a28-4067-4096-b0db-8b61482869fb-v1/lod0.glb",
+        "assets/81588a28-4067-4096-b0db-8b61482869fb-v1/lod1.glb",
+        "assets/81588a28-4067-4096-b0db-8b61482869fb-v1/lod2.glb"
+      ],
+      "name": "Sole Aerial Tram",
+      "revision": 1,
+      "size": [
+        7.4,
+        9.13,
+        4.4
+      ],
+      "triangles": 328
+    },
+    "84abf237-e63a-4b50-ada2-c838ed1832bc@1": {
+      "id": "84abf237-e63a-4b50-ada2-c838ed1832bc",
+      "lods": [
+        "assets/84abf237-e63a-4b50-ada2-c838ed1832bc-v1/lod0.glb",
+        "assets/84abf237-e63a-4b50-ada2-c838ed1832bc-v1/lod1.glb",
+        "assets/84abf237-e63a-4b50-ada2-c838ed1832bc-v1/lod2.glb"
+      ],
+      "name": "Mercato Hanging Lantern",
+      "revision": 1,
+      "size": [
+        1.5,
+        2.18,
+        1.58
+      ],
+      "triangles": 1420
+    },
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2": {
+      "id": "86a048e8-2173-46e8-b1f9-38fbe833a7dd",
+      "lods": [
+        "assets/86a048e8-2173-46e8-b1f9-38fbe833a7dd-v2/lod0.glb",
+        "assets/86a048e8-2173-46e8-b1f9-38fbe833a7dd-v2/lod1.glb",
+        "assets/86a048e8-2173-46e8-b1f9-38fbe833a7dd-v2/lod2.glb"
+      ],
+      "name": "Sole Piazza Lamp",
+      "revision": 2,
+      "size": [
+        1.2,
+        6.62,
+        1.22
+      ],
+      "triangles": 768
+    },
+    "91ad7f77-b1d8-405e-b64d-06f61b29fdc5@1": {
+      "id": "91ad7f77-b1d8-405e-b64d-06f61b29fdc5",
+      "lods": [
+        "assets/91ad7f77-b1d8-405e-b64d-06f61b29fdc5-v1/lod0.glb",
+        "assets/91ad7f77-b1d8-405e-b64d-06f61b29fdc5-v1/lod1.glb",
+        "assets/91ad7f77-b1d8-405e-b64d-06f61b29fdc5-v1/lod2.glb"
+      ],
+      "name": "Coast Triple Terrace",
+      "revision": 1,
+      "size": [
+        20.68,
+        54.31,
+        14.9
+      ],
+      "triangles": 588
+    },
+    "9286fdfb-df14-4c74-8fa1-3abff3f61d0f@1": {
+      "id": "9286fdfb-df14-4c74-8fa1-3abff3f61d0f",
+      "lods": [
+        "assets/9286fdfb-df14-4c74-8fa1-3abff3f61d0f-v1/lod0.glb",
+        "assets/9286fdfb-df14-4c74-8fa1-3abff3f61d0f-v1/lod1.glb",
+        "assets/9286fdfb-df14-4c74-8fa1-3abff3f61d0f-v1/lod2.glb"
+      ],
+      "name": "Coast Surfboard",
+      "revision": 1,
+      "size": [
+        4.78,
+        0.35,
+        1.2
+      ],
+      "triangles": 180
+    },
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2": {
+      "id": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed",
+      "lods": [
+        "assets/97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed-v2/lod0.glb",
+        "assets/97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed-v2/lod1.glb",
+        "assets/97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed-v2/lod2.glb"
+      ],
+      "name": "Sole Scooter",
+      "revision": 2,
+      "size": [
+        1.07,
+        1.74,
+        2.34
+      ],
+      "triangles": 1276
+    },
+    "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2": {
+      "id": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58",
+      "lods": [
+        "assets/9d8265d8-0ac7-48be-b0c4-5d15c7731f58-v2/lod0.glb",
+        "assets/9d8265d8-0ac7-48be-b0c4-5d15c7731f58-v2/lod1.glb",
+        "assets/9d8265d8-0ac7-48be-b0c4-5d15c7731f58-v2/lod2.glb"
+      ],
+      "name": "Sole Cafe Table",
+      "revision": 2,
+      "size": [
+        4.5,
+        3.82,
+        4.5
+      ],
+      "triangles": 736
+    },
+    "9e1e1d5d-0fc3-4844-89b3-bd10b012c132@1": {
+      "id": "9e1e1d5d-0fc3-4844-89b3-bd10b012c132",
+      "lods": [
+        "assets/9e1e1d5d-0fc3-4844-89b3-bd10b012c132-v1/lod0.glb",
+        "assets/9e1e1d5d-0fc3-4844-89b3-bd10b012c132-v1/lod1.glb",
+        "assets/9e1e1d5d-0fc3-4844-89b3-bd10b012c132-v1/lod2.glb"
+      ],
+      "name": "Coast Coral Fins",
+      "revision": 1,
+      "size": [
+        13.9,
+        30.86,
+        11.55
+      ],
+      "triangles": 324
+    },
+    "a6912822-3d3f-4ed6-8aee-8588af4b205c@2": {
+      "id": "a6912822-3d3f-4ed6-8aee-8588af4b205c",
+      "lods": [
+        "assets/a6912822-3d3f-4ed6-8aee-8588af4b205c-v2/lod0.glb",
+        "assets/a6912822-3d3f-4ed6-8aee-8588af4b205c-v2/lod1.glb",
+        "assets/a6912822-3d3f-4ed6-8aee-8588af4b205c-v2/lod2.glb"
+      ],
+      "name": "Sole Piazza Bench",
+      "revision": 2,
+      "size": [
+        1.03,
+        1.5,
+        3.4
+      ],
+      "triangles": 564
+    },
+    "ac32c321-4f77-4299-a60b-0221394581af@1": {
+      "id": "ac32c321-4f77-4299-a60b-0221394581af",
+      "lods": [
+        "assets/ac32c321-4f77-4299-a60b-0221394581af-v1/lod0.glb",
+        "assets/ac32c321-4f77-4299-a60b-0221394581af-v1/lod1.glb",
+        "assets/ac32c321-4f77-4299-a60b-0221394581af-v1/lod2.glb"
+      ],
+      "name": "Sole Terracotta Villa",
+      "revision": 1,
+      "size": [
+        17.3,
+        11.64,
+        19.37
+      ],
+      "triangles": 740
+    },
+    "b30482d6-f456-451c-9d08-16c4f996ad9f@1": {
+      "id": "b30482d6-f456-451c-9d08-16c4f996ad9f",
+      "lods": [
+        "assets/b30482d6-f456-451c-9d08-16c4f996ad9f-v1/lod0.glb",
+        "assets/b30482d6-f456-451c-9d08-16c4f996ad9f-v1/lod1.glb",
+        "assets/b30482d6-f456-451c-9d08-16c4f996ad9f-v1/lod2.glb"
+      ],
+      "name": "Coast Ribbon Apartments",
+      "revision": 1,
+      "size": [
+        13.88,
+        36.87,
+        16.61
+      ],
+      "triangles": 528
+    },
+    "c1125963-b75e-4153-b914-b3f2dfab44ac@1": {
+      "id": "c1125963-b75e-4153-b914-b3f2dfab44ac",
+      "lods": [
+        "assets/c1125963-b75e-4153-b914-b3f2dfab44ac-v1/lod0.glb",
+        "assets/c1125963-b75e-4153-b914-b3f2dfab44ac-v1/lod1.glb",
+        "assets/c1125963-b75e-4153-b914-b3f2dfab44ac-v1/lod2.glb"
+      ],
+      "name": "Coast Twin Motorboat",
+      "revision": 1,
+      "size": [
+        1.86,
+        1.45,
+        6.11
+      ],
+      "triangles": 492
+    },
+    "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1": {
+      "id": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75",
+      "lods": [
+        "assets/c1208e3f-0af3-4c58-b45d-0e40d1cb4d75-v1/lod0.glb",
+        "assets/c1208e3f-0af3-4c58-b45d-0e40d1cb4d75-v1/lod1.glb",
+        "assets/c1208e3f-0af3-4c58-b45d-0e40d1cb4d75-v1/lod2.glb"
+      ],
+      "name": "Sole Produce Cart",
+      "revision": 1,
+      "size": [
+        4.16,
+        3.24,
+        1.96
+      ],
+      "triangles": 1308
+    },
+    "c8f7b505-adc9-431e-a193-e160261aff05@1": {
+      "id": "c8f7b505-adc9-431e-a193-e160261aff05",
+      "lods": [
+        "assets/c8f7b505-adc9-431e-a193-e160261aff05-v1/lod0.glb",
+        "assets/c8f7b505-adc9-431e-a193-e160261aff05-v1/lod1.glb",
+        "assets/c8f7b505-adc9-431e-a193-e160261aff05-v1/lod2.glb"
+      ],
+      "name": "Neon Coast Light Tower",
+      "revision": 1,
+      "size": [
+        6.66,
+        31,
+        7
+      ],
+      "triangles": 1808
+    },
+    "ca5b6fe7-be40-425b-b930-78b3efc1a564@1": {
+      "id": "ca5b6fe7-be40-425b-b930-78b3efc1a564",
+      "lods": [
+        "assets/ca5b6fe7-be40-425b-b930-78b3efc1a564-v1/lod0.glb",
+        "assets/ca5b6fe7-be40-425b-b930-78b3efc1a564-v1/lod1.glb",
+        "assets/ca5b6fe7-be40-425b-b930-78b3efc1a564-v1/lod2.glb"
+      ],
+      "name": "Sole Vineyard Row",
+      "revision": 1,
+      "size": [
+        7.54,
+        2.35,
+        2.39
+      ],
+      "triangles": 460
+    },
+    "d6fda092-5589-4913-a383-926cfe4db5a5@1": {
+      "id": "d6fda092-5589-4913-a383-926cfe4db5a5",
+      "lods": [
+        "assets/d6fda092-5589-4913-a383-926cfe4db5a5-v1/lod0.glb",
+        "assets/d6fda092-5589-4913-a383-926cfe4db5a5-v1/lod1.glb",
+        "assets/d6fda092-5589-4913-a383-926cfe4db5a5-v1/lod2.glb"
+      ],
+      "name": "Coast Lap Pool",
+      "revision": 1,
+      "size": [
+        9.31,
+        1.73,
+        18.3
+      ],
+      "triangles": 424
+    },
+    "e58ecac5-cb22-4069-814b-86dc48c54d00@2": {
+      "id": "e58ecac5-cb22-4069-814b-86dc48c54d00",
+      "lods": [
+        "assets/e58ecac5-cb22-4069-814b-86dc48c54d00-v2/lod0.glb",
+        "assets/e58ecac5-cb22-4069-814b-86dc48c54d00-v2/lod1.glb",
+        "assets/e58ecac5-cb22-4069-814b-86dc48c54d00-v2/lod2.glb"
+      ],
+      "name": "Sole Fruit Crate",
+      "revision": 2,
+      "size": [
+        1.49,
+        1.04,
+        1.12
+      ],
+      "triangles": 1048
+    },
+    "e794cb34-77bc-4706-a503-3c10a7573ab5@1": {
+      "id": "e794cb34-77bc-4706-a503-3c10a7573ab5",
+      "lods": [
+        "assets/e794cb34-77bc-4706-a503-3c10a7573ab5-v1/lod0.glb",
+        "assets/e794cb34-77bc-4706-a503-3c10a7573ab5-v1/lod1.glb",
+        "assets/e794cb34-77bc-4706-a503-3c10a7573ab5-v1/lod2.glb"
+      ],
+      "name": "Coast Lagoon Club",
+      "revision": 1,
+      "size": [
+        45,
+        14.95,
+        27.22
+      ],
+      "triangles": 648
+    },
+    "ea213f60-7b38-4825-bc7b-6436bab6f19d@1": {
+      "id": "ea213f60-7b38-4825-bc7b-6436bab6f19d",
+      "lods": [
+        "assets/ea213f60-7b38-4825-bc7b-6436bab6f19d-v1/lod0.glb",
+        "assets/ea213f60-7b38-4825-bc7b-6436bab6f19d-v1/lod1.glb",
+        "assets/ea213f60-7b38-4825-bc7b-6436bab6f19d-v1/lod2.glb"
+      ],
+      "name": "Coast Terrace Hotel",
+      "revision": 1,
+      "size": [
+        38,
+        17.35,
+        18.36
+      ],
+      "triangles": 732
+    },
+    "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb@1": {
+      "id": "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb",
+      "lods": [
+        "assets/ea216eb5-4bc1-44d2-bee5-c8c468e42dcb-v1/lod0.glb",
+        "assets/ea216eb5-4bc1-44d2-bee5-c8c468e42dcb-v1/lod1.glb",
+        "assets/ea216eb5-4bc1-44d2-bee5-c8c468e42dcb-v1/lod2.glb"
+      ],
+      "name": "Coast Water Jet",
+      "revision": 1,
+      "size": [
+        4.46,
+        2.97,
+        3.55
+      ],
+      "triangles": 466
+    },
+    "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5@1": {
+      "id": "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5",
+      "lods": [
+        "assets/f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5-v1/lod0.glb",
+        "assets/f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5-v1/lod1.glb",
+        "assets/f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5-v1/lod2.glb"
+      ],
+      "name": "Coast Hotel Porte Cochere",
+      "revision": 1,
+      "size": [
+        27,
+        9.65,
+        14.23
+      ],
+      "triangles": 320
+    },
+    "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c@1": {
+      "id": "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c",
+      "lods": [
+        "assets/f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c-v1/lod0.glb",
+        "assets/f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c-v1/lod1.glb",
+        "assets/f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c-v1/lod2.glb"
+      ],
+      "name": "Coast Promenade Light",
+      "revision": 1,
+      "size": [
+        0.55,
+        4.02,
+        0.56
+      ],
+      "triangles": 324
+    }
+  },
+  "clusters": {},
+  "format": "forma.runtime",
+  "lod": {
+    "cutoff": 210,
+    "far": 65,
+    "near": 24
+  },
+  "names": {
+    "0224144f-5440-43b8-b9fc-22f18eab8109": "0224144f-5440-43b8-b9fc-22f18eab8109@1",
+    "0224144f-5440-43b8-b9fc-22f18eab8109@1": "0224144f-5440-43b8-b9fc-22f18eab8109@1",
+    "047d3943-3c98-484d-b92a-4787f0eed94f": "047d3943-3c98-484d-b92a-4787f0eed94f@2",
+    "047d3943-3c98-484d-b92a-4787f0eed94f@2": "047d3943-3c98-484d-b92a-4787f0eed94f@2",
+    "0568cdf7-f0f1-4929-a2a5-de3e522f46ad": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2",
+    "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2",
+    "103c1575-5be5-4f2d-bd00-9a7eab743777": "103c1575-5be5-4f2d-bd00-9a7eab743777@1",
+    "103c1575-5be5-4f2d-bd00-9a7eab743777@1": "103c1575-5be5-4f2d-bd00-9a7eab743777@1",
+    "11317f2b-fef5-4340-ab74-f55da4949915": "11317f2b-fef5-4340-ab74-f55da4949915@1",
+    "11317f2b-fef5-4340-ab74-f55da4949915@1": "11317f2b-fef5-4340-ab74-f55da4949915@1",
+    "129d4549-50a1-4c28-96b5-3df0dc951025": "129d4549-50a1-4c28-96b5-3df0dc951025@1",
+    "129d4549-50a1-4c28-96b5-3df0dc951025@1": "129d4549-50a1-4c28-96b5-3df0dc951025@1",
+    "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1",
+    "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1",
+    "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2",
+    "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2",
+    "25f2382d-efb4-4bb8-90c1-ed795b110431": "25f2382d-efb4-4bb8-90c1-ed795b110431@1",
+    "25f2382d-efb4-4bb8-90c1-ed795b110431@1": "25f2382d-efb4-4bb8-90c1-ed795b110431@1",
+    "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1",
+    "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1",
+    "3513a1ae-9b2f-41f7-b230-be10f695c41f": "3513a1ae-9b2f-41f7-b230-be10f695c41f@1",
+    "3513a1ae-9b2f-41f7-b230-be10f695c41f@1": "3513a1ae-9b2f-41f7-b230-be10f695c41f@1",
+    "3571c151-3b93-4701-91bb-8b9789e6bbd6": "3571c151-3b93-4701-91bb-8b9789e6bbd6@2",
+    "3571c151-3b93-4701-91bb-8b9789e6bbd6@2": "3571c151-3b93-4701-91bb-8b9789e6bbd6@2",
+    "38bace76-ac16-4de6-8377-177cf493d7a7": "38bace76-ac16-4de6-8377-177cf493d7a7@1",
+    "38bace76-ac16-4de6-8377-177cf493d7a7@1": "38bace76-ac16-4de6-8377-177cf493d7a7@1",
+    "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1": "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1@2",
+    "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1@2": "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1@2",
+    "3cdfda76-ee78-4338-8596-a3e2e559b5b9": "3cdfda76-ee78-4338-8596-a3e2e559b5b9@1",
+    "3cdfda76-ee78-4338-8596-a3e2e559b5b9@1": "3cdfda76-ee78-4338-8596-a3e2e559b5b9@1",
+    "433f36fa-20f2-40e9-ba5a-fec6b9b01f27": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1",
+    "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1",
+    "43c05976-3bf2-48c3-b99e-8fdd987a1aa6": "43c05976-3bf2-48c3-b99e-8fdd987a1aa6@1",
+    "43c05976-3bf2-48c3-b99e-8fdd987a1aa6@1": "43c05976-3bf2-48c3-b99e-8fdd987a1aa6@1",
+    "46cdb20f-e282-409e-9487-acd81fb83ca3": "46cdb20f-e282-409e-9487-acd81fb83ca3@1",
+    "46cdb20f-e282-409e-9487-acd81fb83ca3@1": "46cdb20f-e282-409e-9487-acd81fb83ca3@1",
+    "4ba0e36a-55e1-459a-8c1e-dbe0fc289791": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1",
+    "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1",
+    "5af32c03-86dd-4d25-932b-d811ab8cd26b": "5af32c03-86dd-4d25-932b-d811ab8cd26b@1",
+    "5af32c03-86dd-4d25-932b-d811ab8cd26b@1": "5af32c03-86dd-4d25-932b-d811ab8cd26b@1",
+    "632beb5c-64d9-46ce-bebd-fc1a81354012": "632beb5c-64d9-46ce-bebd-fc1a81354012@1",
+    "632beb5c-64d9-46ce-bebd-fc1a81354012@1": "632beb5c-64d9-46ce-bebd-fc1a81354012@1",
+    "6702cadf-75a4-4b86-92f6-985bf430c807": "6702cadf-75a4-4b86-92f6-985bf430c807@1",
+    "6702cadf-75a4-4b86-92f6-985bf430c807@1": "6702cadf-75a4-4b86-92f6-985bf430c807@1",
+    "794a59c9-47e3-4b55-b722-90fcf73be0c4": "794a59c9-47e3-4b55-b722-90fcf73be0c4@1",
+    "794a59c9-47e3-4b55-b722-90fcf73be0c4@1": "794a59c9-47e3-4b55-b722-90fcf73be0c4@1",
+    "7ecbc029-6b78-47f2-b299-d7db9442a6d7": "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1",
+    "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1": "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1",
+    "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1",
+    "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1",
+    "810f152a-6b6d-4a5c-9850-601568d60e41": "810f152a-6b6d-4a5c-9850-601568d60e41@1",
+    "810f152a-6b6d-4a5c-9850-601568d60e41@1": "810f152a-6b6d-4a5c-9850-601568d60e41@1",
+    "81588a28-4067-4096-b0db-8b61482869fb": "81588a28-4067-4096-b0db-8b61482869fb@1",
+    "81588a28-4067-4096-b0db-8b61482869fb@1": "81588a28-4067-4096-b0db-8b61482869fb@1",
+    "84abf237-e63a-4b50-ada2-c838ed1832bc": "84abf237-e63a-4b50-ada2-c838ed1832bc@1",
+    "84abf237-e63a-4b50-ada2-c838ed1832bc@1": "84abf237-e63a-4b50-ada2-c838ed1832bc@1",
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+    "91ad7f77-b1d8-405e-b64d-06f61b29fdc5": "91ad7f77-b1d8-405e-b64d-06f61b29fdc5@1",
+    "91ad7f77-b1d8-405e-b64d-06f61b29fdc5@1": "91ad7f77-b1d8-405e-b64d-06f61b29fdc5@1",
+    "9286fdfb-df14-4c74-8fa1-3abff3f61d0f": "9286fdfb-df14-4c74-8fa1-3abff3f61d0f@1",
+    "9286fdfb-df14-4c74-8fa1-3abff3f61d0f@1": "9286fdfb-df14-4c74-8fa1-3abff3f61d0f@1",
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+    "9d8265d8-0ac7-48be-b0c4-5d15c7731f58": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2",
+    "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2",
+    "9e1e1d5d-0fc3-4844-89b3-bd10b012c132": "9e1e1d5d-0fc3-4844-89b3-bd10b012c132@1",
+    "9e1e1d5d-0fc3-4844-89b3-bd10b012c132@1": "9e1e1d5d-0fc3-4844-89b3-bd10b012c132@1",
+    "a6912822-3d3f-4ed6-8aee-8588af4b205c": "a6912822-3d3f-4ed6-8aee-8588af4b205c@2",
+    "a6912822-3d3f-4ed6-8aee-8588af4b205c@2": "a6912822-3d3f-4ed6-8aee-8588af4b205c@2",
+    "ac32c321-4f77-4299-a60b-0221394581af": "ac32c321-4f77-4299-a60b-0221394581af@1",
+    "ac32c321-4f77-4299-a60b-0221394581af@1": "ac32c321-4f77-4299-a60b-0221394581af@1",
+    "b30482d6-f456-451c-9d08-16c4f996ad9f": "b30482d6-f456-451c-9d08-16c4f996ad9f@1",
+    "b30482d6-f456-451c-9d08-16c4f996ad9f@1": "b30482d6-f456-451c-9d08-16c4f996ad9f@1",
+    "c1125963-b75e-4153-b914-b3f2dfab44ac": "c1125963-b75e-4153-b914-b3f2dfab44ac@1",
+    "c1125963-b75e-4153-b914-b3f2dfab44ac@1": "c1125963-b75e-4153-b914-b3f2dfab44ac@1",
+    "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1",
+    "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1",
+    "c8f7b505-adc9-431e-a193-e160261aff05": "c8f7b505-adc9-431e-a193-e160261aff05@1",
+    "c8f7b505-adc9-431e-a193-e160261aff05@1": "c8f7b505-adc9-431e-a193-e160261aff05@1",
+    "ca5b6fe7-be40-425b-b930-78b3efc1a564": "ca5b6fe7-be40-425b-b930-78b3efc1a564@1",
+    "ca5b6fe7-be40-425b-b930-78b3efc1a564@1": "ca5b6fe7-be40-425b-b930-78b3efc1a564@1",
+    "d6fda092-5589-4913-a383-926cfe4db5a5": "d6fda092-5589-4913-a383-926cfe4db5a5@1",
+    "d6fda092-5589-4913-a383-926cfe4db5a5@1": "d6fda092-5589-4913-a383-926cfe4db5a5@1",
+    "e58ecac5-cb22-4069-814b-86dc48c54d00": "e58ecac5-cb22-4069-814b-86dc48c54d00@2",
+    "e58ecac5-cb22-4069-814b-86dc48c54d00@2": "e58ecac5-cb22-4069-814b-86dc48c54d00@2",
+    "e794cb34-77bc-4706-a503-3c10a7573ab5": "e794cb34-77bc-4706-a503-3c10a7573ab5@1",
+    "e794cb34-77bc-4706-a503-3c10a7573ab5@1": "e794cb34-77bc-4706-a503-3c10a7573ab5@1",
+    "ea213f60-7b38-4825-bc7b-6436bab6f19d": "ea213f60-7b38-4825-bc7b-6436bab6f19d@1",
+    "ea213f60-7b38-4825-bc7b-6436bab6f19d@1": "ea213f60-7b38-4825-bc7b-6436bab6f19d@1",
+    "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb": "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb@1",
+    "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb@1": "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb@1",
+    "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5": "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5@1",
+    "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5@1": "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5@1",
+    "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c": "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c@1",
+    "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c@1": "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c@1"
+  },
+  "tracks": {
+    "Coast": {
+      "assets": [
+        "0224144f-5440-43b8-b9fc-22f18eab8109@1",
+        "103c1575-5be5-4f2d-bd00-9a7eab743777@1",
+        "11317f2b-fef5-4340-ab74-f55da4949915@1",
+        "38bace76-ac16-4de6-8377-177cf493d7a7@1",
+        "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1@2",
+        "3cdfda76-ee78-4338-8596-a3e2e559b5b9@1",
+        "43c05976-3bf2-48c3-b99e-8fdd987a1aa6@1",
+        "46cdb20f-e282-409e-9487-acd81fb83ca3@1",
+        "5af32c03-86dd-4d25-932b-d811ab8cd26b@1",
+        "632beb5c-64d9-46ce-bebd-fc1a81354012@1",
+        "6702cadf-75a4-4b86-92f6-985bf430c807@1",
+        "794a59c9-47e3-4b55-b722-90fcf73be0c4@1",
+        "810f152a-6b6d-4a5c-9850-601568d60e41@1",
+        "91ad7f77-b1d8-405e-b64d-06f61b29fdc5@1",
+        "9286fdfb-df14-4c74-8fa1-3abff3f61d0f@1",
+        "9e1e1d5d-0fc3-4844-89b3-bd10b012c132@1",
+        "b30482d6-f456-451c-9d08-16c4f996ad9f@1",
+        "c1125963-b75e-4153-b914-b3f2dfab44ac@1",
+        "c8f7b505-adc9-431e-a193-e160261aff05@1",
+        "d6fda092-5589-4913-a383-926cfe4db5a5@1",
+        "e794cb34-77bc-4706-a503-3c10a7573ab5@1",
+        "ea213f60-7b38-4825-bc7b-6436bab6f19d@1",
+        "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb@1",
+        "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5@1",
+        "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c@1"
+      ],
+      "clusters": [],
+      "manifest": "track-coast.json",
+      "props": {
+        "coast-aquarium-tunnel": {
+          "asset": "38bace76-ac16-4de6-8377-177cf493d7a7@1",
+          "track": "Coast"
+        },
+        "coast-bypass-hotel-bay": {
+          "asset": "43c05976-3bf2-48c3-b99e-8fdd987a1aa6@1",
+          "track": "Coast"
+        },
+        "coast-cabana": {
+          "asset": "632beb5c-64d9-46ce-bebd-fc1a81354012@1",
+          "track": "Coast"
+        },
+        "coast-club-locker": {
+          "asset": "3cdfda76-ee78-4338-8596-a3e2e559b5b9@1",
+          "track": "Coast"
+        },
+        "coast-coral-fins": {
+          "asset": "9e1e1d5d-0fc3-4844-89b3-bd10b012c132@1",
+          "track": "Coast"
+        },
+        "coast-day-sailer": {
+          "asset": "0224144f-5440-43b8-b9fc-22f18eab8109@1",
+          "track": "Coast"
+        },
+        "coast-drum-hotel": {
+          "asset": "46cdb20f-e282-409e-9487-acd81fb83ca3@1",
+          "track": "Coast"
+        },
+        "coast-hotel-porte-cochere": {
+          "asset": "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5@1",
+          "track": "Coast"
+        },
+        "coast-jet-ski": {
+          "asset": "6702cadf-75a4-4b86-92f6-985bf430c807@1",
+          "track": "Coast"
+        },
+        "coast-lagoon-club": {
+          "asset": "e794cb34-77bc-4706-a503-3c10a7573ab5@1",
+          "track": "Coast"
+        },
+        "coast-lap-pool": {
+          "asset": "d6fda092-5589-4913-a383-926cfe4db5a5@1",
+          "track": "Coast"
+        },
+        "coast-party-yacht": {
+          "asset": "5af32c03-86dd-4d25-932b-d811ab8cd26b@1",
+          "track": "Coast"
+        },
+        "coast-pearl-rotunda": {
+          "asset": "103c1575-5be5-4f2d-bd00-9a7eab743777@1",
+          "track": "Coast"
+        },
+        "coast-pool-lounger": {
+          "asset": "810f152a-6b6d-4a5c-9850-601568d60e41@1",
+          "track": "Coast"
+        },
+        "coast-promenade-light": {
+          "asset": "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c@1",
+          "track": "Coast"
+        },
+        "coast-ribbon-apartments": {
+          "asset": "b30482d6-f456-451c-9d08-16c4f996ad9f@1",
+          "track": "Coast"
+        },
+        "coast-service-shelter": {
+          "asset": "11317f2b-fef5-4340-ab74-f55da4949915@1",
+          "track": "Coast"
+        },
+        "coast-surfboard": {
+          "asset": "9286fdfb-df14-4c74-8fa1-3abff3f61d0f@1",
+          "track": "Coast"
+        },
+        "coast-terrace-hotel": {
+          "asset": "ea213f60-7b38-4825-bc7b-6436bab6f19d@1",
+          "track": "Coast"
+        },
+        "coast-triple-terrace": {
+          "asset": "91ad7f77-b1d8-405e-b64d-06f61b29fdc5@1",
+          "track": "Coast"
+        },
+        "coast-twin-motorboat": {
+          "asset": "c1125963-b75e-4153-b914-b3f2dfab44ac@1",
+          "track": "Coast"
+        },
+        "coast-water-jet": {
+          "asset": "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb@1",
+          "track": "Coast"
+        },
+        "coast-wind-turbine": {
+          "asset": "794a59c9-47e3-4b55-b722-90fcf73be0c4@1",
+          "track": "Coast"
+        },
+        "neon-coast-cooler": {
+          "asset": "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1@2",
+          "classes": [
+            "interactive",
+            "collision"
+          ],
+          "track": "Coast"
+        },
+        "neon-coast-light-tower": {
+          "asset": "c8f7b505-adc9-431e-a193-e160261aff05@1",
+          "track": "Coast"
+        }
+      }
+    },
+    "Monte Sole": {
+      "assets": [
+        "047d3943-3c98-484d-b92a-4787f0eed94f@2",
+        "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2",
+        "129d4549-50a1-4c28-96b5-3df0dc951025@1",
+        "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1",
+        "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2",
+        "25f2382d-efb4-4bb8-90c1-ed795b110431@1",
+        "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1",
+        "3513a1ae-9b2f-41f7-b230-be10f695c41f@1",
+        "3571c151-3b93-4701-91bb-8b9789e6bbd6@2",
+        "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1",
+        "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1",
+        "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1",
+        "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1",
+        "81588a28-4067-4096-b0db-8b61482869fb@1",
+        "84abf237-e63a-4b50-ada2-c838ed1832bc@1",
+        "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+        "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+        "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2",
+        "a6912822-3d3f-4ed6-8aee-8588af4b205c@2",
+        "ac32c321-4f77-4299-a60b-0221394581af@1",
+        "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1",
+        "ca5b6fe7-be40-425b-b930-78b3efc1a564@1",
+        "e58ecac5-cb22-4069-814b-86dc48c54d00@2"
+      ],
+      "clusters": [],
+      "manifest": "track-monte-sole.json",
+      "props": {
+        "mercato-hanging-lantern": {
+          "asset": "84abf237-e63a-4b50-ada2-c838ed1832bc@1",
+          "track": "Monte Sole"
+        },
+        "mercato-roof-truss": {
+          "asset": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1",
+          "track": "Monte Sole"
+        },
+        "sole-aerial-tram": {
+          "asset": "81588a28-4067-4096-b0db-8b61482869fb@1",
+          "track": "Monte Sole"
+        },
+        "sole-balcony": {
+          "asset": "3513a1ae-9b2f-41f7-b230-be10f695c41f@1",
+          "track": "Monte Sole"
+        },
+        "sole-cable-tower": {
+          "asset": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1",
+          "track": "Monte Sole"
+        },
+        "sole-cafe-chair": {
+          "asset": "047d3943-3c98-484d-b92a-4787f0eed94f@2",
+          "track": "Monte Sole"
+        },
+        "sole-cafe-set": {
+          "asset": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2",
+          "track": "Monte Sole"
+        },
+        "sole-cafe-table": {
+          "asset": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2",
+          "track": "Monte Sole"
+        },
+        "sole-festival-fountain": {
+          "asset": "25f2382d-efb4-4bb8-90c1-ed795b110431@1",
+          "track": "Monte Sole"
+        },
+        "sole-flower-box": {
+          "asset": "3571c151-3b93-4701-91bb-8b9789e6bbd6@2",
+          "track": "Monte Sole"
+        },
+        "sole-fruit-crate": {
+          "asset": "e58ecac5-cb22-4069-814b-86dc48c54d00@2",
+          "classes": [
+            "interactive",
+            "collision"
+          ],
+          "track": "Monte Sole"
+        },
+        "sole-hillside-parapet": {
+          "asset": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1",
+          "track": "Monte Sole"
+        },
+        "sole-lower-arcade": {
+          "asset": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1",
+          "track": "Monte Sole"
+        },
+        "sole-piazza-bench": {
+          "asset": "a6912822-3d3f-4ed6-8aee-8588af4b205c@2",
+          "track": "Monte Sole"
+        },
+        "sole-piazza-bollard": {
+          "asset": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1",
+          "track": "Monte Sole"
+        },
+        "sole-piazza-lamp": {
+          "asset": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+          "track": "Monte Sole"
+        },
+        "sole-produce-cart": {
+          "asset": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1",
+          "track": "Monte Sole"
+        },
+        "sole-road-chevron": {
+          "asset": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2",
+          "track": "Monte Sole"
+        },
+        "sole-scooter": {
+          "asset": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+          "track": "Monte Sole"
+        },
+        "sole-summit-campanile": {
+          "asset": "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1",
+          "track": "Monte Sole"
+        },
+        "sole-terracotta-villa": {
+          "asset": "ac32c321-4f77-4299-a60b-0221394581af@1",
+          "track": "Monte Sole"
+        },
+        "sole-tricolore-pennants": {
+          "asset": "129d4549-50a1-4c28-96b5-3df0dc951025@1",
+          "track": "Monte Sole"
+        },
+        "sole-vineyard-row": {
+          "asset": "ca5b6fe7-be40-425b-b930-78b3efc1a564@1",
+          "track": "Monte Sole"
+        }
+      }
+    }
+  },
+  "version": 1
+}

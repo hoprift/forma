@@ -1,0 +1,62 @@
+{
+  "id": "a515ca7e-7137-449a-aa0f-0273a33b2224",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.58,
+          0
+        ],
+        "size": [
+          1,
+          1.14,
+          1
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.22,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.89,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Pirate Barrel",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#864723",
+      "#ffbf47",
+      "#183648"
+    ]
+  }
+}

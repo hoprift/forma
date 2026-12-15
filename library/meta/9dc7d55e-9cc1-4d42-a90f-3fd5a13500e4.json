@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9dc7d55e-9cc1-4d42-a90f-3fd5a13500e4",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 231–241",
+  "track": "Leipzig",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Dreistufige Böschung mit Formgehölz",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:30.796Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:17.517Z",
+  "updatedAt": "2026-12-15T07:23:30.856Z"
+}

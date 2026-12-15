@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "804b11e8-69aa-46b4-99ed-fcaf5c0afa2a",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 58–67",
+  "track": "Jungle",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Steg mit Bambusstützen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:18.716Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:10.124Z",
+  "updatedAt": "2026-12-15T07:32:18.790Z"
+}

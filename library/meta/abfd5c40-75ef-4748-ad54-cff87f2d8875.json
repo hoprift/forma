@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "abfd5c40-75ef-4748-ad54-cff87f2d8875",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 38–49",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Schutzdach der unteren Kühlhausspur mit einer Lichtleiste.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:59.216Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:22.532Z",
+  "updatedAt": "2026-12-15T09:57:59.319Z"
+}

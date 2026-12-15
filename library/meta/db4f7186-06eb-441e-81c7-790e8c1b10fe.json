@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "db4f7186-06eb-441e-81c7-790e8c1b10fe",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-springbok.js · 9–39",
+  "track": "Safari",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Stehend mit geschwungenem Gehörn",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:39.381Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.995Z",
+  "updatedAt": "2026-12-15T00:18:39.417Z"
+}

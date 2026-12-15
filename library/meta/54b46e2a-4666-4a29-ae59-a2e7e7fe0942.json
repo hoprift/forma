@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "54b46e2a-4666-4a29-ae59-a2e7e7fe0942",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "sectors.js · 105–107",
+  "track": "Dubai",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Blaues Positionslicht am Fahrbahnrand",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:28.256Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:20.643Z",
+  "updatedAt": "2026-12-15T08:08:28.331Z"
+}

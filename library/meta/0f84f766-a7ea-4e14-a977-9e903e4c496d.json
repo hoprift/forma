@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "0f84f766-a7ea-4e14-a977-9e903e4c496d",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "venues.js · 81–85,185–195,245",
+  "track": "Dubai",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Beschrifteter Teil der ersten Boutique mit farbiger Rückplatte.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:21.499Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:03.106Z",
+  "updatedAt": "2026-12-15T10:20:21.688Z"
+}

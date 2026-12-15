@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "0925f2ea-4f0b-48b8-8571-07a2589188f0",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 322–330",
+  "track": "Santorini",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einmastiges Segelboot mit gefaltetem weißen Segel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:16.167Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:55.313Z",
+  "updatedAt": "2026-12-15T08:50:16.277Z"
+}

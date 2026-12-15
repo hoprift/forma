@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b12adc2e-7286-40ee-98b3-2e063500fd43",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-bridges.js · 128–130",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Stahlbrücke der Straßenbahn mit durchgehenden Schienen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:43.489Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:59.190Z",
+  "updatedAt": "2026-12-15T08:35:43.587Z"
+}

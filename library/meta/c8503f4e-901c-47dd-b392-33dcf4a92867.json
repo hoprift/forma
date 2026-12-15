@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c8503f4e-901c-47dd-b392-33dcf4a92867",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 150–155",
+  "track": "Atlantis",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Innenwand der Schleuse mit zwei Lichtleisten.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:15.045Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:37.048Z",
+  "updatedAt": "2026-12-15T10:10:15.164Z"
+}

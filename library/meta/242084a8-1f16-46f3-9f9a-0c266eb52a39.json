@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "242084a8-1f16-46f3-9f9a-0c266eb52a39",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-streets.js · 67–74",
+  "track": "Leipzig",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Acht Leuchten am Messingkranz",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:55.756Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.870Z",
+  "updatedAt": "2026-12-15T07:50:55.860Z"
+}

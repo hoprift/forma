@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a5e4c3b6-753a-40b4-829c-a561c9cb7bb5",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 117–120, 202–205",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Seitliche Einlassöffnung mit drei Kiemen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:09:56.664Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:34.541Z",
+  "updatedAt": "2026-12-15T10:09:56.791Z"
+}

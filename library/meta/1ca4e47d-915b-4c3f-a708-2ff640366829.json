@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1ca4e47d-915b-4c3f-a708-2ff640366829",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 52–58",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eigenständiges Kranfundament mit 25,9 m langer Anlegekante und exemplarischer Höhe.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:47.949Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:06.388Z",
+  "updatedAt": "2026-12-15T09:26:48.057Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "15f691fa-e8d5-48f9-953a-5b0d18a58139",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "scene-life.js · 269–315",
+  "track": "Port",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Hafenstapler mit breiter Plattform in Transportstellung, Ladung separat.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:50.635Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:06.791Z",
+  "updatedAt": "2026-12-15T09:26:50.744Z"
+}

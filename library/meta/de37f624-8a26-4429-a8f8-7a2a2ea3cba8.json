@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "de37f624-8a26-4429-a8f8-7a2a2ea3cba8",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "rio-coast.js · 17–30",
+  "track": "Rio",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zehn zweifarbige Segmente",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:28.578Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.198Z",
+  "updatedAt": "2026-12-15T07:41:28.650Z"
+}

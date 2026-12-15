@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "95019173-de2b-43cb-a29a-2601ad829c8c",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 86–103",
+  "track": "Sole",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Viergeschossiger Wohnblock am Stadtrand, ohne Balkone.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:47.501Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:22.107Z",
+  "updatedAt": "2026-12-15T09:43:47.619Z"
+}

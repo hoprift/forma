@@ -1,0 +1,654 @@
+{
+  "assets": {
+    "047d3943-3c98-484d-b92a-4787f0eed94f@2": {
+      "id": "047d3943-3c98-484d-b92a-4787f0eed94f",
+      "lods": [
+        "assets/047d3943-3c98-484d-b92a-4787f0eed94f-v2/lod0.glb",
+        "assets/047d3943-3c98-484d-b92a-4787f0eed94f-v2/lod1.glb",
+        "assets/047d3943-3c98-484d-b92a-4787f0eed94f-v2/lod2.glb"
+      ],
+      "name": "Sole Cafe Chair",
+      "revision": 2,
+      "size": [
+        0.72,
+        1.31,
+        0.7
+      ],
+      "triangles": 284
+    },
+    "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2": {
+      "id": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad",
+      "lods": [
+        "assets/0568cdf7-f0f1-4929-a2a5-de3e522f46ad-v2/lod0.glb",
+        "assets/0568cdf7-f0f1-4929-a2a5-de3e522f46ad-v2/lod1.glb",
+        "assets/0568cdf7-f0f1-4929-a2a5-de3e522f46ad-v2/lod2.glb"
+      ],
+      "name": "Sole Cafe Set",
+      "revision": 2,
+      "size": [
+        4.5,
+        3.82,
+        4.5
+      ],
+      "triangles": 976
+    },
+    "129d4549-50a1-4c28-96b5-3df0dc951025@1": {
+      "id": "129d4549-50a1-4c28-96b5-3df0dc951025",
+      "lods": [
+        "assets/129d4549-50a1-4c28-96b5-3df0dc951025-v1/lod0.glb",
+        "assets/129d4549-50a1-4c28-96b5-3df0dc951025-v1/lod1.glb",
+        "assets/129d4549-50a1-4c28-96b5-3df0dc951025-v1/lod2.glb"
+      ],
+      "name": "Sole Tricolore Pennants",
+      "revision": 1,
+      "size": [
+        34,
+        1.4,
+        0.24
+      ],
+      "triangles": 272
+    },
+    "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1": {
+      "id": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48",
+      "lods": [
+        "assets/1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48-v1/lod0.glb",
+        "assets/1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48-v1/lod1.glb",
+        "assets/1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48-v1/lod2.glb"
+      ],
+      "name": "Sole Hillside Parapet",
+      "revision": 1,
+      "size": [
+        4.93,
+        2.55,
+        1.11
+      ],
+      "triangles": 108
+    },
+    "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2": {
+      "id": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d",
+      "lods": [
+        "assets/1e3bee55-9289-4c7b-8c7e-b97dd13ed25d-v2/lod0.glb",
+        "assets/1e3bee55-9289-4c7b-8c7e-b97dd13ed25d-v2/lod1.glb",
+        "assets/1e3bee55-9289-4c7b-8c7e-b97dd13ed25d-v2/lod2.glb"
+      ],
+      "name": "Sole Road Chevron",
+      "revision": 2,
+      "size": [
+        2.56,
+        0.09,
+        1.69
+      ],
+      "triangles": 120
+    },
+    "25f2382d-efb4-4bb8-90c1-ed795b110431@1": {
+      "id": "25f2382d-efb4-4bb8-90c1-ed795b110431",
+      "lods": [
+        "assets/25f2382d-efb4-4bb8-90c1-ed795b110431-v1/lod0.glb",
+        "assets/25f2382d-efb4-4bb8-90c1-ed795b110431-v1/lod1.glb",
+        "assets/25f2382d-efb4-4bb8-90c1-ed795b110431-v1/lod2.glb"
+      ],
+      "name": "Sole Festival Fountain",
+      "revision": 1,
+      "size": [
+        17.92,
+        6.28,
+        18
+      ],
+      "triangles": 1688
+    },
+    "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1": {
+      "id": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298",
+      "lods": [
+        "assets/2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298-v1/lod0.glb",
+        "assets/2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298-v1/lod1.glb",
+        "assets/2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298-v1/lod2.glb"
+      ],
+      "name": "Sole Cable Tower",
+      "revision": 1,
+      "size": [
+        13.28,
+        35.08,
+        3.46
+      ],
+      "triangles": 400
+    },
+    "3513a1ae-9b2f-41f7-b230-be10f695c41f@1": {
+      "id": "3513a1ae-9b2f-41f7-b230-be10f695c41f",
+      "lods": [
+        "assets/3513a1ae-9b2f-41f7-b230-be10f695c41f-v1/lod0.glb",
+        "assets/3513a1ae-9b2f-41f7-b230-be10f695c41f-v1/lod1.glb",
+        "assets/3513a1ae-9b2f-41f7-b230-be10f695c41f-v1/lod2.glb"
+      ],
+      "name": "Sole Balcony",
+      "revision": 1,
+      "size": [
+        13,
+        1.22,
+        1.62
+      ],
+      "triangles": 168
+    },
+    "3571c151-3b93-4701-91bb-8b9789e6bbd6@2": {
+      "id": "3571c151-3b93-4701-91bb-8b9789e6bbd6",
+      "lods": [
+        "assets/3571c151-3b93-4701-91bb-8b9789e6bbd6-v2/lod0.glb",
+        "assets/3571c151-3b93-4701-91bb-8b9789e6bbd6-v2/lod1.glb",
+        "assets/3571c151-3b93-4701-91bb-8b9789e6bbd6-v2/lod2.glb"
+      ],
+      "name": "Sole Flower Box",
+      "revision": 2,
+      "size": [
+        1.34,
+        1.83,
+        4.23
+      ],
+      "triangles": 792
+    },
+    "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1": {
+      "id": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27",
+      "lods": [
+        "assets/433f36fa-20f2-40e9-ba5a-fec6b9b01f27-v1/lod0.glb",
+        "assets/433f36fa-20f2-40e9-ba5a-fec6b9b01f27-v1/lod1.glb",
+        "assets/433f36fa-20f2-40e9-ba5a-fec6b9b01f27-v1/lod2.glb"
+      ],
+      "name": "Mercato Roof Truss",
+      "revision": 1,
+      "size": [
+        44.5,
+        16.05,
+        9.98
+      ],
+      "triangles": 220
+    },
+    "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1": {
+      "id": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791",
+      "lods": [
+        "assets/4ba0e36a-55e1-459a-8c1e-dbe0fc289791-v1/lod0.glb",
+        "assets/4ba0e36a-55e1-459a-8c1e-dbe0fc289791-v1/lod1.glb",
+        "assets/4ba0e36a-55e1-459a-8c1e-dbe0fc289791-v1/lod2.glb"
+      ],
+      "name": "Sole Lower Arcade",
+      "revision": 1,
+      "size": [
+        14.45,
+        9.56,
+        12.35
+      ],
+      "triangles": 336
+    },
+    "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1": {
+      "id": "7ecbc029-6b78-47f2-b299-d7db9442a6d7",
+      "lods": [
+        "assets/7ecbc029-6b78-47f2-b299-d7db9442a6d7-v1/lod0.glb",
+        "assets/7ecbc029-6b78-47f2-b299-d7db9442a6d7-v1/lod1.glb",
+        "assets/7ecbc029-6b78-47f2-b299-d7db9442a6d7-v1/lod2.glb"
+      ],
+      "name": "Sole Summit Campanile",
+      "revision": 1,
+      "size": [
+        16.17,
+        58.12,
+        17
+      ],
+      "triangles": 532
+    },
+    "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1": {
+      "id": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be",
+      "lods": [
+        "assets/7f8d07d2-6ce6-488d-a9b3-bd0f39d495be-v1/lod0.glb",
+        "assets/7f8d07d2-6ce6-488d-a9b3-bd0f39d495be-v1/lod1.glb",
+        "assets/7f8d07d2-6ce6-488d-a9b3-bd0f39d495be-v1/lod2.glb"
+      ],
+      "name": "Sole Piazza Bollard",
+      "revision": 1,
+      "size": [
+        0.54,
+        1.03,
+        0.54
+      ],
+      "triangles": 92
+    },
+    "81588a28-4067-4096-b0db-8b61482869fb@1": {
+      "id": "81588a28-4067-4096-b0db-8b61482869fb",
+      "lods": [
+        "assets/81588a28-4067-4096-b0db-8b61482869fb-v1/lod0.glb",
+        "assets/81588a28-4067-4096-b0db-8b61482869fb-v1/lod1.glb",
+        "assets/81588a28-4067-4096-b0db-8b61482869fb-v1/lod2.glb"
+      ],
+      "name": "Sole Aerial Tram",
+      "revision": 1,
+      "size": [
+        7.4,
+        9.13,
+        4.4
+      ],
+      "triangles": 328
+    },
+    "84abf237-e63a-4b50-ada2-c838ed1832bc@1": {
+      "id": "84abf237-e63a-4b50-ada2-c838ed1832bc",
+      "lods": [
+        "assets/84abf237-e63a-4b50-ada2-c838ed1832bc-v1/lod0.glb",
+        "assets/84abf237-e63a-4b50-ada2-c838ed1832bc-v1/lod1.glb",
+        "assets/84abf237-e63a-4b50-ada2-c838ed1832bc-v1/lod2.glb"
+      ],
+      "name": "Mercato Hanging Lantern",
+      "revision": 1,
+      "size": [
+        1.5,
+        2.18,
+        1.58
+      ],
+      "triangles": 1420
+    },
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2": {
+      "id": "86a048e8-2173-46e8-b1f9-38fbe833a7dd",
+      "lods": [
+        "assets/86a048e8-2173-46e8-b1f9-38fbe833a7dd-v2/lod0.glb",
+        "assets/86a048e8-2173-46e8-b1f9-38fbe833a7dd-v2/lod1.glb",
+        "assets/86a048e8-2173-46e8-b1f9-38fbe833a7dd-v2/lod2.glb"
+      ],
+      "name": "Sole Piazza Lamp",
+      "revision": 2,
+      "size": [
+        1.2,
+        6.62,
+        1.22
+      ],
+      "triangles": 768
+    },
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2": {
+      "id": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed",
+      "lods": [
+        "assets/97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed-v2/lod0.glb",
+        "assets/97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed-v2/lod1.glb",
+        "assets/97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed-v2/lod2.glb"
+      ],
+      "name": "Sole Scooter",
+      "revision": 2,
+      "size": [
+        1.07,
+        1.74,
+        2.34
+      ],
+      "triangles": 1276
+    },
+    "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2": {
+      "id": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58",
+      "lods": [
+        "assets/9d8265d8-0ac7-48be-b0c4-5d15c7731f58-v2/lod0.glb",
+        "assets/9d8265d8-0ac7-48be-b0c4-5d15c7731f58-v2/lod1.glb",
+        "assets/9d8265d8-0ac7-48be-b0c4-5d15c7731f58-v2/lod2.glb"
+      ],
+      "name": "Sole Cafe Table",
+      "revision": 2,
+      "size": [
+        4.5,
+        3.82,
+        4.5
+      ],
+      "triangles": 736
+    },
+    "a6912822-3d3f-4ed6-8aee-8588af4b205c@2": {
+      "id": "a6912822-3d3f-4ed6-8aee-8588af4b205c",
+      "lods": [
+        "assets/a6912822-3d3f-4ed6-8aee-8588af4b205c-v2/lod0.glb",
+        "assets/a6912822-3d3f-4ed6-8aee-8588af4b205c-v2/lod1.glb",
+        "assets/a6912822-3d3f-4ed6-8aee-8588af4b205c-v2/lod2.glb"
+      ],
+      "name": "Sole Piazza Bench",
+      "revision": 2,
+      "size": [
+        1.03,
+        1.5,
+        3.4
+      ],
+      "triangles": 564
+    },
+    "ac32c321-4f77-4299-a60b-0221394581af@1": {
+      "id": "ac32c321-4f77-4299-a60b-0221394581af",
+      "lods": [
+        "assets/ac32c321-4f77-4299-a60b-0221394581af-v1/lod0.glb",
+        "assets/ac32c321-4f77-4299-a60b-0221394581af-v1/lod1.glb",
+        "assets/ac32c321-4f77-4299-a60b-0221394581af-v1/lod2.glb"
+      ],
+      "name": "Sole Terracotta Villa",
+      "revision": 1,
+      "size": [
+        17.3,
+        11.64,
+        19.37
+      ],
+      "triangles": 740
+    },
+    "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1": {
+      "id": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75",
+      "lods": [
+        "assets/c1208e3f-0af3-4c58-b45d-0e40d1cb4d75-v1/lod0.glb",
+        "assets/c1208e3f-0af3-4c58-b45d-0e40d1cb4d75-v1/lod1.glb",
+        "assets/c1208e3f-0af3-4c58-b45d-0e40d1cb4d75-v1/lod2.glb"
+      ],
+      "name": "Sole Produce Cart",
+      "revision": 1,
+      "size": [
+        4.16,
+        3.24,
+        1.96
+      ],
+      "triangles": 1308
+    },
+    "ca5b6fe7-be40-425b-b930-78b3efc1a564@1": {
+      "id": "ca5b6fe7-be40-425b-b930-78b3efc1a564",
+      "lods": [
+        "assets/ca5b6fe7-be40-425b-b930-78b3efc1a564-v1/lod0.glb",
+        "assets/ca5b6fe7-be40-425b-b930-78b3efc1a564-v1/lod1.glb",
+        "assets/ca5b6fe7-be40-425b-b930-78b3efc1a564-v1/lod2.glb"
+      ],
+      "name": "Sole Vineyard Row",
+      "revision": 1,
+      "size": [
+        7.54,
+        2.35,
+        2.39
+      ],
+      "triangles": 460
+    },
+    "e58ecac5-cb22-4069-814b-86dc48c54d00@2": {
+      "id": "e58ecac5-cb22-4069-814b-86dc48c54d00",
+      "lods": [
+        "assets/e58ecac5-cb22-4069-814b-86dc48c54d00-v2/lod0.glb",
+        "assets/e58ecac5-cb22-4069-814b-86dc48c54d00-v2/lod1.glb",
+        "assets/e58ecac5-cb22-4069-814b-86dc48c54d00-v2/lod2.glb"
+      ],
+      "name": "Sole Fruit Crate",
+      "revision": 2,
+      "size": [
+        1.49,
+        1.04,
+        1.12
+      ],
+      "triangles": 1048
+    }
+  },
+  "clusters": {},
+  "format": "forma.runtime",
+  "lod": {
+    "cutoff": 210,
+    "far": 65,
+    "near": 24
+  },
+  "names": {
+    "047d3943-3c98-484d-b92a-4787f0eed94f": "047d3943-3c98-484d-b92a-4787f0eed94f@2",
+    "047d3943-3c98-484d-b92a-4787f0eed94f@2": "047d3943-3c98-484d-b92a-4787f0eed94f@2",
+    "0568cdf7-f0f1-4929-a2a5-de3e522f46ad": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2",
+    "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2",
+    "129d4549-50a1-4c28-96b5-3df0dc951025": "129d4549-50a1-4c28-96b5-3df0dc951025@1",
+    "129d4549-50a1-4c28-96b5-3df0dc951025@1": "129d4549-50a1-4c28-96b5-3df0dc951025@1",
+    "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1",
+    "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1",
+    "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2",
+    "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2",
+    "25f2382d-efb4-4bb8-90c1-ed795b110431": "25f2382d-efb4-4bb8-90c1-ed795b110431@1",
+    "25f2382d-efb4-4bb8-90c1-ed795b110431@1": "25f2382d-efb4-4bb8-90c1-ed795b110431@1",
+    "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1",
+    "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1",
+    "3513a1ae-9b2f-41f7-b230-be10f695c41f": "3513a1ae-9b2f-41f7-b230-be10f695c41f@1",
+    "3513a1ae-9b2f-41f7-b230-be10f695c41f@1": "3513a1ae-9b2f-41f7-b230-be10f695c41f@1",
+    "3571c151-3b93-4701-91bb-8b9789e6bbd6": "3571c151-3b93-4701-91bb-8b9789e6bbd6@2",
+    "3571c151-3b93-4701-91bb-8b9789e6bbd6@2": "3571c151-3b93-4701-91bb-8b9789e6bbd6@2",
+    "433f36fa-20f2-40e9-ba5a-fec6b9b01f27": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1",
+    "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1",
+    "4ba0e36a-55e1-459a-8c1e-dbe0fc289791": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1",
+    "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1",
+    "7ecbc029-6b78-47f2-b299-d7db9442a6d7": "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1",
+    "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1": "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1",
+    "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1",
+    "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1",
+    "81588a28-4067-4096-b0db-8b61482869fb": "81588a28-4067-4096-b0db-8b61482869fb@1",
+    "81588a28-4067-4096-b0db-8b61482869fb@1": "81588a28-4067-4096-b0db-8b61482869fb@1",
+    "84abf237-e63a-4b50-ada2-c838ed1832bc": "84abf237-e63a-4b50-ada2-c838ed1832bc@1",
+    "84abf237-e63a-4b50-ada2-c838ed1832bc@1": "84abf237-e63a-4b50-ada2-c838ed1832bc@1",
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+    "9d8265d8-0ac7-48be-b0c4-5d15c7731f58": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2",
+    "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2",
+    "a6912822-3d3f-4ed6-8aee-8588af4b205c": "a6912822-3d3f-4ed6-8aee-8588af4b205c@2",
+    "a6912822-3d3f-4ed6-8aee-8588af4b205c@2": "a6912822-3d3f-4ed6-8aee-8588af4b205c@2",
+    "ac32c321-4f77-4299-a60b-0221394581af": "ac32c321-4f77-4299-a60b-0221394581af@1",
+    "ac32c321-4f77-4299-a60b-0221394581af@1": "ac32c321-4f77-4299-a60b-0221394581af@1",
+    "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1",
+    "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1",
+    "ca5b6fe7-be40-425b-b930-78b3efc1a564": "ca5b6fe7-be40-425b-b930-78b3efc1a564@1",
+    "ca5b6fe7-be40-425b-b930-78b3efc1a564@1": "ca5b6fe7-be40-425b-b930-78b3efc1a564@1",
+    "e58ecac5-cb22-4069-814b-86dc48c54d00": "e58ecac5-cb22-4069-814b-86dc48c54d00@2",
+    "e58ecac5-cb22-4069-814b-86dc48c54d00@2": "e58ecac5-cb22-4069-814b-86dc48c54d00@2"
+  },
+  "props": {
+    "mercato-hanging-lantern": {
+      "asset": "84abf237-e63a-4b50-ada2-c838ed1832bc@1",
+      "track": "Monte Sole"
+    },
+    "mercato-roof-truss": {
+      "asset": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1",
+      "track": "Monte Sole"
+    },
+    "sole-aerial-tram": {
+      "asset": "81588a28-4067-4096-b0db-8b61482869fb@1",
+      "track": "Monte Sole"
+    },
+    "sole-balcony": {
+      "asset": "3513a1ae-9b2f-41f7-b230-be10f695c41f@1",
+      "track": "Monte Sole"
+    },
+    "sole-cable-tower": {
+      "asset": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1",
+      "track": "Monte Sole"
+    },
+    "sole-cafe-chair": {
+      "asset": "047d3943-3c98-484d-b92a-4787f0eed94f@2",
+      "track": "Monte Sole"
+    },
+    "sole-cafe-set": {
+      "asset": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2",
+      "track": "Monte Sole"
+    },
+    "sole-cafe-table": {
+      "asset": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2",
+      "track": "Monte Sole"
+    },
+    "sole-festival-fountain": {
+      "asset": "25f2382d-efb4-4bb8-90c1-ed795b110431@1",
+      "track": "Monte Sole"
+    },
+    "sole-flower-box": {
+      "asset": "3571c151-3b93-4701-91bb-8b9789e6bbd6@2",
+      "track": "Monte Sole"
+    },
+    "sole-fruit-crate": {
+      "asset": "e58ecac5-cb22-4069-814b-86dc48c54d00@2",
+      "classes": [
+        "interactive",
+        "collision"
+      ],
+      "track": "Monte Sole"
+    },
+    "sole-hillside-parapet": {
+      "asset": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1",
+      "track": "Monte Sole"
+    },
+    "sole-lower-arcade": {
+      "asset": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1",
+      "track": "Monte Sole"
+    },
+    "sole-piazza-bench": {
+      "asset": "a6912822-3d3f-4ed6-8aee-8588af4b205c@2",
+      "track": "Monte Sole"
+    },
+    "sole-piazza-bollard": {
+      "asset": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1",
+      "track": "Monte Sole"
+    },
+    "sole-piazza-lamp": {
+      "asset": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+      "track": "Monte Sole"
+    },
+    "sole-produce-cart": {
+      "asset": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1",
+      "track": "Monte Sole"
+    },
+    "sole-road-chevron": {
+      "asset": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2",
+      "track": "Monte Sole"
+    },
+    "sole-scooter": {
+      "asset": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+      "track": "Monte Sole"
+    },
+    "sole-summit-campanile": {
+      "asset": "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1",
+      "track": "Monte Sole"
+    },
+    "sole-terracotta-villa": {
+      "asset": "ac32c321-4f77-4299-a60b-0221394581af@1",
+      "track": "Monte Sole"
+    },
+    "sole-tricolore-pennants": {
+      "asset": "129d4549-50a1-4c28-96b5-3df0dc951025@1",
+      "track": "Monte Sole"
+    },
+    "sole-vineyard-row": {
+      "asset": "ca5b6fe7-be40-425b-b930-78b3efc1a564@1",
+      "track": "Monte Sole"
+    }
+  },
+  "tracks": {
+    "Monte Sole": {
+      "assets": [
+        "047d3943-3c98-484d-b92a-4787f0eed94f@2",
+        "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2",
+        "129d4549-50a1-4c28-96b5-3df0dc951025@1",
+        "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1",
+        "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2",
+        "25f2382d-efb4-4bb8-90c1-ed795b110431@1",
+        "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1",
+        "3513a1ae-9b2f-41f7-b230-be10f695c41f@1",
+        "3571c151-3b93-4701-91bb-8b9789e6bbd6@2",
+        "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1",
+        "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1",
+        "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1",
+        "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1",
+        "81588a28-4067-4096-b0db-8b61482869fb@1",
+        "84abf237-e63a-4b50-ada2-c838ed1832bc@1",
+        "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+        "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+        "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2",
+        "a6912822-3d3f-4ed6-8aee-8588af4b205c@2",
+        "ac32c321-4f77-4299-a60b-0221394581af@1",
+        "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1",
+        "ca5b6fe7-be40-425b-b930-78b3efc1a564@1",
+        "e58ecac5-cb22-4069-814b-86dc48c54d00@2"
+      ],
+      "clusters": [],
+      "props": {
+        "mercato-hanging-lantern": {
+          "asset": "84abf237-e63a-4b50-ada2-c838ed1832bc@1",
+          "track": "Monte Sole"
+        },
+        "mercato-roof-truss": {
+          "asset": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27@1",
+          "track": "Monte Sole"
+        },
+        "sole-aerial-tram": {
+          "asset": "81588a28-4067-4096-b0db-8b61482869fb@1",
+          "track": "Monte Sole"
+        },
+        "sole-balcony": {
+          "asset": "3513a1ae-9b2f-41f7-b230-be10f695c41f@1",
+          "track": "Monte Sole"
+        },
+        "sole-cable-tower": {
+          "asset": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298@1",
+          "track": "Monte Sole"
+        },
+        "sole-cafe-chair": {
+          "asset": "047d3943-3c98-484d-b92a-4787f0eed94f@2",
+          "track": "Monte Sole"
+        },
+        "sole-cafe-set": {
+          "asset": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad@2",
+          "track": "Monte Sole"
+        },
+        "sole-cafe-table": {
+          "asset": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58@2",
+          "track": "Monte Sole"
+        },
+        "sole-festival-fountain": {
+          "asset": "25f2382d-efb4-4bb8-90c1-ed795b110431@1",
+          "track": "Monte Sole"
+        },
+        "sole-flower-box": {
+          "asset": "3571c151-3b93-4701-91bb-8b9789e6bbd6@2",
+          "track": "Monte Sole"
+        },
+        "sole-fruit-crate": {
+          "asset": "e58ecac5-cb22-4069-814b-86dc48c54d00@2",
+          "classes": [
+            "interactive",
+            "collision"
+          ],
+          "track": "Monte Sole"
+        },
+        "sole-hillside-parapet": {
+          "asset": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48@1",
+          "track": "Monte Sole"
+        },
+        "sole-lower-arcade": {
+          "asset": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791@1",
+          "track": "Monte Sole"
+        },
+        "sole-piazza-bench": {
+          "asset": "a6912822-3d3f-4ed6-8aee-8588af4b205c@2",
+          "track": "Monte Sole"
+        },
+        "sole-piazza-bollard": {
+          "asset": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be@1",
+          "track": "Monte Sole"
+        },
+        "sole-piazza-lamp": {
+          "asset": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+          "track": "Monte Sole"
+        },
+        "sole-produce-cart": {
+          "asset": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75@1",
+          "track": "Monte Sole"
+        },
+        "sole-road-chevron": {
+          "asset": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d@2",
+          "track": "Monte Sole"
+        },
+        "sole-scooter": {
+          "asset": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+          "track": "Monte Sole"
+        },
+        "sole-summit-campanile": {
+          "asset": "7ecbc029-6b78-47f2-b299-d7db9442a6d7@1",
+          "track": "Monte Sole"
+        },
+        "sole-terracotta-villa": {
+          "asset": "ac32c321-4f77-4299-a60b-0221394581af@1",
+          "track": "Monte Sole"
+        },
+        "sole-tricolore-pennants": {
+          "asset": "129d4549-50a1-4c28-96b5-3df0dc951025@1",
+          "track": "Monte Sole"
+        },
+        "sole-vineyard-row": {
+          "asset": "ca5b6fe7-be40-425b-b930-78b3efc1a564@1",
+          "track": "Monte Sole"
+        }
+      }
+    }
+  },
+  "version": 1
+}

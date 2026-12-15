@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "20ac558a-1ebb-4afc-8624-9630cb98128d",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 316–323",
+  "track": "Leipzig",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Flache Blütenreihe an der Innenkurve.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:45.209Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:05.848Z",
+  "updatedAt": "2026-12-15T09:26:45.322Z"
+}

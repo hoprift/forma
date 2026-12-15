@@ -1,0 +1,188 @@
+{
+  "id": "9d504842-a0a0-4118-b476-c32cba0147ca",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          12,
+          0
+        ],
+        "size": [
+          16,
+          24,
+          16
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          17,
+          0
+        ],
+        "size": [
+          18,
+          1.7,
+          18
+        ],
+        "color": "#fff7e2"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          23,
+          0
+        ],
+        "size": [
+          18,
+          1.7,
+          18
+        ],
+        "color": "#fff7e2"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          18.1,
+          0
+        ],
+        "size": [
+          18.18,
+          0.54,
+          18.18
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          24.1,
+          0
+        ],
+        "size": [
+          18.18,
+          0.54,
+          18.18
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          20,
+          0
+        ],
+        "size": [
+          16.48,
+          4,
+          16.48
+        ],
+        "color": "#1595ab"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.786,
+          0
+        ],
+        "size": [
+          17.4,
+          1.572,
+          17.4
+        ],
+        "color": "#82969f"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          24,
+          0
+        ],
+        "size": [
+          17.46,
+          7.56,
+          17.46
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          6,
+          0,
+          0
+        ],
+        "at": [
+          -3,
+          27,
+          0
+        ],
+        "size": [
+          0.44,
+          8,
+          0.44
+        ],
+        "color": "#fff7e2"
+      },
+      {
+        "type": "sphere",
+        "repeat": 2,
+        "step": [
+          6,
+          0,
+          0
+        ],
+        "at": [
+          -3,
+          31,
+          0
+        ],
+        "size": [
+          1.11,
+          1.11,
+          1.11
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          8,
+          7.82
+        ],
+        "size": [
+          0.819,
+          15.77,
+          0.758
+        ],
+        "color": "#82969f"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Atlantis Research Drum",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#79faff",
+      "#e6aa45",
+      "#163248"
+    ]
+  }
+}

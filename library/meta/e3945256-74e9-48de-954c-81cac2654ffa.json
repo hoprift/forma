@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e3945256-74e9-48de-954c-81cac2654ffa",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "track.js · 145–157",
+  "track": "Coast",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sechs Meter langer Leitplankenabschnitt.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:32.824Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:05.935Z",
+  "updatedAt": "2026-12-15T09:11:32.940Z"
+}

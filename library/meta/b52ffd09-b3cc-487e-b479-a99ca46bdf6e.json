@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b52ffd09-b3cc-487e-b479-a99ca46bdf6e",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 111–126",
+  "track": "Jungle",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Stufenheiligtum ohne separate Maske",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:19.106Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:10.184Z",
+  "updatedAt": "2026-12-15T07:32:19.176Z"
+}

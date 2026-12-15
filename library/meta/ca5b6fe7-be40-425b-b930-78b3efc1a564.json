@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ca5b6fe7-be40-425b-b930-78b3efc1a564",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 168–177",
+  "track": "Sole",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rankgerüst mit Trauben",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:31.378Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.730Z",
+  "updatedAt": "2026-12-15T07:41:31.444Z"
+}

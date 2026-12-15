@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "09fe1bdd-9694-4098-954d-261cfcfd5698",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 243–246",
+  "track": "Atlantis",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kabinenwand des Oberdecks mit abgesetzter Fensterlaibung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:18.748Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:37.525Z",
+  "updatedAt": "2026-12-15T10:10:18.857Z"
+}

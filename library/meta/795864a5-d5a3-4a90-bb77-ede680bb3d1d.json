@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "795864a5-d5a3-4a90-bb77-ede680bb3d1d",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 110–113",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freistehender Marktstand mit Kupferdach",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:17.874Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:55.571Z",
+  "updatedAt": "2026-12-15T08:50:18.010Z"
+}

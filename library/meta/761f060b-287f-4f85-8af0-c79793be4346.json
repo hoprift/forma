@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "761f060b-287f-4f85-8af0-c79793be4346",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 185–190",
+  "track": "Vegas",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zwölf Meter hohe, freistehende Säule der Spielhalle mit Goldkapitell.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:23.300Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:28.710Z",
+  "updatedAt": "2026-12-15T09:44:23.433Z"
+}

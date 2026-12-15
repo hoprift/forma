@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6849f418-309c-42ed-bc5b-d4e6d8f5942a",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 71–79",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Empfangsgebäude der Transferbrücke",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:08.195Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:52.639Z",
+  "updatedAt": "2026-12-15T08:35:08.333Z"
+}

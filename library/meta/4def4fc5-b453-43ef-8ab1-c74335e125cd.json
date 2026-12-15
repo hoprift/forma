@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4def4fc5-b453-43ef-8ab1-c74335e125cd",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-city.js · 145–149",
+  "track": "Rio",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Flagge mit Raute und blauem Rundfeld",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:27.049Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:05.136Z",
+  "updatedAt": "2026-12-15T08:19:27.130Z"
+}

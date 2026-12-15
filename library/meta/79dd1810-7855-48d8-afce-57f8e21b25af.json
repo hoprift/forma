@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "79dd1810-7855-48d8-afce-57f8e21b25af",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 273–281",
+  "track": "Vegas",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier beleuchtete Sitzstufen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:16.450Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:09.704Z",
+  "updatedAt": "2026-12-15T07:32:16.508Z"
+}

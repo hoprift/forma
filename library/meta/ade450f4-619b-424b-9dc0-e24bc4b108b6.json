@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ade450f4-619b-424b-9dc0-e24bc4b108b6",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "districts/lava.js · 24–38, 51",
+  "track": "Lava",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Halle mit zwei Dachlüftern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:25.731Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:11.506Z",
+  "updatedAt": "2026-12-15T07:32:25.809Z"
+}

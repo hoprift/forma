@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "53788eae-6c58-4568-bf58-0da0db5d071a",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 34–56",
+  "track": "Pirate",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zweigeschossiges Geschäftshaus mit Markise",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:31.445Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:56.535Z",
+  "updatedAt": "2026-12-15T08:35:31.591Z"
+}

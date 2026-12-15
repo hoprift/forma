@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "88890bf0-19ae-4394-b720-1594f0be3d5e",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "landmarks.js · 18–28",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein 36-m-Feld mit Y-Stütze, verkürztes Fundament.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:39.687Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:59.488Z",
+  "updatedAt": "2026-12-15T08:50:39.795Z"
+}

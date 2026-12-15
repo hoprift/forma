@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "98725606-c744-4b00-be89-8c2c5929153f",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "sectors.js · 149–155",
+  "track": "Lava",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Glühende Pressplatte mit Kolben",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:32.465Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:21.225Z",
+  "updatedAt": "2026-12-15T08:08:32.538Z"
+}

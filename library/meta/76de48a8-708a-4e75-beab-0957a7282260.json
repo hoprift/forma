@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "76de48a8-708a-4e75-beab-0957a7282260",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "districts/dubai.js · 55–61",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Dachaufsatz mit Lamellen auf vier Seiten",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:43.653Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:24.755Z",
+  "updatedAt": "2026-12-15T07:41:43.734Z"
+}

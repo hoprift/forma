@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8cab8d91-f889-404c-a7aa-b46f79494196",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 244–245",
+  "track": "Jungle",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Abnehmbares Dach des Pfahlhauses mit umlaufender Stoffkante.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:13.083Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:36.807Z",
+  "updatedAt": "2026-12-15T10:10:13.198Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "06219239-f5a9-4f1d-9ecd-dd7d445c9be7",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 355–366",
+  "track": "Vegas",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Schachbrettsymbol statt Schrift",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:15.073Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:09.461Z",
+  "updatedAt": "2026-12-15T07:32:15.135Z"
+}

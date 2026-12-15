@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1a0d5499-ce5e-40bd-8f0e-c9bc22a93cd0",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "track.js · 224–260",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "24,6 × 20 m. Vier geneigte Felder bilden das Höhenprofil ab. Sprungrichtung −Z.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:28.343Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:05.221Z",
+  "updatedAt": "2026-12-15T09:11:28.458Z"
+}

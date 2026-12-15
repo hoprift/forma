@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "732f5c60-333a-490b-a206-a07fa244ac2a",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "junction.js · 139–144",
+  "track": "Alpine",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verschneiter Fels am Abzweig",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:35.628Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:21.670Z",
+  "updatedAt": "2026-12-15T08:08:35.705Z"
+}

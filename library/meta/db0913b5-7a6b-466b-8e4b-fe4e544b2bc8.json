@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "db0913b5-7a6b-466b-8e4b-fe4e544b2bc8",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-city.js · 186–194",
+  "track": "Rio",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Goldener Fußball auf einem Rundsockel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:28.232Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:05.363Z",
+  "updatedAt": "2026-12-15T08:19:28.316Z"
+}

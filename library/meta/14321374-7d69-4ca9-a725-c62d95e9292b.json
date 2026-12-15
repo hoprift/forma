@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "14321374-7d69-4ca9-a725-c62d95e9292b",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 148–151",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lenkrad mit drei Speichen und Nabenaufnahme.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:28.554Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:03.334Z",
+  "updatedAt": "2026-12-15T09:26:28.667Z"
+}

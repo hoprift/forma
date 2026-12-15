@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "94f7504e-e966-43a4-886e-0782827bce9c",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 219–229",
+  "track": "Medieval",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Offener Arkadengang",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:34.645Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:06.827Z",
+  "updatedAt": "2026-12-15T00:18:34.681Z"
+}

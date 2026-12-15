@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a0bfa41c-77d7-422d-87ae-40d7e17b28b9",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 211–219, 228–229",
+  "track": "Garage",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Dachkorb mit fünf Zusatzscheinwerfern.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:25.958Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:02.989Z",
+  "updatedAt": "2026-12-15T09:26:26.071Z"
+}

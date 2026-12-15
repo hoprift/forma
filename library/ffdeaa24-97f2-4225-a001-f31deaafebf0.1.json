@@ -1,0 +1,282 @@
+{
+  "id": "ffdeaa24-97f2-4225-a001-f31deaafebf0",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.475,
+          0
+        ],
+        "size": [
+          12,
+          0.95,
+          12
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.968,
+          0
+        ],
+        "size": [
+          11.28,
+          0.15,
+          11.28
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.54,
+          0
+        ],
+        "size": [
+          1.8,
+          5,
+          1.8
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          5.04,
+          0.55,
+          5.04
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          5.26,
+          0
+        ],
+        "size": [
+          4.7,
+          0.131,
+          4.7
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.233,
+          0
+        ],
+        "size": [
+          2.95,
+          0.416,
+          2.95
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          4.671,
+          0
+        ],
+        "size": [
+          2.77,
+          0.298,
+          2.77
+        ],
+        "color": "#e6aa45"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          2.078,
+          4.14
+        ],
+        "size": [
+          0.223,
+          2.156,
+          0.223
+        ],
+        "color": "#79faff"
+      },
+      {
+        "type": "sphere",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          3.156,
+          4.14
+        ],
+        "size": [
+          0.44,
+          0.491,
+          0.44
+        ],
+        "color": "#fff7e2"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          1.58431,
+          2.432,
+          3.82486
+        ],
+        "size": [
+          0.223,
+          2.864,
+          0.223
+        ],
+        "color": "#79faff"
+      },
+      {
+        "type": "sphere",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          1.58431,
+          3.864,
+          3.82486
+        ],
+        "size": [
+          0.44,
+          0.491,
+          0.44
+        ],
+        "color": "#fff7e2"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          2.92742,
+          2.786,
+          2.92742
+        ],
+        "size": [
+          0.223,
+          3.572,
+          0.223
+        ],
+        "color": "#79faff"
+      },
+      {
+        "type": "sphere",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          2.92742,
+          4.572,
+          2.92742
+        ],
+        "size": [
+          0.44,
+          0.491,
+          0.44
+        ],
+        "color": "#fff7e2"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          3.82486,
+          3.14,
+          1.58431
+        ],
+        "size": [
+          0.223,
+          4.28,
+          0.223
+        ],
+        "color": "#79faff"
+      },
+      {
+        "type": "sphere",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          3.82486,
+          5.28,
+          1.58431
+        ],
+        "size": [
+          0.44,
+          0.491,
+          0.44
+        ],
+        "color": "#fff7e2"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.464,
+            0
+          ],
+          [
+            0.217,
+            4.7
+          ],
+          [
+            0.401,
+            5.24
+          ],
+          [
+            0,
+            5.71
+          ]
+        ],
+        "at": [
+          0,
+          5.28,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": "#79faff"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Leipzig Copper Fountain",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fff0cc",
+      "#367870",
+      "#29b6d2"
+    ]
+  }
+}

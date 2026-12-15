@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b78ae8cc-716d-4fb8-9cdf-87aaeba36fb6",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 107–114",
+  "track": "Pirate",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Laufkatze am Querbalken mit zwei kurzen Seilenden, ohne Last.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:04.860Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:35.580Z",
+  "updatedAt": "2026-12-15T10:10:04.978Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d14e7623-9ccb-4cd5-b29d-43d326712a4b",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "adventure.js · 73–86",
+  "track": "Alpine",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Intakte Eissperre",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:39.270Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:24.046Z",
+  "updatedAt": "2026-12-15T07:41:39.358Z"
+}

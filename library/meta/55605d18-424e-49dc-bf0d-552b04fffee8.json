@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "55605d18-424e-49dc-bf0d-552b04fffee8",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "crossings.js · 155–156",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein 40-m-Seitenholm mit dreizehn Stoßblöcken.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:18.040Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:27.868Z",
+  "updatedAt": "2026-12-15T09:44:18.193Z"
+}

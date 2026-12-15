@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8ffed857-3cf5-4d41-9aa5-98da859c4c18",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "venues.js · 80–85,110",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sieben Paneele aus dem Obergeschoss der Ladenzeile.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:18.434Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:02.863Z",
+  "updatedAt": "2026-12-15T10:20:18.567Z"
+}

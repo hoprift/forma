@@ -1,0 +1,11 @@
+{
+    "patch": {
+        "name": "Riviera Stop",
+        "parts": [
+            { "type": "bench", "at": [0, 0, 0] },
+            { "type": "lamp", "at": [2.3, 0, -0.5] },
+            { "type": "pot", "at": [-2.4, 0, 0] },
+            { "type": "box", "at": [0, -0.08, 0], "size": [6.4, 0.16, 2.4], "color": "#d4b68a" }
+        ]
+    }
+}

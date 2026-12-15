@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "efc9e8a4-f476-4727-909d-44b4e28b264f",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-bridges.js · 153–158",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Neun Meter langes Anlegemodul für den separaten Poller.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:20.805Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:28.257Z",
+  "updatedAt": "2026-12-15T09:44:21.049Z"
+}

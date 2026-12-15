@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3c9c5284-fab8-491c-8b9c-86f1ec40bf13",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 117–125",
+  "track": "Pirate",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verkaufsfront entlang X, ohne Kaimauer.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:35.420Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:58.713Z",
+  "updatedAt": "2026-12-15T08:50:35.530Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "92de34ad-1148-4ed0-aee5-49710ddb1531",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "workshop.js · 68–76",
+  "track": "Garage",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sechs Auszüge mit Griffleisten und Arbeitsplatte",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:13.895Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:03.058Z",
+  "updatedAt": "2026-12-15T08:19:13.978Z"
+}

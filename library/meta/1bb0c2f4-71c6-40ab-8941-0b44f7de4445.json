@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1bb0c2f4-71c6-40ab-8941-0b44f7de4445",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 285–293",
+  "track": "Medieval",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Neun Bahnen Leinen, sieben Fächer mit Äpfeln.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:27.440Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:05.072Z",
+  "updatedAt": "2026-12-15T09:11:27.560Z"
+}

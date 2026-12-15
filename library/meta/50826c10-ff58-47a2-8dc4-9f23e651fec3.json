@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "50826c10-ff58-47a2-8dc4-9f23e651fec3",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-carnaval.js · 33–41",
+  "track": "Rio",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rollender Unterbau der beiden Festwagen ohne Figuren und Fächer.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:14.037Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:24.797Z",
+  "updatedAt": "2026-12-15T09:58:14.144Z"
+}

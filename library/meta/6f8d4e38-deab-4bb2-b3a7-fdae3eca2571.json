@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6f8d4e38-deab-4bb2-b3a7-fdae3eca2571",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-bridges.js · 29–48",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sechs Meter langer Brückenrand mit gestuftem blauen Abschluss.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:22.146Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:28.450Z",
+  "updatedAt": "2026-12-15T09:44:22.271Z"
+}

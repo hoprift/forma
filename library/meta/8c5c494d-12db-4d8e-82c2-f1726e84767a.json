@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8c5c494d-12db-4d8e-82c2-f1726e84767a",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 57–82",
+  "track": "Safari",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Veranda mit Stufen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:40.130Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.196Z",
+  "updatedAt": "2026-12-15T00:18:40.167Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "39a6d6d3-0db1-47db-8c2a-600a1f547252",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "events.js · 78–101,154–157",
+  "track": "Circuit",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Statische Momentaufnahme der Tick-Anzeige, passend zum Zielbogen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:13.452Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:02.353Z",
+  "updatedAt": "2026-12-15T10:20:13.595Z"
+}

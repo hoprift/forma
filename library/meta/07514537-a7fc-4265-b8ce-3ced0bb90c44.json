@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "07514537-a7fc-4265-b8ce-3ced0bb90c44",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-details.js · 276–281",
+  "track": "Rio",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzeln montierbares Grafikfeld des Wartehäuschens.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:48.789Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:21.127Z",
+  "updatedAt": "2026-12-15T09:57:48.899Z"
+}

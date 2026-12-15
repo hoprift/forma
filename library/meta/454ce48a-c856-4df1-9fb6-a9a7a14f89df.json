@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "454ce48a-c856-4df1-9fb6-a9a7a14f89df",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 42–46",
+  "track": "Medieval",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Abgesenktes Fallgitter",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:00.656Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:41.536Z",
+  "updatedAt": "2026-12-15T07:51:00.736Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "376e1542-6386-4402-92f9-67146d928928",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "districts/moon.js · 71–78",
+  "track": "Moon",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verbindungsfeld mit Mittelpfeiler",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:33.957Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:18.285Z",
+  "updatedAt": "2026-12-15T07:23:34.034Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4f365644-1fea-4c49-ad52-4c5e23fa411f",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-landmarks.js · 24–60",
+  "track": "Rio",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Facettierte Gewandfalten auf rundem Sockel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:26.369Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.494Z",
+  "updatedAt": "2026-12-15T07:23:26.427Z"
+}

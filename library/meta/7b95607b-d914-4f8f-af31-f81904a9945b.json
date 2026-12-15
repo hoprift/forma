@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7b95607b-d914-4f8f-af31-f81904a9945b",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "express"
+  ],
+  "collections": [],
+  "source": "landmarks.js · 18–28",
+  "track": "Express",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "36 Meter langes Schienenfeld",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:41.911Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:24.483Z",
+  "updatedAt": "2026-12-15T07:41:42.012Z"
+}

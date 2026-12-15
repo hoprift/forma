@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6e46f839-2538-4bef-8d09-7c5fb5eabeba",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "districts/moon.js · 35–43",
+  "track": "Moon",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Frachtgeschoss mit zehn Fenstern und Leitring",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:33.249Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:31.574Z",
+  "updatedAt": "2026-12-15T09:44:33.271Z"
+}

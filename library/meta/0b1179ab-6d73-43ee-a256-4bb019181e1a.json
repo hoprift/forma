@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "0b1179ab-6d73-43ee-a256-4bb019181e1a",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 51–55",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kupferne Haube des Rathausturms mit goldener Kugel.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:50.193Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:05.667Z",
+  "updatedAt": "2026-12-15T10:20:50.385Z"
+}

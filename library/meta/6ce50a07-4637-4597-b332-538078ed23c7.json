@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6ce50a07-4637-4597-b332-538078ed23c7",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 362–372, 393–402",
+  "track": "Leipzig",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eine Fahne für die separate Boulevardlaterne. Goldstreifen im unteren Drittel.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:46.182Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:06.019Z",
+  "updatedAt": "2026-12-15T09:26:46.294Z"
+}

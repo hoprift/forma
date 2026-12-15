@@ -1,0 +1,170 @@
+{
+  "id": "761f060b-287f-4f85-8af0-c79793be4346",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          6,
+          0
+        ],
+        "size": [
+          1.7,
+          12,
+          1.7
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          9.79,
+          0
+        ],
+        "at": [
+          0,
+          0.81,
+          0
+        ],
+        "size": [
+          2.5,
+          1.5,
+          2.5
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.19,
+          0
+        ],
+        "size": [
+          2.78,
+          0.38,
+          2.78
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          11.86,
+          0
+        ],
+        "size": [
+          2.96,
+          0.28,
+          2.96
+        ],
+        "color": 2
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1.19,
+            0
+          ],
+          [
+            1.42,
+            0.49
+          ],
+          [
+            0,
+            0.49
+          ]
+        ],
+        "at": [
+          0,
+          11.27,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          8.28,
+          0
+        ],
+        "at": [
+          0,
+          1.56,
+          0
+        ],
+        "size": [
+          1.96,
+          0.22,
+          1.96
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          7.84,
+          0
+        ],
+        "at": [
+          0,
+          1.78,
+          0
+        ],
+        "size": [
+          1.86,
+          0.28,
+          1.86
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          5.7,
+          0.793
+        ],
+        "size": [
+          0.118,
+          7.81,
+          0.131
+        ],
+        "color": "#fff0ce"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Strip Casino Column",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fff0cc",
+      "#ffbb39",
+      "#280b37"
+    ]
+  }
+}

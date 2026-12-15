@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cc6af78b-c51d-4d1b-8e06-e7039b34722f",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "forest"
+  ],
+  "collections": [],
+  "source": "vegetation.js · 46–68",
+  "track": "Forest",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Asymmetrische Zweigspitzen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:27.881Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.071Z",
+  "updatedAt": "2026-12-15T07:41:27.950Z"
+}

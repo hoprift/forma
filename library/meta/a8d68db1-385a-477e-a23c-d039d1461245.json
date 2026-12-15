@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a8d68db1-385a-477e-a23c-d039d1461245",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 276, 306, 327–337",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zweistufiger Heckflügel mit Montagefüßen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:24.141Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:02.760Z",
+  "updatedAt": "2026-12-15T09:26:24.251Z"
+}

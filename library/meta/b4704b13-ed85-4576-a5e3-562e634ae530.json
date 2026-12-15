@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b4704b13-ed85-4576-a5e3-562e634ae530",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 153–156",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geneigte Frontscheibe mit Rahmen und Spiegelglanz.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:09:46.742Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:33.209Z",
+  "updatedAt": "2026-12-15T10:09:46.854Z"
+}

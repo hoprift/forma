@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9a86122f-01a2-44f9-b724-c11fd8b87e95",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "crossings.js · 139–152",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Hubbrückenstütze mit Ausleger",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:52.315Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.435Z",
+  "updatedAt": "2026-12-15T07:50:52.387Z"
+}

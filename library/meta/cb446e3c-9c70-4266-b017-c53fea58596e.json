@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cb446e3c-9c70-4266-b017-c53fea58596e",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "adventure.js · 81–85",
+  "track": "Lava",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Basaltzacken mit leuchtenden Rissen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:40.567Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:19.962Z",
+  "updatedAt": "2026-12-15T09:57:40.678Z"
+}

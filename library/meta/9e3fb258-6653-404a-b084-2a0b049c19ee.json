@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9e3fb258-6653-404a-b084-2a0b049c19ee",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 82–88",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Bahnsteigdach der erhöhten Hafenbahn mit Lichtbändern.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:02.794Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:23.082Z",
+  "updatedAt": "2026-12-15T09:58:02.905Z"
+}

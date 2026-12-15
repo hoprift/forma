@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "df860b4d-e4af-4eb6-96e5-2713ba6c653f",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 111–116",
+  "track": "Atlantis",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sechs Stufen als Modul",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:22.070Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:10.788Z",
+  "updatedAt": "2026-12-15T07:32:22.135Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2dbb0234-8e4e-4419-93e7-e206560090f0",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "crossings.js · 140–162",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Oberer Querträger der Hubbrücke mit eingelassener Docknummer.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:11.904Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:26.789Z",
+  "updatedAt": "2026-12-15T09:44:12.051Z"
+}

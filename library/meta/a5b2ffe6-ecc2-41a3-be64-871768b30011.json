@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a5b2ffe6-ecc2-41a3-be64-871768b30011",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-streets.js · 142–149",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gestreifte Markise mit Wandhalterung. Montagehöhe 3,8 m.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:14.461Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:03.222Z",
+  "updatedAt": "2026-12-15T09:11:14.602Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cc7623e7-afc6-43cf-ae8d-7ca442281950",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-landmarks.js · 87–102",
+  "track": "Rio",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Spielfeld mit Toren in Originalgröße",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:26.656Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.568Z",
+  "updatedAt": "2026-12-15T07:23:26.712Z"
+}

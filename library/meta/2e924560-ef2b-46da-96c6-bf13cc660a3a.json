@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2e924560-ef2b-46da-96c6-bf13cc660a3a",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-details.js · 271–275",
+  "track": "Rio",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Markierte Parkbucht ohne Taxi. Zufahrt an der langen Seite.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:47.009Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:20.865Z",
+  "updatedAt": "2026-12-15T09:57:47.122Z"
+}

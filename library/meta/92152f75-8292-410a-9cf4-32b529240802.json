@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "92152f75-8292-410a-9cf4-32b529240802",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 347–353",
+  "track": "Vegas",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelnes Thekengefäß",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:15.390Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:09.520Z",
+  "updatedAt": "2026-12-15T07:32:15.457Z"
+}

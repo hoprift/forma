@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "079db23f-0249-40d4-8585-24fcec9d3926",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "mall"
+  ],
+  "collections": [],
+  "source": "venues.js · 86–91",
+  "track": "Mall",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Treppe mit seitlichen Handläufen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:35.953Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.550Z",
+  "updatedAt": "2026-12-15T07:41:36.040Z"
+}

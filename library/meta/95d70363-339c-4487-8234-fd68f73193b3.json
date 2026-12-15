@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "95d70363-339c-4487-8234-fd68f73193b3",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "scenery.js · 127–142",
+  "track": "Alpine",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eingeschossige Hütte mit verschneitem Giebel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:24.051Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:04.597Z",
+  "updatedAt": "2026-12-15T08:19:24.145Z"
+}

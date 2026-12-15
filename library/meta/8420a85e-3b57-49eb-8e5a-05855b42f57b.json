@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8420a85e-3b57-49eb-8e5a-05855b42f57b",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "breakables.js · 66–77",
+  "track": "Circuit",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "32 Papierfelder in Rio-Farben. Statische Fassung mit 20 m Spannweite.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:12.256Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:02.233Z",
+  "updatedAt": "2026-12-15T10:20:12.404Z"
+}

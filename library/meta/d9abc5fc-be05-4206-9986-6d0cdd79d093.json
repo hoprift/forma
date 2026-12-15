@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d9abc5fc-be05-4206-9986-6d0cdd79d093",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 31–43",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Torbau ohne Fallgitter und separate Rundtürme",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:01.175Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:41.608Z",
+  "updatedAt": "2026-12-15T07:51:01.251Z"
+}

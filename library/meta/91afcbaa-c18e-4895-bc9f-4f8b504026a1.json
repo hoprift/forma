@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "91afcbaa-c18e-4895-bc9f-4f8b504026a1",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-towers.js · 149–163",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "16 Rücksprünge entlang des Kerns",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:42.164Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.753Z",
+  "updatedAt": "2026-12-15T00:18:42.199Z"
+}

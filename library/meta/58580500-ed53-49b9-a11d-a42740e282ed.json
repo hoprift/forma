@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "58580500-ed53-49b9-a11d-a42740e282ed",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "sectors.js · 109–114",
+  "track": "Sakura",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Ladensegment mit Schiebefront",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:28.779Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:20.717Z",
+  "updatedAt": "2026-12-15T08:08:28.855Z"
+}

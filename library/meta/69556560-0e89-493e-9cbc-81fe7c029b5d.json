@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "69556560-0e89-493e-9cbc-81fe7c029b5d",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "destinations.js · 189–204",
+  "track": "Lava",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei Schlote mit glühendem Kern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:46.978Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.190Z",
+  "updatedAt": "2026-12-15T08:08:47.108Z"
+}

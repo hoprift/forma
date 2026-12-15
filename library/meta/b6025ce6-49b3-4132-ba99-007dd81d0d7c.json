@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b6025ce6-49b3-4132-ba99-007dd81d0d7c",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "action-view.js · 48–55",
+  "track": "Circuit",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Stern mit abgesetzter Kontur",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:21.027Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:04.073Z",
+  "updatedAt": "2026-12-15T08:19:21.109Z"
+}

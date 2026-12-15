@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1582e377-0810-4b41-b278-9c161b66639c",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 7–36",
+  "track": "Vegas",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Statische Sonne und Neonringe anstelle des animierten Shaders",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:17.219Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:53.970Z",
+  "updatedAt": "2026-12-15T08:35:17.315Z"
+}

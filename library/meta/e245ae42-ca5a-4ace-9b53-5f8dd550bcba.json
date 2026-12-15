@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e245ae42-ca5a-4ace-9b53-5f8dd550bcba",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-city.js · 108–121",
+  "track": "Rio",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fünf Stufen einer Favela-Gasse mit Leuchte",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:25.843Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:04.910Z",
+  "updatedAt": "2026-12-15T08:19:25.927Z"
+}

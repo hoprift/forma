@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6fa2e301-4162-45aa-b032-46241a868f46",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 182–190",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Blaues Wartehäuschen mit Sitzbänken",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:09.043Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:54.415Z",
+  "updatedAt": "2026-12-15T08:50:09.215Z"
+}

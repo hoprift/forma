@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "91ad7f77-b1d8-405e-b64d-06f61b29fdc5",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "skyline.js · 27–36",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei seitlich versetzte Türme ohne Untergrund",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:46.530Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:25.284Z",
+  "updatedAt": "2026-12-15T07:41:46.597Z"
+}

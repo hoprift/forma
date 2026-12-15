@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "0c28a8e7-e2c8-4e41-9423-4be990e62d9a",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 271–277",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Bahnhofschild mit ausgeschriebenem Ortsnamen an zwei Deckenhaltern.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:10.790Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:26.584Z",
+  "updatedAt": "2026-12-15T09:44:10.952Z"
+}

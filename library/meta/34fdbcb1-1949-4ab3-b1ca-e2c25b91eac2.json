@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "34fdbcb1-1949-4ab3-b1ca-e2c25b91eac2",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 342–363",
+  "track": "Vegas",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Neonschrift am Eingang des überdachten Markts.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:04.708Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:23.427Z",
+  "updatedAt": "2026-12-15T09:58:04.832Z"
+}

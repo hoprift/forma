@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "95674b9c-9648-4703-a33d-58964c03f7a5",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 46–60, 364–365",
+  "track": "Vegas",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Mast mit beleuchtetem Taxischild an der Haltespur.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:03.861Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:25.519Z",
+  "updatedAt": "2026-12-15T09:44:04.008Z"
+}

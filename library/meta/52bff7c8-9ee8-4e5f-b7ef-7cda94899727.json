@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "52bff7c8-9ee8-4e5f-b7ef-7cda94899727",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "venues.js · 249–250",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Bahnsteigkante mit gelber Warnleiste.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:29.300Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:03.823Z",
+  "updatedAt": "2026-12-15T10:20:29.536Z"
+}

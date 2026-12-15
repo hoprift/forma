@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Forma Racing Integration Demo</title>
+        <link rel="icon" href="data:," />
+        <style>
+            html,
+            body {
+                margin: 0;
+                height: 100%;
+                overflow: hidden;
+                background: #9fc3d9;
+                font:
+                    13px/1.4 system-ui,
+                    sans-serif;
+            }
+            canvas {
+                display: block;
+            }
+            #hud {
+                position: fixed;
+                left: 12px;
+                top: 12px;
+                padding: 10px 12px;
+                border-radius: 8px;
+                background: rgb(20 24 30 / 0.82);
+                color: #e8edf2;
+                min-width: 220px;
+            }
+            #hud b {
+                color: #b8f26a;
+            }
+            #hud pre {
+                margin: 6px 0 8px;
+                font:
+                    12px/1.5 ui-monospace,
+                    monospace;
+            }
+            #hud button {
+                font: inherit;
+                margin: 0 4px 4px 0;
+                padding: 4px 8px;
+                border: 1px solid #44505c;
+                border-radius: 6px;
+                background: #2a323b;
+                color: inherit;
+                cursor: pointer;
+            }
+            #hud button:hover,
+            #hud button[aria-pressed="true"] {
+                border-color: #b8f26a;
+            }
+            #hud button:disabled {
+                opacity: 0.5;
+                cursor: default;
+            }
+            #progress {
+                height: 6px;
+                margin: 6px 0;
+                border-radius: 3px;
+                background: #2a323b;
+                overflow: hidden;
+            }
+            #progress i {
+                display: block;
+                height: 100%;
+                width: 0;
+                background: #b8f26a;
+                transition: width 0.1s;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="hud">
+            <b>Forma Racing Integration Demo</b>
+            <div id="tracks"></div>
+            <div id="progress"><i></i></div>
+            <pre id="stats">Loading…</pre>
+        </div>
+        <script type="module" src="./main.js"></script>
+    </body>
+</html>

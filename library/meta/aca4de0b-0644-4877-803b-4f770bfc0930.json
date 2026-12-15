@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "aca4de0b-0644-4877-803b-4f770bfc0930",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-streets.js · 47–62",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zweifeldrige Ladenfront",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:56.394Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.948Z",
+  "updatedAt": "2026-12-15T07:50:56.472Z"
+}

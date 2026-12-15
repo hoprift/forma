@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2158d107-fe2c-4cd4-81ae-cce4144f0cac",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "districts/dubai.js · 125–127",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Flaches Zeltdach mit Goldsaum, zum separaten Marktstand kombinierbar.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:19.119Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:08.950Z",
+  "updatedAt": "2026-12-15T10:21:19.241Z"
+}

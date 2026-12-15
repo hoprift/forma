@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f621ac92-7c1f-4ab6-9a0f-e4aec46b24de",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "districts/coast2.js · 93–98",
+  "track": "Coast",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelschirm am gegenüberliegenden Beckenrand.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:09.511Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:24.103Z",
+  "updatedAt": "2026-12-15T09:58:09.627Z"
+}

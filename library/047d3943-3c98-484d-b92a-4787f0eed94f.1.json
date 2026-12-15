@@ -1,0 +1,48 @@
+{
+  "id": "047d3943-3c98-484d-b92a-4787f0eed94f",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.345,
+          -1.35
+        ],
+        "size": [
+          0.8,
+          0.69,
+          0.68
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.98,
+          -1.66
+        ],
+        "size": [
+          0.8,
+          0.84,
+          0.14
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sole Cafe Chair",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#8b5034",
+      "#14746b",
+      "#ffecc4"
+    ]
+  }
+}

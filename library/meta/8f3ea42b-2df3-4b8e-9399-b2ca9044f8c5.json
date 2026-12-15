@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 291–303",
+  "track": "Pirate",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sieben breite Palmwedel und dichter Unterwuchs",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:36.136Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:57.450Z",
+  "updatedAt": "2026-12-15T08:35:36.230Z"
+}

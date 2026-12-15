@@ -1,0 +1,58 @@
+{
+  "id": "70bfb4dc-882b-4763-89b5-197a65182da3",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "bench",
+        "at": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "type": "lamp",
+        "at": [
+          2.3,
+          0,
+          -0.5
+        ]
+      },
+      {
+        "type": "pot",
+        "at": [
+          -2.4,
+          0,
+          0
+        ]
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          -0.08,
+          0
+        ],
+        "size": [
+          6.4,
+          0.16,
+          2.4
+        ],
+        "color": "#d4b68a"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Riviera Stop",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ef602c",
+      "#fff0cb",
+      "#33857b"
+    ]
+  }
+}

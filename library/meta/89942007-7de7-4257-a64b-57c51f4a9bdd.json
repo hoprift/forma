@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "89942007-7de7-4257-a64b-57c51f4a9bdd",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-streets.js · 82–94",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Doppelturm mit neutraler Schildfläche",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:57.530Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:41.089Z",
+  "updatedAt": "2026-12-15T07:50:57.605Z"
+}

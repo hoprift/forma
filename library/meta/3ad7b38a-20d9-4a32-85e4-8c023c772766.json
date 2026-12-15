@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3ad7b38a-20d9-4a32-85e4-8c023c772766",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 268–274",
+  "track": "Jungle",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lager mit sichtbarer Plattformkante.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:32.746Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:58.293Z",
+  "updatedAt": "2026-12-15T08:50:32.861Z"
+}

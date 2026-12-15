@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "537f4ba0-a816-4bac-88ff-9537b9ef7074",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 238–241, 325–326",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Heckdiffusor mit sieben schräg auslaufenden Finnen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:25.007Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:02.873Z",
+  "updatedAt": "2026-12-15T09:26:25.121Z"
+}

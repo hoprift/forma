@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "085e3acd-cf61-4eb1-b374-087f477ee6e1",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 46–60, 319–324",
+  "track": "Vegas",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Aufsatz der Autokinoleinwand auf drei verschraubten Konsolen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:06.560Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:25.915Z",
+  "updatedAt": "2026-12-15T09:44:06.780Z"
+}

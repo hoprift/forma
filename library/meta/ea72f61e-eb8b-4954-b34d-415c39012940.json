@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ea72f61e-eb8b-4954-b34d-415c39012940",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "events.js · 148–153",
+  "track": "Circuit",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Stehende Figur in Warnweste",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:48.711Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:39.929Z",
+  "updatedAt": "2026-12-15T07:50:48.781Z"
+}

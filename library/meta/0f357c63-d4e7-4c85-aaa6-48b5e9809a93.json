@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "0f357c63-d4e7-4c85-aaa6-48b5e9809a93",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "sectors.js · 125–128",
+  "track": "Savanna",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Reflektor mit Bodenhülse",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:30.890Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:21.007Z",
+  "updatedAt": "2026-12-15T08:08:30.967Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "771686c1-deca-4eb5-a4ce-4ee8d7d9dbf3",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 201–209",
+  "track": "Factory",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Unter dem Brückenkran hängende Kabine mit Traverse.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:14.989Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:08.325Z",
+  "updatedAt": "2026-12-15T10:21:15.138Z"
+}

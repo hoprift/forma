@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d2c4ed5b-24de-469f-95cc-50b0940b881f",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "venues.js · 104–109",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "18 Meter Brüstung mit Handlauf und goldener Abschlusskante.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:17.011Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:02.740Z",
+  "updatedAt": "2026-12-15T10:20:17.178Z"
+}

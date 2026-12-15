@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "scene-life.js · 309–313",
+  "track": "Port",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verzurrte Holzkiste für die Plattform des Hafenstaplers.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:52.373Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:07.052Z",
+  "updatedAt": "2026-12-15T09:26:52.488Z"
+}

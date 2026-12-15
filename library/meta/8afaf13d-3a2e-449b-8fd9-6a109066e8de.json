@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8afaf13d-3a2e-449b-8fd9-6a109066e8de",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 48–53",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "18 Meter Schienenbett mit sechs Schwellen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:05.200Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:52.277Z",
+  "updatedAt": "2026-12-15T08:35:05.344Z"
+}

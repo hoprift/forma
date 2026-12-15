@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "46cdb20f-e282-409e-9487-acd81fb83ca3",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "skyline.js · 17–26",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zylinderhotel mit Leuchtkrone ohne unterirdischen Sockel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:21.620Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:04.170Z",
+  "updatedAt": "2026-12-15T08:19:21.702Z"
+}

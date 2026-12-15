@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d7576678-4f37-4206-b152-ab7f4e9357e8",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "crossings.js · 85–94",
+  "track": "Coast",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Randträger mit Markierungen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:50.710Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.220Z",
+  "updatedAt": "2026-12-15T07:50:50.782Z"
+}

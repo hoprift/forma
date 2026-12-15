@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "18c6d52d-667b-4749-ac19-4ff3a64b2471",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 261–288",
+  "track": "Pirate",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Variante für das Wrack mit geneigten Masten, ohne Segel und mit gebrochenen Spanten.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:48.848Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:08.636Z",
+  "updatedAt": "2026-12-15T09:11:48.973Z"
+}

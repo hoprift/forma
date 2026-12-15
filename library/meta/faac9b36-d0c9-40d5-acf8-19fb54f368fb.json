@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "faac9b36-d0c9-40d5-acf8-19fb54f368fb",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 199–208, 312–316",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Jubelpose mit erhobenem Arm und Schirmmütze.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:41.417Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:20.094Z",
+  "updatedAt": "2026-12-15T09:57:41.527Z"
+}

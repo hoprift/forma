@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "aad098df-2eaf-4162-bd68-e5119f3c8128",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 250–257",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Breiter Torbogen mit blühenden Ranken",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:14.438Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:55.057Z",
+  "updatedAt": "2026-12-15T08:50:14.547Z"
+}

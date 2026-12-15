@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "35b5db50-3749-445d-92fc-c62e4b2fee64",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "club"
+  ],
+  "collections": [],
+  "source": "venues.js · 228–239",
+  "track": "Club",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Facettierte Discokugel mit Aufhängung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:45.781Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:25.144Z",
+  "updatedAt": "2026-12-15T07:41:45.861Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ed5a9ec3-1f36-4ef3-8348-5a62062f9013",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 115–121",
+  "track": "Sole",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Offener Glockenstuhl des Campanile zwischen den Gesimsen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:51.034Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:23.240Z",
+  "updatedAt": "2026-12-15T09:43:51.147Z"
+}

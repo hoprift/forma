@@ -1,0 +1,62 @@
+{
+  "id": "79e53ce8-9ea8-45f0-916f-f065311e1847",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.58,
+          0
+        ],
+        "size": [
+          1,
+          1.14,
+          1
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.22,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.89,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Medieval Barrel",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b97237",
+      "#373340",
+      "#183648"
+    ]
+  }
+}

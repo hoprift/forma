@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1711aac9-1e1c-440a-b227-d10cec4b14a8",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "hotel"
+  ],
+  "collections": [],
+  "source": "venues.js · 70",
+  "track": "Hotel",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Runder Beistelltisch mit Messingsäule.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:33.586Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:18.993Z",
+  "updatedAt": "2026-12-15T09:57:33.738Z"
+}

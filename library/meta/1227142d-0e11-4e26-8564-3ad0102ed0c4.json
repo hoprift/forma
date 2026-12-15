@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1227142d-0e11-4e26-8564-3ad0102ed0c4",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 84–90",
+  "track": "Santorini",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Markttisch mit sieben Obstfächern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:04.328Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:53.824Z",
+  "updatedAt": "2026-12-15T08:50:04.518Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "04f7034e-d126-40ef-9369-365b8a42d48c",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "events.js · 78–108",
+  "track": "Circuit",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Richtungszeichen statt dynamischer Beschriftung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:46.240Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:39.580Z",
+  "updatedAt": "2026-12-15T07:50:46.312Z"
+}

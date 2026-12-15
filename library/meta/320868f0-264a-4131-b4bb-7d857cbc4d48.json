@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "320868f0-264a-4131-b4bb-7d857cbc4d48",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-carnaval.js · 122–129",
+  "track": "Rio",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kugelförmiger Festschmuck zwischen zwei Masten.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:24.547Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:04.592Z",
+  "updatedAt": "2026-12-15T09:11:24.682Z"
+}

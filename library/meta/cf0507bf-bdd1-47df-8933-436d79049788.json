@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cf0507bf-bdd1-47df-8933-436d79049788",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "sectors.js · 94–96",
+  "track": "Alpine",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eisnadel mit Bruchstücken",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:26.669Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:20.424Z",
+  "updatedAt": "2026-12-15T08:08:26.744Z"
+}

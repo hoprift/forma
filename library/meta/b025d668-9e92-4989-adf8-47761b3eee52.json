@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b025d668-9e92-4989-adf8-47761b3eee52",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "crossings.js · 123–133",
+  "track": "Mesa",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Brett mit Scharnier und Bindung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:51.777Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.362Z",
+  "updatedAt": "2026-12-15T07:50:51.857Z"
+}

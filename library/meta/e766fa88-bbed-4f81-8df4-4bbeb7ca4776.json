@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e766fa88-bbed-4f81-8df4-4bbeb7ca4776",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 344–350",
+  "track": "Vegas",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Überdachung mit Rückwand und Stütze, Theke separat.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:06.738Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:23.732Z",
+  "updatedAt": "2026-12-15T09:58:06.861Z"
+}

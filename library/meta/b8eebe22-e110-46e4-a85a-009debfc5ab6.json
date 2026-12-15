@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b8eebe22-e110-46e4-a85a-009debfc5ab6",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "adventure.js · 91–95",
+  "track": "Port",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verschachtelte Transportkisten in Ausgangsposition",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:40.208Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:24.201Z",
+  "updatedAt": "2026-12-15T07:41:40.320Z"
+}

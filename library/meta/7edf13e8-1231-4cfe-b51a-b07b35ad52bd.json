@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7edf13e8-1231-4cfe-b51a-b07b35ad52bd",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 373–380, 403–418",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Taube über dem Becken in einer festen Flugpose.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:47.068Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:06.248Z",
+  "updatedAt": "2026-12-15T09:26:47.176Z"
+}

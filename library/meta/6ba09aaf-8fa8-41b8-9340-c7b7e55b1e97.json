@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6ba09aaf-8fa8-41b8-9340-c7b7e55b1e97",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "lobby"
+  ],
+  "collections": [],
+  "source": "venues.js · 45–48",
+  "track": "Lobby",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelmonitor vom Empfangstresen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:50.583Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.495Z",
+  "updatedAt": "2026-12-15T08:08:50.709Z"
+}

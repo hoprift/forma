@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a6ea21b2-66b5-4f4f-9a01-6f6091238f71",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "club"
+  ],
+  "collections": [],
+  "source": "venues.js · 159–166",
+  "track": "Club",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Oberkörper für das vorhandene DJ-Pult",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:54.378Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.884Z",
+  "updatedAt": "2026-12-15T08:08:54.457Z"
+}

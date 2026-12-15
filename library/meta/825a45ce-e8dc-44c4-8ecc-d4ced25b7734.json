@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "825a45ce-e8dc-44c4-8ecc-d4ced25b7734",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "junction.js · 78–102",
+  "track": "Moon",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Piktogramm anstelle dynamischer Zielnamen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:34.564Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:21.524Z",
+  "updatedAt": "2026-12-15T08:08:34.637Z"
+}

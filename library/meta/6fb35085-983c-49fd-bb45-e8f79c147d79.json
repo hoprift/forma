@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6fb35085-983c-49fd-bb45-e8f79c147d79",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 137–143",
+  "track": "Jungle",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Wandhalter mit stilisierter Flamme",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:17.760Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:09.944Z",
+  "updatedAt": "2026-12-15T07:32:17.822Z"
+}

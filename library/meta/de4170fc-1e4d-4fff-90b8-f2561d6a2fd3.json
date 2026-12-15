@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "de4170fc-1e4d-4fff-90b8-f2561d6a2fd3",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-arena.js · 44–68",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Tribünensegment mit acht Sitzstufen und Mittelgang",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:36.835Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:57.604Z",
+  "updatedAt": "2026-12-15T08:35:36.927Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -0.54,
+          0.055,
+          0
+        ],
+        "size": [
+          0.28,
+          0.05,
+          1.82
+        ],
+        "yaw": -0.68,
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0.54,
+          0.055,
+          0
+        ],
+        "size": [
+          0.28,
+          0.05,
+          1.82
+        ],
+        "yaw": 0.68,
+        "color": 0
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sole Road Chevron",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffecc4",
+      "#ffecc4",
+      "#183648"
+    ]
+  }
+}

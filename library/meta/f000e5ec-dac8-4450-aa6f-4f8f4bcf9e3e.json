@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f000e5ec-dac8-4450-aa6f-4f8f4bcf9e3e",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 115–118",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verkürztes Feld mit Rohrschellen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:25.788Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.346Z",
+  "updatedAt": "2026-12-15T07:23:25.843Z"
+}

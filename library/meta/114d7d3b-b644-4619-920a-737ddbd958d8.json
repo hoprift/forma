@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "114d7d3b-b644-4619-920a-737ddbd958d8",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 169–182",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Hallenfeld mit Pendelleuchte",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:03.379Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:41.907Z",
+  "updatedAt": "2026-12-15T07:51:03.453Z"
+}

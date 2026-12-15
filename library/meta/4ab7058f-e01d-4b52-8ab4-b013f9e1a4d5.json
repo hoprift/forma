@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4ab7058f-e01d-4b52-8ab4-b013f9e1a4d5",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 100–122",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelne Figur mit verschränkten Armen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:29.507Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:17.212Z",
+  "updatedAt": "2026-12-15T07:23:29.586Z"
+}

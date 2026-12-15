@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4b404283-4bff-46cd-89fd-0f879da72322",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "destinations.js · 57–68",
+  "track": "Dubai",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Segelförmiges Inselhotel mit goldener Plattform",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:42.625Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:22.654Z",
+  "updatedAt": "2026-12-15T08:08:42.702Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6cb25c68-0afc-43e2-8c80-da564257fe50",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "track.js · 145–162",
+  "track": "Coast",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Leuchtsteg für jeden vierten Pfosten.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:31.940Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:05.788Z",
+  "updatedAt": "2026-12-15T09:11:32.054Z"
+}

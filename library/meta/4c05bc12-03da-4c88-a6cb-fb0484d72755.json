@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4c05bc12-03da-4c88-a6cb-fb0484d72755",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 174–181, 530–538",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Musiker des Pavillons mit Instrument in Spielhaltung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:57.785Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:24.437Z",
+  "updatedAt": "2026-12-15T09:43:57.953Z"
+}

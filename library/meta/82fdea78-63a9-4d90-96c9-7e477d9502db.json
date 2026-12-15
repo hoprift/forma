@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "82fdea78-63a9-4d90-96c9-7e477d9502db",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 29–42",
+  "track": "Atlantis",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kuppel mit offenem Säulenumgang",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:21.726Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:10.721Z",
+  "updatedAt": "2026-12-15T07:32:21.794Z"
+}

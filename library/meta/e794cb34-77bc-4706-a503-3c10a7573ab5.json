@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e794cb34-77bc-4706-a503-3c10a7573ab5",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "districts/coast2.js · 48–64",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Poolterrasse auf gekürztem Sockel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:22.878Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:15.644Z",
+  "updatedAt": "2026-12-15T07:23:22.933Z"
+}

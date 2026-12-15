@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "fd1d35e1-d8bb-40fb-ab87-bd2d77cb6fd2",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "terrain.js · 262–271",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "56 m hoch, mit Technikaufbau und unregelmäßig beleuchteten Stockwerken.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:43.211Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:07.715Z",
+  "updatedAt": "2026-12-15T09:11:43.328Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4ed8b299-46ae-4e2f-88c2-550e157a399e",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 81–88",
+  "track": "Medieval",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei Zinnen mit Decksteinen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:33.338Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:06.550Z",
+  "updatedAt": "2026-12-15T00:18:33.381Z"
+}

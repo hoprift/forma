@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8327f229-b0cb-498e-9b91-69fc64c52115",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-city.js · 11–38",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zwei Etagen mit Dachzisterne",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:28.834Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:17.065Z",
+  "updatedAt": "2026-12-15T07:23:28.893Z"
+}

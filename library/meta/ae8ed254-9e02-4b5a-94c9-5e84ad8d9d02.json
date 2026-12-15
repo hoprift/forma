@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ae8ed254-9e02-4b5a-94c9-5e84ad8d9d02",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 42–45",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "46 Meter hohe Abluftsäule mit Wartungsring",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:04.086Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:52.165Z",
+  "updatedAt": "2026-12-15T08:35:04.250Z"
+}

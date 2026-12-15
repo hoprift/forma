@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "81588a28-4067-4096-b0db-8b61482869fb",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 202–208",
+  "track": "Sole",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Breitkabine mit mittiger Aufhängung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:33.424Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.056Z",
+  "updatedAt": "2026-12-15T07:41:33.506Z"
+}

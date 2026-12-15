@@ -1,0 +1,718 @@
+/* Quality workspace. Class prefix ql-. Uses the shared tokens from style.css :root. */
+.ql {
+    --ql-side: clamp(300px, 26vw, 380px);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    background: var(--bg, #17191e);
+    color: var(--text, #e8ebef);
+    font-size: 12.5px;
+}
+.ql-head {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 44px;
+    padding: 0 10px 0 14px;
+    border-bottom: 1px solid var(--line);
+    background: var(--panel);
+    flex-shrink: 0;
+}
+.ql-head strong {
+    color: var(--accent);
+    font-weight: 650;
+}
+.ql-name {
+    color: var(--text-dim, #c3c8d0);
+    max-width: 22ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-right: 10px;
+}
+.ql-name em {
+    font-style: normal;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 11.5px;
+}
+.ql-tabs {
+    display: flex;
+    gap: 2px;
+    height: 100%;
+}
+.ql-tabs button {
+    height: 100%;
+    border-radius: 0;
+    padding: 0 12px;
+    color: var(--muted);
+    gap: 6px;
+}
+.ql-tabs button.active {
+    background: none;
+    color: var(--accent);
+    box-shadow: inset 0 -2px var(--accent);
+}
+.ql-spacer {
+    flex: 1;
+}
+.ql-head .game {
+    border: 1px solid var(--line-strong, #3a3e46);
+    height: var(--control);
+}
+.ql button {
+    height: var(--control);
+}
+.ql button:focus-visible,
+.ql select:focus-visible,
+.ql input:focus-visible,
+.ql textarea:focus-visible,
+.ql [role="button"]:focus-visible,
+.ql [role="separator"]:focus-visible {
+    outline: none;
+    box-shadow: var(--focus);
+}
+
+/* Layout: viewport centre, tools below, side panel right. */
+.ql-main {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--ql-side);
+    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-areas: "view side" "tools side";
+    position: relative;
+}
+.ql-canvas.labcanvas,
+.ql-canvas {
+    grid-area: view;
+    position: relative;
+    inset: auto;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+.ql-canvas canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    outline: none;
+}
+.ql-doc .ql-canvas {
+    visibility: hidden;
+}
+.ql-failure {
+    grid-area: view;
+    align-self: center;
+    justify-self: center;
+    color: var(--danger);
+}
+.ql-overlays {
+    grid-area: view;
+    position: relative;
+    pointer-events: none;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+.ql-overlays > * {
+    pointer-events: auto;
+}
+.ql-overlays > .caption {
+    pointer-events: none;
+}
+.caption.ql-caption {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    max-width: calc(33% - 20px);
+    padding: 5px 8px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: rgba(21, 24, 29, 0.88);
+    font: 11.5px var(--mono);
+    color: var(--text-dim, #c3c8d0);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.caption.ql-caption.ql-wide {
+    max-width: calc(100% - 20px);
+}
+.caption.ql-caption b {
+    color: var(--accent);
+    font-weight: 600;
+}
+.caption.ql-on {
+    border-color: rgba(187, 245, 114, 0.45);
+}
+.ql-hl {
+    color: #ff7fe2;
+}
+.ql-distance-badge {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 4px 8px;
+    border-radius: var(--radius);
+    background: rgba(21, 24, 29, 0.88);
+    border: 1px solid var(--line);
+    font: 11.5px var(--mono);
+    color: var(--text-dim, #c3c8d0);
+    pointer-events: none !important;
+}
+.ql-divline {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-left: 1px solid rgba(255, 255, 255, 0.16);
+    pointer-events: none !important;
+}
+.ql-splitter {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 12px;
+    margin-left: -6px;
+    cursor: ew-resize;
+    touch-action: none;
+}
+.ql-splitter::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--accent);
+    opacity: 0.8;
+}
+.ql-docview iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #16181c;
+}
+.ql-docview > p {
+    margin: 20px;
+}
+
+/* Bottom tool strip */
+.ql-tools {
+    grid-area: tools;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 6px 10px;
+    border-top: 1px solid var(--line);
+    background: var(--panel);
+    min-width: 0;
+}
+.ql-tools-col {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+}
+.ql-toolrow {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+.ql-tools .primary {
+    height: var(--control);
+    padding: 0 12px;
+}
+.ql-sep {
+    width: 1px;
+    height: 18px;
+    background: var(--line-strong, #3a3e46);
+    margin: 0 4px;
+}
+.ql-range {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    padding: 0 4px;
+}
+.ql-range input[type="range"] {
+    width: 110px;
+    accent-color: var(--accent);
+}
+.ql-num {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--text);
+    min-width: 6ch;
+}
+.ql-dim {
+    color: var(--muted);
+}
+
+/* Segmented controls */
+.ql-seg {
+    display: inline-flex;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--panel-2);
+}
+.ql-seg button {
+    border-radius: 0;
+    height: calc(var(--control) - 2px);
+    padding: 0 9px;
+}
+.ql-seg button + button {
+    border-left: 1px solid var(--line);
+}
+
+/* Switch distance bar */
+.ql-bar {
+    position: relative;
+    height: 34px;
+    margin: 2px 8px 0;
+}
+.ql-seg-bar {
+    position: absolute;
+    top: 0;
+    height: 12px;
+    border-radius: 2px;
+    opacity: 0.75;
+    overflow: hidden;
+}
+.ql-seg-bar span {
+    font: 10px var(--mono);
+    color: #111;
+    padding-left: 4px;
+    line-height: 12px;
+    white-space: nowrap;
+}
+.ql-mark {
+    position: absolute;
+    top: -2px;
+    height: 16px;
+    border-left: 1px solid var(--text);
+}
+.ql-mark span {
+    position: absolute;
+    top: 17px;
+    transform: translateX(-50%);
+    font: 10px var(--mono);
+    color: var(--text-dim, #c3c8d0);
+    white-space: nowrap;
+}
+.ql .ql-tick {
+    position: absolute;
+    top: 14px;
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    margin-left: -4px;
+    border-radius: 50%;
+    background: var(--panel-3);
+    border: 1px solid var(--line-strong, #3a3e46);
+}
+.ql .ql-tick:hover {
+    background: var(--muted);
+}
+.ql-cam {
+    position: absolute;
+    top: -4px;
+    width: 0;
+    height: 20px;
+    border-left: 2px solid #ff3fd2;
+    pointer-events: none;
+}
+.ql-cam::before {
+    content: "";
+    position: absolute;
+    top: -4px;
+    left: -6px;
+    border: 5px solid transparent;
+    border-top-color: #ff3fd2;
+}
+
+/* Side panel */
+.ql-side {
+    grid-area: side;
+    border-left: 1px solid var(--line);
+    background: var(--panel);
+    overflow-y: auto;
+    min-height: 0;
+}
+.ql-side section {
+    padding: 10px 12px 12px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.ql-side h4 {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+}
+.ql-stale {
+    font-style: normal;
+    color: var(--warn);
+    text-transform: none;
+    letter-spacing: 0;
+}
+.ql-note {
+    margin: 0;
+    color: var(--muted);
+    font-size: 11.5px;
+    line-height: 1.45;
+}
+.ql-err,
+.ql .bad {
+    color: var(--danger);
+}
+.ql .warn {
+    color: var(--warn);
+}
+.ql .ok {
+    color: var(--ok);
+}
+p.ql-err {
+    margin: 0;
+    font-size: 11.5px;
+}
+.ql-run {
+    color: var(--info);
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+.ql-status {
+    font-size: 11.5px;
+    color: var(--muted);
+}
+.ql-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+.ql-lbl {
+    color: var(--muted);
+    min-width: 64px;
+}
+.ql-triple {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.ql-field {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 3px;
+    font-size: 11px;
+    color: var(--muted);
+}
+.ql input[type="number"],
+.ql .ql-textarea {
+    height: var(--control);
+    padding: 0 7px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    color: var(--text);
+    font: 12px var(--mono);
+    width: 100%;
+    min-width: 0;
+}
+.ql .ql-textarea {
+    height: 52px;
+    padding: 6px 7px;
+    font: 12px inherit;
+    resize: vertical;
+}
+.ql select.ql-select {
+    position: static;
+    opacity: 1;
+    inset: auto;
+    width: 100%;
+    flex: 1;
+    height: var(--control);
+    padding: 0 6px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    color: var(--text);
+}
+.ql-tools select.ql-select {
+    width: auto;
+    flex: none;
+}
+.ql select.ql-narrow {
+    flex: 0 0 64px;
+}
+.ql-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-dim, #c3c8d0);
+    padding: 0 4px;
+}
+.ql-check input {
+    accent-color: var(--accent);
+}
+.ql .ql-btn {
+    border: 1px solid var(--line-strong, #3a3e46);
+    background: var(--panel-2);
+    color: var(--text);
+    align-self: flex-start;
+}
+.ql .ql-btn:hover:not(:disabled) {
+    background: var(--panel-3);
+}
+.ql .ql-link {
+    height: auto;
+    padding: 0 4px;
+    color: var(--info);
+    font-weight: 500;
+    margin-left: auto;
+}
+
+/* Tables and key/values */
+.ql-table {
+    width: 100%;
+    border-collapse: collapse;
+    font: 11.5px var(--mono);
+}
+.ql-table th {
+    text-align: left;
+    font: 500 10.5px inherit;
+    font-family: var(--mono);
+    color: var(--muted);
+    padding: 3px 4px;
+    border-bottom: 1px solid var(--line);
+}
+.ql-table td {
+    padding: 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    white-space: nowrap;
+}
+.ql-table tbody tr {
+    cursor: pointer;
+}
+.ql-table tbody tr:hover {
+    background: var(--hover);
+}
+.ql-table tr.sel {
+    background: var(--active-bg);
+}
+.ql-meter {
+    display: inline-block;
+    vertical-align: middle;
+    width: 34px;
+    height: 4px;
+    margin-left: 6px;
+    background: var(--panel-3);
+    border-radius: 2px;
+    overflow: hidden;
+}
+.ql-meter span {
+    display: block;
+    height: 100%;
+    background: currentColor;
+}
+.ql-kv {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 3px 10px;
+    font-size: 11.5px;
+}
+.ql-kv > span {
+    color: var(--muted);
+}
+.ql-kv > b {
+    font: 400 11.5px var(--mono);
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+.ql-mono-sm {
+    font-size: 10.5px !important;
+}
+.ql-azimuths {
+    font: 11px var(--mono);
+    color: var(--muted);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+/* Summary and findings */
+.ql-summary {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.ql-pill {
+    padding: 1px 8px;
+    border-radius: 999px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    background: var(--panel-3);
+}
+.ql-pill.error {
+    color: var(--danger);
+}
+.ql-pill.warning {
+    color: var(--warn);
+}
+.ql-pill.passed {
+    color: var(--ok);
+}
+.ql-count {
+    font: 11.5px var(--mono);
+}
+.ql-count.error,
+.ql-group-head.error {
+    color: var(--danger);
+}
+.ql-count.warning,
+.ql-group-head.warning {
+    color: var(--warn);
+}
+.ql-count.info,
+.ql-group-head.info {
+    color: var(--info);
+}
+.ql-count.passed,
+.ql-group-head.passed {
+    color: var(--ok);
+}
+.ql-group {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.ql-group-head {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 0 2px;
+}
+.ql-group-head b {
+    font-family: var(--mono);
+    font-weight: 500;
+}
+.ql-finding {
+    padding: 6px 8px;
+    border-radius: var(--radius);
+    background: var(--panel-2);
+    border: 1px solid transparent;
+    cursor: default;
+}
+.ql-finding.hit {
+    cursor: pointer;
+}
+.ql-finding.hit:hover {
+    border-color: var(--line-strong, #3a3e46);
+}
+.ql-finding.sel {
+    border-color: #ff3fd2;
+}
+.ql-ftitle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 550;
+}
+.ql-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--muted);
+    flex-shrink: 0;
+}
+.ql-dot.error {
+    background: var(--danger);
+}
+.ql-dot.warning {
+    background: var(--warn);
+}
+.ql-dot.info {
+    background: var(--info);
+}
+.ql-dot.passed {
+    background: var(--ok);
+}
+.ql-badge {
+    margin-left: auto;
+    font: 10px var(--mono);
+    padding: 0 5px;
+    border-radius: 3px;
+    border: 1px solid var(--line-strong, #3a3e46);
+    color: var(--muted);
+}
+.ql-detail {
+    color: var(--text-dim, #c3c8d0);
+    font-size: 11.5px;
+    margin-top: 2px;
+    line-height: 1.4;
+}
+.ql-parts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+    margin-top: 4px;
+    font-size: 10.5px;
+    color: var(--muted);
+}
+.ql-parts code {
+    font: 10.5px var(--mono);
+    padding: 0 4px;
+    border-radius: 3px;
+    background: var(--panel-3);
+    color: var(--text-dim, #c3c8d0);
+}
+
+/* Compare slots */
+.ql-slot {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 8px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel-2);
+}
+.ql-slot.dim {
+    opacity: 0.55;
+}
+.ql-slot-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.ql-slot-head b {
+    color: var(--accent);
+    font-family: var(--mono);
+}
+.ql-slot-name {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.ql-slot-head button {
+    height: 22px;
+    padding: 0 4px;
+}

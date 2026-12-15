@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9ad55c1d-5f63-4664-b3fa-1e0e907f7b41",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-football.js · 33–34",
+  "track": "Rio",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Bande mit farbigem Rhythmus",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:30.635Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:05.818Z",
+  "updatedAt": "2026-12-15T08:19:30.719Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b595c31f-74f0-4185-88dc-3a369ba2c39d",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 42–45",
+  "track": "Savanna",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zweistufiges Kegeldach mit Abschlussknauf.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:54.599Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:21.901Z",
+  "updatedAt": "2026-12-15T09:57:54.706Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "42d76170-fd03-4f8a-8121-5f2b2a4cac0c",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "venues.js · 12–28",
+  "track": "Garage",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geparkter Viertürer mit separaten Radnaben",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:47.826Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.268Z",
+  "updatedAt": "2026-12-15T08:08:47.964Z"
+}

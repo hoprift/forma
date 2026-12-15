@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8424a549-91b7-43ca-9d70-e8e940639f32",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "rims.js · 28–30, 58–92",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "10 Speichen, Front +Z. Komplettrad im Bezugsmaß mit Bremsscheibe aus car.js · 243–265.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:09.742Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:00.853Z",
+  "updatedAt": "2026-12-15T09:26:09.892Z"
+}

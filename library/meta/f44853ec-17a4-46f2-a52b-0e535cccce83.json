@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f44853ec-17a4-46f2-a52b-0e535cccce83",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-animals.js · 83–135",
+  "track": "Safari",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Erwachsener Bulle mit erhobenem Rüssel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:39.753Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.093Z",
+  "updatedAt": "2026-12-15T00:18:39.792Z"
+}

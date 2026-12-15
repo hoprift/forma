@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5dc58f39-53ad-4065-bd9e-3ab589607e52",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "lobby"
+  ],
+  "collections": [],
+  "source": "venues.js · 39–40",
+  "track": "Lobby",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zwölf Meter hohe Säule mit gestuftem Kapitell",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:49.673Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.419Z",
+  "updatedAt": "2026-12-15T08:08:49.812Z"
+}

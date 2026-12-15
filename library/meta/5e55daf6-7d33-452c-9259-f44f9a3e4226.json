@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5e55daf6-7d33-452c-9259-f44f9a3e4226",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-bridges.js · 61–66",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Paar Holzpfähle mit Verschraubungen und Querstrebe",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:40.460Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:58.570Z",
+  "updatedAt": "2026-12-15T08:35:40.557Z"
+}

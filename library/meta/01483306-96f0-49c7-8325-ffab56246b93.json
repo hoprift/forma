@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "01483306-96f0-49c7-8325-ffab56246b93",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "scene-life.js · 558–576",
+  "track": "Moon",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Statische Raumfahrtkulisse vor dem Abheben, ohne Flammen oder Staub.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:28.013Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:18.239Z",
+  "updatedAt": "2026-12-15T09:57:28.132Z"
+}

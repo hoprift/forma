@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7b58687d-6c81-4d3a-bbb1-14460202c8f8",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "track.js · 263–282",
+  "track": "Circuit",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "2,85 × 4,8 m, Richtung −Z, ohne Spieleffekt",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:38.798Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.977Z",
+  "updatedAt": "2026-12-15T07:41:38.893Z"
+}

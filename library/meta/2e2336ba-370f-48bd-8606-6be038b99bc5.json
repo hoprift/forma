@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2e2336ba-370f-48bd-8606-6be038b99bc5",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 198–206",
+  "track": "Leipzig",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sieben Meter langes Beet entlang X.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:16.415Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:03.468Z",
+  "updatedAt": "2026-12-15T09:11:16.526Z"
+}

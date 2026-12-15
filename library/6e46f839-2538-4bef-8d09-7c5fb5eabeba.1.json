@@ -1,0 +1,154 @@
+{
+  "id": "6e46f839-2538-4bef-8d09-7c5fb5eabeba",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          4.5,
+          0
+        ],
+        "size": [
+          31,
+          9,
+          31
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          11,
+          0
+        ],
+        "size": [
+          33,
+          5,
+          33
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          9.35,
+          0
+        ],
+        "size": [
+          33.2,
+          0.51,
+          33.2
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          13.8,
+          0
+        ],
+        "size": [
+          34,
+          1.15,
+          34
+        ],
+        "color": "#e6edf2"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.51,
+          0
+        ],
+        "size": [
+          31.7,
+          1.02,
+          31.7
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          5.85,
+          15
+        ],
+        "size": [
+          3.41,
+          7.64,
+          2
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          5.82,
+          15.6
+        ],
+        "size": [
+          2.81,
+          6.95,
+          1
+        ],
+        "color": "#385c72"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          2.43,
+          16.08
+        ],
+        "size": [
+          2.71,
+          0.21,
+          0.17
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          11.72,
+          16.26
+        ],
+        "size": [
+          3.49,
+          1.22,
+          1.1
+        ],
+        "color": "#e6edf2"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Lunar Freight Drum",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#82969f",
+      "#163248",
+      "#53ffe5"
+    ]
+  }
+}

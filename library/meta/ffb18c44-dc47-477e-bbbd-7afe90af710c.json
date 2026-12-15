@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ffb18c44-dc47-477e-bbbd-7afe90af710c",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "landmarks.js · 29–37",
+  "track": "Port",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Pendlerwagen der Hafenhochbahn mit zwei Einstiegen je Seite.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:35.702Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:06.395Z",
+  "updatedAt": "2026-12-15T09:11:35.852Z"
+}

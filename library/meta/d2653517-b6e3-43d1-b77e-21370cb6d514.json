@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d2653517-b6e3-43d1-b77e-21370cb6d514",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "hotel"
+  ],
+  "collections": [],
+  "source": "venues.js · 185–195,247",
+  "track": "Hotel",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Über der Rezeption abgehängtes Schild.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:15.770Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:02.618Z",
+  "updatedAt": "2026-12-15T10:20:15.896Z"
+}

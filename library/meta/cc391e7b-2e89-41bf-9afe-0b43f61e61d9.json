@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cc391e7b-2e89-41bf-9afe-0b43f61e61d9",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 29–33",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelnes sechs Meter breites Tor der Lagerhalle.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:58.338Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:22.397Z",
+  "updatedAt": "2026-12-15T09:57:58.442Z"
+}

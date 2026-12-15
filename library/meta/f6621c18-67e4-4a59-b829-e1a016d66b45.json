@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f6621c18-67e4-4a59-b829-e1a016d66b45",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "venues.js · 113–114",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Stahlstütze mit sieben Warnringen am Förderband.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:24.557Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:03.382Z",
+  "updatedAt": "2026-12-15T10:20:24.720Z"
+}

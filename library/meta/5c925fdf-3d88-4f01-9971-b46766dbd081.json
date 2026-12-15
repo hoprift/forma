@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5c925fdf-3d88-4f01-9971-b46766dbd081",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "venues.js · 42–48",
+  "track": "Coast",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Acht Meter breiter Empfangstresen mit Platz für zwei separate Concierge-Terminals.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:49.762Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:08.827Z",
+  "updatedAt": "2026-12-15T09:11:49.873Z"
+}

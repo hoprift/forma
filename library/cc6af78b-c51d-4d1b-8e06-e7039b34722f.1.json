@@ -1,0 +1,158 @@
+{
+  "id": "cc6af78b-c51d-4d1b-8e06-e7039b34722f",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.341,
+          0
+        ],
+        "size": [
+          0.656,
+          2.682,
+          0.656
+        ],
+        "color": "#693b27"
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          2.47,
+          0
+        ],
+        "size": [
+          4.28,
+          2.52,
+          4.28
+        ],
+        "color": 0
+      },
+      {
+        "type": "sphere",
+        "repeat": 6,
+        "radial": true,
+        "pitch": 0.382,
+        "at": [
+          0,
+          1.537,
+          1.39956
+        ],
+        "size": [
+          1.50228,
+          0.467,
+          2.0116
+        ],
+        "color": 1
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          3.65,
+          0
+        ],
+        "size": [
+          3.52,
+          2.52,
+          3.52
+        ],
+        "color": 0
+      },
+      {
+        "type": "sphere",
+        "repeat": 6,
+        "radial": true,
+        "pitch": 0.382,
+        "at": [
+          0,
+          2.717,
+          1.15104
+        ],
+        "size": [
+          1.23552,
+          0.467,
+          1.6544
+        ],
+        "color": 2
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          4.83,
+          0
+        ],
+        "size": [
+          2.76,
+          2.52,
+          2.76
+        ],
+        "color": 1
+      },
+      {
+        "type": "sphere",
+        "repeat": 6,
+        "radial": true,
+        "pitch": 0.382,
+        "at": [
+          0,
+          3.897,
+          0.90252
+        ],
+        "size": [
+          0.96876,
+          0.467,
+          1.2972
+        ],
+        "color": 1
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          6.01,
+          0
+        ],
+        "size": [
+          2,
+          2.52,
+          2
+        ],
+        "color": 1
+      },
+      {
+        "type": "sphere",
+        "repeat": 6,
+        "radial": true,
+        "pitch": 0.382,
+        "at": [
+          0,
+          5.077,
+          0.654
+        ],
+        "size": [
+          0.702,
+          0.467,
+          0.94
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Forest Silver Fir",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#005645",
+      "#00744a",
+      "#438646"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "daa00291-7ab1-44b4-94d4-866b5ef1b743",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "track"
+  ],
+  "collections": [],
+  "source": "track.js · 115–133",
+  "track": "Track",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gerade Insel mit sechs wechselnden Randfeldern pro Seite.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:31.076Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:05.636Z",
+  "updatedAt": "2026-12-15T09:11:31.193Z"
+}

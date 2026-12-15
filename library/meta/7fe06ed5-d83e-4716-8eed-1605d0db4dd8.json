@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7fe06ed5-d83e-4716-8eed-1605d0db4dd8",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 280–287",
+  "track": "Santorini",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Schmale Säulenzypresse",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:38.620Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.788Z",
+  "updatedAt": "2026-12-15T00:18:38.658Z"
+}

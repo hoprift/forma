@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8aa462c1-70aa-489b-a27d-e2bb21118a2f",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 211",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Schriftfeld am oberen Gesims der Oper.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:38.349Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:04.588Z",
+  "updatedAt": "2026-12-15T10:20:38.558Z"
+}

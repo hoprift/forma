@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3cffcc40-0727-48f4-949d-61c246f31f11",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 96–99",
+  "track": "Port",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Neun Meter hoher Warenblock auf der Aufschüttung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:00.990Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:22.788Z",
+  "updatedAt": "2026-12-15T09:58:01.112Z"
+}

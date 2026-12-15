@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "86269ffd-b76a-4e68-bbdc-f11adf778a47",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "scenery.js · 31–38",
+  "track": "Mesa",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Dreiteilige Felsgruppe mit Geröll",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:43.235Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:24.686Z",
+  "updatedAt": "2026-12-15T07:41:43.314Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "246f8d6e-95fa-40b7-a782-e6f102633937",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 130–136",
+  "track": "Safari",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Boot des Paars am Ende des Stegs, Längsachse X.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:21.826Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:04.248Z",
+  "updatedAt": "2026-12-15T09:11:21.950Z"
+}

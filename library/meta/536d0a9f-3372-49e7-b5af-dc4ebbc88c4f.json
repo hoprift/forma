@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "536d0a9f-3372-49e7-b5af-dc4ebbc88c4f",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 156–169",
+  "track": "Vegas",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Parkendes Coupé",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:14.438Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:09.346Z",
+  "updatedAt": "2026-12-15T07:32:14.496Z"
+}

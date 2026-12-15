@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e0540e8c-c3d7-4d1e-a9e7-de8b804ec951",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 185–211",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Front mit Fahnen und Säulengang",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:10.984Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:42.988Z",
+  "updatedAt": "2026-12-15T07:51:11.060Z"
+}

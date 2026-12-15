@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "247c6c12-1957-4b4b-b3c6-0058e8b3e3c5",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 70–74",
+  "track": "Santorini",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Blühender Rankbogen an einer Stütze",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:37.860Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.599Z",
+  "updatedAt": "2026-12-15T00:18:37.901Z"
+}

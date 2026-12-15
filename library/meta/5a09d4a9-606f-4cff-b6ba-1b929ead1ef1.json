@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5a09d4a9-606f-4cff-b6ba-1b929ead1ef1",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "districts/dubai.js · 46–54",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Wasserbecken ohne Villenmauern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:33.777Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:31.869Z",
+  "updatedAt": "2026-12-15T09:44:33.802Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a66f898b-ea38-4c16-a2a7-8de139cc515d",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "hawaii"
+  ],
+  "collections": [],
+  "source": "crossings.js · 275–295",
+  "track": "Hawaii",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Felsfront lokal X. Gischt und Wasserbahnen statisch, mittlere Felskante für Überlauf abgesenkt.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:49.330Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:50:01.172Z",
+  "updatedAt": "2026-12-15T08:50:49.435Z"
+}

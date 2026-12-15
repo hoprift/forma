@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "89a03d81-a4eb-44aa-9672-1fa4f7a7c776",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "hawaii"
+  ],
+  "collections": [],
+  "source": "sectors.js · 85–88",
+  "track": "Hawaii",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Stegsegment mit Pfahl unter der Fahrbahn",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:25.612Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:20.280Z",
+  "updatedAt": "2026-12-15T08:08:25.689Z"
+}

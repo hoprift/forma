@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "0bb9df74-7d5d-494f-96a2-4584872ff45a",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 288–295",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Modulares Segment mit gestuftem Glasdach",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:30.050Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:12.413Z",
+  "updatedAt": "2026-12-15T07:32:30.118Z"
+}

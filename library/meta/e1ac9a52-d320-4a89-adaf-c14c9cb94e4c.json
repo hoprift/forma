@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e1ac9a52-d320-4a89-adaf-c14c9cb94e4c",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 55–57",
+  "track": "Sole",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Elf Stoffbahnen und zwei schwenkbare Halter der Villa.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:49.274Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:22.465Z",
+  "updatedAt": "2026-12-15T09:43:49.383Z"
+}

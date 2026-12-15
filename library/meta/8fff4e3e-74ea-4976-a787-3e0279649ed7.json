@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8fff4e3e-74ea-4976-a787-3e0279649ed7",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 59–79",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gerades Fassadenmodul",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:29.850Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:17.284Z",
+  "updatedAt": "2026-12-15T07:23:29.911Z"
+}

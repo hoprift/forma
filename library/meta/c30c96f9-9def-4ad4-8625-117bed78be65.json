@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c30c96f9-9def-4ad4-8625-117bed78be65",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 126–128",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Deckenschiene mit zwei querliegenden Leuchten der blauen Lackierkammer.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:11.538Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:07.930Z",
+  "updatedAt": "2026-12-15T10:21:11.657Z"
+}

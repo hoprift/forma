@@ -1,0 +1,104 @@
+{
+  "id": "9d8265d8-0ac7-48be-b0c4-5d15c7731f58",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.6,
+          0
+        ],
+        "size": [
+          0.12,
+          3.2,
+          0.12
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          1.9,
+          0.15,
+          1.9
+        ],
+        "color": 0
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          3.13,
+          0
+        ],
+        "size": [
+          4.7,
+          1.35,
+          4.7
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.48,
+          0
+        ],
+        "size": [
+          4.46,
+          0.17,
+          4.46
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.37,
+          1.19,
+          0
+        ],
+        "size": [
+          0.2,
+          0.3,
+          0.2
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.37,
+          1.19,
+          0
+        ],
+        "size": [
+          0.2,
+          0.3,
+          0.2
+        ],
+        "color": 0
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sole Cafe Table",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffecc4",
+      "#8b5034",
+      "#e34f3c"
+    ]
+  }
+}

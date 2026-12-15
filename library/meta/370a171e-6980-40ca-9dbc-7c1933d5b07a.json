@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "370a171e-6980-40ca-9dbc-7c1933d5b07a",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "districts/alpine.js · 117–122",
+  "track": "Alpine",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Beleuchtetes Fensterband mit Holzrahmen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:32.149Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:30.978Z",
+  "updatedAt": "2026-12-15T09:44:32.176Z"
+}

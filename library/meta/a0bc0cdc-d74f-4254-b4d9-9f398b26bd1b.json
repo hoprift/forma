@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a0bc0cdc-d74f-4254-b4d9-9f398b26bd1b",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 41–82, 87–304",
+  "track": "Garage",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Statisches Fahrzeug nach body.js · 11 und car.js, Front +Z. Lack und Akzent frei wählbar.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:21.524Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:02.388Z",
+  "updatedAt": "2026-12-15T09:26:21.634Z"
+}

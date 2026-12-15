@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "34e97a05-aea0-44bf-afce-80276f046451",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 282–290",
+  "track": "Vegas",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lobbyflügel ohne lose Möbel und Leuchter",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:22.559Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:55.021Z",
+  "updatedAt": "2026-12-15T08:35:22.658Z"
+}

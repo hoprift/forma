@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "896b1008-9be1-47d7-9a71-4ad2902d47dd",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-football.js · 59–80",
+  "track": "Rio",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Schussphase als statische Pose",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:31.262Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:05.930Z",
+  "updatedAt": "2026-12-15T08:19:31.346Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "56bfc106-d411-45a4-8867-adca29387b4c",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "venues.js · 119–121",
+  "track": "Port",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "17-m-Rollbahn mit 15 Walzen. Pakete separat platzieren.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:51.673Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:09.116Z",
+  "updatedAt": "2026-12-15T09:11:51.792Z"
+}

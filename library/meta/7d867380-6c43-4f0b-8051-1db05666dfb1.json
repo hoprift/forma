@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7d867380-6c43-4f0b-8051-1db05666dfb1",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 74–92",
+  "track": "Atlantis",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Giebeljoch mit vorderem und hinterem Säulenpaar.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:34.570Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:58.575Z",
+  "updatedAt": "2026-12-15T08:50:34.685Z"
+}

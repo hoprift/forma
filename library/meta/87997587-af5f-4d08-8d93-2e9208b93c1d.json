@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "87997587-af5f-4d08-8d93-2e9208b93c1d",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "track"
+  ],
+  "collections": [],
+  "source": "track.js · 141–144",
+  "track": "Track",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zwei Reihen mit 34 Feldern bei 24 m Streckenbreite.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:46.822Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:50:00.748Z",
+  "updatedAt": "2026-12-15T08:50:46.929Z"
+}

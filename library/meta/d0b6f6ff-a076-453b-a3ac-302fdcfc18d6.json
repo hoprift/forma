@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d0b6f6ff-a076-453b-a3ac-302fdcfc18d6",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 279–286",
+  "track": "Pirate",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vollständiger Mast mit breitem Mittelstreifen und rotem Wimpel.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:07.742Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:36.003Z",
+  "updatedAt": "2026-12-15T10:10:07.881Z"
+}

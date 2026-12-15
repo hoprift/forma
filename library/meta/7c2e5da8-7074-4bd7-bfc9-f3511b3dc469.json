@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7c2e5da8-7074-4bd7-bfc9-f3511b3dc469",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-city.js · 139–144",
+  "track": "Rio",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Fünferblock aus der Warteschlange, mit verschiedenfarbigen Trikots.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:35.439Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:04.320Z",
+  "updatedAt": "2026-12-15T09:26:35.568Z"
+}

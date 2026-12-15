@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7e01d9b1-cf7c-43b5-87cd-9216f93e23ce",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-details.js · 13–22, 283–284",
+  "track": "Rio",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Stehender Fahrgast mit dunklen Locken.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:49.687Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:21.276Z",
+  "updatedAt": "2026-12-15T09:57:49.813Z"
+}

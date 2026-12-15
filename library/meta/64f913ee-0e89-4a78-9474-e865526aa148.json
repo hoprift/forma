@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "64f913ee-0e89-4a78-9474-e865526aa148",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "workshop.js · 26–45",
+  "track": "Garage",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Bodenfeld mit Fugen und Markierungen der Serviceposition.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:09:59.329Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:34.894Z",
+  "updatedAt": "2026-12-15T10:09:59.440Z"
+}

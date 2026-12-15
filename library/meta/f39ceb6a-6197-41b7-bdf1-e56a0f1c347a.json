@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f39ceb6a-6197-41b7-bdf1-e56a0f1c347a",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "events.js · 12–19",
+  "track": "Circuit",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geschlossener Klappblock",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:45.236Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:39.436Z",
+  "updatedAt": "2026-12-15T07:50:45.316Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "434c415e-4ced-4782-bb7e-383e1d65199c",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "districts/dubai.js · 37–45",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Büroturm mit versetzter Antenne",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:44.497Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:24.892Z",
+  "updatedAt": "2026-12-15T07:41:44.581Z"
+}

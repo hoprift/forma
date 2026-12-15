@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f369db20-3d36-420c-8f1d-53268c154fab",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 85–128",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sechseckiger Grundriss mit geraden Fassaden und gestuftem Buchrücken",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:40.426Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:07.938Z",
+  "updatedAt": "2026-12-15T08:19:40.508Z"
+}

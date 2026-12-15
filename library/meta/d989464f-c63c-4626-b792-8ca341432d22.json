@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d989464f-c63c-4626-b792-8ca341432d22",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 232–244",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Dreistufige Zuschauerbank mit Geländer",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:05.140Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:42.129Z",
+  "updatedAt": "2026-12-15T07:51:05.219Z"
+}

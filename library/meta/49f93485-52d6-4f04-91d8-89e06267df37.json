@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "49f93485-52d6-4f04-91d8-89e06267df37",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "districts/sakura.js · 43–46",
+  "track": "Sakura",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelnes Pagodendach mit First und Sparren",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:31.621Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:30.640Z",
+  "updatedAt": "2026-12-15T09:44:31.635Z"
+}

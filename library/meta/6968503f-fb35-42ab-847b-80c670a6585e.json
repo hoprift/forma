@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6968503f-fb35-42ab-847b-80c670a6585e",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio.js · 24–29",
+  "track": "Rio",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei Blütenspitzen am Rand des Kanals.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:46.097Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:20.739Z",
+  "updatedAt": "2026-12-15T09:57:46.204Z"
+}

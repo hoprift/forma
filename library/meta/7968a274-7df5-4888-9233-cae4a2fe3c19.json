@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7968a274-7df5-4888-9233-cae4a2fe3c19",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 28–40",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kleine Kuppelkapelle",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:37.297Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.458Z",
+  "updatedAt": "2026-12-15T00:18:37.333Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6b6f735b-9e5f-4db3-bc15-34c516075007",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 109–114",
+  "track": "Leipzig",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Schwimmboje für den Regattakurs. Wasserlinie 0,56 m über Unterkante.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:54.089Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:23.804Z",
+  "updatedAt": "2026-12-15T09:43:54.210Z"
+}

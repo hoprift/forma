@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "64d97280-acfa-4764-ba9a-82278d53315f",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 260–265",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Hörsaaltrakt mit abstrahiertem Universitätszeichen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:39.818Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:07.792Z",
+  "updatedAt": "2026-12-15T08:19:39.899Z"
+}

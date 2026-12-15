@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9983cbc1-bbe2-491e-a212-e9cfd657c4e9",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "adventure.js · 182–191",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Modul mit Verbindungsträgern bis zum Dach.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:47.665Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:50:00.889Z",
+  "updatedAt": "2026-12-15T08:50:47.774Z"
+}

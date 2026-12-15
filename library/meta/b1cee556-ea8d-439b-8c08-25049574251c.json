@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b1cee556-ea8d-439b-8c08-25049574251c",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 80–89, 131–142",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geflügeltes Mittelrelief für die Stirnwand, freigestellt.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:40.770Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:05.125Z",
+  "updatedAt": "2026-12-15T09:26:40.878Z"
+}

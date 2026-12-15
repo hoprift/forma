@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "841cb28f-647f-4754-9d74-90b03097f9c4",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 158–163",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Doppelbügel mit Befestigungsrahmen für das offene Cockpit.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:31.121Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:03.683Z",
+  "updatedAt": "2026-12-15T09:26:31.233Z"
+}

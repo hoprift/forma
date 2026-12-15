@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "accbe669-0f5f-4995-abd7-b4341b06ea7b",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 269–285",
+  "track": "Pirate",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kompakter Zweimaster",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:37.107Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.405Z",
+  "updatedAt": "2026-12-15T00:18:37.144Z"
+}

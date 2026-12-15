@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4af1f2a5-89fc-4d4d-adc5-4492f95ca10f",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 92–95",
+  "track": "Santorini",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Runder Tisch mit integriertem Sonnenschirm.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:59.201Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:06.623Z",
+  "updatedAt": "2026-12-15T10:20:59.385Z"
+}

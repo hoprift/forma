@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "dd0a8e74-335b-40fd-b4c5-966b82759ee5",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "crossings.js · 153–156",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zwölf Meter langes Fachwerk",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:53.313Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.577Z",
+  "updatedAt": "2026-12-15T07:50:53.384Z"
+}

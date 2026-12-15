@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c1efa049-4e5b-4c41-87ec-a02555085448",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 224–245",
+  "track": "Atlantis",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rumpfsegment mit zwei Bullaugen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:23.600Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:11.115Z",
+  "updatedAt": "2026-12-15T07:32:23.660Z"
+}

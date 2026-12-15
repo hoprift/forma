@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2fdad8e8-983a-489a-8c90-65a8a68c2fd2",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 338",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Abnehmbarer Schornstein mit zwei Abgasöffnungen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:05.141Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:07.236Z",
+  "updatedAt": "2026-12-15T10:21:05.301Z"
+}

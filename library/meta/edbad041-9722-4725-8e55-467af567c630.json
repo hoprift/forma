@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "edbad041-9722-4725-8e55-467af567c630",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "adventure.js · 201–207",
+  "track": "Sakura",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Tor mit geschwungenem Dachabschluss",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:41.456Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:24.413Z",
+  "updatedAt": "2026-12-15T07:41:41.528Z"
+}

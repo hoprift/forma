@@ -1,0 +1,146 @@
+{
+  "id": "265973a8-75ba-4ce3-a25d-3b0097cc028e",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "sphere",
+        "at": [
+          -12,
+          10,
+          0
+        ],
+        "size": [
+          12.8,
+          24,
+          16
+        ],
+        "color": 0
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -12,
+          20,
+          0
+        ],
+        "size": [
+          10,
+          5.1,
+          12
+        ],
+        "color": 2
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -14,
+          4,
+          3
+        ],
+        "size": [
+          9,
+          13,
+          11
+        ],
+        "color": 1
+      },
+      {
+        "type": "sphere",
+        "at": [
+          12,
+          10,
+          0
+        ],
+        "size": [
+          12.8,
+          24,
+          16
+        ],
+        "color": 0
+      },
+      {
+        "type": "sphere",
+        "at": [
+          12,
+          20,
+          0
+        ],
+        "size": [
+          10,
+          5.1,
+          12
+        ],
+        "color": 2
+      },
+      {
+        "type": "sphere",
+        "at": [
+          14,
+          4,
+          3
+        ],
+        "size": [
+          9,
+          13,
+          11
+        ],
+        "color": 1
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          20,
+          0
+        ],
+        "size": [
+          27,
+          8.2,
+          16
+        ],
+        "color": 1
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          23,
+          0
+        ],
+        "size": [
+          22,
+          4.4,
+          12
+        ],
+        "color": "#84ba45"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -5,
+          22,
+          4
+        ],
+        "size": [
+          11,
+          4,
+          7
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Rio Lookout Rock Portal",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#697978",
+      "#7f8882",
+      "#2a8548"
+    ]
+  }
+}

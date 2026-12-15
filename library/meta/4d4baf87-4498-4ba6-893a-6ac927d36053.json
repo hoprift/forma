@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4d4baf87-4498-4ba6-893a-6ac927d36053",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 230–233",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Heckmontage mit Radhaube, Befestigungsplatte und Laschen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:26.819Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:03.100Z",
+  "updatedAt": "2026-12-15T09:26:26.931Z"
+}

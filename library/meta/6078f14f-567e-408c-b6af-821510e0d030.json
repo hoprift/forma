@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6078f14f-567e-408c-b6af-821510e0d030",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 261–274",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kleines Lager am Anschlussgleis, 32 × 55 Meter",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:16.483Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:53.830Z",
+  "updatedAt": "2026-12-15T08:35:16.583Z"
+}

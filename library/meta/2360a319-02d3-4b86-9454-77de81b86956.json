@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2360a319-02d3-4b86-9454-77de81b86956",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "districts/moon.js · 35–44, 56–62",
+  "track": "Moon",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verbund von vier Drucktanks",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:33.185Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:18.102Z",
+  "updatedAt": "2026-12-15T07:23:33.263Z"
+}

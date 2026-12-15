@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d6fda092-5589-4913-a383-926cfe4db5a5",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "districts/coast2.js · 86–98",
+  "track": "Coast",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Becken mit Einstiegsleiter und Bahnmarkierung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:21.059Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:15.236Z",
+  "updatedAt": "2026-12-15T07:23:21.113Z"
+}

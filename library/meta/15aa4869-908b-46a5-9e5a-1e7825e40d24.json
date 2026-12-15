@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "15aa4869-908b-46a5-9e5a-1e7825e40d24",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 30–41",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Dachzahn der breiten Werkhalle mit 60 m Länge.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:12.525Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:08.063Z",
+  "updatedAt": "2026-12-15T10:21:12.646Z"
+}

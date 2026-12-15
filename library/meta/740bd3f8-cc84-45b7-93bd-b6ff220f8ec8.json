@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "740bd3f8-cc84-45b7-93bd-b6ff220f8ec8",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 233–241",
+  "track": "Pirate",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gewölbtes Segel mit Rah",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:36.898Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.353Z",
+  "updatedAt": "2026-12-15T00:18:36.947Z"
+}

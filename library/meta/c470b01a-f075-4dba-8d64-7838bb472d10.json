@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c470b01a-f075-4dba-8d64-7838bb472d10",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 299–309",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geflügeltes Bronzepferd vom Brunnenrand",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:25.873Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:56.979Z",
+  "updatedAt": "2026-12-15T08:50:26.002Z"
+}

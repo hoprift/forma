@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "447031fa-cd2b-40e2-81b9-b4ea25f06513",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "terrain.js · 254–260",
+  "track": "Lava",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vulkanischer Felspfeiler mit glühender horizontaler Ader.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:42.264Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:07.553Z",
+  "updatedAt": "2026-12-15T09:11:42.382Z"
+}

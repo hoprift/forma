@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "122b4cec-37fb-4e84-b43f-a4176cbce0f7",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "venues.js · 245–274",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "U-Bahn-Abschnitt mit Bahnsteigkante",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:46.182Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:25.213Z",
+  "updatedAt": "2026-12-15T07:41:46.258Z"
+}

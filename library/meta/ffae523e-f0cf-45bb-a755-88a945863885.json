@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ffae523e-f0cf-45bb-a755-88a945863885",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "hawaii"
+  ],
+  "collections": [],
+  "source": "destinations.js · 126–129",
+  "track": "Hawaii",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei Bretter mit Finnen und Holzauflage",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:44.253Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:22.880Z",
+  "updatedAt": "2026-12-15T08:08:44.333Z"
+}

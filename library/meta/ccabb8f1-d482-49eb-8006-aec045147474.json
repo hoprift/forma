@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ccabb8f1-d482-49eb-8006-aec045147474",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "workshop.js · 52–55",
+  "track": "Garage",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fünf Felder mit Dichtungen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:11.480Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:02.734Z",
+  "updatedAt": "2026-12-15T08:19:11.565Z"
+}

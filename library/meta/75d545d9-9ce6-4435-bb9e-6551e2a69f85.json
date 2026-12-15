@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "75d545d9-9ce6-4435-bb9e-6551e2a69f85",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 249–254",
+  "track": "Atlantis",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Beleuchteter Deckquerträger",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:30.388Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:56.394Z",
+  "updatedAt": "2026-12-15T08:35:30.506Z"
+}

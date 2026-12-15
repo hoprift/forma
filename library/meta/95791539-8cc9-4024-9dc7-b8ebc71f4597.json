@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "95791539-8cc9-4024-9dc7-b8ebc71f4597",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-animals.js · 276–316",
+  "track": "Safari",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gleitflug mit gespreizten Handschwingen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:39.562Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.037Z",
+  "updatedAt": "2026-12-15T00:18:39.600Z"
+}

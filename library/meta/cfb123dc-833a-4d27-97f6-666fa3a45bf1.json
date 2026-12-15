@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cfb123dc-833a-4d27-97f6-666fa3a45bf1",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "orchard"
+  ],
+  "collections": [],
+  "source": "vegetation.js · 17–42",
+  "track": "Orchard",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kompakte Strauchform",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:27.178Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:21.931Z",
+  "updatedAt": "2026-12-15T07:41:27.249Z"
+}

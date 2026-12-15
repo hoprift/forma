@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ad08c949-7fdb-4cb0-97b7-7c76746dff52",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "destinations.js · 94–112, 216",
+  "track": "Lava",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Großer Vulkankegel mit fünf Lavaströmen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:43.167Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:22.730Z",
+  "updatedAt": "2026-12-15T08:08:43.242Z"
+}

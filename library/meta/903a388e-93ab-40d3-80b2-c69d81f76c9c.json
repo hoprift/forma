@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "903a388e-93ab-40d3-80b2-c69d81f76c9c",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-bridges.js · 115–126",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Elf Meter der Sprungbrücke mit goldener Kante",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:42.731Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:59.023Z",
+  "updatedAt": "2026-12-15T08:35:42.825Z"
+}

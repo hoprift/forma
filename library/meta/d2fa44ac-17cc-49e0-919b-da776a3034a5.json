@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d2fa44ac-17cc-49e0-919b-da776a3034a5",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "districts/sole.js · 7–26",
+  "track": "Sole",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Talstation mit zwei Sockelgeschossen. Aufzug separat.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:12.642Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:02.988Z",
+  "updatedAt": "2026-12-15T09:11:12.769Z"
+}

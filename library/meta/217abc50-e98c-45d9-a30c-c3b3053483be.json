@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "217abc50-e98c-45d9-a30c-c3b3053483be",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "sectors.js · 119–124",
+  "track": "Moon",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Modul über beiden Fahrspuren",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:30.366Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:20.933Z",
+  "updatedAt": "2026-12-15T08:08:30.441Z"
+}

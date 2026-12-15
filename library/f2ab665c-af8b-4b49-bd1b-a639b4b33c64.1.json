@@ -1,0 +1,62 @@
+{
+  "id": "f2ab665c-af8b-4b49-bd1b-a639b4b33c64",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -1.94,
+          0.22,
+          -1.15
+        ],
+        "size": [
+          0.42,
+          0.49,
+          0.42
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          -1.94,
+          0.51,
+          -1.15
+        ],
+        "size": [
+          0.65,
+          0.14,
+          0.65
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          -1.94,
+          0.82,
+          -1.43
+        ],
+        "size": [
+          0.65,
+          0.55,
+          0.09
+        ],
+        "color": 0
+      }
+    ],
+    "kind": "assembly",
+    "name": "Rio Beach Chair",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffc521",
+      "#1d3046",
+      "#ffecc4"
+    ]
+  }
+}

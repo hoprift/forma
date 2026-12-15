@@ -1,0 +1,76 @@
+{
+  "id": "6636b8c3-9575-490a-9e2f-24622df31ae8",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.58,
+          0
+        ],
+        "size": [
+          1,
+          1.14,
+          1
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.22,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.89,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.16,
+          0
+        ],
+        "size": [
+          0.94,
+          0.045,
+          0.94
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Factory Paint Tin",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#33394c",
+      "#13ebcc",
+      "#183648"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "40e4d1f1-cdde-4423-a1e2-0bdfd268d8a1",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 509–519",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Abnehmbare Kuppel des Musikpavillons mit zwanzig Rippen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:01.383Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:25.115Z",
+  "updatedAt": "2026-12-15T09:44:01.492Z"
+}

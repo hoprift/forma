@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6e31510d-ccb4-4164-a204-51c9df054aa2",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 138–141",
+  "track": "Santorini",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freistehende Blütenstütze am Markt.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:56.301Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:09.925Z",
+  "updatedAt": "2026-12-15T09:11:56.416Z"
+}

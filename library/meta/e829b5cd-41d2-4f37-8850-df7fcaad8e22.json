@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e829b5cd-41d2-4f37-8850-df7fcaad8e22",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-towers.js · 106–121",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier begrünte Terrassen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:41.619Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.604Z",
+  "updatedAt": "2026-12-15T00:18:41.654Z"
+}

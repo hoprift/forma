@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d9734fcc-2b3b-443f-9dd8-ae9e695263b2",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "sectors.js · 143–148",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kranbahn mit Laufkatze und Aufhängung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:31.940Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:21.152Z",
+  "updatedAt": "2026-12-15T08:08:32.017Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a21c36a3-9afa-43a4-aece-279af1d2cf4b",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 153–161",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Taverne mit vorgelagerter Holzpergola",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:06.858Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:54.153Z",
+  "updatedAt": "2026-12-15T08:50:06.999Z"
+}

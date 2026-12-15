@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "91bef49e-417f-4b30-8e49-4b4e187116c9",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 211–223",
+  "track": "Pirate",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "3,7 Meter langes Rumpfmodul unter der Fahrbahn, ohne Reling.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:08.670Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:36.163Z",
+  "updatedAt": "2026-12-15T10:10:08.779Z"
+}

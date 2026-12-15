@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "28fb0359-0181-4dc1-bc70-50f22ba70e0e",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 369–372",
+  "track": "Vegas",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "20 Meter Fahrweg mit zwei Leuchtkanten",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:23.279Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:55.163Z",
+  "updatedAt": "2026-12-15T08:35:23.377Z"
+}

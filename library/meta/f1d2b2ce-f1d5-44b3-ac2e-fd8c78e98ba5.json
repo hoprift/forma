@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "districts/coast2.js · 108–118",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freie Durchfahrt unter der Lobby",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:21.943Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:15.435Z",
+  "updatedAt": "2026-12-15T07:23:22.003Z"
+}

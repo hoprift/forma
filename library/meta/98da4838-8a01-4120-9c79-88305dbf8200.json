@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "98da4838-8a01-4120-9c79-88305dbf8200",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "districts/coast2.js · 55–59",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Dreigeschossiger Galerieflügel ohne Poolterrasse.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:11.255Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:24.371Z",
+  "updatedAt": "2026-12-15T09:58:11.368Z"
+}

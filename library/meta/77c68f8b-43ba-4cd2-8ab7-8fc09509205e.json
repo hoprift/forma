@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "77c68f8b-43ba-4cd2-8ab7-8fc09509205e",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "adventure.js · 86–90",
+  "track": "Sakura",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier Schiebefelder mit dunkler Abschlussleiste.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:37.876Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:19.550Z",
+  "updatedAt": "2026-12-15T09:57:38.001Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5fa2c050-ee45-4a0e-91d6-2c9eb27917bb",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 104–107",
+  "track": "Port",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lastaufnahme unter dem Kran mit Fahrwerk.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:00.113Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:22.664Z",
+  "updatedAt": "2026-12-15T09:58:00.223Z"
+}

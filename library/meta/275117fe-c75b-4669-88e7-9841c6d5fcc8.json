@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "275117fe-c75b-4669-88e7-9841c6d5fcc8",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "venues.js · 179, 197–217",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "40 m breite Einfahrt mit grafischer Pulswelle anstelle der Club-Schrift.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:58.136Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:10.254Z",
+  "updatedAt": "2026-12-15T09:11:58.255Z"
+}

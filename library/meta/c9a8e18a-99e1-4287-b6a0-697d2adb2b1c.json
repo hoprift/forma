@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c9a8e18a-99e1-4287-b6a0-697d2adb2b1c",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "terrain.js · 273–278",
+  "track": "Mesa",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Breiter Tafelberg mit drei Sedimentschichten.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:44.117Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:07.882Z",
+  "updatedAt": "2026-12-15T09:11:44.231Z"
+}

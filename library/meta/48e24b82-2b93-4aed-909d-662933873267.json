@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "48e24b82-2b93-4aed-909d-662933873267",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 76–89",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Mittlere Bahnsteighöhe 14 m.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:29.287Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:57.696Z",
+  "updatedAt": "2026-12-15T08:50:29.399Z"
+}

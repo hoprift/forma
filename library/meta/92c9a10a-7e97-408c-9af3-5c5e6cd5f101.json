@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "92c9a10a-7e97-408c-9af3-5c5e6cd5f101",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "venues.js · 273–274",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Deckenfeld des Bahnhofs mit drei Frachtboxen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:32.907Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:04.099Z",
+  "updatedAt": "2026-12-15T10:20:33.160Z"
+}

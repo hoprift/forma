@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b621d842-a14b-45ab-af06-8fad1eca9845",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "districts/moon.js · 35–44, 62–71",
+  "track": "Moon",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kontrollturm mit zwei Solarfeldern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:33.582Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:18.203Z",
+  "updatedAt": "2026-12-15T07:23:33.658Z"
+}

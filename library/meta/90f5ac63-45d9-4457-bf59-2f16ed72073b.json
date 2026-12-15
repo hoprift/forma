@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "90f5ac63-45d9-4457-bf59-2f16ed72073b",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "terrain.js · 245–252",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "48-m-Büroturm mit Dachpavillon und vier Meter hohen Etagen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:41.351Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:07.381Z",
+  "updatedAt": "2026-12-15T09:11:41.465Z"
+}

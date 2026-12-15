@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "dab82e1e-28be-44a9-81fb-3ff9ac02c77b",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "districts/sole.js · 27–30",
+  "track": "Sole",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freistehender Aufzug zur Ankunftsebene, 18 m Schachthöhe.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:13.563Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:03.101Z",
+  "updatedAt": "2026-12-15T09:11:13.688Z"
+}

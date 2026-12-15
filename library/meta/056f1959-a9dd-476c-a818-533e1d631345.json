@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "056f1959-a9dd-476c-a818-533e1d631345",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 65–70, 81–86",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verbindungsbrücke mit zwei Stützen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:09.186Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:52.762Z",
+  "updatedAt": "2026-12-15T08:35:09.313Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3513a1ae-9b2f-41f7-b230-be10f695c41f",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 57–61",
+  "track": "Sole",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "13 Meter lange Balkonplatte mit Geländer",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:31.723Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.795Z",
+  "updatedAt": "2026-12-15T07:41:31.790Z"
+}

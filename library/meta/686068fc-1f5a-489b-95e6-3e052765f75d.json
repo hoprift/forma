@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "686068fc-1f5a-489b-95e6-3e052765f75d",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-animals.js · 177–215",
+  "track": "Safari",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ruhepose mit aufrechtem Mähnenkamm",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:39.198Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.935Z",
+  "updatedAt": "2026-12-15T00:18:39.233Z"
+}

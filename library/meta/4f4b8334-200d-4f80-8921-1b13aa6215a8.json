@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4f4b8334-200d-4f80-8921-1b13aa6215a8",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 36–40, 178–181",
+  "track": "Sole",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Elf Meter hohe Hofzypresse mit zweistufiger Krone.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:46.495Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:21.860Z",
+  "updatedAt": "2026-12-15T09:43:46.640Z"
+}

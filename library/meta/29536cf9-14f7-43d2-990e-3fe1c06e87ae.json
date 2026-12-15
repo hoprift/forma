@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "29536cf9-14f7-43d2-990e-3fe1c06e87ae",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-landmarks.js · 72–86",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gerades Tribünensegment mit Seitentreppe",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:27.224Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.713Z",
+  "updatedAt": "2026-12-15T07:23:27.279Z"
+}

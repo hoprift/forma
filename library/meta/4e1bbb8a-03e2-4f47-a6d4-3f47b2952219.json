@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4e1bbb8a-03e2-4f47-a6d4-3f47b2952219",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 65–68",
+  "track": "Savanna",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Breites Fenster der Lodge mit drei Holzsprossen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:55.610Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:22.030Z",
+  "updatedAt": "2026-12-15T09:57:55.763Z"
+}

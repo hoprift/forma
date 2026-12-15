@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cf55c685-50ca-48f8-a2b1-dd7dd7f9bf73",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "workshop.js · 46–51",
+  "track": "Garage",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lichtpfosten mit Stoßschutz",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:12.084Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:02.816Z",
+  "updatedAt": "2026-12-15T08:19:12.170Z"
+}

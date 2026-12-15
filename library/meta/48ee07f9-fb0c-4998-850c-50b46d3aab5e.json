@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "48ee07f9-fb0c-4998-850c-50b46d3aab5e",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-arena.js · 96–103",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Spielfeld mit 16 Rasenstreifen, ergänztem Mittelkreis und verstärkten Linien",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:38.236Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:58.013Z",
+  "updatedAt": "2026-12-15T08:35:38.329Z"
+}

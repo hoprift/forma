@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3febc524-a472-4cdb-a953-3b82e73a9266",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 91",
+  "track": "Jungle",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Obstladung aus dem Boot als geflochtener Einsatz.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:10.410Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:36.425Z",
+  "updatedAt": "2026-12-15T10:10:10.523Z"
+}

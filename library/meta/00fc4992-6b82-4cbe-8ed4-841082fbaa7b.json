@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "00fc4992-6b82-4cbe-8ed4-841082fbaa7b",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 253–257",
+  "track": "Pirate",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lose Münzen aus der Truhe mit gestaffelten Stapeln.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:05.813Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:35.708Z",
+  "updatedAt": "2026-12-15T10:10:05.964Z"
+}

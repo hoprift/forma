@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "195a2016-3f7b-42c3-b991-a3b786230bf5",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 301–303",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Glaswand unter dem freitragenden Eingangsdach.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:43.153Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:20.375Z",
+  "updatedAt": "2026-12-15T09:57:43.287Z"
+}

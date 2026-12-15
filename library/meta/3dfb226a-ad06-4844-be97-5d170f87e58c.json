@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3dfb226a-ad06-4844-be97-5d170f87e58c",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "rio-coast.js · 91–108",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eine volle Periode der Calçada, 8,8 m breit. Anschluss in X.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:34.596Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:04.171Z",
+  "updatedAt": "2026-12-15T09:26:34.704Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6fc3a986-23ea-457a-9362-dd6a3d6c007c",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 205–214",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Überdachter Abschnitt mit Reben und Trauben",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:10.227Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:54.546Z",
+  "updatedAt": "2026-12-15T08:50:10.376Z"
+}

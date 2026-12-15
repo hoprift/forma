@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "dec37605-f664-42af-b6ee-be2419590757",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "scene-life.js · 560–561",
+  "track": "Moon",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rundes 22-Meter-Podest mit Randmarkierungen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:29.897Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:18.524Z",
+  "updatedAt": "2026-12-15T09:57:30.009Z"
+}

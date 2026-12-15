@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6d583b24-f15f-41a4-8174-7872b020bf46",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 32–41",
+  "track": "Atlantis",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Obere Palastkuppel mit Aquamarinspitze. Bezugsradius 12 m.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:14.071Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:36.933Z",
+  "updatedAt": "2026-12-15T10:10:14.197Z"
+}

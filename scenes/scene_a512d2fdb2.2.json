@@ -1,0 +1,71 @@
+{
+  "format": "forma.scene",
+  "version": 1,
+  "id": "scene_a512d2fdb2",
+  "name": "Alias test",
+  "revision": 2,
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "groups": [],
+  "instances": [
+    {
+      "id": "inst_6ef913bcbd",
+      "ref": {
+        "asset": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed",
+        "mode": "latest"
+      },
+      "position": [
+        1,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "layer": "default"
+    }
+  ],
+  "paths": [],
+  "scatters": [],
+  "rules": {
+    "exclusions": [],
+    "minDistance": 0,
+    "collision": true,
+    "groundAlign": true
+  },
+  "cameras": [],
+  "flythrough": {
+    "keys": [],
+    "speed": 8,
+    "loop": true
+  },
+  "environment": {
+    "preset": "day",
+    "shadows": "low",
+    "fog": {
+      "enabled": true,
+      "density": 0.006
+    }
+  },
+  "render": {
+    "lodDistances": [
+      24,
+      65,
+      210
+    ],
+    "instancing": true
+  }
+}

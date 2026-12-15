@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "143176fb-d651-42ea-9737-f5667e582e51",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "junction.js · 279–283",
+  "track": "Port",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sperrblock und seitliche Warnleuchte",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:41.002Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:22.422Z",
+  "updatedAt": "2026-12-15T08:08:41.078Z"
+}

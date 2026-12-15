@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7ecbc029-6b78-47f2-b299-d7db9442a6d7",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 115–128",
+  "track": "Sole",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Uhr und Glockenstuhl",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:32.553Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.928Z",
+  "updatedAt": "2026-12-15T07:41:32.628Z"
+}

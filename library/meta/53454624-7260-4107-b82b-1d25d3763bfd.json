@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "53454624-7260-4107-b82b-1d25d3763bfd",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "adventure.js · 86–90",
+  "track": "Savanna",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Locker gesetzte Latten mit zwei Querbändern.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:38.831Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:19.696Z",
+  "updatedAt": "2026-12-15T09:57:38.939Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "85332ef0-5d0b-4509-ab60-50f7dcbe112f",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "rio-coast.js · 177–192",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Stationskörper auf festem Felssockel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:29.620Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.394Z",
+  "updatedAt": "2026-12-15T07:41:29.689Z"
+}

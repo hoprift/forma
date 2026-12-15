@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f1ecc2b7-aebe-4e1c-b643-ed23dc48bbd1",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "venues.js · 227–234",
+  "track": "Coast",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "28 Pendelleuchten an zwei übereinanderliegenden Kränzen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:50.667Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:08.976Z",
+  "updatedAt": "2026-12-15T09:11:50.797Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1993eff5-0960-4835-afee-8b609595d5b8",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 23–32",
+  "track": "Pirate",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kleine Leuchtbake mit Galerie",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:35.258Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:06.968Z",
+  "updatedAt": "2026-12-15T00:18:35.297Z"
+}

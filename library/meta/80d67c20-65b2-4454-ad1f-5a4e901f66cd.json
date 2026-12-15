@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "80d67c20-65b2-4454-ad1f-5a4e901f66cd",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "districts/lava.js · 33–37",
+  "track": "Lava",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lüftereinsatz mit sechs Blättern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:26.108Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:11.571Z",
+  "updatedAt": "2026-12-15T07:32:26.171Z"
+}

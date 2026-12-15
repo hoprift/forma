@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4f126aa4-85a1-4ea2-afd2-2564f2ec1e75",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "districts/dubai.js · 103–109",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Glasfeld der Ankunftshalle mit zentraler Strebe.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:20.113Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:09.099Z",
+  "updatedAt": "2026-12-15T10:21:20.233Z"
+}

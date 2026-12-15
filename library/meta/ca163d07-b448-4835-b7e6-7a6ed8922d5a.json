@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ca163d07-b448-4835-b7e6-7a6ed8922d5a",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 107–120",
+  "track": "Vegas",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Pyramide mit Mast und leuchtenden Graten",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:17.437Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:09.885Z",
+  "updatedAt": "2026-12-15T07:32:17.502Z"
+}

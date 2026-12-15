@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1696c47b-0eed-409d-97f3-dfe3c8773a86",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 403–404",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Platzschild mit geometrischem A und flankierenden Zierleisten als Ersatz für die Schrift.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:46.084Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:08.182Z",
+  "updatedAt": "2026-12-15T09:11:46.200Z"
+}

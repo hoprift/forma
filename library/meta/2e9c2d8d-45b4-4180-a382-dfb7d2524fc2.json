@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2e9c2d8d-45b4-4180-a382-dfb7d2524fc2",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "workshop.js · 78–82",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier Reifen mit offener Mitte",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:15.682Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:03.319Z",
+  "updatedAt": "2026-12-15T08:19:15.764Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6a56242f-a71e-49cc-96d5-9b8f6e653bca",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "districts/moon.js · 110–121",
+  "track": "Moon",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Schwebefähre in Ruheposition",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:35.109Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:18.516Z",
+  "updatedAt": "2026-12-15T07:23:35.186Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7a15735b-5cb2-477d-bfc0-e833bc4119a9",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 186–196",
+  "track": "Leipzig",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Mehrteilige Krone mit vorgelagertem Ast",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:37.369Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:07.288Z",
+  "updatedAt": "2026-12-15T08:19:37.450Z"
+}

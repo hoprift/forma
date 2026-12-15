@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ffdeaa24-97f2-4225-a001-f31deaafebf0",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 244–258",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zwei Becken mit versetzten Wasserstrahlen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:28.479Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:12.042Z",
+  "updatedAt": "2026-12-15T07:32:28.534Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "db80184d-e1b0-4102-8884-ab639a09190f",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 92–101",
+  "track": "Santorini",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zwei Stühle und Tisch unter einem Schirm",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:38.238Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.694Z",
+  "updatedAt": "2026-12-15T00:18:38.275Z"
+}

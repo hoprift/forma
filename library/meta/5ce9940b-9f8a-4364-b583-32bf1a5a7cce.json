@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5ce9940b-9f8a-4364-b583-32bf1a5a7cce",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "junction.js · 203–207",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gabelstütze für eine Hochstraße",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:38.323Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:22.041Z",
+  "updatedAt": "2026-12-15T08:08:38.397Z"
+}

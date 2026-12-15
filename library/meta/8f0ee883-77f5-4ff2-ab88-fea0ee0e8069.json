@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8f0ee883-77f5-4ff2-ab88-fea0ee0e8069",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 213–225",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geschlossene Übergabehalle mit acht Dachlüftern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:12.146Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:53.139Z",
+  "updatedAt": "2026-12-15T08:35:12.270Z"
+}

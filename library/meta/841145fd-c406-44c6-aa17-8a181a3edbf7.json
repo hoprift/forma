@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "841145fd-c406-44c6-aa17-8a181a3edbf7",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 21–27",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelsilo der Vierergruppe",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:02.032Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:51.922Z",
+  "updatedAt": "2026-12-15T08:35:02.176Z"
+}

@@ -1,0 +1,218 @@
+{
+  "id": "2fe40b2a-f2dd-40a5-9aa8-c05c64206514",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3,
+          0
+        ],
+        "size": [
+          20,
+          6,
+          20
+        ],
+        "color": "#163248"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          5.83,
+          0
+        ],
+        "size": [
+          21,
+          0.873,
+          21
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          38,
+          0
+        ],
+        "size": [
+          19,
+          64,
+          19
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          70,
+          0
+        ],
+        "size": [
+          21,
+          1.4,
+          21
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          72,
+          0
+        ],
+        "size": [
+          15,
+          4,
+          15
+        ],
+        "color": "#163248"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          74.2,
+          0
+        ],
+        "size": [
+          21,
+          0.75,
+          21
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          75.5,
+          0
+        ],
+        "size": [
+          9,
+          2,
+          9
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          80,
+          0
+        ],
+        "size": [
+          0.51,
+          10,
+          0.51
+        ],
+        "color": "#273642"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          85,
+          0
+        ],
+        "size": [
+          0.81,
+          0.9,
+          0.81
+        ],
+        "color": "#e6aa45"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 15,
+        "step": [
+          0,
+          4,
+          0
+        ],
+        "at": [
+          0,
+          10,
+          0
+        ],
+        "size": [
+          19.65,
+          0.47,
+          19.65
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          16,
+          0
+        ],
+        "at": [
+          0,
+          22,
+          0
+        ],
+        "size": [
+          21,
+          0.81,
+          21
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          38,
+          9.413
+        ],
+        "size": [
+          0.48,
+          64,
+          0.55
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          2.96,
+          9.54
+        ],
+        "size": [
+          0.561,
+          5.92,
+          0.52
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Rio Panorama Spire",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#337598",
+      "#89cdde",
+      "#fff4db"
+    ]
+  }
+}

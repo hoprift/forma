@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "af298628-2d6e-4e2e-930a-5c6d5aaa7c05",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "destinations.js · 165–170",
+  "track": "Dubai",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Straßenpalme im konischen Steintopf",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:45.437Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.036Z",
+  "updatedAt": "2026-12-15T08:08:45.523Z"
+}

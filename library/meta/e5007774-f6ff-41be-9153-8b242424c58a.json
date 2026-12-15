@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e5007774-f6ff-41be-9153-8b242424c58a",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 308–318",
+  "track": "Medieval",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zugpferd des Heuwagens mit Geschirr, Kopf nach +X.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:25.592Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:04.715Z",
+  "updatedAt": "2026-12-15T09:11:25.712Z"
+}

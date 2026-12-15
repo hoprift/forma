@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "junction.js · 179–181",
+  "track": "Coast",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Leuchtstab mit Schutzbügeln",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:37.256Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:21.891Z",
+  "updatedAt": "2026-12-15T08:08:37.330Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8efddd84-5454-4343-aad2-0cc52d833e36",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 454–475",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Horizontale Stoffbahnen am großen Festballon",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:34.334Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:06.623Z",
+  "updatedAt": "2026-12-15T08:19:34.415Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ef39e736-798c-4e9d-9807-cab621826a34",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 334–337",
+  "track": "Leipzig",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Offenes Kanu mit zwei Sitzbänken",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:34.942Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:06.769Z",
+  "updatedAt": "2026-12-15T08:19:35.023Z"
+}

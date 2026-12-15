@@ -1,0 +1,518 @@
+/* Variants workspace. All classes are prefixed with vg-. Uses the design tokens from style.css :root. */
+.vg-root {
+    display: grid;
+    grid-template-columns: 252px minmax(0, 1fr);
+    height: 100%;
+    min-height: 0;
+    background: var(--bg, #17191e);
+    color: var(--text, #e8ebef);
+    font-size: 12px;
+}
+.vg-controls {
+    border-right: 1px solid var(--line);
+    background: var(--panel);
+    overflow-y: auto;
+    padding: 6px 0 16px;
+}
+.vg-controls section {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.vg-controls h4 {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.vg-controls h4 .vg-mono {
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--text-dim, #c3c8d0);
+}
+.vg-mono {
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+}
+.vg-muted {
+    color: var(--muted);
+}
+.vg-flex {
+    flex: 1;
+}
+.vg-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.vg-seg {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 2px;
+    gap: 2px;
+}
+.vg-seg button {
+    height: calc(var(--control) - 6px);
+    border-radius: 4px;
+    font-family: var(--mono);
+    font-size: 12px;
+    padding: 0;
+}
+.vg-seg button.vg-on {
+    background: var(--active-bg);
+    color: var(--accent);
+}
+.vg-num,
+.vg-text,
+.vg-select {
+    height: var(--control);
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 0 8px;
+    font-size: 12px;
+    flex: 1;
+    min-width: 0;
+}
+.vg-num {
+    font-family: var(--mono);
+}
+.vg-num:focus,
+.vg-text:focus,
+.vg-select:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: var(--focus);
+}
+/* style.css turns every bare select into an invisible overlay; vg selects are real visible controls. */
+select.vg-select {
+    position: static;
+    inset: auto;
+    opacity: 1;
+    width: auto;
+    height: var(--control);
+    appearance: auto;
+}
+.vg-select option,
+.vg-select optgroup {
+    background: var(--panel-2);
+}
+.vg-icon {
+    width: var(--control);
+    height: var(--control);
+    padding: 0;
+    border-radius: var(--radius);
+    flex-shrink: 0;
+}
+.vg-icon.vg-small {
+    width: 20px;
+    height: 20px;
+}
+.vg-icon.vg-small svg {
+    width: 13px;
+    height: 13px;
+}
+.vg-range {
+    width: 100%;
+    accent-color: var(--accent);
+    height: 16px;
+    margin: 0;
+}
+.vg-checks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 8px;
+}
+.vg-check {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 24px;
+    font-size: 12px;
+    color: var(--text-dim, #c3c8d0);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.vg-check input {
+    accent-color: var(--accent);
+    margin: 0;
+}
+.vg-check.vg-dim {
+    opacity: 0.4;
+    cursor: default;
+}
+.vg-swatch {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    flex-shrink: 0;
+}
+.vg-swatches {
+    display: inline-flex;
+    gap: 3px;
+}
+.vg-preset {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.vg-preset p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.4;
+}
+.vg-palettes {
+    display: flex;
+    gap: 6px;
+}
+.vg-palettes span {
+    display: flex;
+    border-radius: 3px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+}
+.vg-palettes i {
+    width: 12px;
+    height: 12px;
+}
+.vg-btn {
+    height: var(--control);
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    border-radius: var(--radius);
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 12px;
+}
+.vg-btn:hover:not(:disabled) {
+    border-color: var(--line-strong, #3a3e46);
+    background: var(--panel-3, #2a2e35);
+}
+.vg-btn svg {
+    width: 14px;
+    height: 14px;
+}
+.vg-btn.vg-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #14170f;
+}
+.vg-btn.vg-primary:hover:not(:disabled) {
+    background: var(--accent);
+    filter: brightness(1.06);
+    color: #14170f;
+}
+.vg-wide {
+    width: 100%;
+}
+.vg-main {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+}
+.vg-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--line);
+    background: var(--panel);
+    flex-wrap: wrap;
+}
+.vg-view {
+    flex: 0 0 auto;
+    width: 92px;
+}
+.vg-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 12px;
+}
+.vg-spin {
+    animation: vg-spin 0.9s linear infinite;
+}
+@keyframes vg-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.vg-crumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 12px;
+    border-bottom: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--text-dim, #c3c8d0);
+    min-height: 32px;
+}
+.vg-crumb b {
+    color: var(--text, #e8ebef);
+    font-weight: 600;
+}
+.vg-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 2px 0 8px;
+    height: 22px;
+    border-radius: 11px;
+    background: var(--active-bg);
+    color: var(--accent);
+}
+.vg-chip b {
+    color: var(--accent);
+}
+.vg-grid {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+    /* max-content rows: overflow-clipped cards must never be squeezed to fit the scroll area */
+    grid-auto-rows: max-content;
+    gap: 10px;
+    align-content: start;
+}
+.vg-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    cursor: pointer;
+    user-select: none;
+    transition: border-color 0.12s;
+}
+.vg-card:hover {
+    border-color: var(--line-strong, #3a3e46);
+}
+.vg-card.vg-selected {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px var(--accent);
+}
+.vg-thumb {
+    position: relative;
+    border-radius: var(--radius) var(--radius) 0 0;
+    overflow: hidden;
+    aspect-ratio: 1;
+    background: var(--panel-2);
+    display: grid;
+    place-items: center;
+}
+.vg-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.vg-placeholder {
+    width: 36%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 2px solid var(--line);
+    border-top-color: var(--muted);
+    animation: vg-spin 1s linear infinite;
+}
+.vg-select-box {
+    position: absolute;
+    top: 7px;
+    left: 7px;
+    margin: 0;
+    width: 14px;
+    height: 14px;
+    accent-color: var(--accent);
+    opacity: 0;
+    cursor: pointer;
+}
+.vg-card:hover .vg-select-box,
+.vg-card.vg-selected .vg-select-box {
+    opacity: 1;
+}
+.vg-star {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border-radius: 4px;
+    color: var(--muted);
+    opacity: 0;
+}
+.vg-card:hover .vg-star,
+.vg-star.vg-on {
+    opacity: 1;
+}
+.vg-star.vg-on {
+    color: var(--warn);
+}
+.vg-star.vg-on svg {
+    fill: var(--warn);
+}
+.vg-pin {
+    position: absolute;
+    left: 6px;
+    bottom: 6px;
+    font-size: 10px;
+    padding: 1px 5px;
+    border-radius: 3px;
+    background: rgba(0, 0, 0, 0.45);
+    color: var(--warn);
+}
+.vg-meta {
+    min-width: 0;
+    padding: 7px 9px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    border-top: 1px solid var(--line);
+}
+.vg-name {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+    min-width: 0;
+}
+.vg-name span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.vg-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+.vg-dot.vg-ok {
+    background: var(--ok);
+}
+.vg-dot.vg-over {
+    background: var(--danger);
+}
+.vg-facts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 6px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+.vg-changes {
+    font-size: 11px;
+    color: var(--muted);
+}
+.vg-empty {
+    margin: 40px auto;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+    max-width: 360px;
+}
+.vg-error {
+    color: var(--danger);
+}
+.vg-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 9, 11, 0.62);
+    display: grid;
+    place-items: center;
+    z-index: 50;
+}
+.vg-modal {
+    width: min(1180px, 94vw);
+    max-height: 92vh;
+    overflow: auto;
+    background: var(--panel);
+    border: 1px solid var(--line-strong, #3a3e46);
+    border-radius: 8px;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.45);
+}
+.vg-modal-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px 8px 16px;
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    background: var(--panel);
+    z-index: 1;
+}
+.vg-modal-head h3 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+.vg-table td.vg-compare-cell {
+    padding: 0;
+    background: var(--panel-2);
+    border-left: 1px solid var(--line);
+}
+.vg-compare-img {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 8px;
+}
+.vg-compare-img img {
+    display: block;
+    max-width: 100%;
+}
+.vg-compare-img .vg-placeholder {
+    align-self: center;
+}
+.vg-compare-name {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 10px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+}
+.vg-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    table-layout: fixed;
+}
+.vg-table th,
+.vg-table td {
+    text-align: left;
+    padding: 6px 10px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+.vg-table th {
+    width: 110px;
+    color: var(--muted);
+    font-weight: 500;
+}
+.vg-table td .vg-dot {
+    margin-right: 2px;
+}
+.vg-changelist {
+    color: var(--text-dim, #c3c8d0);
+    font-size: 11px;
+    line-height: 1.5;
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a6545a80-c1d0-4205-aeb8-09d787fa1485",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 318–341",
+  "track": "Vegas",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Standbild des Sonnenuntergangs aus dem Shader",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:15.737Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:09.581Z",
+  "updatedAt": "2026-12-15T07:32:15.803Z"
+}

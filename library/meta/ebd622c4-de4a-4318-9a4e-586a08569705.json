@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ebd622c4-de4a-4318-9a4e-586a08569705",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-carnaval.js · 20–25, 73–80",
+  "track": "Rio",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Separater Federschmuck für die Sambaparade.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:13.056Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:24.667Z",
+  "updatedAt": "2026-12-15T09:58:13.183Z"
+}

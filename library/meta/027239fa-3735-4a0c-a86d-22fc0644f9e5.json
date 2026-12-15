@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "027239fa-3735-4a0c-a86d-22fc0644f9e5",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 238–243",
+  "track": "Jungle",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eingangsfront mit zwei beleuchteten Fenstern.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:12.193Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:36.687Z",
+  "updatedAt": "2026-12-15T10:10:12.304Z"
+}

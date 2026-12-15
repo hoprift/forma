@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "48733409-69e3-41ae-9593-e8e27964b375",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-city.js · 205–208",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Modul der überdachten Zufahrt",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:29.422Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:05.587Z",
+  "updatedAt": "2026-12-15T08:19:29.505Z"
+}

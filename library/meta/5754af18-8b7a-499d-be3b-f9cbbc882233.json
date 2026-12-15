@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5754af18-8b7a-499d-be3b-f9cbbc882233",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "venues.js · 141",
+  "track": "Garage",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Doppelleitung für die Garagendecke",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:52.966Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.724Z",
+  "updatedAt": "2026-12-15T08:08:53.086Z"
+}

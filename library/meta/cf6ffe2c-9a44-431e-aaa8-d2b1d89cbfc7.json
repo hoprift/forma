@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cf6ffe2c-9a44-431e-aaa8-d2b1d89cbfc7",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-city.js · 183–185",
+  "track": "Rio",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Niedrige Einfassung mit zwei korallfarbenen Blütengruppen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:38.086Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:04.753Z",
+  "updatedAt": "2026-12-15T09:26:38.199Z"
+}

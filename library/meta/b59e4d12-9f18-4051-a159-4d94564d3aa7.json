@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b59e4d12-9f18-4051-a159-4d94564d3aa7",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "hotel"
+  ],
+  "collections": [],
+  "source": "venues.js · 69–78",
+  "track": "Hotel",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Messingrahmen mit zwei Koffern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:34.473Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.259Z",
+  "updatedAt": "2026-12-15T07:41:34.538Z"
+}

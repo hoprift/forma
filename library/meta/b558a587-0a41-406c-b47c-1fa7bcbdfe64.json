@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b558a587-0a41-406c-b47c-1fa7bcbdfe64",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 137–145",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freistehendes Portal über der Pressenstraße.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:53.476Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:09.490Z",
+  "updatedAt": "2026-12-15T09:11:53.591Z"
+}

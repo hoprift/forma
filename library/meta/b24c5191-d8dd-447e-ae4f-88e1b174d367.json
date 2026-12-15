@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b24c5191-d8dd-447e-ae4f-88e1b174d367",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 122–126",
+  "track": "Sole",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zifferblatt des Campanile mit einzeln drehbaren Zeigern.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:50.153Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:22.815Z",
+  "updatedAt": "2026-12-15T09:43:50.264Z"
+}

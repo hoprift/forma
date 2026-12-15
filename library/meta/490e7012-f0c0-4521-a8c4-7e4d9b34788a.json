@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "490e7012-f0c0-4521-a8c4-7e4d9b34788a",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 50–58",
+  "track": "Atlantis",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fünfarmige Fächerkoralle auf Blaustein",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:26.624Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:55.771Z",
+  "updatedAt": "2026-12-15T08:35:26.732Z"
+}

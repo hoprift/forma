@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f4975e61-dafd-4383-8a1f-9788cad4e9b4",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 126–135",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lackierportal ohne animierten Sprühnebel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:11.154Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:53.006Z",
+  "updatedAt": "2026-12-15T08:35:11.296Z"
+}

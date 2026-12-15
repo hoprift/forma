@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "02a94dde-2d68-4b32-9d41-d94e9d0e038d",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 144–147",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Neun Chromstreben mit zurückgesetzten Querrippen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:09:42.932Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:32.739Z",
+  "updatedAt": "2026-12-15T10:09:43.048Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "176a9fc1-1714-4e92-aa8f-e33806008b87",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "rio-coast.js · 157–166",
+  "track": "Rio",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Wasserlinie am Rumpf, Segel quer zur Kamera",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:29.969Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.470Z",
+  "updatedAt": "2026-12-15T07:41:30.041Z"
+}

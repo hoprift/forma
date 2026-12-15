@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "810f152a-6b6d-4a5c-9850-601568d60e41",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "districts/coast2.js · 89–98",
+  "track": "Coast",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verstellbare Rückenlehne in Ruheposition",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:20.128Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:15.040Z",
+  "updatedAt": "2026-12-15T07:23:20.186Z"
+}

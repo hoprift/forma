@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8b99541f-5fc1-4ad1-8307-e14bc32d6f15",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "workshop.js · 57–61",
+  "track": "Garage",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fünf Meter langes Lichtmodul des Werkstattträgers.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:01.131Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:35.126Z",
+  "updatedAt": "2026-12-15T10:10:01.238Z"
+}

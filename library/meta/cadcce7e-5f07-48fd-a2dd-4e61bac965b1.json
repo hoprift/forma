@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cadcce7e-5f07-48fd-a2dd-4e61bac965b1",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "scene-life.js · 106–116",
+  "track": "Circuit",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kamera mit angesetztem Blitz",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:44.727Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:39.360Z",
+  "updatedAt": "2026-12-15T07:50:44.801Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4d694410-b618-452f-accc-34e4cb28bce0",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 32–35, 49–54",
+  "track": "Sole",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fenstermodul der Terracotta Villa mit offenen Läden.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:48.379Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:22.300Z",
+  "updatedAt": "2026-12-15T09:43:48.482Z"
+}

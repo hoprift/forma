@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "07c6af65-6937-4835-8003-7ca2d67f32cb",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 186–194",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier runde Zusatzscheinwerfer auf gemeinsamem Halter.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:30.278Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:03.563Z",
+  "updatedAt": "2026-12-15T09:26:30.386Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "907ac292-ec5c-48c2-80de-604b4ea8b84c",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 178–183",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Offene Ladepritsche mit elf Rippen und geschlossener Heckklappe.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:33.758Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:04.035Z",
+  "updatedAt": "2026-12-15T09:26:33.869Z"
+}

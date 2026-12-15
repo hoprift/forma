@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3e314980-6b79-4d57-9dfb-bf79f493ce8a",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 233–246",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Schmaler Durchgang mit Glockennische",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:13.445Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:54.937Z",
+  "updatedAt": "2026-12-15T08:50:13.569Z"
+}

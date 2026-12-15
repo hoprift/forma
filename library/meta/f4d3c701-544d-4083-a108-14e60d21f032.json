@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f4d3c701-544d-4083-a108-14e60d21f032",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "junction.js · 244–245",
+  "track": "Moon",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vollständiger Ring mit vier Kontaktpunkten",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:39.931Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:22.270Z",
+  "updatedAt": "2026-12-15T08:08:40.007Z"
+}

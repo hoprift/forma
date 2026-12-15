@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "09660bd5-967c-41f5-aaab-1a140a0298be",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 364–375",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Klappbarer Tresen der Festzelte mit siebenbahniger Blende.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:00.179Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:24.937Z",
+  "updatedAt": "2026-12-15T09:44:00.324Z"
+}

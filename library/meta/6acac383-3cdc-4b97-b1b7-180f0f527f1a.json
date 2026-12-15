@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6acac383-3cdc-4b97-b1b7-180f0f527f1a",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 335–338",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Brückenaufbau mit umlaufender Verglasung und Funkmast.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:03.681Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:07.100Z",
+  "updatedAt": "2026-12-15T10:21:03.898Z"
+}

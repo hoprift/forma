@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1ae154bd-e514-40b1-873f-c0308a0d0f64",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "club"
+  ],
+  "collections": [],
+  "source": "venues.js · 143–158",
+  "track": "Club",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Bühne mit zwölf Pegelbalken in fester Stellung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:37.418Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.767Z",
+  "updatedAt": "2026-12-15T07:41:37.490Z"
+}

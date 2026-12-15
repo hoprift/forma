@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7e4917b8-8c67-40ca-8149-8859308fe799",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "action-view.js · 7–26",
+  "track": "Circuit",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fragezeichen aus Geometrie, Farbverlauf als Bänder",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:18.658Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:03.731Z",
+  "updatedAt": "2026-12-15T08:19:18.742Z"
+}

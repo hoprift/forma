@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1a793d46-8446-42bc-abde-9724a9537103",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-bridges.js · 140–152",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Emailletafel des mittleren Speicherhauses, ohne Mauerwerk.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:09.603Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:26.286Z",
+  "updatedAt": "2026-12-15T09:44:09.758Z"
+}

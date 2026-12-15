@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "58ea9473-cfcc-4712-8119-8239de0b62a9",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 302–310",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sitzender Ruderer mit Riemen in Zugposition. Blick nach +Z.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:56.549Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:24.214Z",
+  "updatedAt": "2026-12-15T09:43:56.700Z"
+}

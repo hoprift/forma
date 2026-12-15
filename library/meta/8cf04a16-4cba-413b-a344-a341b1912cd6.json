@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8cf04a16-4cba-413b-a344-a341b1912cd6",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 49–55",
+  "track": "Savanna",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eingang mit vorgezogener Holzstufe und Beschlägen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:53.733Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:21.771Z",
+  "updatedAt": "2026-12-15T09:57:53.843Z"
+}

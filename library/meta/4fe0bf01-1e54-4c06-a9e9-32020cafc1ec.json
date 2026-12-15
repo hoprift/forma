@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4fe0bf01-1e54-4c06-a9e9-32020cafc1ec",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-carnaval.js · 101–121",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier Ränge des Zuschauerblocks mit 24 Personen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:23.627Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:04.478Z",
+  "updatedAt": "2026-12-15T09:11:23.748Z"
+}

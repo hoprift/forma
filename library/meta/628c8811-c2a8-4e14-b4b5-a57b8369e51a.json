@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "628c8811-c2a8-4e14-b4b5-a57b8369e51a",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 174–183",
+  "track": "Pirate",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Hafentor mit angehobenem Gitter",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:33.818Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:56.977Z",
+  "updatedAt": "2026-12-15T08:35:33.915Z"
+}

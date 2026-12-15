@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a57645d5-a2fb-4bb3-9a07-d8a8da2d4ab1",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "districts/alpine.js · 74–79",
+  "track": "Alpine",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelne Aufhängung mit Seilklemme zur Montage auf der Kabine.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:22.129Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:09.422Z",
+  "updatedAt": "2026-12-15T10:21:22.250Z"
+}

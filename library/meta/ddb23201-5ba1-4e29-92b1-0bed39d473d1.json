@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ddb23201-5ba1-4e29-92b1-0bed39d473d1",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 157–158",
+  "track": "Atlantis",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Deckenmodul mit eingelassener Beleuchtung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:16.017Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:37.171Z",
+  "updatedAt": "2026-12-15T10:10:16.161Z"
+}

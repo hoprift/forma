@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "0a07c586-3864-4ff3-8ba2-1628b1aec067",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-towers.js · 73–91",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier Stufen mit Zwillingsspitzen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:41.264Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.511Z",
+  "updatedAt": "2026-12-15T00:18:41.298Z"
+}

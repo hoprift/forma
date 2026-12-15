@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f5864694-6578-4cd2-a61f-d3419c33a7a2",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 235–237",
+  "track": "Jungle",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier Pfähle unter dem 13-Meter-Hausboden. Einheitliche Tiefe für die Bibliothek.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:11.299Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:36.545Z",
+  "updatedAt": "2026-12-15T10:10:11.410Z"
+}

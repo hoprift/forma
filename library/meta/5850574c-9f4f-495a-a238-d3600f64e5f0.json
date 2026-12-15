@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5850574c-9f4f-495a-a238-d3600f64e5f0",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 254–258",
+  "track": "Atlantis",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geneigter Schornstein mit offenem Rand",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:23.918Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:11.182Z",
+  "updatedAt": "2026-12-15T07:32:23.981Z"
+}

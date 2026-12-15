@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4a780b23-b81a-4d68-8bd3-c4f2628f17b1",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 115–124",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Dunkler Mast mit vierseitiger Laterne",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:18.753Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:55.714Z",
+  "updatedAt": "2026-12-15T08:50:18.870Z"
+}

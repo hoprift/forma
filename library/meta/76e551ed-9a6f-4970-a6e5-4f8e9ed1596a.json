@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "76e551ed-9a6f-4970-a6e5-4f8e9ed1596a",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "events.js · 43–51",
+  "track": "Sole",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei Felsbrocken der Passsperre, ohne Schranke.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:36.714Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:06.538Z",
+  "updatedAt": "2026-12-15T09:11:36.835Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "576005ac-b267-41ac-9d18-5add5d579262",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 259–271",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "14 Stufen bis zum blau gerahmten Obergeschoss, Achse −Z.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:55.381Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:09.769Z",
+  "updatedAt": "2026-12-15T09:11:55.514Z"
+}

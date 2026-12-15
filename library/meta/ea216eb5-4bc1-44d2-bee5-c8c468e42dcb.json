@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "districts/coast2.js · 71–85",
+  "track": "Coast",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Beckenfeld mit statischer Fontäne",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:20.751Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:15.171Z",
+  "updatedAt": "2026-12-15T07:23:20.805Z"
+}

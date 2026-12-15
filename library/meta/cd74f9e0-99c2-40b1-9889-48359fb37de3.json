@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cd74f9e0-99c2-40b1-9889-48359fb37de3",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 318–329",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Bootshaus mit überdachter Terrasse",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:33.733Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:06.484Z",
+  "updatedAt": "2026-12-15T08:19:33.815Z"
+}

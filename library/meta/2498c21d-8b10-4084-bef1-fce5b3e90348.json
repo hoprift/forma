@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2498c21d-8b10-4084-bef1-fce5b3e90348",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 202–204",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vertikaler Opernbehang mit erhabenem Medaillon.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:34.765Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:04.262Z",
+  "updatedAt": "2026-12-15T10:20:34.996Z"
+}

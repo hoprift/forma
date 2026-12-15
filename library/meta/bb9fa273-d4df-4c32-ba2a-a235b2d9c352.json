@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "bb9fa273-d4df-4c32-ba2a-a235b2d9c352",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-towers.js · 92–105",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Versetzte Türme mit zwei Brücken",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:41.439Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.554Z",
+  "updatedAt": "2026-12-15T00:18:41.474Z"
+}

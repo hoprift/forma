@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "23922daf-ea8e-43c8-b9af-fdbc947c8bde",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 317–319",
+  "track": "Santorini",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelner zylindrischer Puffer am Fährkai.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:00.692Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:06.793Z",
+  "updatedAt": "2026-12-15T10:21:00.873Z"
+}

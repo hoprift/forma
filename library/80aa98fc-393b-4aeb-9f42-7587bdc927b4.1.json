@@ -1,0 +1,62 @@
+{
+  "id": "80aa98fc-393b-4aeb-9f42-7587bdc927b4",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.58,
+          0
+        ],
+        "size": [
+          1,
+          1.14,
+          1
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.22,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.89,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Mesa Barrel",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#8c4122",
+      "#e29b50",
+      "#183648"
+    ]
+  }
+}

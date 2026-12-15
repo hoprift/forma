@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2178e938-9a50-49f9-9858-5a0cdb190487",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "districts/savanna.js · 41–50",
+  "track": "Savanna",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kleine Insel mit gekürztem Unterwassersockel und fünf Baumkronen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:30.974Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:57.997Z",
+  "updatedAt": "2026-12-15T08:50:31.081Z"
+}

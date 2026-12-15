@@ -1,0 +1,62 @@
+{
+  "id": "fa43b680-cded-49eb-a492-aa73daeeecc2",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -0.38,
+          0.34,
+          0
+        ],
+        "size": [
+          0.72,
+          0.68,
+          0.85
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0.38,
+          0.34,
+          0
+        ],
+        "size": [
+          0.72,
+          0.68,
+          0.85
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.99,
+          0
+        ],
+        "size": [
+          0.8,
+          0.61,
+          0.8
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Alpine Ice Blocks",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#66cbff",
+      "#dfffff",
+      "#183648"
+    ]
+  }
+}

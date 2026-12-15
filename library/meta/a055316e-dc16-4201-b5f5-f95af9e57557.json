@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a055316e-dc16-4201-b5f5-f95af9e57557",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "districts/alpine.js · 42–72",
+  "track": "Alpine",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Reduzierter Sockel ohne Seile",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:07.875Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:42.508Z",
+  "updatedAt": "2026-12-15T07:51:07.948Z"
+}

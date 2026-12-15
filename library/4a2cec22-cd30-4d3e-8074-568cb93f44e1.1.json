@@ -1,0 +1,62 @@
+{
+  "id": "4a2cec22-cd30-4d3e-8074-568cb93f44e1",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.07,
+          0
+        ],
+        "size": [
+          0.87,
+          0.14,
+          0.87
+        ],
+        "color": 2
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          0.66,
+          0
+        ],
+        "size": [
+          0.72,
+          1.14,
+          0.72
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.57,
+          0
+        ],
+        "size": [
+          0.45,
+          0.16,
+          0.45
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Leipzig Traffic Cone",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff5511",
+      "#ffffff",
+      "#303443"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "09cde64a-5102-4e1c-b246-5a19182af1bd",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "lobby"
+  ],
+  "collections": [],
+  "source": "venues.js · 29–36",
+  "track": "Lobby",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Niedrige Innenraumpalme mit geknickten Wedeln",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:48.790Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.345Z",
+  "updatedAt": "2026-12-15T08:08:48.905Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ce658260-6456-4cfe-9492-f9104bfb57d8",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 290–316",
+  "track": "Leipzig",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kurzes Freizeitruderboot mit zwei Sitzbänken. Mannschaft separat.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:55.228Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:23.994Z",
+  "updatedAt": "2026-12-15T09:43:55.407Z"
+}

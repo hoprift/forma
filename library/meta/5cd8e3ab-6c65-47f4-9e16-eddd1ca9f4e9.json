@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5cd8e3ab-6c65-47f4-9e16-eddd1ca9f4e9",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-rainforest.js · 5–49",
+  "track": "Rio",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freistehender Kronenbaum mit Lianen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:27.510Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.784Z",
+  "updatedAt": "2026-12-15T07:23:27.564Z"
+}

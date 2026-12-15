@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1db8c382-0742-4a92-acc1-7e48b4d0338e",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 59–69",
+  "track": "Port",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einarmiges Kontrollportal",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:08.919Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:42.681Z",
+  "updatedAt": "2026-12-15T07:51:08.991Z"
+}

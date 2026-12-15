@@ -1,0 +1,166 @@
+{
+  "id": "5188af1c-4d80-43ff-aa34-d61d2f7a5d64",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.127,
+          0
+        ],
+        "size": [
+          5.51,
+          0.254,
+          5.51
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.554,
+          0
+        ],
+        "size": [
+          5.541,
+          0.716,
+          5.541
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.934,
+          0
+        ],
+        "size": [
+          5.12,
+          0.149,
+          5.12
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.8,
+          0
+        ],
+        "size": [
+          0.78,
+          1.8,
+          0.78
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.71,
+          0
+        ],
+        "size": [
+          3,
+          0.4,
+          3
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.574,
+          0
+        ],
+        "size": [
+          3.126,
+          0.133,
+          3.126
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.912,
+          0
+        ],
+        "size": [
+          2.763,
+          0.094,
+          2.763
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "repeat": 9,
+        "radial": true,
+        "at": [
+          0,
+          1.755,
+          1.46
+        ],
+        "size": [
+          0.136,
+          1.62,
+          0.136
+        ],
+        "color": "#79faff"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.419,
+            0
+          ],
+          [
+            0.244,
+            0.236
+          ],
+          [
+            0,
+            0.346
+          ]
+        ],
+        "at": [
+          0,
+          2.953,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0
+      }
+    ],
+    "kind": "assembly",
+    "name": "Lobby Bowl Fountain",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e6aa45",
+      "#fff0cc",
+      "#2ec5ea"
+    ]
+  }
+}

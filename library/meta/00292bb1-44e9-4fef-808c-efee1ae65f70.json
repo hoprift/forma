@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "00292bb1-44e9-4fef-808c-efee1ae65f70",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 160–163",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zwölf Meter eingelassenes Stadtgleis ohne Oberleitung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:20.402Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:55.999Z",
+  "updatedAt": "2026-12-15T08:50:20.510Z"
+}

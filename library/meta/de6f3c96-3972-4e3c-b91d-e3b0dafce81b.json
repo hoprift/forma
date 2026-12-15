@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "de6f3c96-3972-4e3c-b91d-e3b0dafce81b",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "crossings.js · 207–216",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Oberbau eines Brückenkopfs",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:54.422Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.726Z",
+  "updatedAt": "2026-12-15T07:50:54.517Z"
+}

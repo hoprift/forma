@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "31381294-0e0b-42e2-95cb-22522175f4ad",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "districts/moon.js · 84–99",
+  "track": "Moon",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Feld unter der Magnetschiene",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:34.330Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:18.361Z",
+  "updatedAt": "2026-12-15T07:23:34.407Z"
+}

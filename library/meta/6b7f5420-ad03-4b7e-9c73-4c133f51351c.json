@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6b7f5420-ad03-4b7e-9c73-4c133f51351c",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "districts/mesa.js · 47",
+  "track": "Mesa",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vierkantkamin mit Regenschutz",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:25.574Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:29.150Z",
+  "updatedAt": "2026-12-15T09:44:25.704Z"
+}

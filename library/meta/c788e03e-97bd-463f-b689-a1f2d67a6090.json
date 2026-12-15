@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c788e03e-97bd-463f-b689-a1f2d67a6090",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 222–230",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Überdachter Abschnitt ohne Fahrgäste",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:28.185Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:11.980Z",
+  "updatedAt": "2026-12-15T07:32:28.243Z"
+}

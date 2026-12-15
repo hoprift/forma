@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a78c34b4-a6aa-4cd2-9a6d-02efc2ff77dc",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 175–183",
+  "track": "Factory",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geöffnete Presse mit Werkzeugplatte",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:35.503Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:18.583Z",
+  "updatedAt": "2026-12-15T07:23:35.578Z"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "d59a7a40-acb4-4e29-92dc-268625514857",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.58,
+          0
+        ],
+        "size": [
+          1,
+          1.14,
+          1
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.22,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.89,
+          0
+        ],
+        "size": [
+          1.05,
+          0.105,
+          1.05
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.38,
+          0
+        ],
+        "size": [
+          1.02,
+          0.06,
+          1.02
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.55,
+          0
+        ],
+        "size": [
+          1.02,
+          0.06,
+          1.02
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.72,
+          0
+        ],
+        "size": [
+          1.02,
+          0.06,
+          1.02
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.06,
+          0
+        ],
+        "size": [
+          1.02,
+          0.06,
+          1.02
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Vegas Chip Stack",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ee225f",
+      "#ffdb55",
+      "#ffffff"
+    ]
+  }
+}

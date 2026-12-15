@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f6aa2cec-612f-4d21-a25a-66c03ebf9f56",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 196–199",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Haubenlufteinlass mit Lamellen, Öffnung nach +Z.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:31.973Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:03.796Z",
+  "updatedAt": "2026-12-15T09:26:32.083Z"
+}

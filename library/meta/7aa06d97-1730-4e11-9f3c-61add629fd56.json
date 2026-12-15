@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7aa06d97-1730-4e11-9f3c-61add629fd56",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-football.js · 59–80",
+  "track": "Rio",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Blaues Team in Laufpose zwischen zwei Pässen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:12.218Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:24.528Z",
+  "updatedAt": "2026-12-15T09:58:12.322Z"
+}

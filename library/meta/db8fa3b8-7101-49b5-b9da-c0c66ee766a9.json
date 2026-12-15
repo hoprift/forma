@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "db8fa3b8-7101-49b5-b9da-c0c66ee766a9",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 271–277",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "120 Meter Bahnhofshalle mit freier Durchfahrt und Kupferdach",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:22.953Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:56.428Z",
+  "updatedAt": "2026-12-15T08:50:23.067Z"
+}

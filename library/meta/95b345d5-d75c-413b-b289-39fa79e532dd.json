@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "95b345d5-d75c-413b-b289-39fa79e532dd",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "hawaii"
+  ],
+  "collections": [],
+  "source": "junction.js · 119–126",
+  "track": "Hawaii",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier Bohlen mit sichtbaren Querträgern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:35.093Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:21.596Z",
+  "updatedAt": "2026-12-15T08:08:35.170Z"
+}

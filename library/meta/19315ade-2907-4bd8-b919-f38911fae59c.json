@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "19315ade-2907-4bd8-b919-f38911fae59c",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "adventure.js · 119–130",
+  "track": "Moon",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eine Platte in ausgefahrener Position",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:40.682Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:24.267Z",
+  "updatedAt": "2026-12-15T07:41:40.768Z"
+}

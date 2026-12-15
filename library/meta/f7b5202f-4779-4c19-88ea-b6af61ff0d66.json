@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f7b5202f-4779-4c19-88ea-b6af61ff0d66",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "sectors.js · 156–161",
+  "track": "Circuit",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freier Sammelring ohne Kristall",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:32.990Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:21.301Z",
+  "updatedAt": "2026-12-15T08:08:33.063Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "49d753cd-0f9d-4a8e-8aeb-b3a5f5a5463d",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 322–327",
+  "track": "Santorini",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eine 11,8 Meter lange Spannweite des schmalen Holzstegs.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:02.195Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:06.949Z",
+  "updatedAt": "2026-12-15T10:21:02.381Z"
+}

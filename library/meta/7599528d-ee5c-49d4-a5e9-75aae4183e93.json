@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7599528d-ee5c-49d4-a5e9-75aae4183e93",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-terrain.js · 6–14, 26–75",
+  "track": "Safari",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verkleinertes Landschaftsmodul",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:40.882Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.404Z",
+  "updatedAt": "2026-12-15T00:18:40.918Z"
+}

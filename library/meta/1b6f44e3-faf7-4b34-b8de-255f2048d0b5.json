@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1b6f44e3-faf7-4b34-b8de-255f2048d0b5",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-football.js · 12–32",
+  "track": "Rio",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "20 × 12 m mit Mittellinie und Strafräumen, Tore und Banden separat.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:22.732Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:04.361Z",
+  "updatedAt": "2026-12-15T09:11:22.852Z"
+}

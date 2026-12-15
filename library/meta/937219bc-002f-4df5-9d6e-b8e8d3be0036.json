@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "937219bc-002f-4df5-9d6e-b8e8d3be0036",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-arena.js · 74–88",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gerades Segment der Stadionüberdachung mit blauer Lippe",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:37.536Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:57.816Z",
+  "updatedAt": "2026-12-15T08:35:37.628Z"
+}

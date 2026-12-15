@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "77ebd0ec-b5bb-4558-9b19-2e5ddadfbfb9",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 227–237",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Optischer Rahmen ohne bewegliche Sensorschiene",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:13.125Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:53.274Z",
+  "updatedAt": "2026-12-15T08:35:13.262Z"
+}

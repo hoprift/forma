@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b5b01ada-7dae-42c2-b1a1-91af7d93658b",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "sectors.js · 158–164",
+  "track": "Circuit",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Facettierter Kern des Sammelrings",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:33.523Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:21.377Z",
+  "updatedAt": "2026-12-15T08:08:33.597Z"
+}

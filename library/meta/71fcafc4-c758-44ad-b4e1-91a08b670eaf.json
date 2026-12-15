@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "71fcafc4-c758-44ad-b4e1-91a08b670eaf",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 18–24",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Offene Turmkrone mit acht Zinnen und schmalen Scharten.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:20.562Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:37.752Z",
+  "updatedAt": "2026-12-15T10:10:20.676Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9ba5a161-830d-41d4-9037-b9388746a88e",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-city.js · 135–139",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Überdachter Einlass mit vier Durchgängen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:26.437Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:05.023Z",
+  "updatedAt": "2026-12-15T08:19:26.523Z"
+}

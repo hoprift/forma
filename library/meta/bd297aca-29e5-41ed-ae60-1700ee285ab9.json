@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "bd297aca-29e5-41ed-ae60-1700ee285ab9",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "venues.js · 263–270",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Seitliche Stützwand am tiefsten Punkt des Einschnitts.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:31.139Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:03.966Z",
+  "updatedAt": "2026-12-15T10:20:31.357Z"
+}

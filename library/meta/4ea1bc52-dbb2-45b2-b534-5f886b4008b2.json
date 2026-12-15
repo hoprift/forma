@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4ea1bc52-dbb2-45b2-b534-5f886b4008b2",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "events.js · 146–147",
+  "track": "Circuit",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Tribünendach auf zwei Stützen, Spannweite entlang X.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:14.640Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:02.496Z",
+  "updatedAt": "2026-12-15T10:20:14.809Z"
+}

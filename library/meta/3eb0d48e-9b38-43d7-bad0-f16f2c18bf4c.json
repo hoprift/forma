@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3eb0d48e-9b38-43d7-bad0-f16f2c18bf4c",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 394–400",
+  "track": "Leipzig",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Niedrige Sitzinsel aus Granit mit Holzauflage.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:45.111Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:08.035Z",
+  "updatedAt": "2026-12-15T09:11:45.237Z"
+}

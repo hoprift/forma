@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "62012a48-44f7-43af-b304-640cf5521833",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-streets.js · 60–65",
+  "track": "Leipzig",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Wandleuchte mit Ausleger",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:55.192Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.797Z",
+  "updatedAt": "2026-12-15T07:50:55.269Z"
+}

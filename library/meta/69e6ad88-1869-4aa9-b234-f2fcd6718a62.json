@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "69e6ad88-1869-4aa9-b234-f2fcd6718a62",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-towers.js · 100–104",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verbindungsmodul mit beidseitigen Anschlüssen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:42.523Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.854Z",
+  "updatedAt": "2026-12-15T00:18:42.558Z"
+}

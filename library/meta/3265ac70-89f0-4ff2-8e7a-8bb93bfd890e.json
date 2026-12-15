@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3265ac70-89f0-4ff2-8e7a-8bb93bfd890e",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 309–317",
+  "track": "Vegas",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Flaches Neondeck mit Stellplatzmarkierung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:21.744Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:54.884Z",
+  "updatedAt": "2026-12-15T08:35:21.853Z"
+}

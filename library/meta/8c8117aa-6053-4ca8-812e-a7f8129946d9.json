@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8c8117aa-6053-4ca8-812e-a7f8129946d9",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "vegetation.js · 17–42",
+  "track": "Sakura",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier verzweigte Äste mit Blütenpolstern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:26.820Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:21.846Z",
+  "updatedAt": "2026-12-15T07:41:26.889Z"
+}

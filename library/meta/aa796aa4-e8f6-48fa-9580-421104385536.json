@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "aa796aa4-e8f6-48fa-9580-421104385536",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 105–110",
+  "track": "Savanna",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gestreiftes Sonnendach mit hängendem Saum.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:57.461Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:22.281Z",
+  "updatedAt": "2026-12-15T09:57:57.576Z"
+}

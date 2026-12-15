@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "056a0a48-5f76-4401-9c37-e18d348d1cc0",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "districts/mesa.js · 48",
+  "track": "Mesa",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Regenfass mit Spannringen und Zapfhahn",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:26.752Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:29.349Z",
+  "updatedAt": "2026-12-15T09:44:26.906Z"
+}

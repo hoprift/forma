@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a53e397c-3f37-4821-baf6-bfb258ae01fc",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-streets.js · 16–46",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Opake Glasfelder für den Studio-Export",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:56.995Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:41.018Z",
+  "updatedAt": "2026-12-15T07:50:57.078Z"
+}

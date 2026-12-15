@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f1f831b0-cceb-47be-8af5-0e25c200eda6",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 290–297",
+  "track": "Leipzig",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gartenpfeiler mit Kugelabschluss",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:31.530Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:17.766Z",
+  "updatedAt": "2026-12-15T07:23:31.605Z"
+}

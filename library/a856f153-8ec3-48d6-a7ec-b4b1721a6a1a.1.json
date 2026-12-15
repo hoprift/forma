@@ -1,0 +1,194 @@
+{
+  "id": "a856f153-8ec3-48d6-a7ec-b4b1721a6a1a",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.37,
+          0
+        ],
+        "size": [
+          0.31,
+          1.97,
+          0.31
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.28,
+          0
+        ],
+        "size": [
+          1.24,
+          0.21,
+          1.24
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.32,
+          0
+        ],
+        "size": [
+          2.1,
+          0.62,
+          2.1
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2.124,
+          0.081,
+          2.124
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "at": [
+          0,
+          0.303,
+          0.978
+        ],
+        "size": [
+          0.11,
+          0.23,
+          0.256
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.91,
+          0
+        ],
+        "size": [
+          3.55,
+          0.62,
+          3.55
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.7,
+          0
+        ],
+        "size": [
+          3.574,
+          0.081,
+          3.574
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "at": [
+          0,
+          0.893,
+          1.703
+        ],
+        "size": [
+          0.11,
+          0.23,
+          0.256
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          5,
+          0.62,
+          5
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.29,
+          0
+        ],
+        "size": [
+          5.024,
+          0.081,
+          5.024
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "at": [
+          0,
+          1.483,
+          2.428
+        ],
+        "size": [
+          0.11,
+          0.23,
+          0.256
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.046,
+          0
+        ],
+        "size": [
+          1.68,
+          0.16,
+          1.68
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Casino Disc Chandelier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffac20",
+      "#fff1b3",
+      "#161330"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "72b3b17e-2185-4d13-b7b1-2a4be1e6f0ee",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-wings.js · 6–85",
+  "track": "Rio",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gleitflug mit ausgebreiteten Federn",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:26.084Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.418Z",
+  "updatedAt": "2026-12-15T07:23:26.143Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "709400c4-c6d9-4595-bced-7a8bb32bd444",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 161–177",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier Glasachsen mit Relief aus farbigen Dreiecken, für die Montage aufgerichtet.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:24.154Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:38.226Z",
+  "updatedAt": "2026-12-15T10:10:24.297Z"
+}

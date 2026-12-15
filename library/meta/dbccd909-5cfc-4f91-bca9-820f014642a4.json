@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "dbccd909-5cfc-4f91-bca9-820f014642a4",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "sectors.js · 136–142",
+  "track": "Sakura",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Neun Lampions an einem Spannseil",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:29.311Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:20.789Z",
+  "updatedAt": "2026-12-15T08:08:29.388Z"
+}

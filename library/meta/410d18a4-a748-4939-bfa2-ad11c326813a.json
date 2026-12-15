@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "410d18a4-a748-4939-bfa2-ad11c326813a",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "rio-coast.js · 77–81",
+  "track": "Rio",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelne Strandmatte mit gewebtem Rand",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:28.925Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.263Z",
+  "updatedAt": "2026-12-15T07:41:28.994Z"
+}

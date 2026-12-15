@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f3bfab08-4c41-4574-b7f3-eaa587bf5cda",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "hawaii"
+  ],
+  "collections": [],
+  "source": "crossings.js · 271–274",
+  "track": "Hawaii",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Basaltzahn am Rand der Welle mit Wasserlinie als Farbband.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:38.509Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:06.835Z",
+  "updatedAt": "2026-12-15T09:11:38.626Z"
+}

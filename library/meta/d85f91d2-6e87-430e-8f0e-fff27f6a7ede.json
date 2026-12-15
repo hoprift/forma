@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d85f91d2-6e87-430e-8f0e-fff27f6a7ede",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 99–100",
+  "track": "Santorini",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sitzender Gast für den blauen Café-Stuhl. Sitzhöhe 0,76 m.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:57.674Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:06.448Z",
+  "updatedAt": "2026-12-15T10:20:57.871Z"
+}

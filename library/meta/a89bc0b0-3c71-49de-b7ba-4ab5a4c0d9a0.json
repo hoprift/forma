@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a89bc0b0-3c71-49de-b7ba-4ab5a4c0d9a0",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 298–300",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Hohes Messebanner mit Mast und Ösen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:44.151Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:20.500Z",
+  "updatedAt": "2026-12-15T09:57:44.302Z"
+}

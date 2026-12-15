@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "77ebab2c-e74d-4914-a8a5-e5dd904922f9",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 243–259",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freistehende Ausstellungshalle",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:31.158Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:17.623Z",
+  "updatedAt": "2026-12-15T07:23:31.237Z"
+}

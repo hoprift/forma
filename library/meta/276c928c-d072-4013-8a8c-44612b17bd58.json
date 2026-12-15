@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "276c928c-d072-4013-8a8c-44612b17bd58",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "districts/alpine.js · 63–66",
+  "track": "Alpine",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fensterfront der Talstation",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:31.832Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:30.824Z",
+  "updatedAt": "2026-12-15T09:44:31.858Z"
+}

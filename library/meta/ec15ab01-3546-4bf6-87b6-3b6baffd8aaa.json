@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ec15ab01-3546-4bf6-87b6-3b6baffd8aaa",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 121–124",
+  "track": "Factory",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Farbdüse und Schlitten auf der senkrechten Führung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:21:10.451Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:07.773Z",
+  "updatedAt": "2026-12-15T10:21:10.579Z"
+}

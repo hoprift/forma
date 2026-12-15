@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8f11269e-e631-43ab-ab6a-7d7079eb6e51",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-towers.js · 46–58",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Turmsockel mit Eingangsvordächern, beidseitig anschließbar.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:38.967Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:04.878Z",
+  "updatedAt": "2026-12-15T09:26:39.085Z"
+}

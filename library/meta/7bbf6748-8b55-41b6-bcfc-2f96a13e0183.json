@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7bbf6748-8b55-41b6-bcfc-2f96a13e0183",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "crossings.js · 95–98",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Marineblauer Ausfahrtsträger mit korallfarbener Lichtschrift.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:13.068Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:26.990Z",
+  "updatedAt": "2026-12-15T09:44:13.237Z"
+}

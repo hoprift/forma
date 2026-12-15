@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a50915c0-5796-44ee-a576-2c292820e084",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "venues.js · 175–182, 197–217",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Goldenes Palmenemblem anstelle der Textur mit Schriftzug.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:42.291Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:59.948Z",
+  "updatedAt": "2026-12-15T08:50:42.423Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f47173b6-3c3c-438d-beb6-4e903d808f7f",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "events.js · 134–145",
+  "track": "Circuit",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Jubelpose mit erhobener Hand",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:49.199Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.001Z",
+  "updatedAt": "2026-12-15T07:50:49.270Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5188af1c-4d80-43ff-aa34-d61d2f7a5d64",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "hotel"
+  ],
+  "collections": [],
+  "source": "venues.js · 56–63",
+  "track": "Hotel",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kompaktes Innenbecken",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:35.153Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.413Z",
+  "updatedAt": "2026-12-15T07:41:35.219Z"
+}

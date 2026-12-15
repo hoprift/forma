@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "680db85a-5051-4f2d-824c-d3a2956e58cc",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "venues.js · 133–140",
+  "track": "Garage",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier Stellplätze in Originalbreite ohne Fahrzeuge.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:23.081Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:03.225Z",
+  "updatedAt": "2026-12-15T10:20:23.265Z"
+}

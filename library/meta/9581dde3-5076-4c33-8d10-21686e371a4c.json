@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9581dde3-5076-4c33-8d10-21686e371a4c",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "destinations.js · 45–56",
+  "track": "Dubai",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Acht gestaffelte Stockwerksgruppen, reduzierte Fensterbänder",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:42.090Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:22.579Z",
+  "updatedAt": "2026-12-15T08:08:42.165Z"
+}

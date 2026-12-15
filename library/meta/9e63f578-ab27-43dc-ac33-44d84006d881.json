@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9e63f578-ab27-43dc-ac33-44d84006d881",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-carnaval.js · 62–82",
+  "track": "Rio",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kostüm mit Federfächern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:07.335Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:42.433Z",
+  "updatedAt": "2026-12-15T07:51:07.405Z"
+}

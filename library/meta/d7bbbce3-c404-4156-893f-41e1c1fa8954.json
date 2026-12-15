@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d7bbbce3-c404-4156-893f-41e1c1fa8954",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "podium.js · 9–32",
+  "track": "Circuit",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Platz 2 in Endhöhe ohne Fahrzeug",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:17.471Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:03.566Z",
+  "updatedAt": "2026-12-15T08:19:17.552Z"
+}

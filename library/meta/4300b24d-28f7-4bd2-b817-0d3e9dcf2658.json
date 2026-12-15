@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4300b24d-28f7-4bd2-b817-0d3e9dcf2658",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-streets.js · 118–124",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Dachfenster mit Dreiecksgiebel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:58.070Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:41.160Z",
+  "updatedAt": "2026-12-15T07:50:58.153Z"
+}

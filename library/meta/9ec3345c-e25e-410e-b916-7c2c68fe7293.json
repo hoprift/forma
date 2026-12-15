@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9ec3345c-e25e-410e-b916-7c2c68fe7293",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 311–315",
+  "track": "Leipzig",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Holzbank auf mittigem Steinsockel, mit zurückgesetzter Lehne.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:44.350Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:05.719Z",
+  "updatedAt": "2026-12-15T09:26:44.461Z"
+}

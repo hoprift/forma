@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "100071be-817e-4e09-8cdb-e4398d51ec2d",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 109–115",
+  "track": "Port",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lagertank mit Wartungsleiter",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:25.473Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.279Z",
+  "updatedAt": "2026-12-15T07:23:25.536Z"
+}

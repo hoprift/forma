@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a90209ec-3776-4b26-ae16-a37c25184cf5",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "workshop.js · 68–78",
+  "track": "Garage",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rückwand mit zehn gestaffelten Werkzeugen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:14.493Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:03.154Z",
+  "updatedAt": "2026-12-15T08:19:14.575Z"
+}

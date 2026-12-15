@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "67d2e638-cff9-4636-b769-0918c0dd93a9",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-arena.js · 74–76, 120–124",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Anzeigetafel mit editierbaren roten und weißen Segmenten",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:38.974Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:58.198Z",
+  "updatedAt": "2026-12-15T08:35:39.083Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7ca05782-6095-4f74-b96f-ef5565784c52",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "venues.js · 122–128",
+  "track": "Port",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Greifer in abgesenkter Position. Sockel für unabhängige Aufstellung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:52.579Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:09.305Z",
+  "updatedAt": "2026-12-15T09:11:52.694Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f273e680-b4f1-418c-8ab4-4519e7d0b242",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 114–124",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Acht Meter langes Sichtfenster mit Farbdüse",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:10.118Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:52.884Z",
+  "updatedAt": "2026-12-15T08:35:10.250Z"
+}

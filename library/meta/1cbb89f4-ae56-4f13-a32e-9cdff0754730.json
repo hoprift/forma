@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1cbb89f4-ae56-4f13-a32e-9cdff0754730",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 454–475",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vier Meter breiter Korb mit offener Oberseite und zwei Aufhängungen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:43:59.160Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:24.772Z",
+  "updatedAt": "2026-12-15T09:43:59.278Z"
+}

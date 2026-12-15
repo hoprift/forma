@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ab6ff1e5-a0fb-4fcc-a798-d909f6a68a01",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "crossings.js · 157–159",
+  "track": "Port",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freistehende Steuerkabine",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:52.813Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:40.506Z",
+  "updatedAt": "2026-12-15T07:50:52.890Z"
+}

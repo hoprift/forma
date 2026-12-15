@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f339c640-e7c0-48c5-8b34-aae6de01bbf3",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 46–60, 218",
+  "track": "Vegas",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vorsatz für das Parkservice-Vordach mit seitlichen Flügeln.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:05.090Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:25.719Z",
+  "updatedAt": "2026-12-15T09:44:05.234Z"
+}

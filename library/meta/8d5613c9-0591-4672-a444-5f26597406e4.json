@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8d5613c9-0591-4672-a444-5f26597406e4",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "venues.js · 158–163",
+  "track": "Coast",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Plattenteller des DJ-Pults mit Nadelarm.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:26.068Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:03.535Z",
+  "updatedAt": "2026-12-15T10:20:26.264Z"
+}

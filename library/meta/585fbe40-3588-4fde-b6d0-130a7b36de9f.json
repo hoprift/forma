@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "585fbe40-3588-4fde-b6d0-130a7b36de9f",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 160–175",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Offene Sichtseite zur Presse",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:35.872Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:18.651Z",
+  "updatedAt": "2026-12-15T07:23:35.944Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "65522fcf-c733-4435-b170-85ad38c0ce9a",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 319–329",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fassadentafel mit Holzrahmen und ausgeschriebener Beschriftung.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:08.160Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:26.106Z",
+  "updatedAt": "2026-12-15T09:44:08.341Z"
+}

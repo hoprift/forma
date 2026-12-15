@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "869e43a3-51b2-4112-a1cd-98adf9e33caa",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "jungle"
+  ],
+  "collections": [],
+  "source": "districts/jungle.js · 131–139",
+  "track": "Jungle",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Säule mit Mooskapitell",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:19.438Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:10.243Z",
+  "updatedAt": "2026-12-15T07:32:19.501Z"
+}

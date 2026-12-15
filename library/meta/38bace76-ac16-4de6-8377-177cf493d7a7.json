@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "38bace76-ac16-4de6-8377-177cf493d7a7",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "adventure.js · 139–157",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fische innen auf dem Glas als Relief. Deckenrahmen lässt den Blick nach oben frei.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:48.508Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:50:01.032Z",
+  "updatedAt": "2026-12-15T08:50:48.616Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "129d4549-50a1-4c28-96b5-3df0dc951025",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 133–136",
+  "track": "Sole",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "19 Wimpel an einer Leine",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:31.043Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.665Z",
+  "updatedAt": "2026-12-15T07:41:31.108Z"
+}

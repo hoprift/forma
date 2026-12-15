@@ -1,0 +1,320 @@
+{
+  "format": "forma.runtime",
+  "version": 1,
+  "createdAt": "2026-12-15T07:54:19.567Z",
+  "lod": {
+    "near": 24,
+    "far": 65,
+    "cutoff": 210
+  },
+  "assets": {
+    "bench": {
+      "name": "Park Bench",
+      "id": "bench",
+      "lods": [
+        "assets/bench/lod0.glb",
+        "assets/bench/lod1.glb",
+        "assets/bench/lod2.glb"
+      ],
+      "triangles": 228,
+      "size": [
+        3.34,
+        1.54,
+        1.12
+      ]
+    },
+    "lamp": {
+      "name": "Street Lamp",
+      "id": "lamp",
+      "lods": [
+        "assets/lamp/lod0.glb",
+        "assets/lamp/lod1.glb",
+        "assets/lamp/lod2.glb"
+      ],
+      "triangles": 404,
+      "size": [
+        0.9,
+        4.77,
+        1.04
+      ]
+    },
+    "palm": {
+      "name": "Palm Tree",
+      "id": "palm",
+      "lods": [
+        "assets/palm/lod0.glb",
+        "assets/palm/lod1.glb",
+        "assets/palm/lod2.glb"
+      ],
+      "triangles": 544,
+      "size": [
+        7.24,
+        8.28,
+        7.39
+      ]
+    },
+    "oak": {
+      "name": "Oak Tree",
+      "id": "oak",
+      "lods": [
+        "assets/oak/lod0.glb",
+        "assets/oak/lod1.glb",
+        "assets/oak/lod2.glb"
+      ],
+      "triangles": 330,
+      "size": [
+        4.52,
+        7.11,
+        4.57
+      ]
+    },
+    "fence": {
+      "name": "Wood Fence",
+      "id": "fence",
+      "lods": [
+        "assets/fence/lod0.glb",
+        "assets/fence/lod1.glb",
+        "assets/fence/lod2.glb"
+      ],
+      "triangles": 204,
+      "size": [
+        3.42,
+        1.64,
+        0.31
+      ]
+    },
+    "pot": {
+      "name": "Planter",
+      "id": "pot",
+      "lods": [
+        "assets/pot/lod0.glb",
+        "assets/pot/lod1.glb",
+        "assets/pot/lod2.glb"
+      ],
+      "triangles": 280,
+      "size": [
+        1.14,
+        1.94,
+        1.2
+      ]
+    },
+    "umbrella": {
+      "name": "Beach Umbrella",
+      "id": "umbrella",
+      "lods": [
+        "assets/umbrella/lod0.glb",
+        "assets/umbrella/lod1.glb",
+        "assets/umbrella/lod2.glb"
+      ],
+      "triangles": 160,
+      "size": [
+        3.62,
+        2.74,
+        3.62
+      ]
+    },
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2": {
+      "name": "Sole Scooter",
+      "id": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed",
+      "revision": 2,
+      "alias": "sole-scooter",
+      "lods": [
+        "assets/97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed-v2/lod0.glb",
+        "assets/97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed-v2/lod1.glb",
+        "assets/97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed-v2/lod2.glb"
+      ],
+      "triangles": 1276,
+      "size": [
+        1.07,
+        1.74,
+        2.34
+      ]
+    },
+    "e41b94f0-2ce3-4325-8015-3a781d64c895@2": {
+      "name": "Rio Fruit Crate",
+      "id": "e41b94f0-2ce3-4325-8015-3a781d64c895",
+      "revision": 2,
+      "alias": "rio-fruit-crate",
+      "lods": [
+        "assets/e41b94f0-2ce3-4325-8015-3a781d64c895-v2/lod0.glb",
+        "assets/e41b94f0-2ce3-4325-8015-3a781d64c895-v2/lod1.glb",
+        "assets/e41b94f0-2ce3-4325-8015-3a781d64c895-v2/lod2.glb"
+      ],
+      "triangles": 1048,
+      "size": [
+        1.49,
+        1.04,
+        1.12
+      ]
+    },
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2": {
+      "name": "Sole Piazza Lamp",
+      "id": "86a048e8-2173-46e8-b1f9-38fbe833a7dd",
+      "revision": 2,
+      "alias": "sole-piazza-lamp",
+      "lods": [
+        "assets/86a048e8-2173-46e8-b1f9-38fbe833a7dd-v2/lod0.glb",
+        "assets/86a048e8-2173-46e8-b1f9-38fbe833a7dd-v2/lod1.glb",
+        "assets/86a048e8-2173-46e8-b1f9-38fbe833a7dd-v2/lod2.glb"
+      ],
+      "triangles": 768,
+      "size": [
+        1.2,
+        6.62,
+        1.22
+      ]
+    }
+  },
+  "clusters": {
+    "cafe-corner": {
+      "name": "Café corner",
+      "revision": 1,
+      "members": [
+        {
+          "asset": "umbrella",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "asset": "bench",
+          "position": [
+            0,
+            0,
+            2.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "asset": "bench",
+          "position": [
+            0,
+            0,
+            -2.2
+          ],
+          "rotation": [
+            0,
+            3.141592653589793,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "asset": "e41b94f0-2ce3-4325-8015-3a781d64c895@2",
+          "position": [
+            2.2,
+            0,
+            0.6
+          ],
+          "rotation": [
+            0,
+            0.4,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "asset": "e41b94f0-2ce3-4325-8015-3a781d64c895@2",
+          "position": [
+            2.5,
+            0,
+            -0.5
+          ],
+          "rotation": [
+            0,
+            -0.3,
+            0
+          ],
+          "scale": [
+            0.9,
+            0.9,
+            0.9
+          ]
+        },
+        {
+          "asset": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+          "position": [
+            -2.6,
+            0,
+            1.2
+          ],
+          "rotation": [
+            0,
+            1.2,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "asset": "pot",
+          "position": [
+            -2,
+            0,
+            -1.8
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "names": {
+    "bench": "bench",
+    "lamp": "lamp",
+    "palm": "palm",
+    "oak": "oak",
+    "fence": "fence",
+    "pot": "pot",
+    "umbrella": "umbrella",
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+    "sole-scooter": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed@2",
+    "e41b94f0-2ce3-4325-8015-3a781d64c895@2": "e41b94f0-2ce3-4325-8015-3a781d64c895@2",
+    "e41b94f0-2ce3-4325-8015-3a781d64c895": "e41b94f0-2ce3-4325-8015-3a781d64c895@2",
+    "rio-fruit-crate": "e41b94f0-2ce3-4325-8015-3a781d64c895@2",
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2",
+    "sole-piazza-lamp": "86a048e8-2173-46e8-b1f9-38fbe833a7dd@2"
+  }
+}

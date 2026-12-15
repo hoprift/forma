@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "762dec2b-aecc-47c8-984f-d577fdc20d71",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 273–284",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kompaktes Fachwerkhaus",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:34.451Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:06.774Z",
+  "updatedAt": "2026-12-15T00:18:34.490Z"
+}

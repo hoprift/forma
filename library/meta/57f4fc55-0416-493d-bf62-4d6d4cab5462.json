@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "57f4fc55-0416-493d-bf62-4d6d4cab5462",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "events.js · 124–128",
+  "track": "Circuit",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sektorcode als Balkenmuster",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:46.724Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:39.648Z",
+  "updatedAt": "2026-12-15T07:50:46.806Z"
+}

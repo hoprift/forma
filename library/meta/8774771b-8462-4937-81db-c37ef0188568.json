@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8774771b-8462-4937-81db-c37ef0188568",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 129–140",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Restaurantsockel mit Eingangstreppe",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:09.960Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:42.833Z",
+  "updatedAt": "2026-12-15T07:51:10.034Z"
+}

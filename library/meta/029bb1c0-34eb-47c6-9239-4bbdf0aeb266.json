@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "029bb1c0-34eb-47c6-9239-4bbdf0aeb266",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 141–147",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gerades Gerinne mit Schaumkämmen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:02.261Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:41.763Z",
+  "updatedAt": "2026-12-15T07:51:02.341Z"
+}

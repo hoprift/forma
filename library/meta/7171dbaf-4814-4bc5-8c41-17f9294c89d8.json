@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7171dbaf-4814-4bc5-8c41-17f9294c89d8",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 211–226",
+  "track": "Garage",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Paar Longboards auf dem Dachträger, inklusive Finnen und Spannbändern.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:27.683Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:03.214Z",
+  "updatedAt": "2026-12-15T09:26:27.802Z"
+}

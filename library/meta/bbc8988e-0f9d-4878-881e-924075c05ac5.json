@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "bbc8988e-0f9d-4878-881e-924075c05ac5",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "garage"
+  ],
+  "collections": [],
+  "source": "car.js · 153–162",
+  "track": "Garage",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelsitz mit Kopfpolster und seitlichen Wangen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:29.396Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:03.449Z",
+  "updatedAt": "2026-12-15T09:26:29.505Z"
+}

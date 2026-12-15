@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ed659bcd-1192-4389-819f-6936f4e07c86",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "mall"
+  ],
+  "collections": [],
+  "source": "venues.js · 80–86, 104–110",
+  "track": "Mall",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ladeneinheit mit Galerie",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:36.423Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.622Z",
+  "updatedAt": "2026-12-15T07:41:36.524Z"
+}

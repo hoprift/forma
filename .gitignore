@@ -1,0 +1,14 @@
+node_modules/
+dist/
+output/
+*.log
+.racing/
+.claude/
+.forma-cache.json
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+*.tmp
+Thumbs.db
+.DS_Store

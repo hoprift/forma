@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ae14676a-b52e-4fac-aab7-0eb94bce8abf",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 136–142",
+  "track": "Pirate",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zweiflügeliges Scheunentor",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:36.111Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.163Z",
+  "updatedAt": "2026-12-15T00:18:36.153Z"
+}

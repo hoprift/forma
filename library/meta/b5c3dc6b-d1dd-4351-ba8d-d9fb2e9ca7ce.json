@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b5c3dc6b-d1dd-4351-ba8d-d9fb2e9ca7ce",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "districts/mesa.js · 119–126",
+  "track": "Mesa",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Offene Schüttgutbucht",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:24.612Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.072Z",
+  "updatedAt": "2026-12-15T07:23:24.671Z"
+}

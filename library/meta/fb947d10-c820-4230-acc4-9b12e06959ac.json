@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "fb947d10-c820-4230-acc4-9b12e06959ac",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 261–264",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fünf Glasachsen des Hörsaalflügels.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:40.127Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:04.766Z",
+  "updatedAt": "2026-12-15T10:20:40.380Z"
+}

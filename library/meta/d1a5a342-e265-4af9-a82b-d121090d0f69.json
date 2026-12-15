@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d1a5a342-e265-4af9-a82b-d121090d0f69",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 29–32",
+  "track": "Pirate",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Leuchtfeuer mit umlaufender Galerie als abnehmbarer Turmkopf.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:03.831Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:35.464Z",
+  "updatedAt": "2026-12-15T10:10:03.978Z"
+}

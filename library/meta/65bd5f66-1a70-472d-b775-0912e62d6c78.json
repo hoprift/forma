@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "65bd5f66-1a70-472d-b775-0912e62d6c78",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 96–99",
+  "track": "Santorini",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelner Stuhl mit blauer Lattenlehne.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:56.101Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:06.262Z",
+  "updatedAt": "2026-12-15T10:20:56.287Z"
+}

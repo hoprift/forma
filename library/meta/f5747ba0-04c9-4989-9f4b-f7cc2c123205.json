@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f5747ba0-04c9-4989-9f4b-f7cc2c123205",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 269–291",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vierpassbecken mit Sockel für den vorhandenen Obelisken",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:26.746Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:57.157Z",
+  "updatedAt": "2026-12-15T08:50:26.854Z"
+}

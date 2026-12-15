@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2233fc5d-36a0-4e37-a96d-bd4741919529",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-landmarks.js · 63–102",
+  "track": "Rio",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Kreisförmig vereinfachte Tribüne",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:26.940Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:16.642Z",
+  "updatedAt": "2026-12-15T07:23:27.003Z"
+}

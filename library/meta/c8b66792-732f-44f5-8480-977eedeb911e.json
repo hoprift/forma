@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c8b66792-732f-44f5-8480-977eedeb911e",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "dubai"
+  ],
+  "collections": [],
+  "source": "venues.js · 86–91",
+  "track": "Dubai",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Eine geneigte Seitenwange der Rolltreppe, Anstieg nach rechts.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:19.836Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:02.985Z",
+  "updatedAt": "2026-12-15T10:20:20.019Z"
+}

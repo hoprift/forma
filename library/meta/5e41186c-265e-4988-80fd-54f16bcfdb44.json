@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5e41186c-265e-4988-80fd-54f16bcfdb44",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "vegetation.js · 46–71",
+  "track": "Alpine",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gestaffelte Schneekappen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:27.531Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.008Z",
+  "updatedAt": "2026-12-15T07:41:27.606Z"
+}

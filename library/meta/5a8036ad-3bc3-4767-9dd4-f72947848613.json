@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5a8036ad-3bc3-4767-9dd4-f72947848613",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 126–138",
+  "track": "Medieval",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fachwerk mit Leuchtfenster",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:34.249Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:06.724Z",
+  "updatedAt": "2026-12-15T00:18:34.286Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "961d90e8-f35d-4f0d-b267-23206a01070f",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 224–228",
+  "track": "Pirate",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ausguck ohne Flagge. Freie Mittelöffnung für einen Mast von 1,05 m.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:06.836Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:35.858Z",
+  "updatedAt": "2026-12-15T10:10:06.961Z"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1.55,
+          1,
+          1.1
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.05,
+          0
+        ],
+        "size": [
+          1.62,
+          0.16,
+          1.15
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.5,
+          0.52,
+          0
+        ],
+        "size": [
+          0.13,
+          1.05,
+          1.13
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0.5,
+          0.52,
+          0
+        ],
+        "size": [
+          0.13,
+          1.05,
+          1.13
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.55,
+          0
+        ],
+        "size": [
+          0.45,
+          0.28,
+          1.12
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Neon Coast Cooler",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff4185",
+      "#33ffff",
+      "#ffffff"
+    ]
+  }
+}

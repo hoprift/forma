@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4bdabc33-4a0c-480e-b5c9-12472b4c251b",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "districts/savanna.js · 16–29",
+  "track": "Savanna",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "8,8-m-Furt mit seitlichem Röhricht, fünf Wellenkämmen und flachen Randlinien.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:54.372Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:09.627Z",
+  "updatedAt": "2026-12-15T09:11:54.489Z"
+}

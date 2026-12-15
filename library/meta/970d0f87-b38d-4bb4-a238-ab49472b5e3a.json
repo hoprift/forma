@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "970d0f87-b38d-4bb4-a238-ab49472b5e3a",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 62–72",
+  "track": "Pirate",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rumpfsektion mit Stützböcken",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:35.671Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:07.066Z",
+  "updatedAt": "2026-12-15T00:18:35.710Z"
+}

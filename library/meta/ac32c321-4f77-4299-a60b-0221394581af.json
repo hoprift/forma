@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ac32c321-4f77-4299-a60b-0221394581af",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole.js · 41–62",
+  "track": "Sole",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gebäude mit Markise und Balkon",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:32.158Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:22.861Z",
+  "updatedAt": "2026-12-15T07:41:32.241Z"
+}

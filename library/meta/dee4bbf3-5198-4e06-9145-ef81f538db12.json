@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "dee4bbf3-5198-4e06-9145-ef81f538db12",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "hawaii"
+  ],
+  "collections": [],
+  "source": "terrain.js · 230–236",
+  "track": "Hawaii",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Hangbaum mit zweifarbiger, windversetzter Krone.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:39.486Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:06.998Z",
+  "updatedAt": "2026-12-15T09:11:39.622Z"
+}

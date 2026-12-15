@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9cb4cf8c-7cb5-4222-a175-99bb6fe3f95d",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "action-view.js · 28–45",
+  "track": "Circuit",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Deckende Blase mit eingefasstem Zifferblatt",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:20.440Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:03.978Z",
+  "updatedAt": "2026-12-15T08:19:20.522Z"
+}

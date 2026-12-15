@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "48012d45-44d3-4818-9315-22175066cf51",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 388–421",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rennrad mit Fahrer in Kurbelstellung",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:24.964Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:56.794Z",
+  "updatedAt": "2026-12-15T08:50:25.078Z"
+}

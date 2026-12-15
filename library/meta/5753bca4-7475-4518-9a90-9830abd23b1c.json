@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5753bca4-7475-4518-9a90-9830abd23b1c",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "hotel"
+  ],
+  "collections": [],
+  "source": "venues.js · 70–78",
+  "track": "Hotel",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gepäckstück vom Hotelwagen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:34.131Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.191Z",
+  "updatedAt": "2026-12-15T07:41:34.205Z"
+}

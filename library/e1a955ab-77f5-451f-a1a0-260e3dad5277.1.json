@@ -1,0 +1,96 @@
+{
+  "id": "e1a955ab-77f5-451f-a1a0-260e3dad5277",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "size": [
+          2,
+          2,
+          2
+        ],
+        "color": 0
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "radial": true,
+        "at": [
+          0,
+          0.97,
+          0.94
+        ],
+        "size": [
+          0.85,
+          1.22,
+          0.84
+        ],
+        "color": 0
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "radial": true,
+        "at": [
+          0,
+          0.49,
+          0.91
+        ],
+        "size": [
+          0.68,
+          0.39,
+          0.61
+        ],
+        "color": 1
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.21,
+          1.86,
+          0.26
+        ],
+        "size": [
+          0.43,
+          0.22,
+          0.34
+        ],
+        "color": 2
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "radial": true,
+        "at": [
+          0,
+          1.38,
+          1.14
+        ],
+        "size": [
+          0.18,
+          0.17,
+          0.18
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Arcade Paint Splash",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff2694",
+      "#c31f6b",
+      "#ffb9cf"
+    ]
+  }
+}

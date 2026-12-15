@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c7ec321d-c7fd-4b06-904a-9c781b6f70e2",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 33–34",
+  "track": "Savanna",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Abnehmbare Kopfbedeckung der Dorfgäste.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:52.783Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:21.652Z",
+  "updatedAt": "2026-12-15T09:57:52.895Z"
+}

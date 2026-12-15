@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8b85d731-1e97-48d4-8c92-8e5add89838a",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 124–126",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rot markierter Mast der Turmspitze mit Positionslicht.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:45.437Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:05.242Z",
+  "updatedAt": "2026-12-15T10:20:45.651Z"
+}

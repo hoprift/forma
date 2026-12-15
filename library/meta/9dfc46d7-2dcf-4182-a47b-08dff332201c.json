@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "9dfc46d7-2dcf-4182-a47b-08dff332201c",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 41–79, 100–122",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vereinfachtes Denkmal mit umlaufenden Wächterfiguren",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:29.148Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:17.138Z",
+  "updatedAt": "2026-12-15T07:23:29.216Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "69bf0ba5-7e5c-42e9-81a4-efb3be2ca753",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 193–199",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei Achsen der Opernfront mit zurückgesetzten Türen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:36.573Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:04.434Z",
+  "updatedAt": "2026-12-15T10:20:36.825Z"
+}

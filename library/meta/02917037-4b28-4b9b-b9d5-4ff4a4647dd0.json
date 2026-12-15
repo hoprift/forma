@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "02917037-4b28-4b9b-b9d5-4ff4a4647dd0",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "atlantis"
+  ],
+  "collections": [],
+  "source": "districts/atlantis.js · 230–234",
+  "track": "Atlantis",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Tragspant mit bronzener Kopfstrebe und Positionsleuchte.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:16.960Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:37.288Z",
+  "updatedAt": "2026-12-15T10:10:17.069Z"
+}

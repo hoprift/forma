@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ce9a1651-42e7-4087-b3f5-f73b3a729cfc",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "hawaii"
+  ],
+  "collections": [],
+  "source": "districts/hawaii.js · 76–87",
+  "track": "Hawaii",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Pfahlrost und Terrassendielen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:33.019Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:31.425Z",
+  "updatedAt": "2026-12-15T09:44:33.046Z"
+}

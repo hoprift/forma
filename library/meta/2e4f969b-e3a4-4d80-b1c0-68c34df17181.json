@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2e4f969b-e3a4-4d80-b1c0-68c34df17181",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 86–102",
+  "track": "Safari",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freistehend mit Leiter",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:40.322Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.251Z",
+  "updatedAt": "2026-12-15T00:18:40.358Z"
+}

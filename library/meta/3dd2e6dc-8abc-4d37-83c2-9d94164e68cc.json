@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3dd2e6dc-8abc-4d37-83c2-9d94164e68cc",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 303–309",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Leuchte ohne Banner",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:32.460Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:17.946Z",
+  "updatedAt": "2026-12-15T07:23:32.544Z"
+}

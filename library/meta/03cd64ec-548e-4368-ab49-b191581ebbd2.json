@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "03cd64ec-548e-4368-ab49-b191581ebbd2",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "terrain.js · 237–243",
+  "track": "Savanna",
+  "assetType": "Vegetation",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Niedriges Dorngebüsch zwischen den Schirmakazien.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:40.445Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:07.212Z",
+  "updatedAt": "2026-12-15T09:11:40.570Z"
+}

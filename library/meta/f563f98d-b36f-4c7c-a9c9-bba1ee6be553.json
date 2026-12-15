@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f563f98d-b36f-4c7c-a9c9-bba1ee6be553",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 25–35",
+  "track": "Safari",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Besucher mit Strohhut am See.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:20.922Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:04.131Z",
+  "updatedAt": "2026-12-15T09:11:21.047Z"
+}

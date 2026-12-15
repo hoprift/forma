@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "74667234-736a-4b64-83cd-ef73a4a5e67e",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 210–218",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zweiergruppe mit mittigem Schirm",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:21.220Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:56.154Z",
+  "updatedAt": "2026-12-15T08:50:21.333Z"
+}

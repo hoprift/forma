@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "67650d29-8dff-4e83-92fb-c75a442e84c5",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "districts/moon.js · 35–55",
+  "track": "Moon",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Sockel am Kraterrand gekürzt",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:32.821Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:18.025Z",
+  "updatedAt": "2026-12-15T07:23:32.882Z"
+}

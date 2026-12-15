@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4acbcd9b-d255-49a0-94f6-c8d9ef96d410",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 103–118",
+  "track": "Safari",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Früchte in drei Auslagen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:40.521Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.299Z",
+  "updatedAt": "2026-12-15T00:18:40.558Z"
+}

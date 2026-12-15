@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "5e83619e-f998-4176-890e-0ad3064e811e",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 100–114",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Hallenjoch mit Dach und Schrägstützen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:01.700Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:41.687Z",
+  "updatedAt": "2026-12-15T07:51:01.775Z"
+}

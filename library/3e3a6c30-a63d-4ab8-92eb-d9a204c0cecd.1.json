@@ -1,0 +1,76 @@
+{
+  "id": "3e3a6c30-a63d-4ab8-92eb-d9a204c0cecd",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.18,
+          -1.35
+        ],
+        "size": [
+          0.96,
+          1,
+          0.18
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.18,
+          1.35
+        ],
+        "size": [
+          0.96,
+          1,
+          0.18
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.67,
+          0
+        ],
+        "size": [
+          1.2,
+          0.23,
+          4
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0.57,
+          1.175,
+          0
+        ],
+        "size": [
+          0.18,
+          0.79,
+          4
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Leipzig Park Bench",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#126164",
+      "#9a533a",
+      "#ffecc4"
+    ]
+  }
+}

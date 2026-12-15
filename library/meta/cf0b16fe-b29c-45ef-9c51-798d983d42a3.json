@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cf0b16fe-b29c-45ef-9c51-798d983d42a3",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "port"
+  ],
+  "collections": [],
+  "source": "districts/port.js · 45–50",
+  "track": "Port",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Runde Dachentlüftung des Kühlhauses.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:58:01.912Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:22.930Z",
+  "updatedAt": "2026-12-15T09:58:02.023Z"
+}

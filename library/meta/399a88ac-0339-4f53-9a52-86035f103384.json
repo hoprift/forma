@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "399a88ac-0339-4f53-9a52-86035f103384",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "venues.js · 119–121",
+  "track": "Factory",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gefalteter Versandkarton mit Klebeband",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:52.200Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.648Z",
+  "updatedAt": "2026-12-15T08:08:52.308Z"
+}

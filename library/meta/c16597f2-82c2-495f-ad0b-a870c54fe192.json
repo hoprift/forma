@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c16597f2-82c2-495f-ad0b-a870c54fe192",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "safari"
+  ],
+  "collections": [],
+  "source": "districts/safari-tunnel.js · 40–54",
+  "track": "Safari",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelstütze mit Ausleger",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:40.705Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.353Z",
+  "updatedAt": "2026-12-15T00:18:40.741Z"
+}

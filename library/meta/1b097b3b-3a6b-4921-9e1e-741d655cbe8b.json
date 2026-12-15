@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1b097b3b-3a6b-4921-9e1e-741d655cbe8b",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "club"
+  ],
+  "collections": [],
+  "source": "venues.js · 159–165",
+  "track": "Club",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Doppelplattenspieler mit Mischpult",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:37.030Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.696Z",
+  "updatedAt": "2026-12-15T07:41:37.121Z"
+}

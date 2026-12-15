@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "3b32736a-249e-438c-ac65-8a2d6ee7edb8",
+  "etag": 2,
+  "tags": [
+    "racing-18",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "landmarks.js · 29–38",
+  "track": "Mesa",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Vorderwagen des Güterzugs mit Führerstand nach +X.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:11:34.611Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:11:06.239Z",
+  "updatedAt": "2026-12-15T09:11:34.730Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7251ecf3-063b-4f9c-8b41-b0afd0605d2a",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "santorini"
+  ],
+  "collections": [],
+  "source": "districts/santorini.js · 45–58",
+  "track": "Santorini",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Acht Segel mit Nabe. Für Drehung um Z den Gruppenursprung in die Nabenmitte legen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:54.665Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:06.102Z",
+  "updatedAt": "2026-12-15T10:20:54.853Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "62ec27ef-3521-421a-9419-c429d9e2efb6",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "circuit"
+  ],
+  "collections": [],
+  "source": "events.js · 153–156",
+  "track": "Circuit",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Zielfeld mit Karomuster",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:50:47.222Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:39.718Z",
+  "updatedAt": "2026-12-15T07:50:47.293Z"
+}

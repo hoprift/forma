@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "d5f1215a-7e5f-4ab5-b546-2d8840318b33",
+  "etag": 2,
+  "tags": [
+    "racing-14",
+    "racing",
+    "club"
+  ],
+  "collections": [],
+  "source": "venues.js · 167–173",
+  "track": "Club",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelne Figur mit erhobenem Arm",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:08:54.984Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:08:23.962Z",
+  "updatedAt": "2026-12-15T08:08:55.065Z"
+}

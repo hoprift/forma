@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Forma Runtime Demo</title>
+        <link rel="icon" href="data:," />
+        <style>
+            html,
+            body {
+                margin: 0;
+                height: 100%;
+                overflow: hidden;
+                background: #9fc3d9;
+                font: 13px/1.4 system-ui, sans-serif;
+            }
+            canvas {
+                display: block;
+            }
+            #hud {
+                position: fixed;
+                left: 12px;
+                top: 12px;
+                padding: 10px 12px;
+                border-radius: 8px;
+                background: rgb(20 24 30 / 0.82);
+                color: #e8edf2;
+                min-width: 220px;
+            }
+            #hud b {
+                color: #b8f26a;
+            }
+            #hud pre {
+                margin: 6px 0 8px;
+                font: 12px/1.5 ui-monospace, monospace;
+            }
+            #hud button {
+                font: inherit;
+                margin: 0 4px 4px 0;
+                padding: 4px 8px;
+                border: 1px solid #44505c;
+                border-radius: 6px;
+                background: #2a323b;
+                color: inherit;
+                cursor: pointer;
+            }
+            #hud button:hover {
+                border-color: #b8f26a;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="hud">
+            <b>Forma Runtime Demo</b>
+            <pre id="stats">Loading…</pre>
+            <button id="add">Spawn café corner</button>
+            <button id="remove">Remove last</button>
+        </div>
+        <script type="module" src="./main.js"></script>
+    </body>
+</html>

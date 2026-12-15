@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ccf06510-2efe-4e05-90ee-73fa3a613443",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "mesa"
+  ],
+  "collections": [],
+  "source": "scene-life.js · 64–91",
+  "track": "Mesa",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gleitpose und Maßstab der Wüstenvariante",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:06.294Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:42.278Z",
+  "updatedAt": "2026-12-15T07:51:06.373Z"
+}

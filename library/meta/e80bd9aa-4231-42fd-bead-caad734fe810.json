@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e80bd9aa-4231-42fd-bead-caad734fe810",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "districts/sakura.js · 60–77",
+  "track": "Sakura",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freies Beckenfeld ohne Fische",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:25.387Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:11.444Z",
+  "updatedAt": "2026-12-15T07:32:25.444Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "69af9db9-08d1-49bc-b4d3-5c5e601b31a1",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 303–307",
+  "track": "Medieval",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Einzelnes Speichenrad der Heukarre mit Stahlreifen.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:22.350Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:37.995Z",
+  "updatedAt": "2026-12-15T10:10:22.455Z"
+}

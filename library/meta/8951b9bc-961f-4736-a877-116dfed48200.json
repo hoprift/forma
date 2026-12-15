@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8951b9bc-961f-4736-a877-116dfed48200",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "districts/moon.js · 51–54",
+  "track": "Moon",
+  "assetType": "Medium Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Pflanzkassette der Gewächshauskuppel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:33.498Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:31.720Z",
+  "updatedAt": "2026-12-15T09:44:33.522Z"
+}

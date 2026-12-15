@@ -1,0 +1,195 @@
+{
+  "id": "7c809be1-13e2-4213-9b6a-944ef48ba2ef",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          12,
+          0
+        ],
+        "size": [
+          16,
+          24,
+          16
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.79,
+          0
+        ],
+        "size": [
+          18,
+          1.61,
+          18
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          24,
+          0
+        ],
+        "size": [
+          17,
+          2.2,
+          17
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          25,
+          0
+        ],
+        "size": [
+          14.4,
+          0.35,
+          14.4
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          8,
+          0
+        ],
+        "size": [
+          16.42,
+          0.51,
+          16.42
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          25.9,
+          8
+        ],
+        "size": [
+          2.5,
+          2,
+          2.5
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          21,
+          7.89
+        ],
+        "size": [
+          1.26,
+          2.12,
+          1.26
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          19.84,
+          8
+        ],
+        "size": [
+          1.63,
+          0.32,
+          1.41
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          28.79,
+          0
+        ],
+        "size": [
+          0.38,
+          8.39,
+          0.38
+        ],
+        "color": "#6a3220"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.6,
+          31,
+          0
+        ],
+        "size": [
+          5.2,
+          3,
+          0.18
+        ],
+        "color": "#e75036"
+      },
+      {
+        "type": "box",
+        "roll": 0.78,
+        "at": [
+          2.1,
+          31,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          0.23
+        ],
+        "color": "#e6aa45"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          33,
+          0
+        ],
+        "size": [
+          0.61,
+          0.61,
+          0.61
+        ],
+        "color": "#e6aa45"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Headland Round Tower",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ecbd82",
+      "#ad6342",
+      "#594654"
+    ]
+  }
+}

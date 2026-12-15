@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "25f2382d-efb4-4bb8-90c1-ed795b110431",
+  "etag": 2,
+  "tags": [
+    "racing-12",
+    "racing",
+    "sole"
+  ],
+  "collections": [],
+  "source": "sole-streets.js · 12–27",
+  "track": "Sole",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Bögen mit statischem Wasser",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:41:33.797Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:41:23.123Z",
+  "updatedAt": "2026-12-15T07:41:33.864Z"
+}

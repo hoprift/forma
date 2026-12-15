@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cd466eb6-a63c-4a64-b646-4ad818034c94",
+  "etag": 2,
+  "tags": [
+    "racing-21",
+    "racing",
+    "savanna"
+  ],
+  "collections": [],
+  "source": "districts/safari-village.js · 89–95",
+  "track": "Savanna",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Abnehmbare Aussichtsplattform mit Geländer ohne Turm und Leiter.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:57:56.542Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:57:22.163Z",
+  "updatedAt": "2026-12-15T09:57:56.653Z"
+}

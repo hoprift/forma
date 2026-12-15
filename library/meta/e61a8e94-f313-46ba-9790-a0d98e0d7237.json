@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e61a8e94-f313-46ba-9790-a0d98e0d7237",
+  "etag": 2,
+  "tags": [
+    "racing-22",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 185–190",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Freistehender Schuppen neben der Verladung. Sockel auf Bodenniveau gekürzt.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:10:23.235Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:09:38.109Z",
+  "updatedAt": "2026-12-15T10:10:23.348Z"
+}

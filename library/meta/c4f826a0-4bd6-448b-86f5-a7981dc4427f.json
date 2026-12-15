@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "c4f826a0-4bd6-448b-86f5-a7981dc4427f",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 134–157",
+  "track": "Leipzig",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Drei Wagen mit Faltenbälgen und Stromabnehmer",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:19.582Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:55.847Z",
+  "updatedAt": "2026-12-15T08:50:19.695Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "8e782b99-3368-4bbb-949a-7338776c8140",
+  "etag": 2,
+  "tags": [
+    "racing-17",
+    "racing",
+    "factory"
+  ],
+  "collections": [],
+  "source": "districts/factory.js · 89–102",
+  "track": "Factory",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Hallenfeld ohne Roboter oder Bodenplatte.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:50:37.130Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:49:59.000Z",
+  "updatedAt": "2026-12-15T08:50:37.239Z"
+}

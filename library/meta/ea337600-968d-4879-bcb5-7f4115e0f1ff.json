@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ea337600-968d-4879-bcb5-7f4115e0f1ff",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "lava"
+  ],
+  "collections": [],
+  "source": "districts/lava.js · 68–82",
+  "track": "Lava",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Feld der unteren Zufahrt",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:26.440Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:11.638Z",
+  "updatedAt": "2026-12-15T07:32:26.531Z"
+}

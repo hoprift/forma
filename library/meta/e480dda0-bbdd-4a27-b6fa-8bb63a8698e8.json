@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "e480dda0-bbdd-4a27-b6fa-8bb63a8698e8",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 254–285",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Seitlicher Brückenbogen über 128 Meter, ohne Fahrbahn",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:36.760Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:07.154Z",
+  "updatedAt": "2026-12-15T08:19:36.844Z"
+}

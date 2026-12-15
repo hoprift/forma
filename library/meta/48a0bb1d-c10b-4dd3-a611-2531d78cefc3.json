@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "48a0bb1d-c10b-4dd3-a611-2531d78cefc3",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 214–259",
+  "track": "Leipzig",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Asymmetrischer Giebel und integrierte Fensterrose",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:38.592Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:07.534Z",
+  "updatedAt": "2026-12-15T08:19:38.675Z"
+}

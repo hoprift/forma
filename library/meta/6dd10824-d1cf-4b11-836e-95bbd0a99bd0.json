@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "6dd10824-d1cf-4b11-836e-95bbd0a99bd0",
+  "etag": 2,
+  "tags": [
+    "racing-13",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 198–203",
+  "track": "Medieval",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Torflügel mit Beschlägen und Seitenbannern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:51:04.530Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:50:42.057Z",
+  "updatedAt": "2026-12-15T07:51:04.609Z"
+}

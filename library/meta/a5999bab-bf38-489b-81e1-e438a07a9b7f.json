@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "a5999bab-bf38-489b-81e1-e438a07a9b7f",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "moon"
+  ],
+  "collections": [],
+  "source": "districts/moon.js · 100–109",
+  "track": "Moon",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Offenes Schleusentor",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:34.725Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:18.439Z",
+  "updatedAt": "2026-12-15T07:23:34.806Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2769921a-f574-4480-8728-a1f4c905dbb4",
+  "etag": 2,
+  "tags": [
+    "racing-20",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "districts/alpine.js · 113–116",
+  "track": "Alpine",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Schneegiebel mit sichtbaren Stirnbrettern",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:44:32.452Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:43:31.141Z",
+  "updatedAt": "2026-12-15T09:44:32.479Z"
+}

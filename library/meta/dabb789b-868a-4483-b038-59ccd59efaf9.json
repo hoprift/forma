@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "dabb789b-868a-4483-b038-59ccd59efaf9",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-bridges.js · 69–79",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Geländermodul für sechs Meter Brücke",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:41.186Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:58.723Z",
+  "updatedAt": "2026-12-15T08:35:41.284Z"
+}

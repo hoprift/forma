@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "837edbb0-f7ad-401f-9a52-902be8723ccf",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 329–351",
+  "track": "Medieval",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verkleinerte Flugpose mit ausgebreiteten Flügeln",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:35.036Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:06.925Z",
+  "updatedAt": "2026-12-15T00:18:35.080Z"
+}

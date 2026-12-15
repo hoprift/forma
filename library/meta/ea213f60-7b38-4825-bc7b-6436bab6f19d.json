@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "ea213f60-7b38-4825-bc7b-6436bab6f19d",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "coast"
+  ],
+  "collections": [],
+  "source": "districts/coast2.js · 99–108",
+  "track": "Coast",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fünf zurückspringende Etagen ohne Fahrbahn",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:22.252Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:15.500Z",
+  "updatedAt": "2026-12-15T07:23:22.317Z"
+}

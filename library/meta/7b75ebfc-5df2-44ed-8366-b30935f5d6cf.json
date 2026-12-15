@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7b75ebfc-5df2-44ed-8366-b30935f5d6cf",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "sakura"
+  ],
+  "collections": [],
+  "source": "districts/sakura.js · 21–57",
+  "track": "Sakura",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Fünf Geschosse mit gestaffelten Dachkanten",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:24.243Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:11.245Z",
+  "updatedAt": "2026-12-15T07:32:24.310Z"
+}

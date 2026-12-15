@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "16ad1eea-9b5d-499c-a083-32c2b73299c7",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-towers.js · 122–133",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Gedrehte Sonnenschutzlamellen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:41.800Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:08.649Z",
+  "updatedAt": "2026-12-15T00:18:41.836Z"
+}

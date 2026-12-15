@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "92ee173e-35e8-4349-bd4e-f15f656c69d9",
+  "etag": 2,
+  "tags": [
+    "racing-23",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-centre.js · 259",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Namensschild des Paulinums mit vergoldeten Haltern.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T10:20:42.037Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T10:20:04.923Z",
+  "updatedAt": "2026-12-15T10:20:42.242Z"
+}

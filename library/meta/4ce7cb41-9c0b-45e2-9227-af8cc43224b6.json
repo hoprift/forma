@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "4ce7cb41-9c0b-45e2-9227-af8cc43224b6",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 226–237",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ein Pförtnerhaus mit abgestuftem Zeltdach",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:32.486Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:06.155Z",
+  "updatedAt": "2026-12-15T08:19:32.569Z"
+}

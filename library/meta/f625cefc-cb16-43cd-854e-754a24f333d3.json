@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "f625cefc-cb16-43cd-854e-754a24f333d3",
+  "etag": 2,
+  "tags": [
+    "racing-19",
+    "racing",
+    "alpine"
+  ],
+  "collections": [],
+  "source": "scene-life.js · 51–59, 457–471",
+  "track": "Alpine",
+  "assetType": "Hero Assets",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Rennläufer in Abfahrtshocke mit Skiern, Spielmaßstab 1,59, Front +Z.",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T09:26:53.247Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T09:26:07.183Z",
+  "updatedAt": "2026-12-15T09:26:53.355Z"
+}

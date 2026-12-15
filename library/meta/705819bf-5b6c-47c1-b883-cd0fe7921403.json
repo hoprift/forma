@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "705819bf-5b6c-47c1-b883-cd0fe7921403",
+  "etag": 2,
+  "tags": [
+    "racing-10",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-monument.js · 171–204",
+  "track": "Leipzig",
+  "assetType": "Large Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Ruhige Wasserfläche ohne Shader",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:23:30.161Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:23:17.357Z",
+  "updatedAt": "2026-12-15T07:23:30.230Z"
+}

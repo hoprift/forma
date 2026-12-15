@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "30c12004-6f4b-4b93-a4a0-463cd2c80fb0",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "pirate"
+  ],
+  "collections": [],
+  "source": "districts/pirate.js · 130–143",
+  "track": "Pirate",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Lagerhaus mit drei Laderampen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:32.343Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:56.683Z",
+  "updatedAt": "2026-12-15T08:35:32.449Z"
+}

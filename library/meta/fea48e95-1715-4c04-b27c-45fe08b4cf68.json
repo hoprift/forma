@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "fea48e95-1715-4c04-b27c-45fe08b4cf68",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 238–250",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Verbindungsbogen zwischen den beiden Pförtnerhäusern, stilisiertes Blattmotiv",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:33.106Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:06.316Z",
+  "updatedAt": "2026-12-15T08:19:33.190Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "vegas"
+  ],
+  "collections": [],
+  "source": "districts/vegas.js · 241–251, 395–401",
+  "track": "Vegas",
+  "assetType": "Vehicles",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Beleuchtetes Dachschild",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:14.748Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:09.403Z",
+  "updatedAt": "2026-12-15T07:32:14.811Z"
+}

@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "11cf702a-0e75-43e0-b1ee-694b939c2e2b",
+  "etag": 2,
+  "tags": [
+    "racing-11",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig.js · 38–50",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "15 Meter breiter Abschnitt mit Dachgaube",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T07:32:29.423Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T07:32:12.259Z",
+  "updatedAt": "2026-12-15T07:32:29.478Z"
+}

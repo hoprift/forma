@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "7172588d-cadf-431f-9097-5445a0633f6f",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-park.js · 277–282",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Steinerner Endpfosten mit Goldkugel",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:36.151Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:07.025Z",
+  "updatedAt": "2026-12-15T08:19:36.233Z"
+}

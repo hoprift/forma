@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "53837ad3-fc51-4c05-a9bd-ef073ec35c88",
+  "etag": 2,
+  "tags": [
+    "racing-09",
+    "racing",
+    "medieval"
+  ],
+  "collections": [],
+  "source": "districts/medieval.js · 109–115",
+  "track": "Medieval",
+  "assetType": "Small Props",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Wandbehang mit Rautenwappen",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T00:18:33.041Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T00:18:06.499Z",
+  "updatedAt": "2026-12-15T00:18:33.093Z"
+}

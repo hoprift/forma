@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "bd960564-cb07-4167-843c-27ca19804068",
+  "etag": 2,
+  "tags": [
+    "racing-16",
+    "racing",
+    "leipzig"
+  ],
+  "collections": [],
+  "source": "districts/leipzig-bridges.js · 53–60",
+  "track": "Leipzig",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Steinpfeiler mit zweistufigem Auflager",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:35:39.728Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:34:58.394Z",
+  "updatedAt": "2026-12-15T08:35:39.824Z"
+}

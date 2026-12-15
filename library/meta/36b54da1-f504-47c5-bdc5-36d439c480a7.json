@@ -1,0 +1,24 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "36b54da1-f504-47c5-bdc5-36d439c480a7",
+  "etag": 2,
+  "tags": [
+    "racing-15",
+    "racing",
+    "rio"
+  ],
+  "collections": [],
+  "source": "districts/rio-city.js · 209–216",
+  "track": "Rio",
+  "assetType": "Architecture",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "description": "Dreistufige Tribüne mit fünf Sitzplätzen je Reihe",
+  "approvedRevision": 1,
+  "approvedAt": "2026-12-15T08:19:30.028Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-15T08:19:05.700Z",
+  "updatedAt": "2026-12-15T08:19:30.111Z"
+}
