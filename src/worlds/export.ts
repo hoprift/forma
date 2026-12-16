@@ -224,6 +224,7 @@ export type PackOptions = CompileOptions & {
     /** Runtime sources shipped with terrain worlds: forma-terrain.js and forma-world.js (name -> text). */
     runtime?: Record<string, string>
     /** Omit exportedAt so equal revisions export byte-identical packages (game pipelines). */
+    kern?: boolean
     reproducible?: boolean
     /** LOD triangles per asset key (manifest). */
     lodTriangles?: (key: string) => [number, number, number] | undefined
@@ -349,6 +350,10 @@ export async function sha256(data: Uint8Array): Promise<string> {
 }
 /** All files of the package (caller writes them to a folder and/or zips them). */
 export async function worldPack(w: World, opts: PackOptions): Promise<{ files: PackFile[]; manifest: Record<string, unknown> }> {
+    if (opts.kern) {
+        if (opts.previousChunks || (w.terrain && !opts.terrain)) throw new Error("Kern requires a complete terrain export")
+        opts = { ...opts, reproducible: true, preview: undefined }
+    }
     const c = compile(w, opts)
     const files: PackFile[] = []
     const json = (name: string, v: unknown) => files.push({ name, data: strToU8(JSON.stringify(v, null, 1)) })
@@ -368,11 +373,16 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         files.push(...tp.files)
         if (tp.vegetation && !opts.previousChunks) files.push({ name: "terrain/vegetation.glb", data: new Uint8Array(await sceneGlb(tp.vegetation, opts.entries, opts.approved)) })
     }
+    const terrainShapes = opts.kern && tp ? [{
+        id: "terrain", shape: "heightfield", file: "terrain/heights.bin",
+        nx: tp.manifest.nx, nz: tp.manifest.nz, cell: tp.manifest.cell, origin: tp.manifest.origin,
+        ...(files.some(f => f.name === "terrain/holes.bin") ? { holes: "terrain/holes.bin" } : {}),
+    }] : tp?.colliders ?? []
     json("colliders.json", {
         units: "m",
         up: "y",
         note: "c = centre, s = full size (box, cylinder), yaw around +y, tilt around local x before yaw (radians). convex: points in world space. heightfield/trimesh: terrain (see terrain/manifest.json).",
-        colliders: [...c.colliders.map(({ auto, ...k }) => ({ ...k, ...(auto ? {} : { manual: true }) })), ...(tp?.colliders ?? [])],
+        colliders: [...c.colliders.map(({ auto, ...k }) => ({ ...k, ...(auto ? {} : { manual: true }) })), ...terrainShapes],
     })
     json("markers.json", { units: "m", markers: w.markers })
     json("lights.json", { environment: w.environment, lights: c.lights, ...(w.lights.length ? { authored: w.lights } : {}) })
@@ -395,6 +405,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     const manifest = {
         format: PACK_FORMAT,
         version: PACK_VERSION,
+        ...(opts.kern ? { kern: { version: 1 } } : {}),
         units: "m",
         up: "y",
         world: { id: w.id, name: w.name, revision: w.revision },
@@ -424,7 +435,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         },
         colliders: {
             file: "colliders.json",
-            count: c.colliders.length + (tp?.colliders.length ?? 0),
+            count: c.colliders.length + terrainShapes.length,
             manual: c.colliders.filter((k) => !k.auto).length,
             auto: c.colliders.filter((k) => k.auto).length,
         },

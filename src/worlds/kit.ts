@@ -445,12 +445,16 @@ function compileProp(p: Prop, out: Solid[]) {
 
 // ---------- Colliders ----------
 /** Corner points of a wedge solid in world space (for convex hull colliders). */
-export function wedgePoints(s: Pick<Solid, "c" | "s" | "yaw">): Vec3[] {
+export function wedgePoints(s: Pick<Solid, "c" | "s" | "yaw" | "q">): Vec3[] {
     const [W, H, D] = s.s
     const base: Vec3 = [s.c[0], s.c[1] - H / 2, s.c[2]]
     const pts: Vec3[] = []
     for (const x of [-W / 2, W / 2]) {
         pts.push(at(base, s.yaw, x, 0, -D / 2), at(base, s.yaw, x, 0, D / 2), at(base, s.yaw, x, H, -D / 2))
+    }
+    if (s.q) {
+        const center = new T.Vector3(...s.c), rotation = new T.Quaternion(...s.q)
+        return pts.map(p => new T.Vector3(...p).sub(center).applyQuaternion(rotation).add(center).toArray() as Vec3)
     }
     return pts.map((p) => p.map(mm) as Vec3)
 }
@@ -459,7 +463,11 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions, tr: T
     const out: CompiledCollider[] = []
     const off = new Set([...w.modules.filter((m) => m.collider === "none").map((m) => m.id), ...w.blocks.filter((b) => b.collider === "none").map((b) => b.id), ...w.props.filter((p) => p.collider === "none").map((p) => p.id)])
     let n = 0
-    const id = () => "col" + ++n
+    const reserved = new Set([...w.colliders, ...w.markers].map(e => e.id))
+    const id = () => {
+        while (reserved.has("col" + ++n)) continue
+        return "col" + n
+    }
     for (const s of solids) {
         if (off.has(s.src) || NO_COLLIDE.includes(s.role)) continue
         if (s.role === "block" && w.blocks.find((b) => b.id === s.src)?.shape === "stairs") continue
@@ -475,6 +483,14 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions, tr: T
         ...w.blocks.filter((b) => b.shape === "stairs" && b.collider !== "none").map((b) => ({ id: b.id, position: b.position, yaw: b.yaw, size: b.size, level: b.level ?? 0 })),
     ]
     for (const r of ramps) {
+        const block = w.blocks.find(b => b.id === r.id)
+        if (block && (block.parent || block.rotation || block.quaternion)) {
+            const m = tr.world(block)
+            const c = new T.Vector3(0, r.size[1] / 2, 0).applyMatrix4(m).toArray() as Vec3
+            const points = wedgePoints({ c: [0, r.size[1] / 2, 0], s: r.size, yaw: 0 }).map(p => new T.Vector3(...p).applyMatrix4(m).toArray() as Vec3)
+            out.push({ id: id(), src: r.id, shape: "convex", c, s: r.size.map((v,i) => v * Math.abs(decompose(m).scale[i])) as Vec3, yaw: 0, points, trigger: false, level: r.level, auto: true })
+            continue
+        }
         const c = at(r.position, r.yaw, 0, r.size[1] / 2, 0)
         out.push({ id: id(), src: r.id, shape: "convex", c: c.map(mm) as Vec3, s: r.size, yaw: mm(r.yaw), points: wedgePoints({ c, s: r.size, yaw: r.yaw }), trigger: false, level: r.level, auto: true })
     }
@@ -532,13 +548,22 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions, tr: T
     for (const c of w.colliders) {
         const shape = c.shape
         const s: Vec3 = shape === "sphere" ? [c.size[0], c.size[0], c.size[0]] : shape === "capsule" ? [c.size[0], c.size[1], c.size[0]] : c.size
-        if (c.rotation || c.quaternion || c.parent) {
+        if (c.rotation || c.quaternion || c.parent || c.scale) {
             // Collider position is its centre: the local matrix has no pivot.
-            const d = decompose(tr.world({ position: c.position, yaw: c.yaw, rotation: c.rotation, quaternion: c.quaternion, parent: c.parent }))
+            const matrix = tr.world(c)
+            const d = decompose(matrix)
             const yaw = yawOf(d.quaternion)
             const k = d.scale.map(Math.abs)
-            const sz = (shape === "box" ? [s[0] * k[0], s[1] * k[1], s[2] * k[2]] : s.map((v) => v * Math.max(...k))).map(mm) as Vec3
-            out.push({ id: c.id, src: c.for ?? c.id, shape, c: d.position.map(mm) as Vec3, s: sz, yaw: yaw ?? 0, ...(yaw === undefined ? { q: d.quaternion } : {}), trigger: c.trigger, level: c.level ?? 0, auto: false })
+            const radius = s[0] * Math.max(k[0], k[2])
+            const sz: Vec3 = shape === "sphere" ? s.map(v => v * Math.max(...k)) as Vec3
+                : shape === "capsule" ? [radius, Math.max(radius * 2, s[1] * k[1]), radius]
+                : s.map((v,i) => v * k[i]) as Vec3
+            if (shape === "box" && d.shear > 1e-4) {
+                const points = boxCorners(s.map(v => -v/2) as Vec3, s.map(v => v/2) as Vec3, matrix)
+                out.push({ id: c.id, src: c.for ?? c.id, shape: "convex", points, c: d.position, s: sz, yaw: 0, trigger: c.trigger, level: c.level ?? 0, auto: false })
+                continue
+            }
+            out.push({ id: c.id, src: c.for ?? c.id, shape, c: d.position, s: sz, yaw: yaw ?? 0, ...(yaw === undefined ? { q: d.quaternion } : {}), trigger: c.trigger, level: c.level ?? 0, auto: false })
             continue
         }
         out.push({ id: c.id, src: c.for ?? c.id, shape, c: c.position, s, yaw: c.yaw, trigger: c.trigger, level: c.level ?? 0, auto: false })

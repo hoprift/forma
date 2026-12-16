@@ -1,0 +1,25 @@
+import assert from "node:assert/strict"
+import test from "node:test"
+import { emptyWorld, applyWorldEdits } from "../src/worlds/schema"
+import { worldPack, type PackFile } from "../src/worlds/export"
+
+const opts = { kern: true, entries: [], approved: () => undefined }
+const read = (files: PackFile[], name: string) => JSON.parse(new TextDecoder().decode(files.find(f => f.name === name)!.data))
+const base = emptyWorld("Kern", "kern_test")
+test("Kern transforms, radii, shear and reproducible files", async () => {
+    const w = applyWorldEdits(base, [
+        {op:"add", coll:"groups", item:{id:"grp",position:[1,0,0],scale:[2,3,2]}},
+        ...["box","sphere","capsule","cylinder"].map(shape => ({op:"add" as const,coll:"colliders" as const,item:{shape,id:shape,parent:"grp",position:[1,1,1],size:[1,4,1],scale:2}})),
+        {op:"add",coll:"colliders",item:{shape:"box",id:"col1",parent:"grp",rotation:[0.5,0,0],position:[0,0,0],size:[1,1,1]}},
+    ])
+    const {files} = await worldPack(w,opts)
+    assert.deepEqual(files,(await worldPack(w,opts)).files)
+    const [,box,sphere,capsule,cylinder,hull] = read(files,"colliders.json").colliders
+    assert.deepEqual(box.c,[3,3,2])
+    assert.deepEqual(box.s,[4,24,4])
+    assert.deepEqual(sphere.s,[6,6,6])
+    assert.deepEqual(capsule.s,[4,24,4])
+    assert.deepEqual(cylinder.s,box.s)
+    assert.equal(hull.points.length,8)
+    await assert.rejects(worldPack(w,{...opts,previousChunks:{}}),/complete/)
+})

@@ -448,10 +448,11 @@ export type Marker = z.infer<typeof marker>
 export const collider = z.object({
     id: sid,
     name: z.string().trim().max(48).optional(),
-    shape: z.enum(["box", "sphere", "capsule"]).default("box"),
+    shape: z.enum(["box", "sphere", "capsule", "cylinder"]).default("box"),
     position: vec3,
     yaw: num.min(-20).max(20).default(0),
     size: size3,
+    scale: scaleField.optional(),
     trigger: z.boolean().default(false),
     level: z.number().int().min(-10).max(200).optional(),
     rotation: transformExt.rotation,
