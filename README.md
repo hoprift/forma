@@ -10,6 +10,7 @@ Weitere Dokumentation:
 - [CLI, MCP und Browser-API](docs/MCP.md)
 - [Runtime-API für Three.js, Aliase und Cluster](docs/RUNTIME.md)
 - [Datenformate](docs/DATA-FORMATS.md)
+- [Three.js Map Importer und Reimport](docs/IMPORT.md)
 - [Qualitätsprüfung und Budgets](docs/QUALITY.md)
 - [Performance-Messungen](docs/PERFORMANCE.md)
 - [Änderungen](CHANGELOG.md)
@@ -71,7 +72,7 @@ Prozedurale Generatoren als Node-Graphen, ähnlich Geometry Nodes: Gebäude, Fah
 
 **World → Terrain** öffnet den Landschaftseditor. Wähle **Forma – Mediterranean Valley** zum Erkunden oder erstelle mit **Generate** ein eigenes Gelände. [Terrain und Runtime](docs/TERRAIN.md) · [Agenten-Anleitung für Spielprojekte](docs/SHOOTER-AGENTS.md)
 
-Begehbare Umgebungen im Format `forma.world` (1 Einheit = 1 m): Räume, Gebäude mit Stockwerken, Treppen und Dächern, Blockout, modulare Bauteile mit Sockets, Möbel und Bibliotheks-Props, Collider und Gameplay-Marker. Werkzeuge mit Raster-Snapping, Kollisionsansicht, Stockwerk-Schnitt, Spieler-Referenzfigur und Live-Validierung (Maßstab, Erreichbarkeit, Kollisionen, Budget). Vorlagen für Arena, Haus, Wohnung, Büro, Straße, Dorf und Dungeon. Export als Spielpaket mit GLB, Collidern, Markern und Navigationsgraph. Agenten bauen ganze Umgebungen mit `world_create`, `world_building`, `world_room`, `world_connect`, `world_furnish` und lesen sie kompakt über `world_outline`. Details in [docs/WORLDS.md](docs/WORLDS.md).
+Begehbare Umgebungen im Format `forma.world` (1 Einheit = 1 m): Räume, Gebäude mit Stockwerken, Treppen und Dächern, Blockout, modulare Bauteile mit Sockets, Möbel und Bibliotheks-Props, Collider und Gameplay-Marker. Werkzeuge mit Raster-Snapping, Kollisionsansicht, Stockwerk-Schnitt, Spieler-Referenzfigur und Live-Validierung (Maßstab, Erreichbarkeit, Kollisionen, Budget). Vorlagen für Arena, Haus, Wohnung, Büro, Straße, Dorf und Dungeon. Export als Spielpaket mit GLB, Collidern, Markern und Navigationsgraph. Agenten bauen ganze Umgebungen mit `world_create`, `world_building`, `world_room`, `world_connect`, `world_furnish` und lesen sie kompakt über `world_outline`. Details in [docs/WORLDS.md](docs/WORLDS.md). Bestehende Three.js-Maps übernimmt **World → Import** (oder `npm run capture` und `world_import`) als editierbare Welt mit gepinnten Bibliotheks-Assets, Collidern, Licht und Umgebung: [docs/IMPORT.md](docs/IMPORT.md).
 
 ## Agenten
 

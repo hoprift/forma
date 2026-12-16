@@ -63,6 +63,8 @@ export async function libraryProps(w: World) {
         const n = approvedOf(id)
         if (n) approvals[id] = n
     }
+    const byKey = new Map<string, AssetMetrics>()
+    for (const r of resolved.values()) if (r.ok && metrics.has(r.ref)) byKey.set(r.key, metrics.get(r.ref)!)
     const missing = [...resolved.entries()].filter(([, r]) => !r.ok).map(([k, r]) => k + ": " + (r as { message: string }).message)
     return {
         entries: entries.filter((e) => ids.has(e.id)),
@@ -70,7 +72,29 @@ export async function libraryProps(w: World) {
         missing,
         boundsOf: (p: Prop) => (p.ref ? metrics.get(refString(p.ref))?.bounds : undefined),
         propTriangles: (p: Prop) => (p.ref ? metrics.get(refString(p.ref))?.triangles[0] : undefined),
+        /** LOD0/1/2 triangles per resolved key (id@revision). */
+        lodTriangles: (key: string) => byKey.get(key)?.triangles,
     }
+}
+/** The files of a forma.world.pack in memory (world_export, game_sync, live sync). */
+export async function buildWorldPack(w: World, i: { preview?: boolean; base?: string; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string } }) {
+    let previousChunks: Record<string, string> | undefined
+    if (i.base) {
+        const mf = path.join(i.base, "terrain", "manifest.json")
+        if (!fs.existsSync(mf)) throw new FormaError("NOT_FOUND", "No terrain/manifest.json in " + i.base)
+        previousChunks = JSON.parse(fs.readFileSync(mf, "utf8")).chunks
+    }
+    const lib = await libraryProps(w)
+    const notes = [...lib.missing.map((m) => "Missing asset skipped: " + m)]
+    let preview: string | undefined
+    if (i.preview !== false && !i.reproducible)
+        try {
+            preview = await renderWorld(w, { views: ["iso_se"], cell: 1280, cols: 1 })
+        } catch (e) {
+            notes.push("preview.png omitted: " + String((e as Error).message ?? e))
+        }
+    const pack = await worldPack(w, { entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, runtime: w.terrain || i.runtime ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
+    return { pack, notes, missing: lib.missing }
 }
 function load(id: string, revision?: number) {
     return store.get(id, revision)
@@ -145,6 +169,25 @@ export async function renderWorld(w: World, opts: Record<string, unknown>) {
     })
 }
 
+/**
+ * Export target in a game project: it must be empty, missing, or an earlier forma.world.pack (manifest.json with
+ * format forma.world.pack). Files the old manifest listed that the new pack no longer has are removed; nothing else.
+ */
+export function prepareOut(dir: string, next: string[]) {
+    if (!fs.existsSync(dir)) return
+    const entries = fs.readdirSync(dir)
+    if (!entries.length) return
+    const mf = path.join(dir, "manifest.json")
+    if (!fs.existsSync(mf)) throw new FormaError("CONFLICT", "Target " + dir + " is not empty and holds no forma.world.pack (manifest.json)")
+    const old = JSON.parse(fs.readFileSync(mf, "utf8")) as { format?: string; files?: string[] }
+    if (old.format !== "forma.world.pack") throw new FormaError("CONFLICT", "Target " + dir + " holds a manifest.json that is not a forma.world.pack")
+    const keep = new Set(next)
+    for (const f of old.files ?? []) {
+        if (keep.has(f) || f.includes("..")) continue
+        const file = path.join(dir, f)
+        if (fs.existsSync(file)) fs.rmSync(file)
+    }
+}
 export const worldOps: Record<string, Op> = {
     world_create: {
         description:
@@ -433,27 +476,24 @@ export const worldOps: Record<string, Op> = {
     world_export: {
         description:
             "Game-ready package in output/world-<id>-r<rev>-<time>/: world.glb (geometry per level+material, lights, marker nodes), props.glb, colliders.json, markers.json, lights.json, nav.json, world.json, manifest.json, preview.png; with terrain also terrain/ (heights, materials, chunks, terrain.glb, vegetation, roads, water, heightfield colliders). base: earlier export folder for an incremental terrain export. zip:true adds a .zip.",
-        input: z.object({ id: sid, revision: z.number().int().positive().optional(), zip: z.boolean().optional(), preview: z.boolean().optional(), base: z.string().max(400).optional().describe("Earlier export folder: terrain chunks that did not change are skipped (incremental)") }),
+        input: z.object({
+            id: sid,
+            revision: z.number().int().positive().optional(),
+            zip: z.boolean().optional(),
+            preview: z.boolean().optional(),
+            base: z.string().max(400).optional().describe("Earlier export folder: terrain chunks that did not change are skipped (incremental)"),
+            out: z.string().max(400).optional().describe("Target folder (game project). Must be empty or hold an earlier forma.world.pack; files of the old pack that are gone are removed"),
+            reproducible: z.boolean().optional().describe("No timestamp and no preview: the same revision gives identical bytes"),
+            runtime: z.boolean().optional().describe("Ship the Three.js runtime (forma-world.js, forma-terrain.js) in the pack; always on for terrain worlds"),
+            target: z.object({ project: z.string().max(80), map: z.string().max(80) }).optional().describe("Game map the pack is for (manifest.target), e.g. {project:'riptide-shooter', map:'momiji'}"),
+        }),
         mcp: true,
-        run: async (i: { id: string; revision?: number; zip?: boolean; preview?: boolean; base?: string }) => {
+        run: async (i: { id: string; revision?: number; zip?: boolean; preview?: boolean; base?: string; out?: string; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string } }) => {
             const w = load(i.id, i.revision)
-            let previousChunks: Record<string, string> | undefined
-            if (i.base) {
-                const mf = path.join(i.base, "terrain", "manifest.json")
-                if (!fs.existsSync(mf)) throw new FormaError("NOT_FOUND", "No terrain/manifest.json in " + i.base)
-                previousChunks = JSON.parse(fs.readFileSync(mf, "utf8")).chunks
-            }
-            const lib = await libraryProps(w)
-            const notes = [...lib.missing.map((m) => "Missing asset skipped: " + m)]
-            let preview: string | undefined
-            if (i.preview !== false)
-                try {
-                    preview = await renderWorld(w, { views: ["iso_se"], cell: 1280, cols: 1 })
-                } catch (e) {
-                    notes.push("preview.png omitted: " + String((e as Error).message ?? e))
-                }
-            const pack = await worldPack(w, { entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, runtime: w.terrain ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
-            const dir = path.join(outDir(), "world-" + w.id + "-r" + w.revision + "-" + stamp())
+            if (i.reproducible) i.preview = false
+            const { pack, notes } = await buildWorldPack(w, i)
+            const dir = i.out ? path.resolve(i.out) : path.join(outDir(), "world-" + w.id + "-r" + w.revision + "-" + stamp())
+            if (i.out) prepareOut(dir, pack.files.map((f) => f.name).concat("manifest.json"))
             fs.mkdirSync(dir, { recursive: true })
             for (const f of pack.files) {
                 fs.mkdirSync(path.dirname(path.join(dir, f.name)), { recursive: true })

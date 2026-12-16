@@ -155,12 +155,18 @@ Gleiches Revisionsprinzip wie Szenen (`FORMA_WORLDS` lenkt den Ordner um). 1 Ein
 | `buildings` | `{id, name, type, min, size, y, storeys, storeyHeight, facade, roof {type, material, pitch, overhang, ridge}, entrance}` |
 | `rooms` | `{id, name, fn, building?, level, min, size, y, height, floor, wall, ceilingMaterial, floorSlab, ceiling, open[], openings[], voids[]}`; Öffnung `{id, side, kind, at, width, height, sill}` |
 | `modules` | `{id, kind, position, yaw, size [w,h,d], material, level, building?, openings, steps?, roofType?, collider}` |
-| `blocks` | `{id, name?, shape, position, yaw, size, material, steps?, level, collider}` |
-| `props` | `{id, kit \| ref, position, yaw, size?, scale, material?, room?, level, collider}`; genau eines von `kit` und `ref` |
+| `blocks` | `{id, name?, shape, position, yaw, size, material, color?, taper?, segments?, steps?, level, collider, shadow?, import?}` + Transformation |
+| `props` | `{id, name?, kit \| ref, position, yaw, size?, scale, material?, room?, level, collider, shadow?, tags?, import?}` + Transformation; genau eines von `kit` und `ref` |
+| `groups` | `{id, name?, position, yaw, scale, import?}` + Transformation |
+| `meshes` | `{id, name?, kind, position, yaw, scale, material, color?, data {positions, normals?, colors?, index?}, draft, level?, collider: none\|box}` + Transformation; Puffer Base64 (Float32 xyz, Uint8 rgb, Uint32) |
+| `lights` | `{id, name?, kind, color, groundColor?, intensity, position, target?, distance?, decay?, angle?, penumbra?, castShadow, shadow? {mapSize, bias, normalBias, camera}, import?}` |
+| `imports` | `{id, at, kind: import\|reimport, source, captureHash, revision, counts, warnings, note?}` |
 | `markers` | `{id, kind, name?, position, yaw, size?, room?, tags?, data?}` |
-| `colliders` | `{id, shape, position (Mitte), size, yaw, trigger}` |
+| `colliders` | `{id, name?, shape, position (Mitte), size, yaw, rotation?, quaternion?, parent?, for?, trigger, import?}` |
 | `connections` | `{id, a, b, kind, via[]}` |
 | `ground`, `environment`, `materials` | Bodenfläche und -material, Licht wie Szenen, eigene Materialien zusätzlich zur Standardpalette |
+
+**Transformation** (optional, abwärtskompatibel): `rotation` [x,y,z] (Euler XYZ, Radiant) oder `quaternion` [x,y,z,w] statt `yaw`; `scale` als Zahl oder [x,y,z] (negativ = gespiegelt); `pivot` [x,y,z]; `parent` (ID einer Gruppe). `import {source, key, hash, name?}` verknüpft ein Element mit seiner Quelle (Reimport).
 
 Ein Spielpaket (`forma.world.pack`) enthält `world.json`, `world.glb`, `props.glb`, `colliders.json`, `markers.json`, `lights.json`, `nav.json`, optional `preview.png` und `manifest.json`.
 
@@ -191,3 +197,13 @@ Entwürfe erzeugen nie eine Bibliotheksrevision. Hat die Bibliothek inzwischen e
 ## Terrain in forma.world
 
 Das optionale Feld `terrain` enthält Größe in Metern, Ursprung, Zellgröße, Schichten, Materialpalette, Wege, Wasser, Streuregeln, Regionen und Kameras. Die Revision verweist über Hashes auf komprimierte Rasterkacheln mit 64 × 64 Einträgen und optionale PNG-Texturen in `worlds/blobs/`. Diese Dateien gehören zum Backup. Das Spielpaket beschreibt Raster und Binärdaten separat in `terrain/manifest.json`. Siehe [Terrain](TERRAIN.md).
+
+## Importe · `worlds/imports/`
+
+| Datei | Inhalt |
+| --- | --- |
+| `<welt>/<importId>.json` | Importbericht (unveränderlich, `wx`): Quelle, Commit, Capture-Hash, Zählungen, Zuordnung je GLB, Ungelöstes, Dynamik, Laufzeit-Materialien, Klassifizierung, Wiederholungen, Abweichungen, Warnungen, Leistung vorher/nachher, Import-Schlüssel aller Elemente |
+| `mappings/<projekt>_<map>.json` | `{format: "forma.import.mapping", source, overrides {glb: "id@rev" \| alias \| "skip"}}` |
+
+Das Aufnahmeformat `forma.capture` (Ausgabe von `npm run capture`) ist in `src/import/capture.ts` als zod-Schema definiert. Ablauf und Regeln: [IMPORT.md](IMPORT.md).
+

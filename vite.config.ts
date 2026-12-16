@@ -6,6 +6,13 @@ export default defineConfig({
         {
             name: "library",
             configureServer(server) {
+                // Live Sync (Game Bridge): watched maps are re-exported on new revisions; games in dev mode listen.
+                let live: { handle: (req: unknown, res: unknown) => boolean } | undefined
+                server.middlewares.use(async (req, res, next) => {
+                    if (!req.url?.startsWith("/api/forma-live/")) return next()
+                    live ??= (await server.ssrLoadModule("/src/game/live.ts")).createLiveHub({ log: (s: string) => server.config.logger.info(s) })
+                    if (!live!.handle(req, res)) next()
+                })
                 // Shared business layer. Ops are loaded per request through Vite's SSR loader, so edits apply without restart.
                 server.middlewares.use("/api/forma/", async (req, res) => {
                     res.setHeader("Content-Type", "application/json")
@@ -16,7 +23,8 @@ export default defineConfig({
                         let body = ""
                         for await (const part of req) {
                             body += part
-                            if (body.length > 4194304) throw Error("Too large")
+                            // Captures of large maps (forma.capture) are several MB.
+                            if (body.length > 67108864) throw Error("Too large")
                         }
                         const { ops, call } = await server.ssrLoadModule("/src/agents/ops.ts")
                         if (!ops[name]?.browser) throw Error("Operation not available in the editor: " + name)

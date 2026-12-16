@@ -13,6 +13,13 @@
  *                   with terrain also the walkability raster (terrain/walkable.bin)
  *   terrain/...     heightfield, materials, chunks, meshes, vegetation, roads, water (see terrain/pack.ts)
  * Worlds without terrain export exactly as before (pack version 1); terrain adds files and manifest fields only.
+ *
+ * Pack version 2 (1.1.0) adds to manifest.json: hashes (SHA-256 per file), dependencies.assets with the resolved
+ * revision, LOD triangles and instance counts, colliders summary, source.worldHash and export settings. With
+ * reproducible: true the export omits exportedAt, so the same world revision always produces identical bytes.
+ * Library props are written with their exact world matrices (groups, pivots, quaternions, per-axis scale); mirrored
+ * instances get their own instanced mesh with reversed winding, sheared ones a baked mesh node. Authored lights
+ * (world.lights) and the environment (background, fog) are written to lights.json for the runtime.
  */
 import * as T from "three"
 import { GLTFExporter } from "three/addons/exporters/GLTFExporter.js"
@@ -22,13 +29,17 @@ import { sceneGlb } from "../scenes/export"
 import type { Approvals } from "../scenes/validate"
 import { navGraph, statsOf, worldBounds } from "./analyze"
 import { compile, type CompileOptions, type Compiled } from "./kit"
-import { buildSolids, propsScene } from "./mesh"
+import { buildEditableMeshes, buildSolids } from "./mesh"
+import { optimized } from "../../quality"
+import { resolveAll, type ResolvedAsset } from "../scenes/validate"
+import { refString } from "../scenes/schema"
+import { TransformResolver, decompose, SHEAR_TOLERANCE } from "./transform"
 import type { World } from "./schema"
 import type { TerrainState } from "../terrain/compose"
 import { terrainPack } from "../terrain/pack"
 
 export const PACK_FORMAT = "forma.world.pack"
-export const PACK_VERSION = 1
+export const PACK_VERSION = 2
 
 function ensureFileReader() {
     if (typeof FileReader === "undefined")
@@ -55,6 +66,19 @@ export async function worldGlb(w: World, c: Compiled = compile(w)): Promise<Arra
         m.userData = { level: info.level, material: info.material, ...(info.cover ? { cover: true } : {}) }
     }
     root.add(geo)
+    if (w.meshes.length) {
+        const em = buildEditableMeshes(w, { shadows: true })
+        for (const m of em.children as T.Mesh[]) {
+            const id = m.userData.worldMesh as string
+            const src = w.meshes.find((x) => x.id === id)!
+            m.name = "mesh:" + id
+            m.userData = { mesh: id, kind: src.kind, ...(src.draft ? { draft: true } : {}), cast: src.shadow?.cast !== false, receive: src.shadow?.receive !== false }
+            // GLTFExporter reads matrix only through position/quaternion/scale.
+            m.matrix.decompose(m.position, m.quaternion, m.scale)
+            m.matrixAutoUpdate = true
+        }
+        root.add(em)
+    }
     const lights = new T.Group()
     lights.name = "Lights"
     for (const l of c.lights) {
@@ -94,8 +118,126 @@ export type PackOptions = CompileOptions & {
     previousChunks?: Record<string, string>
     /** Runtime sources shipped with terrain worlds: forma-terrain.js and forma-world.js (name -> text). */
     runtime?: Record<string, string>
+    /** Omit exportedAt so equal revisions export byte-identical packages (game pipelines). */
+    reproducible?: boolean
+    /** LOD triangles per asset key (manifest). */
+    lodTriangles?: (key: string) => [number, number, number] | undefined
+    /** Game map this pack is exported for (manifest.target): project ID and map ID of the game's forma.config.json. */
+    target?: { project: string; map: string }
 }
 export type PackFile = { name: string; data: Uint8Array }
+
+type OkAsset = Extract<ResolvedAsset, { ok: true }>
+export type PropGroupInfo = { key: string; asset: string; revision?: number; name: string; instances: number; mirrored: boolean; cast: boolean; receive: boolean; triangles: number }
+/**
+ * Library props of a world as one GLB with exact matrices. One InstancedMesh per (asset revision, mirrored, shadow
+ * flags); glTF extras: asset key, prop IDs in instance order, cast/receive. Sheared matrices (not representable as
+ * glTF TRS) become baked mesh nodes "prop:<id>".
+ */
+export async function worldPropsGlb(w: World, entries: Entry[], approved: Approvals): Promise<{ glb: ArrayBuffer; groups: PropGroupInfo[]; skipped: { id: string; message: string }[] }> {
+    ensureFileReader()
+    const props = w.props.filter((p) => p.ref)
+    const resolved = resolveAll(props.map((p) => p.ref!), entries, approved)
+    const tr = new TransformResolver(w.groups)
+    type G = { r: OkAsset; mirrored: boolean; cast: boolean; receive: boolean; ids: string[]; matrices: T.Matrix4[] }
+    const groups = new Map<string, G>()
+    const sheared: { id: string; r: OkAsset; m: T.Matrix4; cast: boolean; receive: boolean }[] = []
+    const skipped: { id: string; message: string }[] = []
+    for (const p of props) {
+        const r = resolved.get(refString(p.ref!))!
+        if (!r.ok) {
+            skipped.push({ id: p.id, message: r.message })
+            continue
+        }
+        const m = tr.world(p)
+        const cast = p.shadow?.cast !== false,
+            receive = p.shadow?.receive !== false
+        if (decompose(m).shear > SHEAR_TOLERANCE) {
+            sheared.push({ id: p.id, r, m, cast, receive })
+            continue
+        }
+        const mirrored = m.determinant() < 0
+        const key = r.key + (mirrored ? "|mirror" : "") + "|" + (cast ? 1 : 0) + (receive ? 1 : 0)
+        let g = groups.get(key)
+        if (!g) groups.set(key, (g = { r, mirrored, cast, receive, ids: [], matrices: [] }))
+        g.ids.push(p.id)
+        g.matrices.push(m)
+    }
+    const root = new T.Group()
+    root.name = w.name + " props"
+    const dispose: (T.BufferGeometry | T.Material)[] = []
+    const infos: PropGroupInfo[] = []
+    const base = new Map<string, T.Mesh>()
+    const meshOf = async (r: OkAsset) => {
+        let m = base.get(r.key)
+        if (!m) {
+            base.set(r.key, (m = await optimized(r.asset, 0)))
+            dispose.push(m.geometry, m.material as T.Material)
+        }
+        return m
+    }
+    try {
+        for (const g of groups.values()) {
+            const m = await meshOf(g.r)
+            let geometry = m.geometry
+            if (g.mirrored) {
+                geometry = flipWinding(m.geometry)
+                dispose.push(geometry)
+            }
+            const inst = new T.InstancedMesh(geometry, m.material, g.matrices.length)
+            g.matrices.forEach((mat, i) => inst.setMatrixAt(i, mat))
+            inst.name = g.r.asset.name + " [" + g.r.key + "]" + (g.mirrored ? " mirrored" : "")
+            inst.userData = { asset: g.r.key, instances: g.ids.length, ids: g.ids, cast: g.cast, receive: g.receive, ...(g.mirrored ? { mirrored: true } : {}) }
+            root.add(inst)
+            const tris = (geometry.index ? geometry.index.count : geometry.attributes.position.count) / 3
+            infos.push({ key: g.r.key, asset: g.r.id, revision: g.r.revision, name: g.r.asset.name, instances: g.ids.length, mirrored: g.mirrored, cast: g.cast, receive: g.receive, triangles: tris })
+        }
+        for (const x of sheared) {
+            const m = await meshOf(x.r)
+            const geometry = m.geometry.clone().applyMatrix4(x.m)
+            if (x.m.determinant() < 0) flipInPlace(geometry)
+            dispose.push(geometry)
+            const mesh = new T.Mesh(geometry, m.material)
+            mesh.name = "prop:" + x.id
+            mesh.userData = { asset: x.r.key, ids: [x.id], cast: x.cast, receive: x.receive, baked: "shear" }
+            root.add(mesh)
+            infos.push({ key: x.r.key, asset: x.r.id, revision: x.r.revision, name: x.r.asset.name, instances: 1, mirrored: x.m.determinant() < 0, cast: x.cast, receive: x.receive, triangles: (geometry.index ? geometry.index.count : geometry.attributes.position.count) / 3 })
+        }
+        // No revision here: props.glb stays byte-identical across world revisions that leave the props unchanged, so a
+        // Game Bridge sync skips it (the revision is in manifest.json).
+        root.userData = { format: "forma.world.props", worldId: w.id }
+        const glb = (await new GLTFExporter().parseAsync(root, { binary: true })) as ArrayBuffer
+        return { glb, groups: infos, skipped }
+    } finally {
+        for (const d of dispose) d.dispose()
+    }
+}
+/** Copy with reversed triangle winding (mirrored instances stay front-facing). */
+export function flipWinding(g: T.BufferGeometry): T.BufferGeometry {
+    const c = g.clone()
+    flipInPlace(c)
+    return c
+}
+function flipInPlace(c: T.BufferGeometry) {
+    if (c.index) {
+        const a = c.index.array
+        for (let i = 0; i + 2 < a.length; i += 3) [a[i + 1], a[i + 2]] = [a[i + 2], a[i + 1]]
+        c.index.needsUpdate = true
+        return
+    }
+    for (const attr of Object.values(c.attributes) as T.BufferAttribute[]) {
+        const a = attr.array,
+            n = attr.itemSize
+        for (let t = 0; t + 3 * n <= a.length; t += 3 * n)
+            for (let k = 0; k < n; k++) [a[t + n + k], a[t + 2 * n + k]] = [a[t + 2 * n + k], a[t + n + k]]
+        attr.needsUpdate = true
+    }
+}
+/** SHA-256 (hex) of a buffer, in Node and the browser. */
+export async function sha256(data: Uint8Array): Promise<string> {
+    const d = await globalThis.crypto.subtle.digest("SHA-256", data as unknown as ArrayBuffer)
+    return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("")
+}
 /** All files of the package (caller writes them to a folder and/or zips them). */
 export async function worldPack(w: World, opts: PackOptions): Promise<{ files: PackFile[]; manifest: Record<string, unknown> }> {
     const c = compile(w, opts)
@@ -103,11 +245,17 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     const json = (name: string, v: unknown) => files.push({ name, data: strToU8(JSON.stringify(v, null, 1)) })
     json("world.json", w)
     files.push({ name: "world.glb", data: new Uint8Array(await worldGlb(w, c)) })
-    if (w.props.some((p) => p.ref)) files.push({ name: "props.glb", data: new Uint8Array(await sceneGlb(propsScene(w), opts.entries, opts.approved)) })
+    let propGroups: PropGroupInfo[] = []
+    if (w.props.some((p) => p.ref)) {
+        const pg = await worldPropsGlb(w, opts.entries, opts.approved)
+        propGroups = pg.groups
+        files.push({ name: "props.glb", data: new Uint8Array(pg.glb) })
+    }
     const tp = w.terrain && opts.terrain ? await terrainPack(w, opts.terrain, { previous: opts.previousChunks }) : undefined
+    // Three.js runtime (forma-world.js imports forma-terrain.js): terrain worlds and game exports with runtime: true.
+    for (const [name, text] of Object.entries(opts.runtime ?? {})) files.push({ name, data: strToU8(text) })
     if (tp) {
         files.push(...tp.files)
-        for (const [name, text] of Object.entries(opts.runtime ?? {})) files.push({ name, data: strToU8(text) })
         if (tp.vegetation && !opts.previousChunks) files.push({ name: "terrain/vegetation.glb", data: new Uint8Array(await sceneGlb(tp.vegetation, opts.entries, opts.approved)) })
     }
     json("colliders.json", {
@@ -117,7 +265,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         colliders: [...c.colliders.map(({ auto, ...k }) => ({ ...k, ...(auto ? {} : { manual: true }) })), ...(tp?.colliders ?? [])],
     })
     json("markers.json", { units: "m", markers: w.markers })
-    json("lights.json", { environment: w.environment, lights: c.lights })
+    json("lights.json", { environment: w.environment, lights: c.lights, ...(w.lights.length ? { authored: w.lights } : {}) })
     const g = navGraph(w)
     json("nav.json", {
         units: "m",
@@ -129,23 +277,43 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     if (opts.preview) files.push({ name: "preview.png", data: dataUrlBytes(opts.preview) })
     const b = worldBounds(w, opts)
     const stats = statsOf(w, c, opts)
+    const hashes: Record<string, string> = {}
+    for (const f of files) hashes[f.name] = await sha256(f.data)
+    const instancesOf = new Map<string, number>()
+    for (const g of propGroups) instancesOf.set(g.key, (instancesOf.get(g.key) ?? 0) + g.instances)
+    const keyOf = new Map(propGroups.map((g) => [g.asset, g]))
     const manifest = {
         format: PACK_FORMAT,
         version: PACK_VERSION,
         units: "m",
         up: "y",
         world: { id: w.id, name: w.name, revision: w.revision },
+        ...(opts.target ? { target: opts.target } : {}),
+        source: { world: w.id, revision: w.revision, worldHash: hashes["world.json"] },
+        export: { packVersion: PACK_VERSION, reproducible: !!opts.reproducible, props: "props.glb: LOD0, one instanced mesh per asset revision, exact matrices" },
         bounds: b ? { min: b.min, max: b.max } : undefined,
         levels: [...new Set(w.rooms.map((r) => r.level))].sort((a, b) => a - b).map((level) => ({ level, y: Math.min(...w.rooms.filter((r) => r.level === level).map((r) => r.y)) })),
         player: w.settings.player,
         files: [...files.map((f) => f.name), "manifest.json"],
+        hashes,
         stats: tp ? { ...stats, terrain: tp.stats } : stats,
         ...(tp ? { terrain: { manifest: "terrain/manifest.json", size: w.terrain!.size, cell: w.terrain!.cell, chunks: tp.stats.chunks, ...(opts.previousChunks ? { patch: tp.manifest.patch } : {}) } } : {}),
         dependencies: {
-            runtime: w.terrain ? ["forma-terrain.js", "forma-world.js"] : [],
-            assets: [...new Set([...w.props.flatMap((p) => (p.ref ? [p.ref.asset] : [])), ...(w.terrain?.foliage.flatMap((l) => l.assets.map((a) => a.ref.asset)) ?? []), ...(w.terrain?.roads.flatMap((r) => r.props.map((p) => p.ref.asset)) ?? [])])].map((id) => ({ id, approved: opts.approved(id) })),
+            runtime: Object.keys(opts.runtime ?? {}).sort(),
+            assets: [...new Set([...w.props.flatMap((p) => (p.ref ? [p.ref.asset] : [])), ...(w.terrain?.foliage.flatMap((l) => l.assets.map((a) => a.ref.asset)) ?? []), ...(w.terrain?.roads.flatMap((r) => r.props.map((p) => p.ref.asset)) ?? [])])].map((id) => {
+                const g = keyOf.get(id)
+                const lods = g ? opts.lodTriangles?.(g.key) : undefined
+                return { id, approved: opts.approved(id), ...(g ? { revision: g.revision, key: g.key, name: g.name, instances: instancesOf.get(g.key) ?? 0, ...(lods ? { lods } : {}) } : {}) }
+            }),
         },
-        exportedAt: new Date().toISOString(),
+        colliders: {
+            file: "colliders.json",
+            count: c.colliders.length + (tp?.colliders.length ?? 0),
+            manual: c.colliders.filter((k) => !k.auto).length,
+            auto: c.colliders.filter((k) => k.auto).length,
+        },
+        lods: { props: "lod0", note: "Pack props use LOD0. dependencies.assets[].lods lists the triangles of LOD0/1/2 per asset revision." },
+        ...(opts.reproducible ? {} : { exportedAt: new Date().toISOString() }),
     }
     json("manifest.json", manifest)
     return { files, manifest }

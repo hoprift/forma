@@ -108,3 +108,13 @@ export function Section({ title, children, open: initial = true }: { title: stri
     )
 }
 
+/** Colour field with swatch and hex code (same markup as the model inspector; the native input is invisible on top). */
+export function ColorField({ value, onChange, title }: { value: string; onChange(v: string): void; title?: string }) {
+    return (
+        <label className="in-swatch" title={title}>
+            <b style={{ background: value }} />
+            <code>{value.toUpperCase()}</code>
+            <input aria-label={title ?? "Colour"} type="color" value={value} onChange={(e) => onChange(e.target.value)} />
+        </label>
+    )
+}

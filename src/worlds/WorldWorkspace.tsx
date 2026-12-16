@@ -22,6 +22,8 @@ import {
     FilePlus,
     Focus,
     Footprints,
+    Import,
+    Gamepad2,
     Grid3x3,
     House,
     Layers,
@@ -33,6 +35,7 @@ import {
     Redo2,
     RefreshCw,
     RotateCw,
+    Scaling,
     Save,
     Scan,
     Shield,
@@ -85,16 +88,19 @@ import { fetchBlobs, uploadBlobs, installBrowserEnv, primeGenerators } from "../
 import terrainSource from "../../forma-terrain.js?raw"
 import worldSource from "../../forma-world.js?raw"
 import { WorldView, type Hover, type PerfStats, type Sel, type ViewState } from "./view"
-import { Check, fmt, IB, Num, Row, Section, Select, Vec } from "./controls"
+import { Check, fmt, IB, Num, Row, Section, Select, Vec, ColorField } from "./controls"
+import { ImportPanel } from "./ImportPanel"
+import { GamesPanel } from "./GamesPanel"
+import { eulerDegrees, gizmoEdits, reparentPatch, rotationPatch, scaleField, TRANSFORM_COLLECTIONS } from "./transform-edit"
+import { decompose, scaleVec, SHEAR_TOLERANCE, TransformResolver, type ScaleField } from "./transform"
+import { LIGHT_KINDS } from "./schema"
 
-type Tool = "terrain" | "select" | "rotate" | "block" | "room" | "building" | "module" | "prop" | "marker" | "collider" | "player"
+type Tool = "terrain" | "select" | "rotate" | "scale" | "block" | "room" | "building" | "module" | "prop" | "marker" | "collider" | "player"
 type Saved = { id: string; revision: number }
 type Summary = { id: string; name: string; revision: number; rooms: number; buildings: number; props: number }
 const DRAFT_KEY = "forma.worldDraft"
 let memory: { world: World; saved: Saved | null; sel: Sel } | undefined
 
-const deg = (r: number) => (r * 180) / Math.PI
-const rad = (d: number) => (d * Math.PI) / 180
 const MATERIALS = Object.keys(DEFAULT_MATERIALS)
 
 // ---------- Workspace ----------
@@ -131,6 +137,8 @@ export function WorldWorkspace(props: WorkspaceProps) {
     const [perf, setPerf] = useState(false)
     const [stats, setStats] = useState<PerfStats>()
     const [walking, setWalking] = useState(false)
+    const [importOpen, setImportOpen] = useState(false)
+    const [gamesOpen, setGamesOpen] = useState(false)
     const [top, setTop] = useState(false)
     const [loaded, setLoaded] = useState<World>()
     const ready = !world.terrain || loaded === world
@@ -332,7 +340,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
             walkEnded: () => setWalking(false),
             pick: (s) => setSel(s),
             place: (p, n) => placeAt(p, n),
-            moved: (d, yaw) => moveSelection(d, yaw),
+            moved: (d, yaw, scale) => moveSelection(d, yaw, scale),
         })
         viewRef.current = v
         return () => {
@@ -370,7 +378,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
     useEffect(() => {
         const v = viewRef.current
         if (!v) return
-        v.setTool(tool === "rotate" ? "rotate" : "translate")
+        v.setTool(tool === "rotate" ? "rotate" : tool === "scale" ? "scale" : "translate")
         const size: Vec3 | undefined =
             tool === "block"
                 ? blockSize
@@ -471,9 +479,9 @@ export function WorldWorkspace(props: WorkspaceProps) {
     }
 
     // ---------- Moving ----------
-    const moveRef = useRef<(d: Vec3, yaw: number) => void>(() => {})
-    const moveSelection = (d: Vec3, yaw: number) => moveRef.current(d, yaw)
-    moveRef.current = (d, yaw) => {
+    const moveRef = useRef<(d: Vec3, yaw: number, scale?: Vec3) => void>(() => {})
+    const moveSelection = (d: Vec3, yaw: number, scale?: Vec3) => moveRef.current(d, yaw, scale)
+    moveRef.current = (d, yaw, scale) => {
         if (!sel) return
         const w = history.current
         const add = (p: Vec3): Vec3 => [mm(p[0] + d[0]), mm(p[1] + d[1]), mm(p[2] + d[2])]
@@ -489,10 +497,9 @@ export function WorldWorkspace(props: WorkspaceProps) {
             edits.push({ op: "update", coll: "buildings", id: b.id, patch: { min: [mm(b.min[0] + d[0]), mm(b.min[1] + d[2])], y: mm(b.y + d[1]) } })
             for (const r of w.rooms) if (r.building === b.id) moveRoom(r)
             for (const m of w.modules) if (m.building === b.id) edits.push({ op: "update", coll: "modules", id: m.id, patch: { position: add(m.position) } })
-        } else if (sel.coll !== "connections") {
-            const el = (w[sel.coll] as { id: string; position: Vec3; yaw?: number }[]).find((x) => x.id === sel.id)
-            if (!el) return
-            edits.push({ op: "update", coll: sel.coll, id: sel.id, patch: { position: add(el.position), ...(Math.abs(yaw) > 1e-6 ? { yaw: mm((el.yaw ?? 0) + yaw) } : {}) } })
+        } else if ((TRANSFORM_COLLECTIONS as readonly string[]).includes(sel.coll)) {
+            // World-space gizmo change -> the element's own fields (parents, quaternions, per-axis scale).
+            edits.push(...gizmoEdits(w, sel.coll, sel.id, { delta: d, yaw, scale }))
         }
         edit(edits)
     }
@@ -528,6 +535,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
             else if (k === "escape") (setTool("select"), setSel(undefined))
             else if (k === "w") setTool("select")
             else if (k === "e") setTool("rotate")
+            else if (k === "s") setTool("scale")
             else if (k === "b") setTool("block")
             else if (k === "r") setTool("room")
             else if (k === "c") setView((v) => ({ ...v, collision: !v.collision }))
@@ -749,26 +757,49 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         <Select value={e.shape as (typeof BLOCK_SHAPES)[number]} options={BLOCK_SHAPES} onChange={(shape) => upd("blocks", e.id, { shape })} />
                     </Row>
                 )}
-                {sel.coll === "props" && <p className="sc-hint">{e.kit ? "Kit furniture: " + e.kit : "Library asset: " + e.ref?.asset}</p>}
+                {sel.coll === "props" && (
+                    <p className="sc-hint">
+                        {e.kit ? "Kit furniture: " + e.kit : "Library asset: " + e.ref?.asset + ((el as TEl).ref?.revision ? " r" + (el as TEl).ref!.revision : "")}
+                        {(el as TEl).name ? " · " + (el as TEl).name : ""}
+                    </p>
+                )}
+                {sel.coll === "lights" && lightRows(el as World["lights"][number])}
+                {sel.coll === "meshes" && (
+                    <>
+                        <p className="sc-hint">
+                            Editable mesh ({(el as World["meshes"][number]).kind}) · {(el as World["meshes"][number]).data.index ? "indexed" : "triangles"}
+                        </p>
+                        <Row label="Status">
+                            <Check
+                                label="Draft"
+                                title="Imported raw geometry is a draft until it has been reviewed in Forma (AGENTS.md)"
+                                value={(el as World["meshes"][number]).draft}
+                                onChange={(draft) => upd("meshes", e.id, { draft })}
+                            />
+                            <Select value={(el as World["meshes"][number]).collider} options={["none", "box"] as const} onChange={(collider) => upd("meshes", e.id, { collider })} />
+                        </Row>
+                    </>
+                )}
+                {(el as TEl).import && (
+                    <p className="sc-hint" title={(el as TEl).import!.key}>
+                        Imported from {(el as TEl).import!.source} · {(el as TEl).import!.name ?? (el as TEl).import!.key.slice(0, 40)}
+                    </p>
+                )}
                 <Row label="Position">
                     <Vec value={e.position} step={world.settings.grid} onChange={(position) => upd(sel.coll, e.id, { position })} />
                 </Row>
-                {e.yaw !== undefined && (
-                    <Row label="Yaw °">
-                        <Num value={deg(e.yaw)} step={15} digits={1} onChange={(d) => upd(sel.coll, e.id, { yaw: mm(rad(d)) })} />
-                    </Row>
-                )}
-                {e.ref && (
-                    <Row label="Scale">
-                        <Num value={(el as { scale?: number }).scale ?? 1} min={0.05} step={0.05} onChange={(scale) => upd(sel.coll, e.id, { scale })} />
-                    </Row>
-                )}
+                {transformRows(sel.coll, el as TEl)}
                 {!e.ref && (e.size || sel.coll === "props") && (
                     <Row label="Size">
                         <Vec value={e.size ?? (e.kit ? FURNITURE_DEFS[e.kit as Furniture].size : [1, 1, 1])} labels="WHD" step={0.1} onChange={(size) => upd(sel.coll, e.id, { size })} />
                     </Row>
                 )}
-                {(sel.coll === "blocks" || sel.coll === "modules" || (sel.coll === "props" && e.kit)) && (
+                {sel.coll === "blocks" && (el as World["blocks"][number]).color !== undefined && (
+                    <Row label="Colour">
+                        <ColorField title="Block colour" value={(el as World["blocks"][number]).color ?? "#888888"} onChange={(color) => upd("blocks", e.id, { color })} />
+                    </Row>
+                )}
+                {(sel.coll === "blocks" || sel.coll === "modules" || sel.coll === "meshes" || (sel.coll === "props" && e.kit)) && (
                     <Row label="Material">
                         <Select value={e.material ?? (e.kit ? FURNITURE_DEFS[e.kit as Furniture].main : "concrete")} options={MATERIALS} onChange={(material) => upd(sel.coll, e.id, { material })} />
                     </Row>
@@ -787,6 +818,104 @@ export function WorldWorkspace(props: WorkspaceProps) {
             </>
         )
     }
+    type TEl = {
+        id: string
+        position: Vec3
+        yaw?: number
+        rotation?: Vec3
+        quaternion?: [number, number, number, number]
+        pitch?: number
+        roll?: number
+        scale?: ScaleField
+        pivot?: Vec3
+        parent?: string
+        name?: string
+        ref?: { asset: string; revision?: number }
+        import?: { source: string; key: string; name?: string }
+    }
+    /** Transform Inspector: position (above), rotation XYZ, quaternion, scale XYZ, mirror, parent, pivot, shear check. */
+    const transformRows = (coll: Collection, el: TEl) => {
+        if (!(TRANSFORM_COLLECTIONS as readonly string[]).includes(coll) || coll === "lights") return null
+        const scalable = coll === "props" || coll === "meshes" || coll === "groups"
+        const parentable = coll !== "markers" && coll !== "modules"
+        const sv = scaleVec(el.scale)
+        const m = new TransformResolver(world.groups).world(el)
+        const d = decompose(m)
+        const below = new Set<string>()
+        if (coll === "groups") for (const g of world.groups) for (let p: string | undefined = g.id; p; p = world.groups.find((x) => x.id === p)?.parent) if (p === el.id) below.add(g.id)
+        const tryPatch = (f: () => Record<string, unknown>) => {
+            try {
+                upd(coll, el.id, f())
+            } catch (err) {
+                notify(String((err as Error).message), "error")
+            }
+        }
+        return (
+            <>
+                {(el.yaw !== undefined || el.rotation || el.quaternion) && (
+                    <Row label="Rotation °">
+                        <Vec value={eulerDegrees(el)} step={15} onChange={(v) => upd(coll, el.id, rotationPatch(v as Vec3))} />
+                    </Row>
+                )}
+                {el.quaternion && <p className="sc-hint">Quaternion {el.quaternion.map((x) => fmt(x, 4)).join(" ")}</p>}
+                {scalable && (
+                    <>
+                        <Row label="Scale">
+                            <Vec value={sv} step={0.05} onChange={(v) => upd(coll, el.id, { scale: scaleField(v.map((x) => (Math.abs(x) < 0.0001 ? 0.0001 : x)) as Vec3) })} />
+                        </Row>
+                        <Row label="">
+                            <Check label="Uniform" value={typeof el.scale !== "object"} onChange={(u) => upd(coll, el.id, { scale: u ? Math.abs(sv[1]) : [sv[0], sv[1], sv[2]] })} />
+                            <Check label="Mirror X" value={sv[0] < 0} onChange={(on) => upd(coll, el.id, { scale: scaleField([on ? -Math.abs(sv[0]) : Math.abs(sv[0]), sv[1], sv[2]]) })} />
+                        </Row>
+                    </>
+                )}
+                {parentable && (
+                    <Row label="Parent">
+                        <select className="sc-input" value={el.parent ?? ""} onKeyDown={(ev) => ev.stopPropagation()} onChange={(ev) => tryPatch(() => reparentPatch(world, el, ev.target.value || undefined))}>
+                            <option value="">(world)</option>
+                            {world.groups
+                                .filter((g) => g.id !== el.id && !below.has(g.id))
+                                .map((g) => (
+                                    <option key={g.id} value={g.id}>
+                                        {g.name ?? g.id}
+                                    </option>
+                                ))}
+                        </select>
+                    </Row>
+                )}
+                {scalable && (
+                    <Row label="Pivot">
+                        <Vec value={el.pivot ?? [0, 0, 0]} step={0.1} onChange={(v) => upd(coll, el.id, { pivot: v.some((x) => x) ? v : undefined })} />
+                    </Row>
+                )}
+                {(el.parent || el.pivot) && (
+                    <p className="sc-hint">
+                        World {d.position.map((x) => fmt(x, 2)).join(" / ")} m{d.mirrored ? " · mirrored" : ""}
+                    </p>
+                )}
+                {d.shear > SHEAR_TOLERANCE && <p className="sc-warn">Sheared by its parents ({fmt(d.shear, 4)}): exported as baked geometry.</p>}
+            </>
+        )
+    }
+    const lightRows = (l: World["lights"][number]) => (
+        <>
+            <Row label="Kind">
+                <Select value={l.kind} options={LIGHT_KINDS} onChange={(kind) => upd("lights", l.id, { kind })} />
+            </Row>
+            <Row label="Colour">
+                <ColorField title="Light colour" value={l.color} onChange={(color) => upd("lights", l.id, { color })} />
+                <Num label="I" value={l.intensity} step={0.1} min={0} onChange={(intensity) => upd("lights", l.id, { intensity })} />
+            </Row>
+            {l.target && (
+                <Row label="Target">
+                    <Vec value={l.target} step={0.5} onChange={(target) => upd("lights", l.id, { target })} />
+                </Row>
+            )}
+            <Row label="Shadow">
+                <Check label="Cast shadow" value={l.castShadow} onChange={(castShadow) => upd("lights", l.id, { castShadow })} />
+            </Row>
+        </>
+    )
     const worldSettings = () => (
         <>
             <h3 className="sc-insp-title">World</h3>
@@ -814,6 +943,24 @@ export function WorldWorkspace(props: WorkspaceProps) {
                     onChange={(preset) => edit([{ op: "set_environment", environment: { preset } }])}
                 />
                 <Select value={world.environment.shadows} options={["off", "low", "high"] as const} onChange={(shadows) => edit([{ op: "set_environment", environment: { shadows } }])} />
+            </Row>
+            <Row label="Background">
+                <Check label="Own" value={!!world.environment.background} onChange={(on) => edit([{ op: "set_environment", environment: { background: on ? "#9ab8d0" : undefined } }])} />
+                {world.environment.background && (
+                    <ColorField title="Background colour" value={world.environment.background} onChange={(background) => edit([{ op: "set_environment", environment: { background } }])} />
+                )}
+                {world.environment.fog.enabled && (
+                    <ColorField title="Fog colour" value={world.environment.fogColor ?? world.environment.background ?? "#ffffff"} onChange={(fogColor) => edit([{ op: "set_environment", environment: { fogColor } }])} />
+                )}
+            </Row>
+            <Row label="Lights">
+                <Check
+                    label="Preset rig"
+                    title="Off: only the world's own lights (imported maps)"
+                    value={world.environment.presetLights !== false}
+                    onChange={(presetLights) => edit([{ op: "set_environment", environment: { presetLights } }])}
+                />
+                <span className="sc-meta">{world.lights.length} own</span>
             </Row>
             <Row label="Ground">
                 <Vec value={world.ground.size} labels="XZ" step={10} onChange={(size) => edit([{ op: "set_ground", ground: { size } }])} />
@@ -855,13 +1002,14 @@ export function WorldWorkspace(props: WorkspaceProps) {
                 {(open[key] ?? true) && children}
             </div>
         ) : null
+    const assetNames = useMemo(() => new Map(props.library.entries.map((e) => [e.id, e.asset.name])), [props.library.entries])
     const free = world.rooms.filter((r) => !r.building && match(r.id, r.name, r.fn))
 
     const issues = check ? [...check.errors.map((x) => ({ ...x, level: "error" as const })), ...check.warnings.map((x) => ({ ...x, level: "warn" as const }))] : []
     const selectById = (id?: string) => {
         if (!id) return
         const base = id.split(":")[0]
-        for (const c of ["rooms", "buildings", "modules", "blocks", "props", "markers", "colliders"] as Collection[])
+        for (const c of ["rooms", "buildings", "modules", "blocks", "props", "meshes", "groups", "lights", "markers", "colliders"] as Collection[])
             if ((world[c] as { id: string }[]).some((x) => x.id === base)) return setSel({ coll: c, id: base })
     }
 
@@ -971,9 +1119,30 @@ export function WorldWorkspace(props: WorkspaceProps) {
                             "Props",
                             world.props.length,
                             world.props
-                                .filter((p) => match(p.id, p.kit, p.ref?.asset, p.room))
+                                .filter((p) => match(p.id, p.kit, p.ref?.asset, p.room, p.name))
                                 .slice(0, 400)
-                                .map((p) => row("props", p.id, p.kit ?? p.ref?.asset, 1, <span className="sc-meta">{p.room ?? p.id}</span>))
+                                .map((p) => row("props", p.id, p.name ?? p.kit ?? (p.ref && assetNames.get(p.ref.asset)) ?? p.ref?.asset, 1, <span className="sc-meta">{p.room ?? p.id}</span>))
+                        )}
+                        {group(
+                            "groups",
+                            "Groups",
+                            world.groups.length,
+                            world.groups.filter((g) => match(g.id, g.name)).map((g) => row("groups", g.id, g.name ?? g.id, 1, <span className="sc-meta">{world.groups.find((x) => x.id === g.parent)?.name ?? g.id}</span>))
+                        )}
+                        {group(
+                            "meshes",
+                            "Editable meshes",
+                            world.meshes.length,
+                            world.meshes
+                                .filter((m) => match(m.id, m.name, m.kind))
+                                .slice(0, 400)
+                                .map((m) => row("meshes", m.id, (m.name ?? m.kind) + (m.draft ? " (draft)" : ""), 1, <span className="sc-meta">{m.id}</span>))
+                        )}
+                        {group(
+                            "lights",
+                            "Lights",
+                            world.lights.length,
+                            world.lights.map((l) => row("lights", l.id, l.name ?? l.kind, 1, <span className="sc-meta">{l.kind}</span>))
                         )}
                         {group(
                             "markers",
@@ -1031,6 +1200,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         />
                         <IB icon={<MousePointer2 size={15} />} label="Select and move" shortcut="W" active={tool === "select"} onClick={() => setTool("select")} />
                         <IB icon={<RotateCw size={15} />} label="Rotate" shortcut="E" active={tool === "rotate"} onClick={() => setTool("rotate")} />
+                        <IB icon={<Scaling size={15} />} label="Scale (local axes)" shortcut="S" active={tool === "scale"} onClick={() => setTool("scale")} />
                         <IB icon={<Box size={15} />} label="Blockout shape" shortcut="B" active={tool === "block"} onClick={() => setTool("block")} />
                         <IB icon={<Scan size={15} />} label="Room" shortcut="R" active={tool === "room"} onClick={() => setTool("room")} />
                         <IB icon={<Building2 size={15} />} label="Building" active={tool === "building"} onClick={() => setTool("building")} />
@@ -1092,6 +1262,8 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         <IB icon={view.markers ? <Eye size={15} /> : <EyeOff size={15} />} label="Markers" active={view.markers} onClick={() => setView({ ...view, markers: !view.markers })} />
                         <IB icon={<Layers size={15} />} label="Roofs and ceilings" active={view.covers} onClick={() => setView({ ...view, covers: !view.covers })} />
                         <IB icon={<Focus size={15} />} label="Frame all" onClick={() => viewRef.current?.frame()} />
+                        <IB icon={<Import size={15} />} label="Import World (Three.js map capture), report, reimport, compare" text="Import" active={importOpen} onClick={() => (setImportOpen(!importOpen), setGamesOpen(false))} />
+                        <IB icon={<Gamepad2 size={15} />} label="Game projects: maps, revisions, sync, validate, rollback, Live Sync" text="Games" active={gamesOpen} onClick={() => (setGamesOpen(!gamesOpen), setImportOpen(false))} />
                         <IB icon={<Download size={15} />} label="Export game package (ZIP)" disabled={busy} onClick={exportZip} />
                     </div>
                 </div>
@@ -1155,6 +1327,10 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         perf={perf}
                         setPerf={setPerf}
                     />
+                ) : gamesOpen ? (
+                    <GamesPanel notify={notify} open={async (id, revision) => (refreshList(), openWorld(id, revision))} />
+                ) : importOpen ? (
+                    <ImportPanel world={world} saved={saved} dirty={dirty} entries={props.library.entries} notify={notify} open={async (id, revision) => (refreshList(), openWorld(id, revision))} />
                 ) : (
                     <>
                         {inspector()}

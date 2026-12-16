@@ -220,3 +220,17 @@ Die Ladezeiten gelten für einen lokalen Server. Über das Netz bestimmen Dateig
 ## Weltpakete
 
 Für `forma.world.pack` liefert der Terrain-Export die Three.js-Module `forma-world.js` und `forma-terrain.js`. Siehe [Laden, Streaming und Freigabe](TERRAIN.md#sicherung-und-spielintegration).
+
+### Prüfen, Lichter und einzelne Props (Paketversion 2)
+
+```js
+import { loadWorld } from "./worlds/forma-world.js"
+const world = await loadWorld(scene, "/worlds/momiji/", { verify: true })
+world.colliders        // aus colliders.json, unverändert aus Forma
+world.lights           // eigene Lichter der Welt (bereits in der Szene)
+world.prop("sky-d5jun2") // { mesh, index, matrix } einer Instanz, z. B. für einen Laufzeit-Shader
+world.dispose()        // Geometrie, Materialien, Lichter; Hintergrund und Nebel zurück
+```
+
+`verify: true` vergleicht jede Datei mit `manifest.hashes` (SHA-256) und bricht bei Abweichungen ab: Exporte werden nicht von Hand verändert. `environment: false` lässt Hintergrund und Nebel der Welt aus. Dieselbe Prüfung gibt es als Op `world_verify_export` ([IMPORT.md](IMPORT.md)).
+

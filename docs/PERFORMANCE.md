@@ -48,6 +48,10 @@ GPU-Zeit im Headless-Browser lag bei 1,5–2,9 ms. Die Zahl der Draw Calls häng
 
 Details in [MCP.md](MCP.md).
 
+## Game Bridge · `npm run benchmark:game`
+
+Antwort-Tokens (o200k_base, minifiziert) auf einer Kopie von Momiji (974 Props, 19 Assets): Status 123, Abhängigkeiten 827, Prop-Änderung mit `game_diff` 87, Sync 75, Map-Änderung mit Diff 102, Sync 82, Validierung mit Re-Export 42, Rollback 68. Ein Sync nach einer Prop-Änderung dauert etwa 160 ms und schreibt 3 von 10 Dateien. Details in [GAME-BRIDGE.md](GAME-BRIDGE.md#tokens).
+
 ## Bundle · `npm run build`
 
 | Datei | Größe | gzip |

@@ -15,7 +15,8 @@ import type { Entry } from "../../catalog"
 import { EnvironmentRig, SceneContent } from "../scenes/engine"
 import { elementBounds, type Box3 as WBox } from "./analyze"
 import { compile, type Compiled } from "./kit"
-import { applyLevels, buildColliders, buildMarkers, buildSolids, disposeObject, playerFigure, propsScene, sourceOf } from "./mesh"
+import { applyLevels, buildColliders, buildEditableMeshes, buildMarkers, buildSolids, buildWorldLights, disposeObject, playerFigure, propsScene, sourceOf } from "./mesh"
+import { worldMatrixOf } from "./transform-edit"
 import type { Collection, Vec3, World } from "./schema"
 import { TerrainScene, type TerrainView } from "../terrain/scene"
 import { editorStore, terrainHashes } from "../terrain/client"
@@ -43,7 +44,8 @@ export type ViewCallbacks = {
     pick(sel: Sel, additive: boolean): void
     place(point: Vec3, normal: Vec3): void
     hover?(point: Vec3 | undefined): void
-    moved(delta: Vec3, yaw: number): void
+    /** Finished gizmo drag in world space: translation, rotation about +y, scale factors along the local axes. */
+    moved(delta: Vec3, yaw: number, scale?: Vec3): void
     /** Terrain brush stroke (mode "brush"). */
     stroke?(phase: "start" | "move" | "end", point: Vec3 | undefined, mods: { shift: boolean; ctrl: boolean; alt: boolean }): void
     /** Click on a surface in mode "points" (double click = finish). */
@@ -95,7 +97,8 @@ export class WorldView {
     private active = true
     private ro: ResizeObserver
     private down?: { x: number; y: number }
-    private dragStart?: { p: T.Vector3; yaw: number }
+    private dragStart?: { p: T.Vector3; q: T.Quaternion }
+    private authored?: T.Group
     placing = false
     private framedTerrain = false
     constructor(
@@ -128,12 +131,20 @@ export class WorldView {
         this.gizmo.addEventListener("dragging-changed", (e) => {
             const on = !!(e as unknown as { value: boolean }).value
             this.orbit.enabled = !on
-            if (on) this.dragStart = { p: this.proxy.position.clone(), yaw: this.proxy.rotation.y }
-            else if (this.dragStart) {
+            if (on) {
+                this.dragStart = { p: this.proxy.position.clone(), q: this.proxy.quaternion.clone() }
+                this.proxy.scale.set(1, 1, 1)
+            } else if (this.dragStart) {
                 const d = this.proxy.position.clone().sub(this.dragStart.p)
-                const yaw = this.proxy.rotation.y - this.dragStart.yaw
+                // Rotation about world +y between start and end (the rotate gizmo only shows the y ring).
+                const dq = this.proxy.quaternion.clone().multiply(this.dragStart.q.clone().invert())
+                const fwd = new T.Vector3(1, 0, 0).applyQuaternion(dq)
+                const yaw = Math.abs(dq.w) > 1 - 1e-9 ? 0 : Math.atan2(-fwd.z, fwd.x)
+                const sc = this.proxy.scale
+                const scale: Vec3 | undefined = Math.abs(sc.x - 1) + Math.abs(sc.y - 1) + Math.abs(sc.z - 1) > 1e-6 ? [sc.x, sc.y, sc.z] : undefined
                 this.dragStart = undefined
-                if (d.lengthSq() > 1e-8 || Math.abs(yaw) > 1e-6) this.cb.moved([d.x, d.y, d.z], yaw)
+                this.proxy.scale.set(1, 1, 1)
+                if (d.lengthSq() > 1e-8 || Math.abs(yaw) > 1e-6 || scale) this.cb.moved([d.x, d.y, d.z], yaw, scale)
             }
         })
         this.ghost = new T.Mesh(new T.BoxGeometry(1, 1, 1).translate(0, 0.5, 0), new T.MeshBasicMaterial({ color: 0xbbf572, transparent: true, opacity: 0.35, depthWrite: false }))
@@ -247,6 +258,7 @@ export class WorldView {
         if (this.geo) (this.scene.remove(this.geo), disposeObject(this.geo))
         const c = (this.compiled = compile(w))
         this.geo = buildSolids(w, c, { shadows: w.environment.shadows !== "off" })
+        if (w.meshes.length) this.geo.add(buildEditableMeshes(w, { shadows: w.environment.shadows !== "off" }))
         this.scene.add(this.geo)
         this.props.sync(propsScene(w), { entries: library.entries, approved: library.approved })
         this.bounds = elementBounds(w)
@@ -259,11 +271,25 @@ export class WorldView {
             box.union(this.terrain.bounds())
         } else this.terrain.setWorld({ ...w, terrain: undefined }, library)
         this.env.apply(w.environment, box)
+        this.applyAuthored(w)
         this.grid.visible = !w.terrain
         this.applyView()
         if (first || (this.terrainOn && !this.framedTerrain)) (this.frame(), (this.framedTerrain = this.terrainOn))
         this.updateSelection()
         this.invalidate()
+    }
+    /** Authored environment of imported worlds: background, fog colour/mode, world.lights instead of the preset rig. */
+    private applyAuthored(w: World) {
+        if (this.authored) (this.scene.remove(this.authored), this.authored.traverse((o) => (o as T.Light).dispose?.()))
+        const e = w.environment
+        if (e.background) this.scene.background = new T.Color(e.background)
+        if (e.fog.enabled && e.fogMode === "linear") this.scene.fog = new T.Fog(e.fogColor ?? e.background ?? "#ffffff", e.fogNear ?? 1, e.fogFar ?? 1000)
+        else if (this.scene.fog && e.fogColor) this.scene.fog.color.set(e.fogColor)
+        const preset = e.presetLights !== false
+        this.env.hemi.visible = this.env.sun.visible = this.env.fill.visible = preset
+        this.renderer.toneMappingExposure = e.exposure ?? this.renderer.toneMappingExposure
+        this.authored = buildWorldLights(w, { shadows: e.shadows !== "off" })
+        this.scene.add(this.authored)
     }
     private rebuildOverlays() {
         if (!this.world || !this.compiled) return
@@ -485,9 +511,10 @@ export class WorldView {
         this.camera.rotation.set(w.pitch, w.yaw, 0, "YXZ")
         this.dirty = true
     }
-    setTool(mode: "translate" | "rotate") {
+    setTool(mode: "translate" | "rotate" | "scale") {
         this.gizmo.setMode(mode)
-        this.gizmo.showX = this.gizmo.showZ = mode === "translate"
+        this.gizmo.setSpace(mode === "scale" ? "local" : "world")
+        this.gizmo.showX = this.gizmo.showZ = mode !== "rotate"
         this.gizmo.showY = true
         this.invalidate()
     }
@@ -497,7 +524,10 @@ export class WorldView {
     }
     private updateSelection() {
         const sel = this.sel
-        const b = sel ? this.bounds.get(sel.coll + ":" + sel.id) : undefined
+        const w0 = this.world
+        const el0 = sel && w0 ? (w0[sel.coll] as { id: string; position?: Vec3 }[]).find((x) => x.id === sel.id) : undefined
+        // Groups and lights have no geometry of their own: a small box at their origin.
+        const b = sel ? (this.bounds.get(sel.coll + ":" + sel.id) ?? (el0?.position ? { min: el0.position.map((v) => v - 0.25) as Vec3, max: el0.position.map((v) => v + 0.25) as Vec3 } : undefined)) : undefined
         if (!sel || !b) {
             this.gizmo.detach()
             this.selBox.visible = false
@@ -509,8 +539,10 @@ export class WorldView {
         const w = this.world!
         const el = (w[sel.coll] as { id: string; position?: Vec3; yaw?: number }[]).find((x) => x.id === sel.id)
         if (el?.position) {
-            this.proxy.position.set(...el.position)
-            this.proxy.rotation.set(0, el.yaw ?? 0, 0)
+            // World pose of the element (parents, quaternions, pivots); moved() converts back to its own fields.
+            const m = worldMatrixOf(w, el as never)
+            m.decompose(this.proxy.position, this.proxy.quaternion, new T.Vector3())
+            this.proxy.scale.set(1, 1, 1)
         } else {
             this.proxy.position.set((b.min[0] + b.max[0]) / 2, b.min[1] + (sel.coll === "rooms" ? w.settings.slab : 0), (b.min[2] + b.max[2]) / 2)
             this.proxy.rotation.set(0, 0, 0)
@@ -679,7 +711,7 @@ export class WorldView {
             if (mh) return this.cb.pick({ coll: "markers", id: mh.object.userData.marker as string }, e.shiftKey)
         }
         const s = this.surface(e)
-        const src = s?.hit ? sourceOf(s.hit) : undefined
+        const src = s?.hit ? (sourceOf(s.hit) ?? (s.hit.object.userData.worldMesh as string | undefined)) : undefined
         if (!src || src === "ground") return this.cb.pick(undefined, false)
         this.cb.pick(this.selOf(src), e.shiftKey)
     }
@@ -712,7 +744,7 @@ export class WorldView {
     }
     private selOf(src: string): Sel {
         const w = this.world!
-        for (const c of ["rooms", "buildings", "modules", "blocks", "props", "markers", "colliders"] as Collection[])
+        for (const c of ["rooms", "buildings", "modules", "blocks", "props", "meshes", "markers", "colliders"] as Collection[])
             if ((w[c] as { id: string }[]).some((x) => x.id === src)) return { coll: c, id: src }
         return undefined
     }
@@ -730,6 +762,7 @@ export class WorldView {
         if (this.markers) disposeObject(this.markers)
         if (this.player) disposeObject(this.player)
         this.props.dispose()
+        if (this.authored) this.scene.remove(this.authored)
         this.env.dispose()
         this.renderer.dispose()
         this.renderer.domElement.remove()

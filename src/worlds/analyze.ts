@@ -6,6 +6,8 @@ import { FURNITURE_DEFS } from "./furniture"
 import { compile, solidBounds, solidTriangles, rotate, buildingTop, type Compiled, type CompileOptions, type Solid } from "./kit"
 import { neighbours } from "./generate"
 import { OPPOSITE, SIDES, mm, sideLine, type Collection, type Room, type Side, type Vec2, type Vec3, type World } from "./schema"
+import { TransformResolver, decompose, hierarchyIssues, isMirrored, maxScale, minScale, scaleVec, transformedBounds, SHEAR_TOLERANCE } from "./transform"
+import { meshDataBounds, meshTriangles } from "./meshdata"
 
 export type Box3 = { min: Vec3; max: Vec3 }
 const r2 = (v: number) => Math.round(v * 100) / 100
@@ -31,15 +33,19 @@ export function elementBounds(w: World, opts: CompileOptions = {}): Map<string, 
         const k = coll.get(s.src)
         if (k) grow(k + ":" + s.src, solidBounds(s))
     }
+    const tr = new TransformResolver(w.groups)
     for (const p of w.props)
         if (!p.kit) {
             const b = opts.boundsOf?.(p)
-            const s = p.scale
             const box: Box3 = b
-                ? { min: [p.position[0] - Math.max(-b.min[0], b.max[0]) * s, p.position[1] + b.min[1] * s, p.position[2] - Math.max(-b.min[2], b.max[2]) * s], max: [p.position[0] + Math.max(-b.min[0], b.max[0]) * s, p.position[1] + b.max[1] * s, p.position[2] + Math.max(-b.min[2], b.max[2]) * s] }
+                ? transformedBounds(b.min, b.max, tr.world(p))
                 : { min: [p.position[0] - 0.5, p.position[1], p.position[2] - 0.5], max: [p.position[0] + 0.5, p.position[1] + 1, p.position[2] + 0.5] }
             grow("props:" + p.id, box)
         }
+    for (const m of w.meshes) {
+        const b = meshDataBounds(m.data)
+        grow("meshes:" + m.id, transformedBounds(b.min, b.max, tr.world(m)))
+    }
     for (const m of w.markers) {
         const s = m.size ?? [0.6, 1.8, 0.6]
         grow("markers:" + m.id, { min: [m.position[0] - s[0] / 2, m.position[1], m.position[2] - s[2] / 2], max: [m.position[0] + s[0] / 2, m.position[1] + s[1], m.position[2] + s[2] / 2] })
@@ -253,11 +259,22 @@ export function validateWorld(w: World, opts: ValidateOptions = {}, compiled?: C
     const pl = w.settings.player
     const c = compiled ?? compile(w, opts)
     const ids = new Set<string>()
-    for (const coll of ["buildings", "rooms", "modules", "blocks", "props", "markers", "colliders", "connections"] as Collection[])
+    for (const coll of ["buildings", "rooms", "modules", "blocks", "props", "markers", "colliders", "connections", "groups", "meshes", "lights"] as Collection[])
         for (const e of w[coll] as { id: string }[]) {
             if (ids.has(e.id)) err("DUPLICATE_ID", "ID " + e.id + " is used twice", e.id)
             ids.add(e.id)
         }
+    // Hierarchy and full transforms (1.1.0).
+    for (const h of hierarchyIssues(w.groups, [...w.props, ...w.blocks, ...w.meshes, ...w.colliders])) err(h.code, h.message, h.id)
+    {
+        const tr = new TransformResolver(w.groups)
+        for (const x of [...w.props.filter((p) => p.ref), ...w.meshes]) {
+            if (!x.parent) continue
+            const d = decompose(tr.world(x))
+            if (d.shear > SHEAR_TOLERANCE) warn("SHEAR", x.id + ": parent scale and rotation shear the element (" + fmt(d.shear) + "); exports keep the exact matrix, the inspector shows an approximation", x.id)
+        }
+        for (const m of w.meshes) if (m.draft) warn("IMPORT_DRAFT", m.id + (m.name ? " (" + m.name + ")" : "") + ": imported " + m.kind + " mesh is a draft; replace it by Forma parts or approve it", m.id)
+    }
     // Scale and openings.
     for (const r of w.rooms) {
         if (r.size[0] < 1.2 || r.size[1] < 1.2) warn("SCALE", r.id + " is only " + fmt(r.size[0]) + " x " + fmt(r.size[1]) + " m", r.id)
@@ -310,10 +327,13 @@ export function validateWorld(w: World, opts: ValidateOptions = {}, compiled?: C
     const propBoxes: { id: string; b: Box3; rug: boolean; kit: string }[] = []
     for (const p of w.props) {
         if (!p.kit) {
-            if (p.scale < 0.5 || p.scale > 2) warn("SCALE", p.id + ": library asset scaled by " + p.scale, p.id)
+            // Imported maps scale on purpose (paving tiles, scenery); they record their origin in p.import.
+            if (!p.import && (minScale(p.scale) < 0.5 || maxScale(p.scale) > 2)) warn("SCALE", p.id + ": library asset scaled by " + JSON.stringify(p.scale), p.id)
+            if (isMirrored(p.scale)) warn("MIRRORED", p.id + ": mirrored library asset (negative scale); check text and asymmetric details", p.id)
             continue
         }
-        const size = p.size ?? FURNITURE_DEFS[p.kit].size.map((v) => v * p.scale)
+        const sv = scaleVec(p.scale).map(Math.abs)
+        const size = p.size ?? FURNITURE_DEFS[p.kit].size.map((v, i) => v * sv[i])
         const ca = Math.abs(Math.cos(p.yaw)),
             sa = Math.abs(Math.sin(p.yaw))
         const ex = (size[0] * ca + size[2] * sa) / 2,
@@ -388,8 +408,8 @@ export function statsOf(w: World, c: Compiled, opts: ValidateOptions = {}): Stat
     const libKinds = new Set(lib.map((p) => p.ref!.asset + "@" + (p.ref!.revision ?? p.ref!.mode)))
     const libTris = lib.reduce((s, p) => s + (opts.propTriangles?.(p) ?? 0), 0)
     return {
-        triangles: c.solids.reduce((s, x) => s + solidTriangles(x), 0) + libTris,
-        drawCalls: groups.size + libKinds.size,
+        triangles: c.solids.reduce((s, x) => s + solidTriangles(x), 0) + libTris + w.meshes.reduce((s, m) => s + meshTriangles(m.data), 0),
+        drawCalls: groups.size + libKinds.size + w.meshes.length,
         solids: c.solids.length,
         colliders: c.colliders.length,
         lights: c.lights.length,

@@ -10,7 +10,12 @@
 //   const hit = world.raycast([x, y, z], [dx, dy, dz]) // { point, distance } or null
 //   world.walkable(x, z)                              // slope and openings check (terrain/walkable.bin)
 //   world.spawn("spawn")                              // first marker of a kind: { position, yaw }
+//   world.prop("sky")                                 // { mesh, index, matrix } of a library prop by its world ID
 //   world.dispose()                                   // frees geometry, materials and textures
+//
+// Pack version 2 (Forma 1.1.0): props.glb carries per-group shadow flags and prop IDs (glTF extras), lights.json may
+// hold authored lights ("authored") and an exact background and fog. They are applied unless options.lights or
+// options.environment is false. options.verify checks every file against manifest.hashes (SHA-256) before use.
 //
 // Parts: world.glb (buildings, blockout, kit, lights, marker nodes), props.glb (instanced library props),
 // terrain/ (heights, materials, LOD chunks built here, features.glb with roads/bridges/water, vegetation.glb).
@@ -111,6 +116,7 @@ export async function loadWorld(scene, base, options = {}) {
     const res = await fetchFn(join(base, "manifest.json"))
     if (!res.ok) throw new Error("Cannot load " + join(base, "manifest.json") + " (" + res.status + ")")
     const manifest = await res.json()
+    if (options.verify && manifest.hashes) await verifyPack(base, manifest, fetchFn)
     if (manifest.terrain?.patch) throw Error("A terrain patch needs its base package. Load a full world export.")
     const has = (name) => manifest.files?.includes(name)
     const tasks = []
@@ -125,6 +131,7 @@ export async function loadWorld(scene, base, options = {}) {
     if (has("props.glb")) tasks.push(glb("props.glb").then((s) => ((props = s), root.add(s))))
     const markers = has("markers.json") ? (await (await fetchFn(join(base, "markers.json"))).json()).markers : []
     const colliders = has("colliders.json") ? (await (await fetchFn(join(base, "colliders.json"))).json()).colliders : []
+    const lightsJson = has("lights.json") ? await (await fetchFn(join(base, "lights.json"))).json() : null
     // Terrain.
     let data, chunks, stream, walk, releaseTextures
     const waves = { uTime: { value: 0 }, uWaves: { value: 0.25 } }
@@ -168,6 +175,34 @@ export async function loadWorld(scene, base, options = {}) {
         if (manifest.files.includes("terrain/vegetation.glb")) tasks.push(glb("terrain/vegetation.glb").then((s) => ((vegetation = s), root.add(s))))
     }
     await Promise.all(tasks)
+    // Shadow flags and prop lookup (pack version 2).
+    const propIndex = new Map()
+    if (props)
+        props.traverse((o) => {
+            if (!o.isMesh) return
+            const shadows = options.shadows !== false
+            o.castShadow = shadows && o.userData.cast !== false
+            o.receiveShadow = shadows && o.userData.receive !== false
+            const ids = o.userData.ids
+            if (Array.isArray(ids)) ids.forEach((id, index) => propIndex.set(id, { mesh: o, index }))
+        })
+    if (geo && options.shadows !== false)
+        geo.traverse((o) => {
+            if (!o.isMesh) return
+            o.castShadow = o.userData.cast !== undefined ? o.userData.cast !== false : !/glass/.test(o.name)
+            o.receiveShadow = o.userData.receive !== false
+        })
+    const authored = []
+    if (lightsJson?.authored && options.lights !== false) for (const l of lightsJson.authored) authored.push(makeLight(l, root))
+    const env = lightsJson?.environment
+    let previousEnv
+    if (env && options.environment !== false && (env.background || env.fogColor)) {
+        previousEnv = { background: scene.background, fog: scene.fog }
+        if (env.background) scene.background = new T.Color(env.background)
+        if (env.fog?.enabled && env.fogColor)
+            scene.fog = env.fogMode === "linear" ? new T.Fog(env.fogColor, env.fogNear ?? 1, env.fogFar ?? 1000) : new T.FogExp2(env.fogColor, env.fog.density)
+        else if (env.fog && !env.fog.enabled) scene.fog = null
+    }
     scene.add(root)
     const view = options.streamDistance ?? data?.manifest?.lod?.view ?? 2000
     const tmpV = new T.Vector3()
@@ -205,6 +240,16 @@ export async function loadWorld(scene, base, options = {}) {
             }
             return (data.manifest.sea == null || data.heightAt(x, z) > data.manifest.sea) && data.slopeAt(x, z) <= (data.manifest?.walkSlope ?? 40) && !data.isHole(x, z)
         },
+        /** Library prop by its world ID: { mesh, index, matrix } (instanced meshes) or null. */
+        prop(id) {
+            const hit = propIndex.get(id)
+            if (!hit) return null
+            const matrix = new T.Matrix4()
+            if (hit.mesh.isInstancedMesh) hit.mesh.getMatrixAt(hit.index, matrix)
+            else matrix.copy(hit.mesh.matrixWorld)
+            return { ...hit, matrix }
+        },
+        lights: authored,
         spawn(kind = "spawn") {
             const m = markers.find((x) => x.kind === kind)
             return m ? { position: m.position, yaw: m.yaw } : null
@@ -260,8 +305,58 @@ export async function loadWorld(scene, base, options = {}) {
                 }
             })
             root.removeFromParent()
+            for (const l of authored) {
+                l.shadow?.map?.dispose()
+                l.removeFromParent()
+                l.target?.removeFromParent()
+            }
+            if (previousEnv) {
+                scene.background = previousEnv.background
+                scene.fog = previousEnv.fog
+            }
             ;(void geo, props, features, vegetation)
         },
     }
     return world
+}
+
+/** Authored light from lights.json (pack version 2). */
+function makeLight(l, root) {
+    const c = new T.Color(l.color ?? "#ffffff")
+    let light
+    if (l.kind === "directional") light = new T.DirectionalLight(c, l.intensity)
+    else if (l.kind === "point") light = new T.PointLight(c, l.intensity, l.distance ?? 0, l.decay ?? 2)
+    else if (l.kind === "spot") light = new T.SpotLight(c, l.intensity, l.distance ?? 0, l.angle ?? Math.PI / 3, l.penumbra ?? 0, l.decay ?? 2)
+    else if (l.kind === "hemisphere") light = new T.HemisphereLight(c, new T.Color(l.groundColor ?? "#444444"), l.intensity)
+    else light = new T.AmbientLight(c, l.intensity)
+    light.name = l.name ?? l.id
+    light.userData = { formaLight: l.id }
+    if (l.position && l.kind !== "ambient") light.position.set(l.position[0], l.position[1], l.position[2])
+    if (light.target) {
+        const t = l.target ?? [0, 0, 0]
+        light.target.position.set(t[0], t[1], t[2])
+        root.add(light.target)
+    }
+    if (l.castShadow && light.shadow) {
+        light.castShadow = true
+        const s = l.shadow ?? {}
+        if (s.mapSize) light.shadow.mapSize.set(s.mapSize, s.mapSize)
+        if (s.bias !== undefined) light.shadow.bias = s.bias
+        if (s.normalBias !== undefined) light.shadow.normalBias = s.normalBias
+        if (s.camera) Object.assign(light.shadow.camera, s.camera)
+        light.shadow.camera.updateProjectionMatrix?.()
+    }
+    root.add(light)
+    return light
+}
+/** Compare every file of the package with manifest.hashes (SHA-256). Throws on the first mismatch. */
+export async function verifyPack(base, manifest, fetchFn = globalThis.fetch.bind(globalThis)) {
+    for (const [name, hash] of Object.entries(manifest.hashes ?? {})) {
+        const r = await fetchFn(join(base, name))
+        if (!r.ok) throw new Error("Forma pack file missing: " + name)
+        const d = await globalThis.crypto.subtle.digest("SHA-256", await r.arrayBuffer())
+        const hex = [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("")
+        if (hex !== hash) throw new Error("Forma pack file " + name + " does not match manifest.hashes (modified after export?)")
+    }
+    return true
 }

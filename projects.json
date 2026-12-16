@@ -1,0 +1,12 @@
+{
+  "format": "forma.projects",
+  "active": "riptide-shooter",
+  "projects": [
+    {
+      "id": "riptide-shooter",
+      "name": "Riptide",
+      "path": "${RIPTIDE_HOME:-../shooter}",
+      "env": "RIPTIDE_HOME"
+    }
+  ]
+}

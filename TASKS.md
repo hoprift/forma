@@ -89,7 +89,9 @@ Status: `[ ]` offen, `[~]` teilweise, `[x]` erledigt und getestet. Stand 2026-12
   - [ ] NavMesh statt Navigationsgraph
   - [ ] Interaktive Objekte (Türen öffnen, Schalter, Aufzüge)
   - [ ] Hot Reload der Welt im laufenden Spiel und Game SDK
-  - [ ] Nicht rechtwinklige Räume und Gelände
+  - [x] Gelände (1.0.0, Terrain-Editor)
+  - [ ] Nicht rechtwinklige Räume
+  - [x] Volle Transformationen, Gruppen, Lichter und Import bestehender Three.js-Maps (1.1.0, Phase 4)
   - [ ] `world_preview` und Workspace in `test:e2e` und `test:visual` aufnehmen
 
 - [x] 16 Terrain- und Landschaftseditor (1.0.0) – Plan und Fortschritt unten im Abschnitt „Phase 3“
@@ -160,3 +162,68 @@ Siehe README, Abschnitt „Grenzen". Wichtigste offene Punkte für spätere Arbe
 - [ ] `library_state` inkrementell oder seitenweise laden, statt alle Rezepte beim Start.
 - [ ] Hauptbundle weiter aufteilen (Library/Model getrennt nachladen).
 - [ ] Terrain auch im separaten Scene-Workspace verfügbar machen. Der World-Workspace unterstützt es bereits.
+
+## Phase 4 · Verbindliche Forma-Pipeline und Three.js Map Importer (1.1.0)
+
+Auftrag 2026-12-16: Forma als Single Source of Truth für statische 3D-Inhalte des Shooters, Compliance-Check im Shooter, universeller Three.js-Map-Importer, Momiji als Referenzmigration.
+
+**Wiederaufnahmepunkt:** P1 bis P11 sind erledigt; weiter in Phase 5. Shooter-Zustand vor der Migration: Git-Tag `forma-pre-momiji-migration` (19b5580) im Shooter-Repo. Die 35 Momiji-/Frostwerk-Bibliotheksdateien unter `library/` sind ungetrackt und wurden nicht verändert.
+
+### Architekturentscheidungen
+
+- Transformationen: Bibliotheks-Props, Blöcke und neue Gruppen tragen optional `scale` als Zahl oder `[x,y,z]` (negativ = gespiegelt), `rotation` (Euler XYZ, Radiant), `quaternion` `[x,y,z,w]`, `parent` (Gruppe) und `pivot`. Vorrang: quaternion > rotation > yaw/pitch/roll. Alte Dokumente bleiben gültig (`src/worlds/transform.ts`).
+- Scherungen entstehen nur durch nicht-uniform skalierte Eltern mit gedrehten Kindern. Der Importer erkennt sie und meldet sie. Export und Runtime arbeiten mit vollständigen Matrizen, daher bleibt die Darstellung exakt.
+- Importer in zwei Schritten: Ein Recorder (`tools/capture/capture-threejs.mjs`) läuft nur als lokaler CLI-Prozess für Module aus der `forma.config.json` des Spielprojekts und schreibt ein `forma.capture`-JSON. Der Forma-Server (MCP, HTTP) liest nur dieses Datenformat und führt nie fremden Code aus.
+- Asset-Erkennung als Kette (ID/Revision → Pack-Manifest → MOMIJI.md/FROSTWERK.md/sources.json → GLB-Hash → Geometrie-Fingerprint → Ähnlichkeit). Unsichere Treffer werden gemeldet, nie dupliziert.
+- Stabile Import-IDs aus Quelle, Asset und quantisierter Position. Herkunft in `prop.import` mit Transform-Hash für den Reimport (unverändert / geändert / gelöscht / Konflikt).
+- Pack-Manifest Version 2: SHA-256 je Datei, gepinnte Asset-Revisionen, LOD-Dreiecke, Collider-Zählung. `reproducible: true` lässt den Zeitstempel weg, damit derselbe Stand byte-gleich exportiert wird.
+
+### Arbeitspakete
+
+- [x] P1 Transformationssystem: Schema, `transform.ts`, Kit/Collider/Analyse, Export mit Matrizen und Spiegel-Gruppen, Runtime
+- [x] P2 Welt-Lichter, Hintergrund, Nebel, Schattenflags, Emitter-Marker
+- [x] P3 Capture-Format und Recorder (Szene, Gruppen, Meshes, InstancedMesh, GLTF, Lichter, Nebel, Collider-Callbacks, Primitive vor dem Merge, Dynamik)
+- [x] P4 Asset-Erkennung, Konvertierung (Blöcke, Meshes, Props), Bericht
+- [x] P5 Reimport mit Herkunft, Konflikten, neuen Revisionen
+- [x] P6 Ops `world_import*`, `world_reimport`, `world_compare`, `world_dependencies`, `world_verify_export` (Ultra)
+- [x] P7 Importer-UI im World Workspace, Transform Inspector
+- [x] P8 Shooter: AGENTS.md, CLAUDE.md, docs/FORMA-WORKFLOW.md, forma.config.json, Compliance-Check (AST), Baseline, Build/Test-Integration
+- [x] P9 Momiji: Capture, Import, Welt-Revision, Export, Integration, Ersatz von momiji.js
+- [x] P10 Abnahme: 8 Vergleichsansichten, Differenzbericht, Movement, Pfade, Performance, Teständerung, Builds
+- [x] P11 Frostwerk und Hafen analysieren (Dry Run), Doku, Abschluss
+
+### Ergebnis
+
+- Momiji: Welt `sh-momiji`, Revisionen 1 (Import), 2 (Spawns, Emitter `leaves`), 3 (Teständerung), 4 (Rücknahme, inhaltsgleich mit 2). Im Shooter gepinnt: `sh-momiji@4`, Paket `public/worlds/momiji/`, 19 Assets mit gepinnten Revisionen. Abnahme in `../shooter/MOMIJI.md` und `../shooter/docs/FORMA-MIGRATION.md`.
+- Shooter: `npm run forma:check|validate|status`, Baseline mit 154 Einzelbefunden (Frostwerk 53, Hafen 99, `duel.js` 2), `prebuild`, Tests in `tools/forma/forma.test.mjs` und `momiji.test.js`.
+- Tests Forma: 143/143, Shooter: `npm test` grün.
+
+### Nächste Schritte
+
+- [x] Frostwerk: erledigt in 1.2.0 (Phase 5).
+- [ ] Hafen: siehe Phase 5, Plan.
+
+## Phase 5 · Game Bridge, Live Sync und Frostwerk-Migration (1.2.0)
+
+Auftrag 2026-12-16. **Wiederaufnahmepunkt:** G1–G9 erledigt. Offen sind nur die Hafen-Migration (Plan unten, zuerst die Forma-Erweiterungen H1–H3) und ein erneuter `check-party.mjs`-Lauf mit beiden Servern des Shooters. Shooter-Stände vor den Migrationen: Git-Tags `forma-pre-momiji-migration` und `forma-pre-frostwerk-migration` (beide 19b5580). Nichts ist committet.
+
+- [x] G1 Projektregister `projects.json` (`${VAR:-standard}`), `src/game/projects.ts`
+- [x] G2 Bridge-Kern `src/game/bridge.ts`: Status, Abhängigkeiten, Element- und Datei-Diff, inkrementeller Sync mit Sperre, Prüfung im Temp-Ordner, Sicherung, atomarem Tausch, Pin mit Konfliktprüfung; Rollback (neueste gültige Sicherung), Validierung mit Re-Export, Asset-Upgrades
+- [x] G3 Ops `game_*` (10) in `src/agents/game-ops.ts`; `npm run benchmark:game`
+- [x] G4 Studio: World → Games (`src/worlds/GamesPanel.tsx`); Farbfelder im World-Inspector repariert
+- [x] G5 Live Sync: `src/game/live.ts`, `npm run live`, Middleware im Studio-Dev-Server; im Shooter `forma-map.js`/`forma-live.js`; end to end geprüft (`progress/forma-live-check.mjs`: 2,2 s, Kamera/Bot/Collider-Array erhalten, GPU-Speicher stabil, Pin unverändert)
+- [x] G6 Forma-Erweiterungen aus der Migration: `PRIMITIVE_EDITED` im Recorder, Roh-Mesh-Bereiche im Konverter, Vertexfarben-Bündelung der Blöcke im Export, `props.glb` ohne Weltrevision, Draw-Call-Schätzung je Material
+- [x] G7 Frostwerk: `sh-frostwerk` r1–r5, Asset `sh-frost-sky` (315322ad-…@1), Export über die Bridge, `frostwerk.js`, Legacy-Module entfernt, Abnahme (`../shooter/FROSTWERK.md`)
+- [x] G8 Bridge-Nachweis: r4 Mast gedreht → `game_diff`/`game_sync` (3 Dateien) → im Dev-Server sichtbar → `game_rollback` hash-gleich → r5 = r3 gepinnt; Momiji unverändert
+- [x] G9 Compliance: Shooter-Baseline 154 → 99 (nur Hafen), 0 neue Verstöße; Tests `tests/game.test.ts` (8), `tests/edited-primitives.test.ts` (2), Shooter `frostwerk.test.js`
+
+### Hafen-Analyse (keine Migration)
+
+Aufnahme am 2026-12-16 (HEAD 19b5580): 33 Objekte, 15 Meshes und 11 InstancedMeshes, 173 520 Dreiecke, 156 Collider, 7 verifizierte Assets (24 Props), 6 027 Blöcke (5 Materialien, 53 Material-Farb-Paare), 2 353 Entwurfs-Meshes, geschätzt 2 365 Draw Calls.
+
+- **Felsen und Laub:** 1 350 Instanzen von `IcosahedronGeometry(1,0)` (Laub, `range.js`/`props.js`) und 1 001 Felsen aus `DodecahedronGeometry(1)` mit Skalierung und Drehung (`map.js: rock()`). Im Spiel sind sie bereits instanziert bzw. zusammengeführt; der Import macht daraus je ein Mesh, weil Polyeder keine Blockform sind.
+- **Wiederverwendbar:** die 7 Sole-Assets (Karren, Kiste, Roller, Wimpel, Laterne, Café-Set, Bank) sind verifiziert; Boxen (620 Instanzen) und Zylinder (80) werden Blöcke und jetzt je Material gebündelt.
+- **Fehlend in Forma:** (H1) Polyeder-Blockformen `icosahedron`/`dodecahedron` (Detail 0) mit Größe und voller Rotation → 2 351 Meshes werden Blöcke, im Export 1–2 Draw Calls; (H2) Asset-Texturformat für die 2 Canvas-Texturen; (H3) Marker und Laufzeit-Ausnahmen für die dynamischen Rückgaben von `createRange` (6 Ziele) und `createProps`; dazu 2 Teil-Merges (26 % bzw. 1 % Rohvertices) als Roh-Meshes prüfen.
+- **Leistung nach H1:** geschätzt 7 Prop-Batches + 5 Block-Materialien + 2 Rest-Meshes ≈ 14 Draw Calls (heute 26 Meshes), Dreiecke etwa gleich (168 116).
+- **Plan:** H1–H3 in Forma mit Tests → Capture mit `--ref forma-pre-hafen-migration` → Import → Überarbeitung (Felsen als Bibliotheks-Asset-Familie prüfen, Entwürfe freigeben) → `game_sync` → Abnahme wie Frostwerk (`progress/frost-acceptance.mjs` als Vorlage, Solo-Kamera, Zielscheiben) → Baseline `--prune` auf 0.
+

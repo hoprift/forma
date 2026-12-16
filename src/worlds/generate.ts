@@ -3,6 +3,7 @@
  * Every function takes a world and returns a new one (input untouched) plus the IDs it created, so the ops can
  * report compact results. Generation is deterministic for the same input and seed.
  */
+import { scaleVec } from "./transform"
 import { FormaError } from "../core/errors"
 import { FURNITURE_DEFS } from "./furniture"
 import { defaultSteps, rotate } from "./kit"
@@ -960,7 +961,8 @@ const shift = (x: number, z: number, yaw: number, d: number): [number, number] =
 }
 function propBox(p: Prop): Box2 {
     const s = p.size ?? (p.kit ? FURNITURE_DEFS[p.kit].size : [1, 1, 1])
-    return footprint(p.position[0], p.position[2], s[0] * (p.size ? 1 : p.scale), s[2] * (p.size ? 1 : p.scale), p.yaw)
+    const k = p.size ? [1, 1, 1] : scaleVec(p.scale).map(Math.abs)
+    return footprint(p.position[0], p.position[2], s[0] * k[0], s[2] * k[2], p.yaw)
 }
 function hash(s: string) {
     let h = 2166136261

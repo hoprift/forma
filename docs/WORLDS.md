@@ -20,12 +20,18 @@ Die Geometrie der Welt wird aus dem Dokument abgeleitet (`src/worlds/kit.ts`). S
 | `buildings` | Grundriss, Stockwerke, Geschosshöhe, Fassade, Dach (`flat`, `gable`, `shed`, `none`), Eingang |
 | `rooms` | Funktion (`living`, `kitchen`, `bedroom`, `bathroom`, `office`, `hall`, `corridor`, `stair`, `shop`, `classroom`, `cell` …), Materialien, Öffnungen, offene Seiten, Aussparungen (`voids`) für Treppenlöcher |
 | `modules` | Modulares Bausystem: `wall`, `floor`, `ceiling`, `door`, `window`, `stairs`, `roof`, `column`, `railing`, `ramp`, `beam` |
-| `blocks` | Blockout: `box`, `cylinder`, `ramp`, `stairs`, `wedge` |
+| `blocks` | Blockout: `box`, `cylinder`, `cone`, `sphere`, `ramp`, `stairs`, `wedge`; optional Farbe, Taper, Segmente, volle Rotation |
 | `props` | Entweder `kit` (38 eingebaute Möbel) oder `ref` (Bibliotheks-Asset, auch Alias oder `@approved`) |
-| `markers` | `spawn`, `npc`, `checkpoint`, `interact`, `trigger`, `item`, `waypoint` |
+| `markers` | `spawn`, `npc`, `checkpoint`, `interact`, `trigger`, `item`, `waypoint`, `emitter` (Quelle eines Laufzeiteffekts mit `data`) |
+| `groups` | Hierarchie mit Transformation (Position, Rotation, Skalierung je Achse, Pivot, Parent) |
+| `meshes` | Editierbare Meshes (Base64-Puffer, Art, `draft`), z. B. aus einem Import; Entwurf bis zur Prüfung |
+| `lights` | Eigene Lichter (`directional`, `point`, `spot`, `hemisphere`, `ambient`) mit Schatten-Einstellungen |
+| `imports` | Protokoll der Importe und Reimporte (Quelle, Capture-Hash, Revision, Zählungen) |
 | `colliders` | Manuelle Collider (`box`, `sphere`, `capsule`), optional als Trigger |
 | `connections` | Protokoll der Verbindungen aus `world_connect` |
-| `settings`, `ground`, `environment`, `materials` | Raster, Spieler, Budget, Boden, Licht (wie Szenen), Materialpalette |
+| `settings`, `ground`, `environment`, `materials` | Raster, Spieler, Budget, Boden, Licht (wie Szenen; zusätzlich `background`, `fogColor`, `fogMode`, `presetLights`, `exposure`), Materialpalette |
+
+**Transformationen (1.1.0):** Props, Blöcke, Meshes, Gruppen und Collider akzeptieren neben `yaw` und skalarer `scale` auch `rotation` [x,y,z], `quaternion`, `scale` [x,y,z] (negativ = gespiegelt), `pivot` und `parent`. Alte Dokumente bleiben gültig. Details und Regeln in [IMPORT.md](IMPORT.md#4-transformationen).
 
 Das genaue Format steht in [DATA-FORMATS.md](DATA-FORMATS.md#welten--worldsidrevisionjson).
 
@@ -61,7 +67,8 @@ Schreibende Ops antworten kompakt: `{id, revision, created, notes, check: {error
 | `world_outline` | Kompakte Übersicht: eine Zeile je Raum mit Funktion, Stockwerk, Lage, Größe, Verbindungen, Fenstern und Props, dazu Marker und unerreichbare Räume |
 | `world_validate` | Kollisionen, Erreichbarkeit ab Spawn, Maßstab gegen die Spieler-Referenz, schwebende Teile, fehlende Assets und Budget |
 | `world_preview` | Kontaktbogen-PNG nach `output/`: Iso-Ansichten, Draufsicht, Grundrisse je Stockwerk, Augenhöhe, Raumansicht, Kollisionsansicht |
-| `world_export` | Spielpaket in einen Ordner, optional als ZIP |
+| `world_export` | Spielpaket in einen Ordner, optional als ZIP; `out` (Zielordner im Spiel), `reproducible` (byte-identisch je Revision), `runtime` (Runtime-Dateien mitliefern, auch ohne Gelände), `target` (`{project, map}` ins Manifest) |
+| `world_import_preview`, `world_import`, `world_import_report`, `world_import_mapping`, `world_reimport`, `world_compare`, `world_dependencies`, `world_verify_export` | Three.js-Map-Import, Reimport, Vergleich und Paketprüfung: [IMPORT.md](IMPORT.md) |
 
 ### Wenige Tokens für ganze Umgebungen
 
@@ -98,12 +105,12 @@ Die Erreichbarkeit nutzt einen Navigationsgraphen aus Türen, Durchgängen, offe
 | --- | --- |
 | `world.json` | Das Dokument |
 | `world.glb` | Geometrie, je Stockwerk und Material zusammengeführt; Knoten-`extras` mit `level`, `material`, `cover` (Decke/Dach); Lichter und Marker als Knoten |
-| `props.glb` | Bibliotheks-Props mit Instancing (wie Szenen-GLB) |
+| `props.glb` | Bibliotheks-Props mit Instancing je Asset, Spiegelung und Schatten-Flags; `userData.ids` nennt die Prop-IDs je Instanz; gescherte Props als gebackene Knoten |
 | `colliders.json` | Box-, Zylinder- und konvexe Collider (Treppen als Rampe), Trigger |
-| `markers.json`, `lights.json` | Gameplay-Marker, Raumlichter |
+| `markers.json`, `lights.json` | Gameplay-Marker; Raumlichter und eigene Lichter (`authored`) |
 | `nav.json` | Navigationsgraph (Räume, Übergänge) |
 | `preview.png` | Vorschau (optional) |
-| `manifest.json` | Format, Version, Zählungen, Budget |
+| `manifest.json` | Format, Paketversion 2, Quelle (`world`, `revision`, `worldHash`), SHA-256 je Datei (`hashes`), Abhängigkeiten (Asset-ID, Revision, Instanzen, LOD-Dreiecke), Collider (manuell/automatisch), Zählungen, Budget |
 
 Collider sind physik-neutral beschrieben und lassen sich direkt in Rapier oder eine andere Engine übernehmen.
 

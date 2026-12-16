@@ -8,7 +8,10 @@
  * Walls of rooms are merged per wall line, so two adjacent rooms produce one wall with one material per face. Door,
  * window and arch openings are cut out of that wall, whichever room defines them.
  */
+import * as T from "three"
 import { FURNITURE_DEFS } from "./furniture"
+import { meshDataBounds } from "./meshdata"
+import { TransformResolver, boxCorners, decompose, isExtended, scaleVec, yawOf, type Quat } from "./transform"
 import {
     mm,
     sideLine,
@@ -23,7 +26,7 @@ import {
     type World,
 } from "./schema"
 
-export type SolidKind = "box" | "wedge" | "cyl"
+export type SolidKind = "box" | "wedge" | "cyl" | "cone" | "sphere"
 export type Role =
     | "wall"
     | "floor"
@@ -37,7 +40,11 @@ export type Role =
     | "furniture"
     | "ground"
     | "railing"
-export type Solid = { kind: SolidKind; c: Vec3; s: Vec3; yaw: number; tilt?: number; mat: string; src: string; level: number; role: Role }
+/**
+ * q (1.1.0): full rotation, overrides yaw/tilt. taper: cone top radius / bottom radius. seg: round segments.
+ * color: imported colour override of the material slot. shadow: cast/receive flags of imported elements.
+ */
+export type Solid = { kind: SolidKind; c: Vec3; s: Vec3; yaw: number; tilt?: number; q?: Quat; taper?: number; seg?: number; color?: string; mat: string; src: string; level: number; role: Role }
 export type ColliderShape = "box" | "convex" | "cylinder" | "sphere" | "capsule"
 export type CompiledCollider = {
     id: string
@@ -50,6 +57,8 @@ export type CompiledCollider = {
     s: Vec3
     yaw: number
     tilt?: number
+    /** Full rotation [x,y,z,w] (1.1.0); overrides yaw and tilt. */
+    q?: Quat
     /** convex: hull points in world space. */
     points?: Vec3[]
     trigger: boolean
@@ -395,18 +404,33 @@ function compileModule(w: World, m: KitModule, out: Solid[]) {
         }
     }
 }
-function compileBlock(b: Block, out: Solid[]) {
-    const [W, H, D] = b.size
+const BLOCK_KIND: Record<Block["shape"], SolidKind> = { box: "box", cylinder: "cyl", ramp: "wedge", stairs: "box", wedge: "wedge", cone: "cone", sphere: "sphere" }
+function compileBlock(b: Block, out: Solid[], tr: TransformResolver) {
+    let [W, H, D] = b.size
     const level = b.level ?? 0
+    const extra = { ...(b.taper !== undefined ? { taper: b.taper } : {}), ...(b.segments ? { seg: b.segments } : {}), ...(b.color ? { color: b.color } : {}) }
+    if (b.rotation || b.quaternion || b.parent) {
+        // Full transform: rotate around the bottom centre, parent groups may scale.
+        const m = tr.world({ position: b.position, yaw: b.yaw, rotation: b.rotation, quaternion: b.quaternion, parent: b.parent })
+        const d = decompose(m)
+        const [sx, sy, sz] = d.scale.map(Math.abs)
+        ;[W, H, D] = [W * sx, H * sy, D * sz]
+        const c = new T.Vector3(0, b.size[1] / 2, 0).applyMatrix4(m)
+        const yaw = yawOf(d.quaternion)
+        if (b.shape === "stairs" && yaw !== undefined) return stairsSolids(d.position, yaw, [W, H, D], b.steps ?? defaultSteps(H), b.material, b.id, level, "block", out)
+        out.push({ kind: BLOCK_KIND[b.shape], c: [c.x, c.y, c.z], s: [W, H, D], yaw: yaw ?? 0, ...(yaw === undefined ? { q: d.quaternion } : {}), mat: b.material, src: b.id, level, role: "block", ...extra })
+        return
+    }
     const c = at(b.position, b.yaw, 0, H / 2, 0)
     if (b.shape === "stairs") return stairsSolids(b.position, b.yaw, b.size, b.steps ?? defaultSteps(H), b.material, b.id, level, "block", out)
-    out.push({ kind: b.shape === "cylinder" ? "cyl" : b.shape === "box" ? "box" : "wedge", c, s: [W, H, D], yaw: b.yaw, mat: b.material, src: b.id, level, role: "block" })
+    out.push({ kind: BLOCK_KIND[b.shape], c, s: [W, H, D], yaw: b.yaw, mat: b.material, src: b.id, level, role: "block", ...extra })
 }
 /** Default size of a prop (kit furniture size or override). */
 export function propSize(p: Prop): Vec3 | undefined {
     if (!p.kit) return undefined
     const d = FURNITURE_DEFS[p.kit]
-    return p.size ?? [d.size[0] * p.scale, d.size[1] * p.scale, d.size[2] * p.scale]
+    const sc = scaleVec(p.scale).map(Math.abs)
+    return p.size ?? [d.size[0] * sc[0], d.size[1] * sc[1], d.size[2] * sc[2]]
 }
 function compileProp(p: Prop, out: Solid[]) {
     if (!p.kit) return
@@ -429,7 +453,7 @@ export function wedgePoints(s: Pick<Solid, "c" | "s" | "yaw">): Vec3[] {
     return pts.map((p) => p.map(mm) as Vec3)
 }
 const NO_COLLIDE: Role[] = ["frame", "furniture", "ground", "railing", "stairs"]
-function compileColliders(w: World, solids: Solid[], opts: CompileOptions): CompiledCollider[] {
+function compileColliders(w: World, solids: Solid[], opts: CompileOptions, tr: TransformResolver): CompiledCollider[] {
     const out: CompiledCollider[] = []
     const off = new Set([...w.modules.filter((m) => m.collider === "none").map((m) => m.id), ...w.blocks.filter((b) => b.collider === "none").map((b) => b.id), ...w.props.filter((p) => p.collider === "none").map((p) => p.id)])
     let n = 0
@@ -437,9 +461,10 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions): Comp
     for (const s of solids) {
         if (off.has(s.src) || NO_COLLIDE.includes(s.role)) continue
         if (s.role === "block" && w.blocks.find((b) => b.id === s.src)?.shape === "stairs") continue
-        const base = { id: id(), src: s.src, c: s.c.map(mm) as Vec3, s: s.s.map(mm) as Vec3, yaw: mm(s.yaw), trigger: false, level: s.level, auto: true }
+        const base = { id: id(), src: s.src, c: s.c.map(mm) as Vec3, s: s.s.map(mm) as Vec3, yaw: mm(s.yaw), trigger: false, level: s.level, auto: true, ...(s.q ? { q: s.q } : {}) }
         if (s.kind === "wedge") out.push({ ...base, shape: "convex", points: wedgePoints(s) })
-        else if (s.kind === "cyl") out.push({ ...base, shape: "cylinder" })
+        else if (s.kind === "cyl" || s.kind === "cone") out.push({ ...base, shape: "cylinder" })
+        else if (s.kind === "sphere" && Math.abs(s.s[0] - s.s[1]) < 1e-6 && Math.abs(s.s[1] - s.s[2]) < 1e-6) out.push({ ...base, shape: "sphere", s: [s.s[0] / 2, s.s[0] / 2, s.s[0] / 2] })
         else out.push({ ...base, shape: "box", ...(s.tilt ? { tilt: mm(s.tilt) } : {}) })
     }
     // Stairs: one walkable ramp per flight instead of every step.
@@ -469,10 +494,33 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions): Comp
         }
         const b = opts.boundsOf?.(p)
         if (!b) continue
-        const sz: Vec3 = [(b.max[0] - b.min[0]) * p.scale, (b.max[1] - b.min[1]) * p.scale, (b.max[2] - b.min[2]) * p.scale]
-        const lc: Vec3 = [((b.max[0] + b.min[0]) / 2) * p.scale, ((b.max[1] + b.min[1]) / 2) * p.scale, ((b.max[2] + b.min[2]) / 2) * p.scale]
+        if (isExtended(p) || p.pitch || p.roll) {
+            // Full transform: oriented box when the result is a pure yaw without shear, else a convex hull of the 8 corners.
+            const m = tr.world(p)
+            const d = decompose(m)
+            const yaw = yawOf(d.quaternion)
+            const lc = new T.Vector3((b.min[0] + b.max[0]) / 2, (b.min[1] + b.max[1]) / 2, (b.min[2] + b.max[2]) / 2).applyMatrix4(m)
+            const sz = [(b.max[0] - b.min[0]) * Math.abs(d.scale[0]), (b.max[1] - b.min[1]) * Math.abs(d.scale[1]), (b.max[2] - b.min[2]) * Math.abs(d.scale[2])].map(mm) as Vec3
+            const c = [lc.x, lc.y, lc.z].map(mm) as Vec3
+            if (yaw !== undefined && d.shear < 1e-4) out.push({ id: id(), src: p.id, shape: "box", c, s: sz, yaw: mm(yaw), trigger: false, level: p.level ?? 0, auto: true })
+            else out.push({ id: id(), src: p.id, shape: "convex", c, s: sz, yaw: 0, points: boxCorners(b.min, b.max, m).map((x) => x.map(mm) as Vec3), trigger: false, level: p.level ?? 0, auto: true })
+            continue
+        }
+        const sc = typeof p.scale === "number" ? p.scale : 1
+        const sz: Vec3 = [(b.max[0] - b.min[0]) * sc, (b.max[1] - b.min[1]) * sc, (b.max[2] - b.min[2]) * sc]
+        const lc: Vec3 = [((b.max[0] + b.min[0]) / 2) * sc, ((b.max[1] + b.min[1]) / 2) * sc, ((b.max[2] + b.min[2]) / 2) * sc]
         const c = at(p.position, p.yaw, lc[0], lc[1], lc[2])
         out.push({ id: id(), src: p.id, shape: "box", c: c.map(mm) as Vec3, s: sz.map(mm) as Vec3, yaw: mm(p.yaw), trigger: false, level: p.level ?? 0, auto: true })
+    }
+    // Editable meshes with a box collider: world AABB of the mesh bounds.
+    for (const m of w.meshes) {
+        if (m.collider !== "box") continue
+        const b = meshDataBounds(m.data)
+        const wm = tr.world(m)
+        const pts = boxCorners(b.min, b.max, wm)
+        const lo = [0, 1, 2].map((i) => Math.min(...pts.map((p) => p[i])))
+        const hi = [0, 1, 2].map((i) => Math.max(...pts.map((p) => p[i])))
+        out.push({ id: id(), src: m.id, shape: "box", c: lo.map((v, i) => mm((v + hi[i]) / 2)) as Vec3, s: lo.map((v, i) => mm(hi[i] - v)) as Vec3, yaw: 0, trigger: false, level: m.level ?? 0, auto: true })
     }
     if (opts.ground !== false && w.ground.visible && !w.terrain) {
         const g = w.ground
@@ -482,7 +530,16 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions): Comp
     for (const c of w.colliders) {
         const shape = c.shape
         const s: Vec3 = shape === "sphere" ? [c.size[0], c.size[0], c.size[0]] : shape === "capsule" ? [c.size[0], c.size[1], c.size[0]] : c.size
-        out.push({ id: c.id, src: c.id, shape, c: c.position, s, yaw: c.yaw, trigger: c.trigger, level: c.level ?? 0, auto: false })
+        if (c.rotation || c.quaternion || c.parent) {
+            // Collider position is its centre: the local matrix has no pivot.
+            const d = decompose(tr.world({ position: c.position, yaw: c.yaw, rotation: c.rotation, quaternion: c.quaternion, parent: c.parent }))
+            const yaw = yawOf(d.quaternion)
+            const k = d.scale.map(Math.abs)
+            const sz = (shape === "box" ? [s[0] * k[0], s[1] * k[1], s[2] * k[2]] : s.map((v) => v * Math.max(...k))).map(mm) as Vec3
+            out.push({ id: c.id, src: c.for ?? c.id, shape, c: d.position.map(mm) as Vec3, s: sz, yaw: yaw ?? 0, ...(yaw === undefined ? { q: d.quaternion } : {}), trigger: c.trigger, level: c.level ?? 0, auto: false })
+            continue
+        }
+        out.push({ id: c.id, src: c.for ?? c.id, shape, c: c.position, s, yaw: c.yaw, trigger: c.trigger, level: c.level ?? 0, auto: false })
     }
     for (const m of w.markers)
         if (m.kind === "trigger") {
@@ -503,7 +560,8 @@ export function compile(w: World, opts: CompileOptions = {}): Compiled {
     compileSlabs(w, solids)
     for (const b of w.buildings) compileRoof(w, b, solids)
     for (const m of w.modules) compileModule(w, m, solids)
-    for (const b of w.blocks) compileBlock(b, solids)
+    const tr = new TransformResolver(w.groups)
+    for (const b of w.blocks) compileBlock(b, solids, tr)
     for (const p of w.props) compileProp(p, solids)
     for (const s of solids) {
         s.c = s.c.map(mm) as Vec3
@@ -525,16 +583,27 @@ export function compile(w: World, opts: CompileOptions = {}): Compiled {
             })
         }
     const levels = [...new Set(solids.map((s) => s.level))].sort((a, b) => a - b)
-    return { solids, colliders: compileColliders(w, solids, opts), lights, levels }
+    return { solids, colliders: compileColliders(w, solids, opts, tr), lights, levels }
 }
 const overlaps = (a: Pick<Room, "min" | "size">, b: Pick<Room, "min" | "size">) =>
     a.min[0] < b.min[0] + b.size[0] && b.min[0] < a.min[0] + a.size[0] && a.min[1] < b.min[1] + b.size[1] && b.min[1] < a.min[1] + a.size[1]
 
 /** Triangle count of one solid as built by mesh.ts. */
-export const solidTriangles = (s: Solid) => (s.kind === "box" ? 12 : s.kind === "wedge" ? 8 : 4 * CYL_SEGMENTS - 4 + 0)
+export const solidTriangles = (s: Solid) => {
+    const n = s.seg ?? CYL_SEGMENTS
+    if (s.kind === "box") return 12
+    if (s.kind === "wedge") return 8
+    if (s.kind === "sphere") return 2 * n * Math.max(2, Math.round(n / 2) - 1)
+    return 4 * n - 4
+}
 export const CYL_SEGMENTS = 12
 /** Axis-aligned bounds of a solid (yaw/tilt aware, conservative). */
-export function solidBounds(s: Pick<Solid, "c" | "s" | "yaw" | "tilt">): { min: Vec3; max: Vec3 } {
+export function solidBounds(s: Pick<Solid, "c" | "s" | "yaw" | "tilt" | "q">): { min: Vec3; max: Vec3 } {
+    if (s.q) {
+        const m = new T.Matrix4().compose(new T.Vector3(...s.c), new T.Quaternion(...s.q), new T.Vector3(1, 1, 1))
+        const pts = boxCorners([-s.s[0] / 2, -s.s[1] / 2, -s.s[2] / 2], [s.s[0] / 2, s.s[1] / 2, s.s[2] / 2], m)
+        return { min: [0, 1, 2].map((i) => Math.min(...pts.map((p) => p[i]))) as Vec3, max: [0, 1, 2].map((i) => Math.max(...pts.map((p) => p[i]))) as Vec3 }
+    }
     let [w, h, d] = s.s
     if (s.tilt) {
         const c = Math.abs(Math.cos(s.tilt)),

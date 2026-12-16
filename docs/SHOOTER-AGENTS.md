@@ -2,6 +2,10 @@
 
 Lies diese Anleitung bei Arbeiten an Props, Maps und Weltpaketen. Forma verwaltet die editierbaren Quellen. Das Spiel lädt versionierte Exporte und ordnet Markern die Spiellogik zu. Ändere generierte GLBs und Paketdateien nur über einen neuen Export. Bewahre die Projektregeln beider Repos.
 
+## Verbindlich
+
+Forma ist die einzige Quelle für statische Umgebungen des Shooters. Neue Props und Maps entstehen nur hier, bestehende Maps werden nur hier bearbeitet, Collider und Platzierungen kommen aus dem Export. Im Spiel bleiben Spiellogik, Netzwerk, Eingabe, UI, Audio, dynamische Effekte und das Laden der Pakete. Die Regeln und ihre Prüfung (`npm run forma:check`) stehen im Shooter in `AGENTS.md` und `docs/FORMA-WORKFLOW.md`. Eine noch nicht migrierte Map übernimmst du mit dem [Importer](IMPORT.md): `npm run capture`, `world_import_preview`, `world_import_mapping`, `world_import`, danach Export und Laden.
+
 ## Verbindung und Kontext
 
 - Nutze den verbundenen Forma-MCP-Server im Ultra-Modus. Die JSON-Zeilen unten sind einzelne Aufrufe des Tools `forma`. Ersetze Beispielnamen, IDs, Koordinaten und Revisionen durch die tatsächlichen Werte. Führe nur die benötigten Schritte aus.
@@ -13,6 +17,14 @@ Lies diese Anleitung bei Arbeiten an Props, Maps und Weltpaketen. Forma verwalte
 {"op":"help","a":{"ops":["model","world_edit","world_region"]}}
 {"op":"world_outline","a":{"id":"sh-hafen","limit":12},"max":500}
 {"op":"world_region","a":{"id":"sh-hafen","region":{"min":[0,0],"max":[12,16]},"fields":["props","markers"]},"max":400}
+```
+
+Für importierte Maps genügen Bericht und Abhängigkeiten in Abschnitten statt des Dokuments:
+
+```jsonl
+{"op":"world_import_report","a":{"id":"sh-momiji","section":"summary"},"max":500}
+{"op":"world_dependencies","a":{"id":"sh-momiji"},"max":400}
+{"op":"world_compare","a":{"id":"sh-momiji","revision":3},"max":300}
 ```
 
 `max` begrenzt die geschätzte Antwortgröße. Bei `more` nur relevante Restdaten mit `{"op":"more","a":{"h":"m3"}}` nachladen. Verwende den zurückgegebenen Handle einmal. Prüfe abgeschnittene Fehlerlisten vor der Freigabe. Vermeide routinemäßige Aufrufe von `world_get`, vollständige Rezepte, Meshdaten und Base64-Bilder.
@@ -91,6 +103,8 @@ Verwende für Prüfung, Sichtkontrolle und Export dieselbe gespeicherte Weltrevi
 
 - Öffne den Kontaktbogen vor dem Export. Prüfe Spielerstart, Erreichbarkeit, Maßstab, sichtbare Überlagerungen und Budget. Behebe Fehler und wiederhole die Prüfung für die neue Revision. Teste die Begehbarkeit im verfügbaren Play-Modus oder im Spiel.
 - Übernimm das vollständige `forma.world.pack` aus dem zurückgegebenen Pfad gemäß bestehender Projektstruktur. Nutze für eine vollständige Karte `world_export` ohne `base`. Bei `loadWorld` aus `forma-world.js` übernimmt die Runtime das Laden der GLBs. Rufe pro Frame `update(camera)` und beim Kartenwechsel `dispose()` auf. Prüfe im Streaming-Modus vor Höhenabfragen `readyAt(x,z)`. Prüfe Format, Version und Dateien in `manifest.json`. Bei einem eigenen Loader berücksichtige `world.glb` und gegebenenfalls `props.glb` inklusive Instancing. Vermeide doppelte Props, Marker und Lichter. Prüfe Collider, Marker und Terrain im Spiel. Behandle einen Raumgraphen in `nav.json` nur als Raumgraphen.
+- Für registrierte Spiele (Riptide) übernimmt die Game Bridge Export, Prüfung, Pin und Sicherung: `{"op":"game_diff","a":{"map":"frostwerk"}}`, dann `{"op":"game_sync","a":{"map":"frostwerk","expectedPinned":5}}`, zurück mit `game_rollback`. Nur geänderte Dateien werden geschrieben. Während der Entwicklung zeigt `game_watch` mit `npm run live` neue Revisionen im laufenden Spiel (`?forma-live`), ohne den Pin zu ändern. Details: [GAME-BRIDGE.md](GAME-BRIDGE.md).
+- Direkt (ohne Bridge) schreibst du das Paket in den Spielordner: `{"op":"world_export","a":{"id":"sh-hafen","revision":2,"out":"../shooter/public/worlds/hafen","reproducible":true,"runtime":true,"target":{"project":"riptide-shooter","map":"hafen"}}}` und prüfe es mit `{"op":"world_verify_export","a":{"dir":"../shooter/public/worlds/hafen"}}`. Danach im Shooter `npm run forma:validate`. Gleiche Revision ergibt byte-identische Dateien; verändere sie nie von Hand.
 - Teste einen frischen Ladevorgang. Dokumentiere fehlende Tests ausdrücklich. Halte die Übergabe kurz.
 
 ```text

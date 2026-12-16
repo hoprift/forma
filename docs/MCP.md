@@ -109,7 +109,7 @@ Die sechs ursprünglichen Tools `assets_search`, `assets_describe`, `assets_vali
 | `world_outline` | ✓ | ✓ | Kompakte Übersicht: eine Zeile je Raum, etwa 5 bis 7 % der Dokumentgröße. |
 | `world_validate` | ✓ | ✓ | Maßstab, Kollisionen, Erreichbarkeit, schwebende Teile, fehlende Assets, Budget. |
 | `world_preview` | ✓ |  | Kontaktbogen-PNG (Iso, Draufsicht, Grundrisse, Augenhöhe, Raum, Kollision). |
-| `world_export` | ✓ |  | Spielpaket `forma.world.pack` in einen Ordner, optional ZIP. |
+| `world_export` | ✓ |  | Spielpaket `forma.world.pack` in einen Ordner, optional ZIP; `out`, `reproducible`, `runtime`, `target` für Spielprojekte. |
 
 Nur im Browser: `library_state`, `assets_meta`, `budgets`, `scene_list`, `scene_get`, `scene_save`, `world_get`, `world_save`.
 
@@ -397,3 +397,22 @@ Das Modell wählt `--claude-model` (Standard `claude-opus-5-5`, $4 / $20 je Mill
 ## Terrain
 
 19 Terrain-Operationen verwenden dieselbe Weltrevision wie die World-Operationen. Die Ultra-Beschreibung gruppiert Namen unter gemeinsamen Präfixen. `terrain_{outline,sample}` steht für `terrain_outline` und `terrain_sample`. Nutze `terrain_batch` mit `expectedRevision` für mehrere Schritte und lade nur benötigte Bilder oder Punkthöhen. [Beispiele und Export](TERRAIN.md).
+
+## Import von Three.js-Maps
+
+`world_import_preview`, `world_import`, `world_import_report`, `world_import_mapping`, `world_reimport`, `world_compare`, `world_dependencies` und `world_verify_export` lesen ein `forma.capture`-JSON (Pfad oder Dokument) und führen selbst keinen Spielcode aus. Die Aufnahme entsteht getrennt mit `npm run capture` in einem isolierten Prozess. Antworten sind kompakt (Zählungen, erste Zeilen, Seiten mit `offset`). [Ablauf, Regeln und Beispiele](IMPORT.md).
+
+
+## Game Bridge
+
+Zehn Ops verbinden Weltrevisionen mit registrierten Spielen: `game_register`, `game_list`, `game_status`, `game_dependencies`, `game_diff`, `game_sync`, `game_validate`, `game_preview` (nur MCP), `game_rollback`, `game_watch`. `project` ist optional (aktives Projekt). Ablauf, Konflikte, Rollback und Live Sync: [GAME-BRIDGE.md](GAME-BRIDGE.md).
+
+```jsonl
+{"op":"game_status","a":{}}
+{"op":"world_edit","a":{"id":"sh-frostwerk","expectedRevision":5,"edits":[{"op":"update","coll":"props","id":"mast-1x2ukt","patch":{"yaw":0.6}}]}}
+{"op":"game_diff","a":{"map":"frostwerk"}}
+{"op":"game_sync","a":{"map":"frostwerk","expectedPinned":5}}
+{"op":"game_rollback","a":{"map":"frostwerk"}}
+```
+
+Tokens je Schritt (`npm run benchmark:game`): Status 123, Prop-Änderung mit Diff 87, Sync 75, Validierung 42 Antwort-Tokens.

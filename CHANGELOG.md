@@ -1,5 +1,31 @@
 # Changelog
 
+## 1.2.0 · 2026-12-16 · Game Bridge, Live Sync und Frostwerk
+
+Abwärtskompatibel: Welten, Assets, Szenen und alle bisherigen Ops bleiben gültig. Keine Asset- oder Weltrevision wurde verändert; neu sind das Asset `sh-frost-sky` und die Welt `sh-frostwerk`.
+
+- **Game Bridge** ([docs/GAME-BRIDGE.md](docs/GAME-BRIDGE.md), `src/game/`): Projektregister `projects.json` mit `${VAR:-standard}`-Pfaden, Status je Map (neueste, gepinnte, exportierte Revision, veraltete und fehlende Assets, Paketzustand), Abhängigkeiten mit Rückwärtssuche, Diff auf Element- und Dateiebene, inkrementeller Sync (nur geänderte Dateien, Prüfung im temporären Ordner, Sicherung, atomarer Tausch, Pin mit Konfliktprüfung, Sperre), Rollback, Validierung mit Re-Export.
+- **Ops** `game_register`, `game_list`, `game_status`, `game_dependencies`, `game_diff`, `game_sync`, `game_validate`, `game_preview`, `game_rollback`, `game_watch`; kompakte Antworten ohne Manifeste oder Meshdaten. `npm run benchmark:game` misst ihre Tokens.
+- **Live Sync** (nur Entwicklung): `npm run live` bzw. der Studio-Dev-Server bedienen `/api/forma-live/` (Server-Sent Events, Live-Pakete in `output/live/`, nur lokal). Pins bleiben unverändert.
+- **Studio:** World → Games mit allen Aktionen der Bridge. Farbfelder im World-Inspector bleiben in ihrem Feld (vorher lag die unsichtbare native Farbauswahl über dem ganzen Fenster und fing Klicks ab).
+- **Import:** Der Recorder erkennt Primitive, deren Vertices nach dem Erzeugen verändert wurden (`PRIMITIVE_EDITED`), und übernimmt sie als Roh-Mesh statt als glatten Block; aufeinanderfolgende solche Teile einer zusammengeführten Geometrie werden ein Mesh mit Vertexfarben. Die Draw-Call-Schätzung zählt Blöcke je Material.
+- **Export:** Blöcke eines Materials mit verschiedenen Farben teilen sich ein Mesh mit Vertexfarben (Frostwerk: 7 → 2 Meshes in `world.glb`); einfarbige Buckets bleiben byte-gleich. `props.glb` enthält keine Weltrevision mehr, damit unveränderte Props beim Sync übersprungen werden (Momiji wurde dafür auf derselben Revision neu synchronisiert, Re-Export byte-identisch).
+- **Riptide:** Frostwerk aus Forma (`sh-frostwerk@5`), Abnahme in 9 Ansichten mit höchstens 0,22 % geänderter Pixel, 104/104 Collider exakt, Bodenhöhen gleich. Momiji unverändert auf `sh-momiji@4`.
+
+## 1.1.0 · 2026-12-16 · Verbindliche Pipeline und Three.js Map Importer
+
+Abwärtskompatibel: Bestehende Welten mit `yaw` und skalarer `scale`, Szenen, Assets und alle bisherigen Ops bleiben gültig. Keine Asset-Revision wurde verändert.
+
+- **Vollständige Transformationen** in `forma.world` (`src/worlds/transform.ts`): Rotation XYZ und Quaternionen, Skalierung je Achse und Spiegelung, Pivot, Gruppen-Hierarchie (`groups`, `parent`), Scher-Erkennung. Gleiche Mathematik in Kit-Compiler, Collidern, Viewport, Gizmo (neu: Skalieren, `S`), Inspector, GLB-Export und Runtime.
+- **Neue Inhalte:** `meshes` (editierbare Meshes, Entwurf), `lights` (eigene Lichter), Blöcke `cone`/`sphere` mit Farbe und Taper, Marker `emitter`, Umgebung mit `background`, `fogColor`, `fogMode`, `presetLights`, `exposure`, Importprotokoll `imports`.
+- **Importer** ([docs/IMPORT.md](docs/IMPORT.md)): `npm run capture` nimmt eine Three.js-Map in einem isolierten Node-Prozess (Permission-Modell) auf; Asset-Erkennung über Forma-ID, Manifeste, dokumentierte Zuordnungen, GLB-Hash, Geometrie-Fingerprint und Kandidaten; editierbare Konvertierung; Bericht; intelligenter Reimport mit Schutz von Forma-Änderungen und Konfliktbericht.
+- **Ops** `world_import_preview`, `world_import`, `world_import_report`, `world_import_mapping`, `world_reimport`, `world_compare`, `world_dependencies`, `world_verify_export`; `world_export` mit `out`, `reproducible` (byte-identische Pakete), `runtime` (liefert `forma-world.js` und `forma-terrain.js` auch bei Welten ohne Gelände mit) und `target` (`{project, map}` im Manifest).
+- **Paketversion 2:** `manifest.json` mit Quelle (`world@revision`, Hash), SHA-256 je Datei, Abhängigkeiten, Collider- und LOD-Angaben; `props.glb` mit Spiegelung, Schatten-Flags und Prop-IDs; `lights.json` mit eigenen Lichtern. Runtime: `loadWorld(..., {verify:true})`, `world.prop(id)`, `world.lights`, Hintergrund und Nebel.
+- **Studio:** Import-Panel im World-Workspace (Import World, Preview, Report, Asset Mapping, Unresolved Assets, History, Reimport, Compare Original), Transform Inspector, Outliner für Gruppen, Meshes und Lichter; die Werkzeugleiste bricht auf schmalen Fenstern um.
+- `npm run capture -- --ref <git-ref>` nimmt einen gesicherten Stand aus Git auf (auch unter Windows mit GNU tar).
+- **Erste Migration:** Riptide Momiji als Welt `sh-momiji` (Revision 4 im Spiel), Pixel-, Collider- und Bewegungsabnahme im Shooter (`MOMIJI.md`, `docs/FORMA-WORKFLOW.md` dort).
+- 9 neue Tests in `tests/import.test.ts` (Transformationen, Schema, Export, Recorder-Isolation, Konvertierung, Reimport, Ops, Gizmo-Bearbeitung).
+
 ## 1.0.0 · Terrain und Landschaften
 
 - World erhält Gelände, Schichten, Pinsel, Texturprojektion, Splines, Wasser, Biome, Bibliotheks-Props, Kameras, Minimap und einen Rundgang.

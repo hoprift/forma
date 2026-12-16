@@ -13,6 +13,7 @@ import { z } from "zod"
 import { FormaError } from "../core/errors"
 import { assetRef, environment, sid, type AssetRef } from "../scenes/schema"
 import { terrainSchema } from "../terrain/schema"
+import { hierarchyIssues } from "./transform"
 
 export const WORLD_FORMAT = "forma.world"
 export const WORLD_VERSION = 1
@@ -26,6 +27,34 @@ const size2 = z.tuple([num.min(0.05).max(2000), num.min(0.05).max(2000)])
 const size3 = z.tuple([num.min(0.01).max(2000), num.min(0.01).max(2000), num.min(0.01).max(2000)])
 export type Vec3 = [number, number, number]
 export type Vec2 = [number, number]
+
+// ---------- Full transforms (1.1.0, all optional; see transform.ts) ----------
+const angle = num.min(-20).max(20)
+const scaleComponent = num.min(-1000).max(1000).refine((v) => Math.abs(v) >= 0.0001, "Scale components must not be 0")
+/** Uniform scale (number) or per-axis [x, y, z]; negative components mirror. */
+export const scaleField = z.union([num.min(0.0001).max(1000), z.tuple([scaleComponent, scaleComponent, scaleComponent])])
+export const quaternion = z.tuple([num.min(-1).max(1), num.min(-1).max(1), num.min(-1).max(1), num.min(-1).max(1)])
+const transformExt = {
+    /** Euler angles in radians, order XYZ. Overrides yaw/pitch/roll. */
+    rotation: z.tuple([angle, angle, angle]).optional(),
+    /** [x, y, z, w]. Overrides rotation and yaw. */
+    quaternion: quaternion.optional(),
+    /** Local point (before scale) that rotation and scale act around; position is where it ends up. */
+    pivot: vec3.optional(),
+    /** Group in world.groups the transform is local to. */
+    parent: sid.optional(),
+}
+/** Origin of an imported element (Three.js map importer): stable key, source and transform hash at import time. */
+export const importInfo = z.object({
+    source: z.string().max(160),
+    key: z.string().max(160),
+    /** Transform hash at import time (transformHash); a different current hash means the element was edited in Forma. */
+    hash: z.string().max(32),
+    /** Source object path or name, for reports. */
+    name: z.string().max(160).optional(),
+})
+export type ImportInfo = z.infer<typeof importInfo>
+export const shadowFlags = z.object({ cast: z.boolean().default(true), receive: z.boolean().default(true) })
 
 /** Material slot name, resolved against DEFAULT_MATERIALS and world.materials. */
 export const matName = z.string().regex(/^[a-z][a-z0-9_]{0,31}$/, "Material names use a-z, 0-9 and _")
@@ -193,8 +222,12 @@ export const kitModule = z.object({
 })
 export type KitModule = z.infer<typeof kitModule>
 
-export const BLOCK_SHAPES = ["box", "cylinder", "ramp", "stairs", "wedge"] as const
-/** Blockout primitive. position = centre of the bottom face. Ramps/stairs/wedges rise towards local -z. */
+export const BLOCK_SHAPES = ["box", "cylinder", "ramp", "stairs", "wedge", "cone", "sphere"] as const
+/**
+ * Blockout primitive. position = centre of the bottom face. Ramps/stairs/wedges rise towards local -z.
+ * cone: cylinder whose top radius is taper x the bottom radius; sphere: ellipsoid filling size.
+ * rotation/quaternion/parent (1.1.0) rotate around the bottom centre.
+ */
 export const block = z.object({
     id: sid,
     name: z.string().trim().max(48).optional(),
@@ -203,10 +236,19 @@ export const block = z.object({
     yaw: num.min(-20).max(20).default(0),
     size: size3,
     material: matName.default("blockout"),
+    /** Colour override (imported vertex colours); the material slot still sets roughness and metalness. */
+    color: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
     steps: z.number().int().min(1).max(200).optional(),
+    taper: num.min(0).max(1).optional(),
+    segments: z.number().int().min(3).max(64).optional(),
     level: z.number().int().min(-10).max(200).optional(),
     collider: z.enum(["auto", "none"]).default("auto"),
     ground: groundLink.optional(),
+    rotation: transformExt.rotation,
+    quaternion: transformExt.quaternion,
+    parent: transformExt.parent,
+    shadow: shadowFlags.optional(),
+    import: importInfo.optional(),
 })
 export type Block = z.infer<typeof block>
 
@@ -256,11 +298,12 @@ export const prop = z.object({
     id: sid,
     kit: z.enum(FURNITURE).optional(),
     ref: assetRef.optional(),
+    name: z.string().trim().max(64).optional(),
     position: vec3,
     yaw: num.min(-20).max(20).default(0),
-    /** Kit furniture: [w, h, d] override. Library assets: uniform scale in scale. */
+    /** Kit furniture: [w, h, d] override. Library assets: scale (number or [x,y,z], 1.1.0). */
     size: size3.optional(),
-    scale: num.min(0.05).max(50).default(1),
+    scale: scaleField.default(1),
     /** Kit furniture: main material slot override. */
     material: matName.optional(),
     room: sid.optional(),
@@ -270,10 +313,91 @@ export const prop = z.object({
     pitch: num.min(-1.5).max(1.5).optional(),
     roll: num.min(-1.5).max(1.5).optional(),
     ground: groundLink.optional(),
+    ...transformExt,
+    /** Shadow flags in the export and the runtime (default: cast and receive). */
+    shadow: shadowFlags.optional(),
+    tags: z.array(z.string().max(32)).max(16).optional(),
+    import: importInfo.optional(),
 })
 export type Prop = z.infer<typeof prop>
 
-export const MARKER_KINDS = ["spawn", "npc", "checkpoint", "interact", "trigger", "item", "waypoint"] as const
+/**
+ * Transform node for hierarchies (1.1.0). Props, blocks, meshes, colliders and other groups name it in parent.
+ * Groups have no geometry of their own.
+ */
+export const group = z.object({
+    id: sid,
+    name: z.string().trim().max(64).optional(),
+    position: vec3.default([0, 0, 0]),
+    yaw: num.min(-20).max(20).default(0),
+    scale: scaleField.default(1),
+    ...transformExt,
+    import: importInfo.optional(),
+})
+export type Group = z.infer<typeof group>
+
+/** Base64 buffers of an editable mesh: positions/normals Float32 xyz, colors Uint8 rgb, index Uint32. */
+export const meshData = z.object({
+    positions: z.string().min(4).max(16_000_000),
+    normals: z.string().max(16_000_000).optional(),
+    colors: z.string().max(8_000_000).optional(),
+    index: z.string().max(16_000_000).optional(),
+})
+/**
+ * Editable mesh (1.1.0): geometry the importer could not rebuild from blocks, modules or library assets. Stays a
+ * draft until a designer replaces or approves it; never a library asset by itself.
+ */
+export const editableMesh = z.object({
+    id: sid,
+    name: z.string().trim().max(64).optional(),
+    /** Recognised kind for reports and later conversion (extrusion, lathe, rock, terrain, unknown ...). */
+    kind: z.string().max(32).default("unknown"),
+    position: vec3.default([0, 0, 0]),
+    yaw: num.min(-20).max(20).default(0),
+    scale: scaleField.default(1),
+    ...transformExt,
+    material: matName.default("blockout"),
+    color: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
+    data: meshData,
+    draft: z.boolean().default(true),
+    level: z.number().int().min(-10).max(200).optional(),
+    collider: z.enum(["none", "box"]).default("none"),
+    shadow: shadowFlags.optional(),
+    import: importInfo.optional(),
+})
+export type EditableMesh = z.infer<typeof editableMesh>
+
+export const LIGHT_KINDS = ["directional", "point", "spot", "hemisphere", "ambient"] as const
+/** Authored static light (1.1.0). position = light position; target for directional and spot lights. */
+export const worldLight = z.object({
+    id: sid,
+    name: z.string().trim().max(64).optional(),
+    kind: z.enum(LIGHT_KINDS),
+    color: z.string().regex(/^#[0-9a-fA-F]{6}$/).default("#ffffff"),
+    /** Hemisphere lights: ground colour. */
+    groundColor: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
+    intensity: num.min(0).max(100000).default(1),
+    position: vec3.default([0, 10, 0]),
+    target: vec3.optional(),
+    distance: num.min(0).max(100000).optional(),
+    decay: num.min(0).max(10).optional(),
+    angle: num.min(0).max(1.58).optional(),
+    penumbra: num.min(0).max(1).optional(),
+    castShadow: z.boolean().default(false),
+    shadow: z
+        .object({
+            mapSize: z.number().int().min(64).max(8192).default(1024),
+            bias: num.min(-1).max(1).default(0),
+            normalBias: num.min(-1).max(1).default(0),
+            camera: z.object({ left: num, right: num, top: num, bottom: num, near: num.min(0), far: num.min(0) }).partial().optional(),
+        })
+        .optional(),
+    import: importInfo.optional(),
+})
+export type WorldLight = z.infer<typeof worldLight>
+
+/** emitter (1.1.0): start data of a dynamic runtime effect (particles, falling leaves); data names effect, asset and seed. */
+export const MARKER_KINDS = ["spawn", "npc", "checkpoint", "interact", "trigger", "item", "waypoint", "emitter"] as const
 export type MarkerKind = (typeof MARKER_KINDS)[number]
 export const marker = z.object({
     id: sid,
@@ -288,6 +412,7 @@ export const marker = z.object({
     tags: z.array(z.string().max(32)).max(16).optional(),
     data: z.record(z.string().max(32), z.union([z.string().max(200), num, z.boolean()])).optional(),
     ground: groundLink.optional(),
+    import: importInfo.optional(),
 })
 export type Marker = z.infer<typeof marker>
 
@@ -301,6 +426,12 @@ export const collider = z.object({
     size: size3,
     trigger: z.boolean().default(false),
     level: z.number().int().min(-10).max(200).optional(),
+    rotation: transformExt.rotation,
+    quaternion: transformExt.quaternion,
+    parent: transformExt.parent,
+    /** Element the collider belongs to (blocking volume of a prop, for reports and reimport). */
+    for: sid.optional(),
+    import: importInfo.optional(),
 })
 export type ManualCollider = z.infer<typeof collider>
 
@@ -349,6 +480,36 @@ export const ground = z.object({
     visible: z.boolean().default(true),
 })
 
+/**
+ * World environment: the scene presets plus (1.1.0) an exact background colour, fog colour/mode and the switch that
+ * replaces the preset lights by world.lights.
+ */
+export const worldEnvironment = environment.extend({
+    background: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
+    fogColor: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
+    fogMode: z.enum(["exp2", "linear"]).optional(),
+    fogNear: num.min(0).optional(),
+    fogFar: num.min(0).optional(),
+    /** false: only world.lights light the world (imported maps); true: preset sun, fill and hemisphere as before. */
+    presetLights: z.boolean().default(true),
+    exposure: num.min(0.05).max(10).optional(),
+})
+export type WorldEnvironment = z.infer<typeof worldEnvironment>
+/** One import or reimport into this world (history, newest last). */
+export const importRecord = z.object({
+    id: sid,
+    at: z.string().max(40),
+    kind: z.enum(["import", "reimport"]),
+    source: z.string().max(160),
+    captureHash: z.string().max(80),
+    /** World revision the import was saved as (0 before saving). */
+    revision: z.number().int().nonnegative(),
+    counts: z.record(z.string().max(32), z.number().int()).default({}),
+    warnings: z.number().int().nonnegative().default(0),
+    note: z.string().max(400).optional(),
+})
+export type ImportRecord = z.infer<typeof importRecord>
+
 export const worldSchema = z.object({
     format: z.literal(WORLD_FORMAT),
     version: z.number().int().min(1).default(WORLD_VERSION),
@@ -360,7 +521,7 @@ export const worldSchema = z.object({
     settings: settings.prefault({}),
     materials: z.record(matName, material).default({}),
     ground: ground.prefault({}),
-    environment: environment.default({ preset: "day", shadows: "low", fog: { enabled: true, density: 0.006 } }),
+    environment: worldEnvironment.prefault({}),
     buildings: z.array(building).max(500).default([]),
     rooms: z.array(room).max(5000).default([]),
     modules: z.array(kitModule).max(20000).default([]),
@@ -369,12 +530,16 @@ export const worldSchema = z.object({
     markers: z.array(marker).max(5000).default([]),
     colliders: z.array(collider).max(5000).default([]),
     connections: z.array(connection).max(5000).default([]),
+    groups: z.array(group).max(20000).default([]),
+    meshes: z.array(editableMesh).max(5000).default([]),
+    lights: z.array(worldLight).max(500).default([]),
+    imports: z.array(importRecord).max(200).default([]),
     /** Optional heightmap terrain (src/terrain/schema.ts). Without it the ground is the flat plane above. */
     terrain: terrainSchema.optional(),
 })
 export type World = z.infer<typeof worldSchema>
-export type Collection = "buildings" | "rooms" | "modules" | "blocks" | "props" | "markers" | "colliders" | "connections"
-export const COLLECTIONS: Collection[] = ["buildings", "rooms", "modules", "blocks", "props", "markers", "colliders", "connections"]
+export type Collection = "buildings" | "rooms" | "modules" | "blocks" | "props" | "markers" | "colliders" | "connections" | "groups" | "meshes" | "lights"
+export const COLLECTIONS: Collection[] = ["buildings", "rooms", "modules", "blocks", "props", "markers", "colliders", "connections", "groups", "meshes", "lights"]
 const ITEM: Record<Collection, z.ZodTypeAny> = {
     buildings: building,
     rooms: room,
@@ -384,12 +549,17 @@ const ITEM: Record<Collection, z.ZodTypeAny> = {
     markers: marker,
     colliders: collider,
     connections: connection,
+    groups: group,
+    meshes: editableMesh,
+    lights: worldLight,
 }
 
 export function parseWorld(input: unknown): World {
     const w = worldSchema.parse(input)
     for (const p of w.props)
         if (!p.kit === !p.ref) throw new FormaError("INVALID", "Prop " + p.id + " needs exactly one of kit or ref")
+    const cycle = hierarchyIssues(w.groups, []).find((x) => x.code === "PARENT_CYCLE")
+    if (cycle) throw new FormaError("INVALID", cycle.message)
     return w
 }
 export function emptyWorld(name = "Untitled world", id = newWorldId()): World {
@@ -478,7 +648,7 @@ export function applyWorldEdits(w: World, edits: WorldEdit[]): World {
             }
         } else if (e.op === "set_settings") Object.assign(next, { settings: settings.parse({ ...next.settings, ...e.settings }) })
         else if (e.op === "set_ground") Object.assign(next, { ground: ground.parse({ ...next.ground, ...e.ground }) })
-        else if (e.op === "set_environment") Object.assign(next, { environment: environment.parse({ ...next.environment, ...e.environment }) })
+        else if (e.op === "set_environment") Object.assign(next, { environment: worldEnvironment.parse({ ...next.environment, ...e.environment }) })
         else if (e.op === "set_material") {
             if (e.material) next.materials[e.name] = e.material
             else delete next.materials[e.name]
@@ -499,6 +669,9 @@ export const PREFIX: Record<Collection, string> = {
     markers: "mk",
     colliders: "c",
     connections: "cx",
+    groups: "g",
+    meshes: "ms",
+    lights: "lt",
 }
 function parseItem(c: Collection, item: unknown): { id: string } {
     const r = ITEM[c].safeParse(item)

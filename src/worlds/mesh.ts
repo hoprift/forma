@@ -9,7 +9,8 @@ import * as T from "three"
 import { CYL_SEGMENTS, type Compiled, type CompiledCollider, type Solid } from "./kit"
 import { mat as materialOf, type World, type Marker, type Vec3 } from "./schema"
 import { parseScene, SCENE_FORMAT, type Scene } from "../scenes/schema"
-import { tiltEuler } from "../terrain/placement"
+import { TransformResolver, decompose } from "./transform"
+import { meshGeometry } from "./meshdata"
 
 const COVER = new Set(["ceiling", "roof"])
 export type WorldMeshInfo = { level: number; material: string; cover: boolean; sources: string[]; faceSource: Uint32Array }
@@ -59,9 +60,37 @@ function localTris(s: Solid, pos: number[], nor: number[]) {
         pushTri(pos, nor, [-x, -y, -z], [-x, -y, z], [-x, y, -z])
         return
     }
-    const n = CYL_SEGMENTS
-    const ring = (yy: number) => Array.from({ length: n }, (_, i) => [Math.cos((i / n) * Math.PI * 2) * x, yy, Math.sin((i / n) * Math.PI * 2) * z] as Vec3)
-    const top = ring(y),
+    const n = s.seg ?? CYL_SEGMENTS
+    if (s.kind === "sphere") {
+        // UV sphere with flat facets: rings from the top pole to the bottom pole.
+        const rings = Math.max(2, Math.round(n / 2))
+        const pt = (i: number, j: number): Vec3 => {
+            const th = (j / rings) * Math.PI,
+                ph = (i / n) * Math.PI * 2
+            return [Math.sin(th) * Math.cos(ph) * x, Math.cos(th) * y, Math.sin(th) * Math.sin(ph) * z]
+        }
+        for (let j = 0; j < rings; j++)
+            for (let i = 0; i < n; i++) {
+                const a = pt(i, j),
+                    b = pt(i + 1, j),
+                    c = pt(i + 1, j + 1),
+                    d = pt(i, j + 1)
+                if (j > 0) pushTri(pos, nor, a, b, d)
+                if (j < rings - 1) pushTri(pos, nor, b, c, d)
+            }
+        return
+    }
+    const k = s.kind === "cone" ? (s.taper ?? 0) : 1
+    const ring = (yy: number, f = 1) => Array.from({ length: n }, (_, i) => [Math.cos((i / n) * Math.PI * 2) * x * f, yy, Math.sin((i / n) * Math.PI * 2) * z * f] as Vec3)
+    if (k < 1e-4) {
+        // Pointed cone.
+        const bot = ring(-y)
+        const apex: Vec3 = [0, y, 0]
+        for (let i = 0; i < n; i++) pushTri(pos, nor, bot[(i + 1) % n], bot[i], apex)
+        for (let i = 1; i < n - 1; i++) pushTri(pos, nor, bot[0], bot[i], bot[i + 1])
+        return
+    }
+    const top = ring(y, k),
         bot = ring(-y)
     for (let i = 0; i < n; i++) {
         const j = (i + 1) % n
@@ -82,14 +111,14 @@ const tmpM = new T.Matrix4(),
 export type BuildOptions = { shadows?: boolean }
 const matCache = new WeakMap<object, Map<string, T.MeshStandardMaterial>>()
 /** Shared materials per world material table (the editor rebuilds geometry often, materials rarely). */
-export function materialFor(w: World, name: string): T.MeshStandardMaterial {
+export function materialFor(w: World, name: string, color?: string, vertexColors = false): T.MeshStandardMaterial {
     let cache = matCache.get(w.materials)
     if (!cache) matCache.set(w.materials, (cache = new Map()))
     const m = materialOf(w, name)
-    const key = name + m.color + m.roughness + m.metalness + m.opacity
+    const key = name + (color ?? m.color) + m.roughness + m.metalness + m.opacity + (vertexColors ? "v" : "")
     let out = cache.get(key)
     if (!out) {
-        out = new T.MeshStandardMaterial({ color: m.color, roughness: m.roughness, metalness: m.metalness, transparent: m.opacity < 1, opacity: m.opacity, depthWrite: m.opacity >= 1, flatShading: true })
+        out = new T.MeshStandardMaterial({ color: vertexColors ? "#ffffff" : (color ?? m.color), vertexColors, roughness: m.roughness, metalness: m.metalness, transparent: m.opacity < 1, opacity: m.opacity, depthWrite: m.opacity >= 1, flatShading: true })
         out.name = name
         cache.set(key, out)
     }
@@ -100,19 +129,22 @@ export function materialFor(w: World, name: string): T.MeshStandardMaterial {
 export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.Group {
     const group = new T.Group()
     group.name = "World geometry"
-    const buckets = new Map<string, { level: number; mat: string; cover: boolean; pos: number[]; nor: number[]; faces: number[]; sources: string[]; srcIndex: Map<string, number> }>()
+    // One bucket per level, material and cover. Blocks with their own colours share it: a bucket with more than one
+    // colour gets vertex colours (one draw call, like a merged mesh) instead of one mesh per colour.
+    const buckets = new Map<string, { level: number; mat: string; colors: Set<string | undefined>; vertexColor: (string | undefined)[]; cover: boolean; pos: number[]; nor: number[]; faces: number[]; sources: string[]; srcIndex: Map<string, number> }>()
     const lp: number[] = [],
         ln: number[] = []
     for (const s of c.solids) {
         const cover = COVER.has(s.role)
         const key = s.level + "|" + s.mat + "|" + (cover ? 1 : 0)
         let b = buckets.get(key)
-        if (!b) buckets.set(key, (b = { level: s.level, mat: s.mat, cover, pos: [], nor: [], faces: [], sources: [], srcIndex: new Map() }))
+        if (!b) buckets.set(key, (b = { level: s.level, mat: s.mat, colors: new Set(), vertexColor: [], cover, pos: [], nor: [], faces: [], sources: [], srcIndex: new Map() }))
+        b.colors.add(s.color)
         lp.length = 0
         ln.length = 0
         localTris(s, lp, ln)
-        tmpE.set(s.tilt ?? 0, s.yaw, 0, "YXZ")
-        tmpQ.setFromEuler(tmpE)
+        if (s.q) tmpQ.set(s.q[0], s.q[1], s.q[2], s.q[3])
+        else tmpQ.setFromEuler(tmpE.set(s.tilt ?? 0, s.yaw, 0, "YXZ"))
         tmpM.compose(tmpV.set(s.c[0], s.c[1], s.c[2]), tmpQ, one)
         tmpN.getNormalMatrix(tmpM)
         const v = new T.Vector3()
@@ -125,15 +157,32 @@ export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.G
         let si = b.srcIndex.get(s.src)
         if (si === undefined) b.srcIndex.set(s.src, (si = b.sources.push(s.src) - 1))
         for (let t = 0; t < lp.length / 9; t++) b.faces.push(si)
+        for (let i = 0; i < lp.length / 3; i++) b.vertexColor.push(s.color)
     }
     for (const b of [...buckets.values()].sort((x, y) => x.level - y.level || x.mat.localeCompare(y.mat))) {
         const g = new T.BufferGeometry()
         g.setAttribute("position", new T.Float32BufferAttribute(b.pos, 3))
         g.setAttribute("normal", new T.Float32BufferAttribute(b.nor, 3))
+        const single = b.colors.size === 1 ? [...b.colors][0] : undefined
+        const mixed = b.colors.size > 1
+        if (mixed) {
+            // Linear vertex colours, as THREE.Color converts the sRGB hex values; blocks without colour use the material's.
+            const base = materialOf(w, b.mat).color
+            const cache = new Map<string | undefined, T.Color>()
+            const col = new Float32Array(b.vertexColor.length * 3)
+            b.vertexColor.forEach((hex, i) => {
+                let c = cache.get(hex)
+                if (!c) cache.set(hex, (c = new T.Color(hex ?? base)))
+                col[i * 3] = c.r
+                col[i * 3 + 1] = c.g
+                col[i * 3 + 2] = c.b
+            })
+            g.setAttribute("color", new T.BufferAttribute(col, 3))
+        }
         g.computeBoundingSphere()
         g.computeBoundingBox()
-        const mesh = new T.Mesh(g, materialFor(w, b.mat))
-        mesh.name = "L" + b.level + "_" + b.mat + (b.cover ? "_cover" : "")
+        const mesh = new T.Mesh(g, materialFor(w, b.mat, single, mixed))
+        mesh.name = "L" + b.level + "_" + b.mat + (single ? "_" + single.slice(1) : "") + (b.cover ? "_cover" : "")
         const info: WorldMeshInfo = { level: b.level, material: b.mat, cover: b.cover, sources: b.sources, faceSource: Uint32Array.from(b.faces) }
         mesh.userData = { world: info }
         mesh.castShadow = !!opts.shadows && b.mat !== "glass"
@@ -192,9 +241,10 @@ export function buildColliders(c: Compiled, filter?: (k: CompiledCollider) => bo
             continue
         }
         const src = k.shape === "cylinder" ? cyl : k.shape === "sphere" || k.shape === "capsule" ? sph : box
-        tmpE.set(k.tilt ?? 0, k.yaw, 0, "YXZ")
+        if (k.q) tmpQ.set(k.q[0], k.q[1], k.q[2], k.q[3])
+        else tmpQ.setFromEuler(tmpE.set(k.tilt ?? 0, k.yaw, 0, "YXZ"))
         const scale = k.shape === "sphere" ? new T.Vector3(k.s[0], k.s[0], k.s[0]) : k.shape === "capsule" ? new T.Vector3(k.s[0], k.s[1] / 2, k.s[0]) : new T.Vector3(...k.s)
-        m.compose(new T.Vector3(...k.c), tmpQ.setFromEuler(tmpE), scale)
+        m.compose(new T.Vector3(...k.c), tmpQ, scale)
         const p = src.getAttribute("position")
         for (let i = 0; i < p.count; i++) {
             v.fromBufferAttribute(p, i).applyMatrix4(m)
@@ -215,7 +265,7 @@ export function buildColliders(c: Compiled, filter?: (k: CompiledCollider) => bo
     sph.dispose()
     return group
 }
-export const MARKER_COLORS: Record<Marker["kind"], number> = { spawn: 0x2fd27a, npc: 0xf2c84b, checkpoint: 0x4ea8ff, interact: 0xc77dff, trigger: 0xffa133, item: 0xff6b6b, waypoint: 0x9aa4b2 }
+export const MARKER_COLORS: Record<Marker["kind"], number> = { spawn: 0x2fd27a, npc: 0xf2c84b, checkpoint: 0x4ea8ff, interact: 0xc77dff, trigger: 0xffa133, item: 0xff6b6b, waypoint: 0x9aa4b2, emitter: 0x7ee0d8 }
 /** Marker gizmos: a coloured pin with a direction arrow; trigger zones as translucent boxes. */
 export function buildMarkers(w: World, height = 1.8): T.Group {
     const group = new T.Group()
@@ -265,16 +315,86 @@ export function playerFigure(p: World["settings"]["player"]): T.Group {
     g.add(body, head, eye, pole, foot)
     return g
 }
-/** Library props as a forma.scene (for SceneContent and the scene GLB export). */
+/**
+ * Library props as a forma.scene (for SceneContent in the editor). Positions, rotations and scales come from the
+ * resolved world matrix (groups, pivots, quaternions). Sheared matrices are approximated here; worldPropsGlb in
+ * export.ts and the runtime use the exact matrices.
+ */
 export function propsScene(w: World): Scene {
+    const tr = new TransformResolver(w.groups)
+    const e = new T.Euler()
     return parseScene({
         format: SCENE_FORMAT,
         id: "world_props",
         name: w.name,
         rules: { collision: false, groundAlign: false },
-        environment: w.environment,
-        instances: w.props.filter((p) => p.ref).map((p) => ({ id: p.id, ref: p.ref, position: p.position, rotation: tiltEuler(p.yaw, p.pitch, p.roll), scale: [p.scale, p.scale, p.scale] })),
+        environment: { preset: w.environment.preset, shadows: w.environment.shadows, fog: w.environment.fog },
+        instances: w.props
+            .filter((p) => p.ref)
+            .map((p) => {
+                const d = decompose(tr.world(p))
+                e.setFromQuaternion(new T.Quaternion(...d.quaternion), "XYZ")
+                return { id: p.id, ref: p.ref, position: d.position, rotation: [e.x, e.y, e.z], scale: d.scale }
+            }),
     })
+}
+/** Editable meshes (world.meshes) as Three.js meshes: one per element, userData.worldMesh = id. */
+export function buildEditableMeshes(w: World, opts: BuildOptions = {}): T.Group {
+    const group = new T.Group()
+    group.name = "Editable meshes"
+    const tr = new TransformResolver(w.groups)
+    for (const m of w.meshes) {
+        const g = meshGeometry(m.data)
+        const mesh = new T.Mesh(g, materialFor(w, m.material, m.color, !!m.data.colors))
+        mesh.name = m.name ?? m.id
+        mesh.matrixAutoUpdate = false
+        mesh.matrix.copy(tr.world(m))
+        mesh.matrixWorldNeedsUpdate = true
+        mesh.userData = { worldMesh: m.id, draft: m.draft, kind: m.kind }
+        mesh.castShadow = !!opts.shadows && m.shadow?.cast !== false
+        mesh.receiveShadow = !!opts.shadows && m.shadow?.receive !== false
+        group.add(mesh)
+    }
+    return group
+}
+/**
+ * Authored lights (world.lights) as Three.js lights, same construction as the runtime (forma-world.js makeLight):
+ * position, target, distance, decay, angle, penumbra and shadow settings. userData.formaLight = id.
+ */
+export function buildWorldLights(w: World, opts: BuildOptions = {}): T.Group {
+    const root = new T.Group()
+    root.name = "World lights"
+    for (const l of w.lights) {
+        const c = new T.Color(l.color)
+        let light: T.Light
+        if (l.kind === "directional") light = new T.DirectionalLight(c, l.intensity)
+        else if (l.kind === "point") light = new T.PointLight(c, l.intensity, l.distance ?? 0, l.decay ?? 2)
+        else if (l.kind === "spot") light = new T.SpotLight(c, l.intensity, l.distance ?? 0, l.angle ?? Math.PI / 3, l.penumbra ?? 0, l.decay ?? 2)
+        else if (l.kind === "hemisphere") light = new T.HemisphereLight(c, new T.Color(l.groundColor ?? "#444444"), l.intensity)
+        else light = new T.AmbientLight(c, l.intensity)
+        light.name = l.name ?? l.id
+        light.userData = { formaLight: l.id }
+        if (l.kind !== "ambient") light.position.set(...l.position)
+        const target = (light as T.DirectionalLight).target
+        if (target) {
+            target.position.set(...(l.target ?? [0, 0, 0]))
+            root.add(target)
+        }
+        const shadow = (light as T.DirectionalLight).shadow as T.LightShadow | undefined
+        if (opts.shadows && l.castShadow && shadow) {
+            light.castShadow = true
+            const s = l.shadow
+            if (s) {
+                shadow.mapSize.set(s.mapSize, s.mapSize)
+                shadow.bias = s.bias
+                shadow.normalBias = s.normalBias
+                if (s.camera) Object.assign(shadow.camera, s.camera)
+            }
+            ;(shadow.camera as T.OrthographicCamera).updateProjectionMatrix()
+        }
+        root.add(light)
+    }
+    return root
 }
 export function disposeObject(o: T.Object3D) {
     o.traverse((x) => {

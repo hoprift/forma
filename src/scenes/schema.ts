@@ -44,13 +44,15 @@ export const group = z.object({
     visible: z.boolean().optional(),
     locked: z.boolean().optional(),
 })
+const scaleAxis = num.min(-1000).max(1000).refine((v) => Math.abs(v) >= 0.001, "Scale components need a magnitude of at least 0.001")
 export const instance = z.object({
     id: sid,
     name: z.string().trim().max(48).optional(),
     ref: assetRef,
     position: vec3.default([0, 0, 0]),
     rotation: vec3.default([0, 0, 0]),
-    scale: z.tuple([num.min(0.001).max(1000), num.min(0.001).max(1000), num.min(0.001).max(1000)]).default([1, 1, 1]),
+    /** Negative components mirror (1.1.0, worlds with mirrored props); magnitudes 0.001 to 1000. */
+    scale: z.tuple([scaleAxis, scaleAxis, scaleAxis]).default([1, 1, 1]),
     layer: sid.default("default"),
     group: sid.optional(),
     hidden: z.boolean().optional(),
