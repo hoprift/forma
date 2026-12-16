@@ -49,6 +49,11 @@ export const captureMaterial = z
         transparent: z.boolean().optional(),
         vertexColors: z.boolean().optional(),
         flatShading: z.boolean().optional(),
+        /** Three.js side: 0 front, 1 back, 2 double. */
+        side: z.number().int().optional(),
+        depthWrite: z.boolean().optional(),
+        /** false: not affected by scene fog. */
+        fog: z.boolean().optional(),
         /** "texture" (file or other texture, not imported) or a recorded canvas texture with its sampling (1.3.0). */
         map: z.union([z.string(), captureMap]).optional(),
         shader: z.string().optional(),

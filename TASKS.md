@@ -234,7 +234,8 @@ Auftrag 2026-12-16. Commits je Phase (P1 7f8ac47, P2 a4d0521, P3 b124d53, P4 und
 - [x] P1 Automatisches Batching im Export: Blöcke je Ebene/Material/Decke mit räumlicher Teilung, Instancing gleicher Meshes ab 8 Kopien, Merge der übrigen, dynamische Elemente getrennt, IDs in `extras`, `world.mesh(id)` in der Runtime; `settings.export`, `world_export {batching}`; `tests/batch.test.ts`
 - [x] P2 `world_performance`: Schätzung und Messung getrennt, Budget, Verursacher, Vorschläge, kompakt; `tests/performance.test.ts`
 - [x] P3 Prozedurale Texturen: Software-Canvas im Recorder, Textur-Assets per SHA-256, Material `texture` mit Weltprojektion, Einbettung in `world.glb`, Ops `texture_*`, Studio-Route; `tests/textures.test.ts`
-- [x] P4 Hafen-Benchmark: 2 366 → 21 Draw Calls (Ziel ≤ 50), off = auto im Bild, Ursachen der Abweichungen zum Original dokumentiert ([docs/PERFORMANCE.md](docs/PERFORMANCE.md#hafen-benchmark-130)); Werkzeug `../shooter/progress/hafen-benchmark.mjs`
+- [x] P4 Hafen-Benchmark: 2 366 → 21 Draw Calls (nach P4b 2 368 → 20) (Ziel ≤ 50), off = auto im Bild, Ursachen der Abweichungen zum Original dokumentiert ([docs/PERFORMANCE.md](docs/PERFORMANCE.md#hafen-benchmark-130)); Werkzeug `../shooter/progress/hafen-benchmark.mjs`
 - Damit erledigt aus der Hafen-Analyse: H2 (Canvas-Texturen). H1 (Polyeder-Blöcke) ist für die Draw Calls nicht mehr nötig: 2 351 Polyeder werden 2 instanzierte Batches. Für die Qualität bleibt die Überarbeitung zu Assets.
-- Offen für die Hafen-Migration: Himmelskuppel (`BackSide`) als Umgebung oder Asset, Ebenen nach unten aufdicken (Rinnen), H3 (dynamische Rückgaben), danach Migration nach Plan oben.
+- [x] P4b Import-Treue: Render-Zustand der Materialien (`unlit`, `side`, `fog`, `depthWrite`), Farbverlaufs-Primitive als Vertexfarben-Meshes, Ebenen hinter der Fläche, Block-Schatten-Flags im Export; Hafen danach 2 368 → 20 Draw Calls und 0–3,6 % Bildabweichung zum Original (vorher 3–28 %); `tests/render-state.test.ts`
+- Offen für die Hafen-Migration: H3 (dynamische Rückgaben wie die Zielscheiben als Marker), danach Migration nach Plan oben.
 

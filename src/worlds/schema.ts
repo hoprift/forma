@@ -77,6 +77,12 @@ export const material = z.object({
     metalness: num.min(0).max(1).default(0),
     opacity: num.min(0.05).max(1).default(1),
     texture: materialTexture.optional(),
+    /** Render state (1.3.0, optional, imported sky domes and backdrops): unlit = no lighting (glTF KHR_materials_unlit), side
+     * "back" = only inner faces (exported with reversed winding), fog false = not fogged, depthWrite false. */
+    unlit: z.boolean().optional(),
+    side: z.enum(["front", "back", "double"]).optional(),
+    fog: z.boolean().optional(),
+    depthWrite: z.boolean().optional(),
 })
 export type Material = z.infer<typeof material>
 /** Built-in palette. A world can override or add slots in world.materials. */

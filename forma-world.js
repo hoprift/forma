@@ -204,6 +204,9 @@ export async function loadWorld(scene, base, options = {}) {
             if (Array.isArray(u.meshes)) u.meshes.forEach((id, index) => meshIndex.set(id, o.isInstancedMesh ? { mesh: o, index, batch: "instanced" } : { mesh: o, batch: "merged" }))
             // Textured materials (Forma 1.3): sharp ground textures at grazing angles (options.anisotropy, default 8).
             if (o.material?.map) o.material.map.anisotropy = options.anisotropy ?? 8
+            // Render state from material extras (Forma 1.3: sky domes and backdrops).
+            if (o.material?.userData?.fog === false) o.material.fog = false
+            if (o.material?.userData?.depthWrite === false) o.material.depthWrite = false
         })
     const authored = []
     if (lightsJson?.authored && options.lights !== false) for (const l of lightsJson.authored) authored.push(makeLight(l, root))

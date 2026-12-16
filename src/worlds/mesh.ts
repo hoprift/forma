@@ -13,7 +13,7 @@ import { TransformResolver, decompose } from "./transform"
 import { meshGeometry } from "./meshdata"
 
 const COVER = new Set(["ceiling", "roof"])
-export type WorldMeshInfo = { level: number; material: string; cover: boolean; sources: string[]; faceSource: Uint32Array; part?: string }
+export type WorldMeshInfo = { level: number; material: string; cover: boolean; sources: string[]; faceSource: Uint32Array; part?: string; sh?: Solid["sh"] }
 
 function pushQuad(pos: number[], nor: number[], a: Vec3, b: Vec3, c: Vec3, d: Vec3) {
     pushTri(pos, nor, a, b, c)
@@ -161,16 +161,19 @@ function viewportTexture(t: MaterialTexture): T.Texture | undefined {
     return tex
 }
 export type BuildOptions = { shadows?: boolean; /** Export: partition per solid index ("#k" chunk, "block:<id>" own node), see batch.ts. */ part?: string[] }
-const matCache = new WeakMap<object, Map<string, T.MeshStandardMaterial>>()
+const matCache = new WeakMap<object, Map<string, T.MeshStandardMaterial | T.MeshBasicMaterial>>()
 /** Shared materials per world material table (the editor rebuilds geometry often, materials rarely). */
-export function materialFor(w: World, name: string, color?: string, vertexColors = false): T.MeshStandardMaterial {
+export function materialFor(w: World, name: string, color?: string, vertexColors = false): T.MeshStandardMaterial | T.MeshBasicMaterial {
     let cache = matCache.get(w.materials)
     if (!cache) matCache.set(w.materials, (cache = new Map()))
     const m = materialOf(w, name)
-    const key = name + (color ?? m.color) + m.roughness + m.metalness + m.opacity + (vertexColors ? "v" : "") + (m.texture ? "|" + m.texture.id + m.texture.wrap : "")
+    const key = name + (color ?? m.color) + m.roughness + m.metalness + m.opacity + (vertexColors ? "v" : "") + (m.texture ? "|" + m.texture.id + m.texture.wrap : "") + "|" + m.unlit + m.side + m.fog + m.depthWrite
     let out = cache.get(key)
     if (!out) {
-        out = new T.MeshStandardMaterial({ color: vertexColors ? "#ffffff" : (color ?? m.color), vertexColors, roughness: m.roughness, metalness: m.metalness, transparent: m.opacity < 1, opacity: m.opacity, depthWrite: m.opacity >= 1, flatShading: true })
+        const common = { color: vertexColors ? "#ffffff" : (color ?? m.color), vertexColors, transparent: m.opacity < 1, opacity: m.opacity, depthWrite: m.depthWrite ?? m.opacity >= 1 }
+        out = m.unlit ? new T.MeshBasicMaterial(common) : new T.MeshStandardMaterial({ ...common, roughness: m.roughness, metalness: m.metalness, flatShading: true })
+        if (m.side) out.side = m.side === "back" ? T.BackSide : m.side === "double" ? T.DoubleSide : T.FrontSide
+        if (m.fog === false) out.fog = false
         if (m.texture) out.map = viewportTexture(m.texture) ?? null
         out.name = name
         cache.set(key, out)
@@ -186,15 +189,16 @@ export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.G
     group.name = "World geometry"
     // One bucket per level, material and cover. Blocks with their own colours share it: a bucket with more than one
     // colour gets vertex colours (one draw call, like a merged mesh) instead of one mesh per colour.
-    const buckets = new Map<string, { part: string; level: number; mat: string; colors: Set<string | undefined>; vertexColor: (string | undefined)[]; cover: boolean; pos: number[]; nor: number[]; faces: number[]; sources: string[]; srcIndex: Map<string, number> }>()
+    const buckets = new Map<string, { part: string; sh?: Solid["sh"]; level: number; mat: string; colors: Set<string | undefined>; vertexColor: (string | undefined)[]; cover: boolean; pos: number[]; nor: number[]; faces: number[]; sources: string[]; srcIndex: Map<string, number> }>()
     const lp: number[] = [],
         ln: number[] = []
     c.solids.forEach((s, si0) => {
         const cover = COVER.has(s.role)
         const part = opts.part?.[si0] ?? ""
-        const key = s.level + "|" + s.mat + "|" + (cover ? 1 : 0) + (part ? "|" + part : "")
+        // Blocks without full shadows (imported water, backdrops) get their own mesh with the right flags.
+        const key = s.level + "|" + s.mat + "|" + (cover ? 1 : 0) + (s.sh ? "|s" + s.sh : "") + (part ? "|" + part : "")
         let b = buckets.get(key)
-        if (!b) buckets.set(key, (b = { part, level: s.level, mat: s.mat, colors: new Set(), vertexColor: [], cover, pos: [], nor: [], faces: [], sources: [], srcIndex: new Map() }))
+        if (!b) buckets.set(key, (b = { part, ...(s.sh ? { sh: s.sh } : {}), level: s.level, mat: s.mat, colors: new Set(), vertexColor: [], cover, pos: [], nor: [], faces: [], sources: [], srcIndex: new Map() }))
         b.colors.add(s.color)
         lp.length = 0
         ln.length = 0
@@ -215,7 +219,7 @@ export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.G
         for (let t = 0; t < lp.length / 9; t++) b.faces.push(si)
         for (let i = 0; i < lp.length / 3; i++) b.vertexColor.push(s.color)
     })
-    for (const b of [...buckets.values()].sort((x, y) => x.level - y.level || x.mat.localeCompare(y.mat) || cmpPart(x.part, y.part))) {
+    for (const b of [...buckets.values()].sort((x, y) => x.level - y.level || x.mat.localeCompare(y.mat) || (x.sh ?? "").localeCompare(y.sh ?? "") || cmpPart(x.part, y.part))) {
         const g = new T.BufferGeometry()
         g.setAttribute("position", new T.Float32BufferAttribute(b.pos, 3))
         g.setAttribute("normal", new T.Float32BufferAttribute(b.nor, 3))
@@ -240,11 +244,11 @@ export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.G
         g.computeBoundingSphere()
         g.computeBoundingBox()
         const mesh = new T.Mesh(g, materialFor(w, b.mat, single, mixed))
-        mesh.name = b.part.startsWith("block:") ? b.part : "L" + b.level + "_" + b.mat + (single ? "_" + single.slice(1) : "") + (b.cover ? "_cover" : "") + b.part
-        const info: WorldMeshInfo = { level: b.level, material: b.mat, cover: b.cover, sources: b.sources, faceSource: Uint32Array.from(b.faces), ...(b.part ? { part: b.part } : {}) }
+        mesh.name = b.part.startsWith("block:") ? b.part : "L" + b.level + "_" + b.mat + (single ? "_" + single.slice(1) : "") + (b.cover ? "_cover" : "") + (b.sh ? "_shadow" + (b.sh === "c" ? "Cast" : b.sh === "r" ? "Receive" : "Off") : "") + b.part
+        const info: WorldMeshInfo = { level: b.level, material: b.mat, cover: b.cover, sources: b.sources, faceSource: Uint32Array.from(b.faces), ...(b.part ? { part: b.part } : {}), ...(b.sh ? { sh: b.sh } : {}) }
         mesh.userData = { world: info }
-        mesh.castShadow = !!opts.shadows && b.mat !== "glass"
-        mesh.receiveShadow = !!opts.shadows
+        mesh.castShadow = !!opts.shadows && b.mat !== "glass" && (!b.sh || b.sh === "c")
+        mesh.receiveShadow = !!opts.shadows && (!b.sh || b.sh === "r")
         group.add(mesh)
     }
     return group

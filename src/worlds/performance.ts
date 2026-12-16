@@ -142,7 +142,7 @@ function suggest(w: World, c: Compiled, plan: BatchPlan, est: PerfReport["estima
     const seen = new Set<string>()
     for (const a of mats) {
         if (seen.has(a.n)) continue
-        const similar = mats.filter((b) => !seen.has(b.n) && b.m.opacity === a.m.opacity && Math.abs(b.m.roughness - a.m.roughness) <= 0.05 && Math.abs(b.m.metalness - a.m.metalness) <= 0.05 && b.m.color === a.m.color && !(b.m as { texture?: unknown }).texture && !(a.m as { texture?: unknown }).texture)
+        const similar = mats.filter((b) => !seen.has(b.n) && b.m.opacity === a.m.opacity && Math.abs(b.m.roughness - a.m.roughness) <= 0.05 && Math.abs(b.m.metalness - a.m.metalness) <= 0.05 && b.m.color === a.m.color && !!b.m.unlit === !!a.m.unlit && b.m.side === a.m.side && b.m.fog === a.m.fog && !(b.m as { texture?: unknown }).texture && !(a.m as { texture?: unknown }).texture)
         if (similar.length < 2) continue
         similar.forEach((b) => seen.add(b.n))
         const names = similar.map((b) => b.n)

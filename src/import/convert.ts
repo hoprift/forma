@@ -215,17 +215,26 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
     const info = (key: string, hash: string, name?: string): ImportInfo => ({ source, key, hash, ...(name ? { name: name.slice(0, 160) } : {}) })
 
     // ---------- Materials: one slot per distinct roughness/metalness/opacity, colours per element ----------
-    const matSlots = new Map<string, { name: string; color: string; roughness: number; metalness: number; uses: number }>()
+    type RenderState = { unlit?: true; side?: "back" | "double"; fog?: false; depthWrite?: false }
+    const matSlots = new Map<string, { name: string; color: string; roughness: number; metalness: number; uses: number; state?: RenderState }>()
     const slotFor = (mid: unknown) => {
         const m = typeof mid === "number" ? cap.materials[mid] : undefined
         const rough = r6(m?.roughness ?? 0.9),
             metal = r6(m?.metalness ?? 0),
             opacity = m?.transparent ? r6(m?.opacity ?? 1) : 1
-        const key = rough + "|" + metal + "|" + opacity
+        // Render state (1.3.0): unlit (MeshBasicMaterial), back or double side, no fog, no depth writes (sky domes).
+        const state: RenderState = {
+            ...(m?.type === "MeshBasicMaterial" ? { unlit: true as const } : {}),
+            ...(m?.side === 1 ? { side: "back" as const } : m?.side === 2 ? { side: "double" as const } : {}),
+            ...(m?.fog === false ? { fog: false as const } : {}),
+            ...(m?.depthWrite === false && !m?.transparent ? { depthWrite: false as const } : {}),
+        }
+        const stateKey = Object.keys(state).length ? "|" + JSON.stringify(state) : ""
+        const key = rough + "|" + metal + "|" + opacity + stateKey
         let s = matSlots.get(key)
-        if (!s) matSlots.set(key, (s = { name: "imp_" + (matSlots.size + 1), color: m?.color ?? "#ffffff", roughness: rough, metalness: metal, uses: 0 }))
+        if (!s) matSlots.set(key, (s = { name: "imp_" + (matSlots.size + 1), color: m?.color ?? "#ffffff", roughness: rough, metalness: metal, uses: 0, ...(stateKey ? { state } : {}) }))
         s.uses++
-        if (opacity < 1) world.materials[s.name] = { color: s.color, roughness: rough, metalness: metal, opacity: Math.max(0.05, opacity) }
+        if (opacity < 1) world.materials[s.name] = { color: s.color, roughness: rough, metalness: metal, opacity: Math.max(0.05, opacity), ...s.state }
         return { slot: s.name, color: m && !m.vertexColors ? m.color : undefined, material: m }
     }
 
@@ -247,7 +256,7 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
             const src = matSlots.get([...matSlots.keys()].find((k) => matSlots.get(k)!.name === base)!)!
             name = "imp_" + (matSlots.size + texSlots.size + 1) + "_tex"
             texSlots.set(key, name)
-            world.materials[name] = { color: src.color, roughness: src.roughness, metalness: src.metalness, opacity: world.materials[base]?.opacity ?? 1, texture: tex }
+            world.materials[name] = { color: src.color, roughness: src.roughness, metalness: src.metalness, opacity: world.materials[base]?.opacity ?? 1, ...src.state, texture: tex }
         }
         let u = texUse.get(t.sha256)
         if (!u) texUse.set(t.sha256, (u = { id: t.sha256, width: t.width, height: t.height, slots: new Set() }))
@@ -358,10 +367,12 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
                 // A plane becomes a thin box lying in the plane's XY; rotate so its thin axis is local y.
                 shape = "box"
                 size = [n("width", 1) * s[0], 0.02, n("height", 1) * s[1]]
+                // Local y is now the plane's back (-z): the box starts at the face and grows behind it, so the
+                // visible surface stays where it was (a centred box raised floors by 1 cm and hid details on them).
                 local.multiply(new T.Matrix4().makeRotationX(-Math.PI / 2))
-                half = 0.01
+                half = 0
                 blockName = blockName ?? "plane"
-                deviations.push({ id: "", kind: "approximation", message: "Plane at " + key + " imported as 2 cm box" })
+                deviations.push({ id: "", kind: "approximation", message: "Plane at " + key + " imported as 2 cm box behind its face" })
             } else if (type === "CylinderGeometry" && full("thetaLength", Math.PI * 2) && !params.openEnded) {
                 const rt = n("radiusTop", 1),
                     rb = n("radiusBottom", 1)
@@ -661,7 +672,7 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
         if (lights.some((l) => l.castShadow)) env.shadows = lights.some((l) => (l.shadow?.mapSize ?? 0) >= 2048) ? "high" : "low"
     }
     world.environment = env
-    for (const s of matSlots.values()) if (!world.materials[s.name]) world.materials[s.name] = { color: s.color, roughness: s.roughness, metalness: s.metalness, opacity: 1 }
+    for (const s of matSlots.values()) if (!world.materials[s.name]) world.materials[s.name] = { color: s.color, roughness: s.roughness, metalness: s.metalness, opacity: 1, ...s.state }
 
     // Merge into the world (base: replace imported elements of the same source; keep everything else).
     const fromSource = (x: { import?: ImportInfo }) => x.import?.source === source

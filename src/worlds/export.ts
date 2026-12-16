@@ -63,12 +63,14 @@ export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPl
     ensureFileReader()
     const root = new T.Group()
     root.name = w.name
-    const geo = buildSolids(w, c, { part: plan.solidPart })
+    const geo = buildSolids(w, c, { part: plan.solidPart, shadows: true })
     // glTF extras: level and material only (the picking tables stay in the editor); chunks and dynamic blocks say so.
     for (const m of geo.children) {
-        const info = m.userData.world as { level: number; material: string; cover: boolean; part?: string }
+        const info = m.userData.world as { level: number; material: string; cover: boolean; part?: string; sh?: string }
         const dyn = info.part?.startsWith("block:") ? info.part.slice(6) : undefined
-        m.userData = { level: info.level, material: info.material, ...(info.cover ? { cover: true } : {}), ...(dyn ? { block: dyn, dynamic: true } : info.part ? { chunk: Number(info.part.slice(1)) } : {}) }
+        const mesh = m as T.Mesh
+        const sh = info.sh ? { cast: mesh.castShadow, receive: mesh.receiveShadow } : {}
+        m.userData = { level: info.level, material: info.material, ...(info.cover ? { cover: true } : {}), ...(dyn ? { block: dyn, dynamic: true } : info.part ? { chunk: Number(info.part.slice(1)) } : {}), ...sh }
     }
     root.add(geo)
     if (w.meshes.length) {
@@ -109,6 +111,24 @@ export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPl
         markers.add(o)
     }
     if (markers.children.length) root.add(markers)
+    // Render state glTF cannot express directly (1.3.0): back faces become front faces with reversed winding;
+    // fog and depthWrite travel as material extras that forma-world.js applies. Materials are cloned, never mutated.
+    const states = new Map<T.Material, T.Material>()
+    const flippedGeo = new Set<T.BufferGeometry>()
+    root.traverse((o) => {
+        const mesh = o as T.Mesh
+        const mat = mesh.material as (T.Material & { fog?: boolean }) | undefined
+        if (!mesh.isMesh || !mat || Array.isArray(mat) || (mat.side !== T.BackSide && mat.fog !== false && !(mat.depthWrite === false && !mat.transparent))) return
+        if (mat.side === T.BackSide && !flippedGeo.has(mesh.geometry)) flippedGeo.add(reverseWinding(mesh.geometry))
+        let out = states.get(mat)
+        if (!out) {
+            out = mat.clone()
+            out.side = mat.side === T.BackSide ? T.FrontSide : mat.side
+            out.userData = { ...(mat.fog === false ? { fog: false } : {}), ...(mat.depthWrite === false && !mat.transparent ? { depthWrite: false } : {}) }
+            states.set(mat, out)
+        }
+        mesh.material = out
+    })
     // glTF images are not flipped (v down); the world projection follows Three.js (v up).
     root.traverse((o) => {
         const uv = (o as T.Mesh).geometry?.getAttribute("uv") as T.BufferAttribute | undefined
@@ -128,6 +148,37 @@ export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPl
     } finally {
         root.traverse((o) => (o as T.Mesh).geometry?.dispose())
     }
+}
+/** Same surface seen from the other side: reversed triangle order and negated normals (instancing is kept). */
+function reverseWinding(g: T.BufferGeometry): T.BufferGeometry {
+    const out = g
+    if (out.index) {
+        const ix = out.index.array
+        for (let i = 0; i < ix.length; i += 3) {
+            const t = ix[i + 1]
+            ix[i + 1] = ix[i + 2]
+            ix[i + 2] = t
+        }
+        out.index.needsUpdate = true
+    } else {
+        for (const attr of Object.values(out.attributes) as T.BufferAttribute[]) {
+            const n = attr.itemSize,
+                a = attr.array
+            for (let v = 0; v + 2 < attr.count; v += 3)
+                for (let k = 0; k < n; k++) {
+                    const t = a[(v + 1) * n + k]
+                    a[(v + 1) * n + k] = a[(v + 2) * n + k]
+                    a[(v + 2) * n + k] = t
+                }
+            attr.needsUpdate = true
+        }
+    }
+    const nor = out.getAttribute("normal") as T.BufferAttribute | undefined
+    if (nor) {
+        for (let i = 0; i < nor.array.length; i++) nor.array[i] = -nor.array[i]
+        nor.needsUpdate = true
+    }
+    return out
 }
 export type PackOptions = CompileOptions & {
     entries: Entry[]

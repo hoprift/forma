@@ -40,7 +40,7 @@ Ein dokumentierter Treffer wird per Fingerprint bestätigt (`verified`); passt e
 | Quelle | Ergebnis in `forma.world` |
 | --- | --- |
 | GLB-Instanz eines erkannten Assets | `props[]` mit `ref {asset, mode:"pinned", revision}`, exakte Transformation, `collider:"none"` (Collider kommen aus der Quelle) |
-| Box, Ebene (2 cm), Zylinder, Kegel (Taper, Umkehrung), Kugel | `blocks[]` mit Farbe, Material-Slot, voller Rotation |
+| Box, Ebene (2 cm hinter der Fläche), Zylinder, Kegel (Taper, Umkehrung), Kugel | `blocks[]` mit Farbe, Material-Slot, voller Rotation |
 | andere Grundkörper (Torus, Polyeder, Lathe, Extrude …) und Rohgeometrie | `meshes[]` (editierbares Mesh, `draft: true`, Art wie `rock`, `extrusion`) |
 | zusammengeführtes Mesh | eine `groups[]`-Gruppe mit den zurückgewonnenen Blöcken plus Rest-Mesh; aufeinanderfolgende veränderte Grundkörper (`PRIMITIVE_EDITED`) werden ein Roh-Mesh mit Vertexfarben |
 | Three.js-Gruppen mit Transformation | `groups[]` (Hierarchie, Pivot, Skalierung je Achse) |
@@ -123,7 +123,8 @@ Der Viewport zeigt editierbare Meshes, Gruppen, eigene Lichter, Hintergrund und 
 ## Grenzen
 
 - Canvas-Texturen werden auf Grundkörpern übernommen. Auf Roh- und Teil-Merge-Geometrie gibt es nur die Warnung `TEXTURE_RAW`. `fillText`, Muster, Clipping und Strichmuster rastert der Recorder nicht (`CANVAS_UNSUPPORTED`). Bilddatei-Texturen und Laufzeit-Shader bleiben Laufzeitcode und werden im Bericht genannt.
-- Himmelskuppeln (`BackSide`, unbeleuchtet) werden normale Blöcke und sind von innen unsichtbar (Hafen-Benchmark, [PERFORMANCE.md](PERFORMANCE.md#hafen-benchmark-130)).
+- Grundkörper mit Farbverlauf (z. B. Himmelskuppeln) werden Roh-Meshes mit Vertexfarben (`PRIMITIVE_COLORS`). Unbeleuchtete Materialien, Rückseiten, `fog: false` und `depthWrite: false` bleiben als Materialfelder erhalten ([WORLDS.md](WORLDS.md#texturen)).
+- Dynamische Rückgaben (`DYNAMIC_RESULT`) werden gemeldet. Ihre Meshes stehen aber noch statisch in der Welt, z. B. die Hafen-Zielscheiben. Marker dafür sind offen.
 - `Points`, `Line`, `Sprite` und Skinned Meshes werden als „unsupported“ gemeldet und nicht importiert.
 - Teilweise zusammengeführte Meshes (`MERGE_PARTIAL`) behalten den nicht zurückgewinnbaren Rest als Entwurfs-Mesh; viele Einzel-Meshes ergeben viele Draw Calls (Hafen: 2 353 Felsen). Abhilfe in Forma: ein Fels-Asset modellieren oder Entwürfe zu Bibliotheks-Assets überarbeiten.
 - Der Recorder braucht Node ≥ 22.13 (stabiles Permission-Modell) und den Three.js-Build des Spiels.

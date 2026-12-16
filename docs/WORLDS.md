@@ -139,6 +139,13 @@ world_performance {id, measure?: true, detail?: true, batching?: "off", max?: 5}
 
 Ein Material kann eine Textur tragen: `set_material {name, material:{color, …, texture:{id, tile:[u,v], offset:[u,v], wrap, anisotropy}}}`. `id` ist der SHA-256 eines Textur-Assets (`texture_list`, `texture_import`). Die Abbildung ist eine Weltprojektion: Flächen nach ±y verwenden (x, −z), Flächen nach ±x (∓z, y), Flächen nach ±z (±x, y), jeweils geteilt durch `tile` in Metern plus `offset`. Der Export schreibt UVs und bettet die PNG in `world.glb` ein. Fehlt eine Textur, wird untexturiert exportiert und `world_export` meldet es in `notes`.
 
+Render-Zustand (optional, vor allem für importierte Himmelskuppeln und Kulissen):
+- `unlit: true`: unbeleuchtet, als `KHR_materials_unlit` exportiert.
+- `side: "back"|"double"`: Rückseiten werden mit umgekehrter Dreiecksreihenfolge exportiert.
+- `fog: false` und `depthWrite: false`: als Material-Extras exportiert, `forma-world.js` setzt sie.
+
+Blöcke mit `shadow {cast, receive}` erhalten im Export ein eigenes Mesh mit diesen Flags.
+
 ## Grenzen
 
 - Räume sind achsparallele Rechtecke. Schräge Wände und runde Räume gehen nur über Module und Blöcke.

@@ -42,7 +42,7 @@ export type BatchPlan = {
 }
 
 const COVER = new Set(["ceiling", "roof"])
-export const solidBucket = (s: Solid) => s.level + "|" + s.mat + "|" + (COVER.has(s.role) ? 1 : 0)
+export const solidBucket = (s: Solid) => s.level + "|" + s.mat + "|" + (COVER.has(s.role) ? 1 : 0) + (s.sh ? "|s" + s.sh : "")
 
 /** Element IDs that markers name in data.block / data.mesh (string or list): animated at runtime, never batched. */
 function markerTargets(w: World, key: "block" | "mesh"): Set<string> {

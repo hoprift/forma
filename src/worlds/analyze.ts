@@ -404,7 +404,7 @@ export function validateWorld(w: World, opts: ValidateOptions = {}, compiled?: C
 }
 /** Draw calls as built by mesh.ts: one merged mesh per level and material, plus one per library asset. */
 export function statsOf(w: World, c: Compiled, opts: ValidateOptions = {}): Stats {
-    const groups = new Set(c.solids.map((s: Solid) => s.level + ":" + s.mat))
+    const groups = new Set(c.solids.map((s: Solid) => s.level + ":" + s.mat + (s.sh ?? "")))
     const lib = w.props.filter((p) => !p.kit)
     const libKinds = new Set(lib.map((p) => p.ref!.asset + "@" + (p.ref!.revision ?? p.ref!.mode)))
     const libTris = lib.reduce((s, p) => s + (opts.propTriangles?.(p) ?? 0), 0)

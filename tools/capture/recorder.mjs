@@ -163,6 +163,7 @@ function materialFacts(m) {
     const f = { id, type: m.type, name: m.name || undefined }
     if (m.color) f.color = hex(m.color)
     for (const k of ["roughness", "metalness", "opacity", "transparent", "vertexColors", "flatShading", "side", "depthWrite"]) if (m[k] !== undefined) f[k] = m[k]
+    if (m.fog === false) f.fog = false
     if (m.emissive && m.emissive.getHex()) f.emissive = hex(m.emissive)
     if (m.map) {
         const t = m.map
@@ -204,6 +205,12 @@ function rebuildsExactly(g) {
 }
 // Primitives Forma rebuilds exactly from type and parameters; others (Extrude, Lathe, Shape, Tube ...) need raw data.
 const REGENERABLE = new Set(["BoxGeometry", "CylinderGeometry", "ConeGeometry", "SphereGeometry", "PlaneGeometry", "CircleGeometry", "RingGeometry", "TorusGeometry", "TorusKnotGeometry", "DodecahedronGeometry", "IcosahedronGeometry", "OctahedronGeometry", "TetrahedronGeometry", "PolyhedronGeometry", "CapsuleGeometry"])
+function uniformColors(g) {
+    const C = g.attributes.color
+    if (!C) return true
+    for (let i = 1; i < C.count; i++) for (let k = 0; k < 3; k++) if (Math.abs(C.getComponent(i, k) - C.getComponent(0, k)) > 0.5 / 255) return false
+    return true
+}
 function rawData(g) {
     const P = g.attributes.position.array
     const C = g.attributes.color
@@ -272,6 +279,10 @@ function geometryRecord(g) {
     const rec = { id, ...geometryFacts(g) }
     if (g.userData.__formaPrim && !rebuildsExactly(g)) {
         warn("PRIMITIVE_EDITED", "Geometry " + id + " (" + g.userData.__formaPrim.type + ") was edited after construction; imported as raw mesh")
+        if (g.attributes.position) rec.data = rawData(g)
+    } else if (g.userData.__formaPrim && !uniformColors(g)) {
+        // A primitive with a colour gradient (e.g. a sky dome): the colours are data, so it is kept as a raw mesh.
+        warn("PRIMITIVE_COLORS", "Geometry " + id + " (" + g.userData.__formaPrim.type + ") has per-vertex colours; imported as raw mesh with vertex colours")
         if (g.attributes.position) rec.data = rawData(g)
     } else if (g.userData.__formaPrim) {
         rec.primitive = { ...g.userData.__formaPrim, matrix: g.userData.__formaXf ?? null }

@@ -44,7 +44,8 @@ export type Role =
  * q (1.1.0): full rotation, overrides yaw/tilt. taper: cone top radius / bottom radius. seg: round segments.
  * color: imported colour override of the material slot. shadow: cast/receive flags of imported elements.
  */
-export type Solid = { kind: SolidKind; c: Vec3; s: Vec3; yaw: number; tilt?: number; q?: Quat; taper?: number; seg?: number; color?: string; mat: string; src: string; level: number; role: Role }
+/** sh: shadow flags when not both on (imported blocks): "c" cast only, "r" receive only, "-" neither. */
+export type Solid = { kind: SolidKind; c: Vec3; s: Vec3; yaw: number; tilt?: number; q?: Quat; taper?: number; seg?: number; color?: string; mat: string; src: string; level: number; role: Role; sh?: "c" | "r" | "-" }
 export type ColliderShape = "box" | "convex" | "cylinder" | "sphere" | "capsule"
 export type CompiledCollider = {
     id: string
@@ -408,7 +409,8 @@ const BLOCK_KIND: Record<Block["shape"], SolidKind> = { box: "box", cylinder: "c
 function compileBlock(b: Block, out: Solid[], tr: TransformResolver) {
     let [W, H, D] = b.size
     const level = b.level ?? 0
-    const extra = { ...(b.taper !== undefined ? { taper: b.taper } : {}), ...(b.segments ? { seg: b.segments } : {}), ...(b.color ? { color: b.color } : {}) }
+    const sh = b.shadow && !(b.shadow.cast && b.shadow.receive) ? ((b.shadow.cast ? "c" : b.shadow.receive ? "r" : "-") as Solid["sh"]) : undefined
+    const extra = { ...(b.taper !== undefined ? { taper: b.taper } : {}), ...(b.segments ? { seg: b.segments } : {}), ...(b.color ? { color: b.color } : {}), ...(sh ? { sh } : {}) }
     if (b.rotation || b.quaternion || b.parent) {
         // Full transform: rotate around the bottom centre, parent groups may scale.
         const m = tr.world({ position: b.position, yaw: b.yaw, rotation: b.rotation, quaternion: b.quaternion, parent: b.parent })
