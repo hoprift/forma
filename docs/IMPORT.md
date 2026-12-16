@@ -20,7 +20,7 @@ npm run --silent capture -- --project ../shooter --map momiji [--ref forma-pre-m
 - **Vor dem Batching:** `BufferGeometry.applyMatrix4`, `setAttribute`, `toNonIndexed` und `mergeGeometries` werden mitprotokolliert. Zusammengeführte Meshes werden in ihre Grundkörper zurückzerlegt (Abgleich der Positionspuffer), mit Stückfarbe. Jeder erkannte Grundkörper wird aus Typ, Parametern und Matrix nachgebaut und mit den tatsächlichen Vertices verglichen. Wurden sie nach dem Erzeugen verändert (`setXYZ`, Rauschen, Biegen, wie bei den Frostwerk-Bergen), meldet der Recorder `PRIMITIVE_EDITED` und übernimmt den Bereich als Rohdaten statt als glatten Grundkörper.
 - **Dynamik:** Gibt ein Schritt eine Update-Funktion zurück (z. B. fallende Blätter), ruft der Recorder sie zu `samples` (Sekunden) auf und markiert alles, was sich bewegt, als dynamisch. Dynamische Objekte werden nicht als statische Geometrie importiert, sondern im Bericht gelistet.
 
-Format: `forma.capture` (zod-Schema in `src/import/capture.ts`). Statistik und Warnungen (`CANVAS_TEXTURE`, `DYNAMIC_RESULT`, `MERGE_PARTIAL`, `PRIMITIVE_EDITED` …) stehen im Dokument.
+Format: `forma.capture` (zod-Schema in `src/import/capture.ts`). Canvas-Elemente rastert der Recorder in Software (`tools/capture/canvas2d.mjs`); Canvas-Maps der Materialien landen als PNG mit SHA-256 in `textures`. Statistik und Warnungen (`CANVAS_UNSUPPORTED`, `CANVAS_UNUSED`, `DYNAMIC_RESULT`, `MERGE_PARTIAL`, `PRIMITIVE_EDITED` …) stehen im Dokument.
 
 ## 2. Asset-Erkennung
 
@@ -46,7 +46,8 @@ Ein dokumentierter Treffer wird per Fingerprint bestätigt (`verified`); passt e
 | Three.js-Gruppen mit Transformation | `groups[]` (Hierarchie, Pivot, Skalierung je Achse) |
 | `solid(...)`/`box(...)` | `colliders[]` (Name = Aufrufstelle) |
 | Lichter, Nebel, Hintergrund, Schatten | `lights[]`, `environment {background, fogColor, fogMode, fog.density, presetLights:false, shadows}` |
-| Laufzeit-Shader, Canvas-Texturen, dynamische Objekte | Bericht (`runtimeMaterials`, `dynamic`, Warnungen) |
+| Canvas-Textur auf einem Grundkörper | Textur-Asset (content-adressiert, dedupliziert) und Material-Slot `imp_N_tex` mit angepasster Weltprojektion; Bericht `textures`, `TEXTURE_APPROX` bei gedrehten Maps oder mehreren Flächen |
+| Laufzeit-Shader, Bilddatei-Texturen, dynamische Objekte | Bericht (`runtimeMaterials`, `dynamic`, Warnungen `TEXTURE`) |
 
 Nichts wird zu einem einzigen Mesh verschmolzen; erst der Export bündelt Blöcke eines Materials (verschiedene Farben als Vertexfarben) zu einem Mesh je Ebene. Wiederholungen, Wände, Böden, Stufen und Dächer werden im Bericht klassifiziert (`classified`, `repeated`). IDs sind stabil (`<kurzname>-<hash6>` aus Quelle und Objektpfad); jedes Element trägt `import {source, key, hash}`.
 
@@ -121,7 +122,8 @@ Der Viewport zeigt editierbare Meshes, Gruppen, eigene Lichter, Hintergrund und 
 
 ## Grenzen
 
-- Canvas-Texturen werden nicht übernommen (Warnung); Laufzeit-Shader bleiben Laufzeitcode und werden im Bericht genannt.
+- Canvas-Texturen werden auf Grundkörpern übernommen. Auf Roh- und Teil-Merge-Geometrie gibt es nur die Warnung `TEXTURE_RAW`. `fillText`, Muster, Clipping und Strichmuster rastert der Recorder nicht (`CANVAS_UNSUPPORTED`). Bilddatei-Texturen und Laufzeit-Shader bleiben Laufzeitcode und werden im Bericht genannt.
+- Himmelskuppeln (`BackSide`, unbeleuchtet) werden normale Blöcke und sind von innen unsichtbar (Hafen-Benchmark, [PERFORMANCE.md](PERFORMANCE.md#hafen-benchmark-130)).
 - `Points`, `Line`, `Sprite` und Skinned Meshes werden als „unsupported“ gemeldet und nicht importiert.
 - Teilweise zusammengeführte Meshes (`MERGE_PARTIAL`) behalten den nicht zurückgewinnbaren Rest als Entwurfs-Mesh; viele Einzel-Meshes ergeben viele Draw Calls (Hafen: 2 353 Felsen). Abhilfe in Forma: ein Fels-Asset modellieren oder Entwürfe zu Bibliotheks-Assets überarbeiten.
 - Der Recorder braucht Node ≥ 22.13 (stabiles Permission-Modell) und den Three.js-Build des Spiels.

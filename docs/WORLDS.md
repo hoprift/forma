@@ -114,6 +114,31 @@ Die Erreichbarkeit nutzt einen Navigationsgraphen aus Türen, Durchgängen, offe
 
 Collider sind physik-neutral beschrieben und lassen sich direkt in Rapier oder eine andere Engine übernehmen.
 
+### Automatisches Batching (1.3.0)
+
+Der Export bündelt die Geometrie selbst, Agents und Spiele optimieren nicht von Hand:
+
+- **Blöcke:** ein Mesh je Ebene, Material und Deckenflag (Farben als Vertexfarben). Bündel über 16 384 Dreiecke werden räumlich geteilt (Median-Split entlang der längeren Achse, höchstens 32 m, Tiefe 3), damit Frustum Culling greift. Knoten heißen `L<ebene>_<material>#<n>`; `extras.chunk` nennt den Teil.
+- **Meshes:** gleiche Geometrie mit gleichem Material, Schatten und Spiegelung ab 8 Kopien (`instanceMin`) → `InstancedMesh` mit Instanzfarben (`batch:instanced:<material>:<n>`, `extras.meshes` = IDs je Instanz). Übrige Meshes je Material und Schatten zusammengeführt (`batch:merged:…`), Einzelstücke bleiben `mesh:<id>`. Texturierte Meshes werden zusammengeführt statt instanziert, weil die Weltprojektion je Kopie andere UVs ergibt.
+- **Dynamisch:** `dynamic: true` an Block oder Mesh, oder Ziel eines Markers mit `data.block`/`data.mesh` → eigener Knoten (`extras.dynamic`), nie gebündelt.
+- **Steuerung:** `settings.export {batching: "auto"|"off", instanceMin, chunkTriangles}` im Dokument, `world_export {batching}` für Vergleiche. Das Manifest nennt `export.batching` nur, wenn das Batching etwas verändert hat.
+
+Im Studio bleibt jedes Element einzeln auswählbar und editierbar. Das Batching entsteht erst beim Export. Im Spiel liefert `world.mesh(id)` das Mesh, bei Instanzen mit `index` und `matrix`.
+
+### Leistung prüfen · `world_performance`
+
+```
+world_performance {id, measure?: true, detail?: true, batching?: "off", max?: 5}
+→ {estimate:{drawCalls, world, props, triangles, materials, instances, textures, gpuMB}, measured?, budget:["21/400",…],
+   top:[[kind, name, drawCalls, triangles, instances?]], suggestions:[[code, text]], more}
+```
+
+`estimate` wird aus dem Dokument berechnet, `measured` (nur mit `measure`) aus den exportierten GLB-Dateien. Vorschläge: `BATCHING_OFF`, `OVER_BUDGET_*`, `SIMILAR_MATERIALS`, `NEAR_INSTANCING`, `DRAFT_MESHES`, `UNBATCHED_MESHES`, `MANY_DYNAMIC`, `HEAVY_PROP`, `LARGE_NODE`, `TRANSPARENT`, `TEXTURE_MEMORY`.
+
+### Texturen
+
+Ein Material kann eine Textur tragen: `set_material {name, material:{color, …, texture:{id, tile:[u,v], offset:[u,v], wrap, anisotropy}}}`. `id` ist der SHA-256 eines Textur-Assets (`texture_list`, `texture_import`). Die Abbildung ist eine Weltprojektion: Flächen nach ±y verwenden (x, −z), Flächen nach ±x (∓z, y), Flächen nach ±z (±x, y), jeweils geteilt durch `tile` in Metern plus `offset`. Der Export schreibt UVs und bettet die PNG in `world.glb` ein. Fehlt eine Textur, wird untexturiert exportiert und `world_export` meldet es in `notes`.
+
 ## Grenzen
 
 - Räume sind achsparallele Rechtecke. Schräge Wände und runde Räume gehen nur über Module und Blöcke.

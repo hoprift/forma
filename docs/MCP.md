@@ -109,7 +109,9 @@ Die sechs ursprünglichen Tools `assets_search`, `assets_describe`, `assets_vali
 | `world_outline` | ✓ | ✓ | Kompakte Übersicht: eine Zeile je Raum, etwa 5 bis 7 % der Dokumentgröße. |
 | `world_validate` | ✓ | ✓ | Maßstab, Kollisionen, Erreichbarkeit, schwebende Teile, fehlende Assets, Budget. |
 | `world_preview` | ✓ |  | Kontaktbogen-PNG (Iso, Draufsicht, Grundrisse, Augenhöhe, Raum, Kollision). |
-| `world_export` | ✓ |  | Spielpaket `forma.world.pack` in einen Ordner, optional ZIP; `out`, `reproducible`, `runtime`, `target` für Spielprojekte. |
+| `world_export` | ✓ |  | Spielpaket `forma.world.pack` in einen Ordner, optional ZIP; `out`, `reproducible`, `runtime`, `target` für Spielprojekte, `batching` (auto/off). |
+| `world_performance` | ✓ |  | Draw Calls, Dreiecke, Materialien, Instanzen, Texturen und GPU-Speicher: Schätzung und mit `measure` Messung am Export. Dazu Verursacher und Vorschläge, kompakt; `detail` für Einsparungen und Plan. |
+| `texture_list`, `texture_import`, `texture_rename` | ✓ | list, rename | Textur-Assets (PNG, ID = SHA-256), Zuweisung über `world_edit` `set_material`. |
 
 Nur im Browser: `library_state`, `assets_meta`, `budgets`, `scene_list`, `scene_get`, `scene_save`, `world_get`, `world_save`.
 

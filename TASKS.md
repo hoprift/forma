@@ -227,3 +227,14 @@ Aufnahme am 2026-12-16 (HEAD 19b5580): 33 Objekte, 15 Meshes und 11 InstancedMes
 - **Leistung nach H1:** geschätzt 7 Prop-Batches + 5 Block-Materialien + 2 Rest-Meshes ≈ 14 Draw Calls (heute 26 Meshes), Dreiecke etwa gleich (168 116).
 - **Plan:** H1–H3 in Forma mit Tests → Capture mit `--ref forma-pre-hafen-migration` → Import → Überarbeitung (Felsen als Bibliotheks-Asset-Familie prüfen, Entwürfe freigeben) → `game_sync` → Abnahme wie Frostwerk (`progress/frost-acceptance.mjs` als Vorlage, Solo-Kamera, Zielscheiben) → Baseline `--prune` auf 0.
 
+## Phase 6 · World Export Performance & Optimization (1.3.0)
+
+Auftrag 2026-12-16. Commits je Phase (P1 7f8ac47, P2 a4d0521, P3 b124d53, P4 und Doku danach). Die Hafen-Migration bleibt offen, der Benchmark war ein Dry Run.
+
+- [x] P1 Automatisches Batching im Export: Blöcke je Ebene/Material/Decke mit räumlicher Teilung, Instancing gleicher Meshes ab 8 Kopien, Merge der übrigen, dynamische Elemente getrennt, IDs in `extras`, `world.mesh(id)` in der Runtime; `settings.export`, `world_export {batching}`; `tests/batch.test.ts`
+- [x] P2 `world_performance`: Schätzung und Messung getrennt, Budget, Verursacher, Vorschläge, kompakt; `tests/performance.test.ts`
+- [x] P3 Prozedurale Texturen: Software-Canvas im Recorder, Textur-Assets per SHA-256, Material `texture` mit Weltprojektion, Einbettung in `world.glb`, Ops `texture_*`, Studio-Route; `tests/textures.test.ts`
+- [x] P4 Hafen-Benchmark: 2 366 → 21 Draw Calls (Ziel ≤ 50), off = auto im Bild, Ursachen der Abweichungen zum Original dokumentiert ([docs/PERFORMANCE.md](docs/PERFORMANCE.md#hafen-benchmark-130)); Werkzeug `../shooter/progress/hafen-benchmark.mjs`
+- Damit erledigt aus der Hafen-Analyse: H2 (Canvas-Texturen). H1 (Polyeder-Blöcke) ist für die Draw Calls nicht mehr nötig: 2 351 Polyeder werden 2 instanzierte Batches. Für die Qualität bleibt die Überarbeitung zu Assets.
+- Offen für die Hafen-Migration: Himmelskuppel (`BackSide`) als Umgebung oder Asset, Ebenen nach unten aufdicken (Rinnen), H3 (dynamische Rückgaben), danach Migration nach Plan oben.
+

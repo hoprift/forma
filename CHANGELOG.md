@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0 · 2026-12-16 · World Export Performance & Optimization
+
+Abwärtskompatibel: Alle neuen Schemafelder sind optional und ohne Standardwert, alle Ops behalten ihre Antworten. Welten ohne dynamische Elemente, Instanzgruppen oder Texturen exportieren byte-identisch (Momiji `sh-momiji@4` und Frostwerk `sh-frostwerk@5`: `game_validate reexport` gleich bis auf die Runtime). Keine Asset- oder Weltrevision wurde verändert.
+
+- **Automatisches Batching** (`src/worlds/batch.ts`): Der Export bündelt statische Blöcke je Ebene, Material und Deckenflag und teilt große Bündel räumlich (k-d, `chunkTriangles` 16 384, `chunkSize` 32 m) für Frustum Culling. Gleiche Meshes werden ab 8 Kopien zu `InstancedMesh` (Instanzfarben, Spiegelung getrennt), die übrigen je Material und Schatten zusammengeführt. Dynamische Elemente (`dynamic: true` oder Ziel eines `block`/`mesh`-Markers) bleiben eigene Knoten. IDs stehen in den glTF-`extras`. Das Studio bearbeitet weiter einzelne Elemente. `settings.export {batching: auto|off, instanceMin, chunkTriangles}` und `world_export {batching}` steuern das Verhalten. Runtime: `world.mesh(id)` → `{mesh, index?, matrix, batch?}`.
+- **`world_performance`** (`src/worlds/performance.ts`): Draw Calls, Dreiecke, Materialien, Instanzen, Texturen und GPU-Speicher, getrennt als `estimate` (aus dem Dokument) und `measured` (mit `measure: true` aus dem exportierten GLB). Dazu Budget, größte Verursacher und konkrete Vorschläge mit Codes. Die Antwort ist kompakt (Hafen: etwa 800 Zeichen); `detail: true` liefert Einsparungen und den Batching-Plan.
+- **Prozedurale Texturen:** Der Recorder rastert 2D-Canvas in Software (`tools/capture/canvas2d.mjs`, Pfade, Verläufe, Transformationen, Kantenglättung, PNG) und speichert jede verwendete Canvas-Map mit SHA-256. Der Import passt eine Weltprojektion (`tile`, `offset`, `wrap`) an die UVs des Grundkörpers an und legt die PNG content-adressiert als Textur-Asset ab (`<library>/textures`, `FORMA_TEXTURES`). Materialien haben das optionale Feld `texture {id, tile, offset, wrap, anisotropy}`; der Export erzeugt Welt-UVs und bettet die PNG in `world.glb` ein, das Spiel braucht kein Canvas. Neue Ops `texture_list`, `texture_import` und `texture_rename`. Das Studio zeigt Texturen über `/api/forma-textures/<id>.png`.
+- **Hafen-Benchmark** (Dry Run, keine Migration): 2 366 → 21 Draw Calls für die statische Welt einschließlich Props, `world.glb` 16,1 → 10,5 MB, Laden 420 → 141 ms. Batching off und auto sind visuell gleich (höchstens 0,09 % geänderte Pixel). Abweichungen zum Original stammen aus dem Import und sind in [docs/PERFORMANCE.md](docs/PERFORMANCE.md#hafen-benchmark-130) beschrieben.
+- 13 neue Tests (`tests/batch.test.ts`, `tests/performance.test.ts`, `tests/textures.test.ts`).
+
 ## 1.2.0 · 2026-12-16 · Game Bridge, Live Sync und Frostwerk
 
 Abwärtskompatibel: Welten, Assets, Szenen und alle bisherigen Ops bleiben gültig. Keine Asset- oder Weltrevision wurde verändert; neu sind das Asset `sh-frost-sky` und die Welt `sh-frostwerk`.

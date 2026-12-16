@@ -52,6 +52,35 @@ Details in [MCP.md](MCP.md).
 
 Antwort-Tokens (o200k_base, minifiziert) auf einer Kopie von Momiji (974 Props, 19 Assets): Status 123, Abhängigkeiten 827, Prop-Änderung mit `game_diff` 87, Sync 75, Map-Änderung mit Diff 102, Sync 82, Validierung mit Re-Export 42, Rollback 68. Ein Sync nach einer Prop-Änderung dauert etwa 160 ms und schreibt 3 von 10 Dateien. Details in [GAME-BRIDGE.md](GAME-BRIDGE.md#tokens).
 
+## Hafen-Benchmark (1.3.0)
+
+Dry Run am 2026-12-16, keine Migration: Der Riptide-Hafen (`map.js`, `range.js`, `props.js`) wurde neu aufgenommen und als Scratch-Welt importiert (`FORMA_WORLDS`, `FORMA_TEXTURES` im Scratchpad). Er wurde zweimal exportiert und mit `progress/hafen-benchmark.mjs` im Shooter gerendert (960 × 540, SwiftShader, Lichter wie in `main.js`, 9 Ansichten). Die Zielscheiben sind dynamisch und in allen Varianten ausgeblendet.
+
+| | Original (Spielcode) | Forma `batching: off` (≈ 1.2) | Forma `auto` (1.3) |
+| --- | --- | --- | --- |
+| Draw Calls der statischen Welt (ohne Culling, ohne Schatten) | 20 | 2 366 | **21** |
+| Draw Calls je Ansicht inkl. Schattenpass | 20–35 | 1 793–3 822 | 26–40 |
+| Dreiecke gesamt | 166 800 | 167 456 | 167 456 |
+| Mesh-Objekte | 26 | 2 366 | 21 |
+| `world.glb` | – | 16,1 MB | 10,5 MB |
+| Laden bis zur Szene | 353 ms | 420 ms | 141 ms |
+| Collider | 156 | 156 (exakt) | 156 (exakt) |
+
+`world_performance {measure:true}`: geschätzt 21 Draw Calls, 168 116 Dreiecke, 15,6 MB GPU-Speicher; gemessen 21, 167 456 und 15,2 MB. Das Ziel von höchstens 50 Draw Calls ist erreicht. Das Spiel hatte seine Geometrie bereits von Hand zusammengeführt; Forma erreicht diesen Wert jetzt automatisch aus editierbaren Elementen (6 027 Blöcke, 2 353 Entwurfs-Meshes, 24 Props).
+
+**Bild:** `off` gegen `auto` weicht in jeder Ansicht um höchstens 0,09 % der Pixel ab (Rundung zusammengeführter Vertexfarben). Das Batching verändert die Darstellung also nicht. Der Pflasterbelag aus der Canvas-Textur entspricht dem Original. Gegen das Original weichen 3–28 % der Pixel ab. Beide Ursachen liegen im Import, nicht im Export:
+
+- **Himmel:** Die Himmelskugel des Spiels (`SphereGeometry(195)`, `BackSide`, unbeleuchtet, Vertexfarben-Verlauf, ohne Nebel) wird ein normaler Kugelblock und ist von innen unsichtbar. Sichtbar bleibt nur die Hintergrundfarbe. Abhilfe in Forma: Himmelskuppel als Umgebung (Verlauf) oder Bibliotheks-Asset mit Laufzeitmaterial, wie `sh-frost-sky` bei Frostwerk.
+- **Rinnen an den Hauswänden:** Ebenen werden als 2 cm dicke Blöcke importiert (`Plane … imported as 2 cm box`). Der Boden steigt dadurch um 1 cm und verdeckt die bodennahen Rinnenstreifen teilweise. Abhilfe: Ebenen nach unten statt mittig aufdicken.
+
+Ergebnisse: `../shooter/progress/hafen-benchmark/` (`legacy`, `forma-off`, `forma-auto`, Vergleichsordner mit `report.md`). Erneut ausführen:
+
+```
+npx tsx cli.ts world_export '{"id":"<welt>","reproducible":true,"batching":"auto"}'
+node progress/hafen-benchmark.mjs capture forma-auto <export-ordner> auto   # im Shooter
+node progress/hafen-benchmark.mjs compare legacy forma-auto
+```
+
 ## Bundle · `npm run build`
 
 | Datei | Größe | gzip |
