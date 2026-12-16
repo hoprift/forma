@@ -49,6 +49,7 @@ export type Role =
 export type Solid = { kind: SolidKind; c: Vec3; s: Vec3; yaw: number; tilt?: number; q?: Quat; taper?: number; seg?: number; color?: string; mat: string; src: string; level: number; role: Role; sh?: "c" | "r" | "-" }
 export type ColliderShape = "box" | "convex" | "cylinder" | "sphere" | "capsule"
 export type CompiledCollider = {
+    role?: Role
     id: string
     /** Element the collider belongs to. */
     src: string
@@ -472,7 +473,7 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions, tr: T
     for (const s of solids) {
         if (off.has(s.src) || NO_COLLIDE.includes(s.role)) continue
         if (s.role === "block" && w.blocks.find((b) => b.id === s.src)?.shape === "stairs") continue
-        const base = { id: id(), src: s.src, c: s.c.map(mm) as Vec3, s: s.s.map(mm) as Vec3, yaw: mm(s.yaw), trigger: false, level: s.level, auto: true, ...(s.q ? { q: s.q } : {}) }
+        const base = { role: s.role, id: id(), src: s.src, c: s.c.map(mm) as Vec3, s: s.s.map(mm) as Vec3, yaw: mm(s.yaw), trigger: false, level: s.level, auto: true, ...(s.q ? { q: s.q } : {}) }
         if (s.kind === "wedge") out.push({ ...base, shape: "convex", points: wedgePoints(s) })
         else if (s.kind === "cyl" || s.kind === "cone") out.push({ ...base, shape: "cylinder" })
         else if (s.kind === "sphere" && Math.abs(s.s[0] - s.s[1]) < 1e-6 && Math.abs(s.s[1] - s.s[2]) < 1e-6) out.push({ ...base, shape: "sphere", s: [s.s[0] / 2, s.s[0] / 2, s.s[0] / 2] })

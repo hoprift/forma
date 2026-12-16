@@ -348,6 +348,29 @@ export async function sha256(data: Uint8Array): Promise<string> {
     const d = await globalThis.crypto.subtle.digest("SHA-256", data as unknown as ArrayBuffer)
     return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("")
 }
+/** IDs reference the geometry in colliders.json and terrain/roads.json. */
+function navigation(w: World, c: Compiled, nodes: string[]) {
+    const walkable: string[] = [], drivable: string[] = [], obstacles: string[] = []
+    const ramps = new Set([
+        ...w.blocks.filter(b => b.shape === "ramp" || b.shape === "stairs"),
+        ...w.modules.filter(m => m.kind === "ramp" || m.kind === "stairs"),
+    ].map(e => e.id))
+    for (const k of c.colliders) {
+        if (k.trigger) continue
+        const floor = k.auto && (k.role === "floor" || k.src === "ground" || ramps.has(k.src))
+        const mode = w.settings.navigation?.[k.auto ? k.src : k.id] ?? (floor ? "walk" : "obstacle")
+        if (mode === "walk" || mode === "both") walkable.push(k.id)
+        if (mode === "drive" || mode === "both") drivable.push(k.id)
+        if (mode === "obstacle") obstacles.push(k.id)
+    }
+    const roads = w.terrain?.roads.map(r => ({
+        id: r.id, walkable: ["asphalt","dirt","footpath","cobble","forest"].includes(r.kind),
+        drivable: ["asphalt","dirt","cobble","forest"].includes(r.kind),
+        obstacle: ["guardrail","fence","curb"].includes(r.kind),
+    }))
+    return { nodes, walkable, drivable, obstacles, ...(roads ? { corridors: { file: "terrain/roads.json", roads } } : {}) }
+}
+
 /** All files of the package (caller writes them to a folder and/or zips them). */
 export async function worldPack(w: World, opts: PackOptions): Promise<{ files: PackFile[]; manifest: Record<string, unknown> }> {
     if (opts.kern) {
@@ -382,7 +405,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         units: "m",
         up: "y",
         note: "c = centre, s = full size (box, cylinder), yaw around +y, tilt around local x before yaw (radians). convex: points in world space. heightfield/trimesh: terrain (see terrain/manifest.json).",
-        colliders: [...c.colliders.map(({ auto, ...k }) => ({ ...k, ...(auto ? {} : { manual: true }) })), ...terrainShapes],
+        colliders: [...c.colliders.map(({ auto, role, ...k }) => ({ ...k, ...(auto ? {} : { manual: true }) })), ...terrainShapes],
     })
     json("markers.json", { units: "m", markers: w.markers })
     json("lights.json", { environment: w.environment, lights: c.lights, ...(w.lights.length ? { authored: w.lights } : {}) })
@@ -392,6 +415,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         note: "Room graph for NPC navigation. Rooms carry their floor rectangle; edges carry the portal position.",
         rooms: w.rooms.map((r) => ({ id: r.id, fn: r.fn, level: r.level, y: r.y, min: r.min, size: r.size, voids: r.voids.length ? r.voids : undefined })),
         edges: g.edges,
+        ...(opts.kern ? navigation(w, c, g.nodes) : {}),
         ...(tp ? { terrain: { walkable: "terrain/walkable.bin", slopeLimit: tp.manifest.walkSlope, nx: tp.manifest.nx, nz: tp.manifest.nz, cell: tp.manifest.cell, origin: tp.manifest.origin } } : {}),
     })
     if (opts.preview) files.push({ name: "preview.png", data: dataUrlBytes(opts.preview) })

@@ -503,6 +503,7 @@ export const settings = z.object({
         })
         .default({ triangles: 400000, drawCalls: 400, colliders: 8000 }),
     /** Generate a point light under every ceiling (exported in lights.json). */
+    navigation: z.record(sid, z.enum(["walk", "drive", "both", "obstacle", "ignore"])).optional(),
     roomLights: z.boolean().default(true),
     /**
      * Export batching (1.3.0, see batch.ts). Omitted = automatic. batching "off" exports one node per block bucket and

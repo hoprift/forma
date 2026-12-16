@@ -35,3 +35,26 @@ test("marker identity and scalar metadata survive edits, zones use feet", async 
     assert.deepEqual(zones[0].c,[1,5,3])
     assert.equal(zones[0].yaw,1)
 })
+import { TerrainState } from "../src/terrain/compose"
+import { TileStore } from "../src/terrain/tiles"
+import { runTerrainEdit } from "../src/terrain/edits"
+test("navigation references solid geometry, excludes triggers and preserves terrain holes", async () => {
+    const w = applyWorldEdits(base, [
+        {op:"set_settings",settings:{navigation:{ground:"both"}}},
+        {op:"add",coll:"markers",item:{id:"zone",kind:"trigger",position:[0,0,0]}},
+        {op:"add",coll:"colliders",item:{id:"wall",position:[0,0,0],size:[1,2,3]}}
+    ])
+    const nav = read((await worldPack(w,opts)).files,"nav.json")
+    assert.deepEqual(nav.nodes,["outside"])
+    assert.deepEqual(nav.walkable,["col1"])
+    assert.deepEqual(nav.drivable,nav.walkable)
+    assert.deepEqual(nav.obstacles,["wall"])
+    const terrain = new TerrainState(new TileStore())
+    const flat = runTerrainEdit(base,"terrain_generate",{size:64,cell:1,chunk:16,seed:41,preset:"flat",water:false},terrain).world
+    const hole = runTerrainEdit(flat,"terrain_sculpt",{tool:"hole",at:[4,4],radius:3,strength:1},terrain).world
+    const {files} = await worldPack(hole,{...opts,terrain})
+    const {colliders} = read(files,"colliders.json")
+    assert.equal(colliders.length,1)
+    assert.equal(colliders[0].holes,"terrain/holes.bin")
+    assert.equal(read(files,"nav.json").terrain.nx,65)
+})
