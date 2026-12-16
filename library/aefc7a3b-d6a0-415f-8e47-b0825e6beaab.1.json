@@ -1,0 +1,50 @@
+{
+  "id": "aefc7a3b-d6a0-415f-8e47-b0825e6beaab",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.14,
+          0
+        ],
+        "size": [
+          3,
+          0.28,
+          0.55
+        ],
+        "color": "#a78c82",
+        "id": "body"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.27,
+          0
+        ],
+        "size": [
+          3.08,
+          0.06,
+          0.57
+        ],
+        "color": "#e0bc99",
+        "id": "top"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji step",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b72f25",
+      "#1c253a",
+      "#efa949"
+    ]
+  }
+}

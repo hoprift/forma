@@ -1,0 +1,196 @@
+{
+  "id": "695bc216-5544-4c3b-a8dc-855231c31380",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.88,
+          0.25,
+          0
+        ],
+        "size": [
+          0.96,
+          0.5,
+          0.96
+        ],
+        "color": 1,
+        "id": "foot",
+        "segments": 6
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.88,
+          2.9,
+          0
+        ],
+        "size": [
+          0.68,
+          5.8,
+          0.68
+        ],
+        "color": 0,
+        "id": "pillar",
+        "segments": 6
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.88,
+          0.6,
+          0
+        ],
+        "size": [
+          0.72,
+          0.1,
+          0.72
+        ],
+        "color": 2,
+        "id": "gold",
+        "segments": 6
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4.14,
+          0
+        ],
+        "size": [
+          7.8,
+          0.33,
+          0.41
+        ],
+        "color": "#eb5222",
+        "id": "beam"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.47,
+          0
+        ],
+        "size": [
+          8.2,
+          0.39,
+          0.7
+        ],
+        "color": 0,
+        "id": "cap"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.76,
+          0
+        ],
+        "size": [
+          8.45,
+          0.21,
+          0.9
+        ],
+        "color": 1,
+        "id": "ridge"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.174533,
+        "at": [
+          4.85,
+          5.88,
+          0
+        ],
+        "size": [
+          1.48,
+          0.21,
+          0.9
+        ],
+        "color": 1,
+        "id": "wing"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.174533,
+        "at": [
+          4.61,
+          5.57,
+          0
+        ],
+        "size": [
+          1.22,
+          0.39,
+          0.7
+        ],
+        "color": 0,
+        "id": "wingbase"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4.79,
+          0
+        ],
+        "size": [
+          0.85,
+          1.42,
+          0.55
+        ],
+        "color": 2,
+        "id": "seal"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4.79,
+          0
+        ],
+        "size": [
+          0.71,
+          1.26,
+          0.59
+        ],
+        "color": 1,
+        "id": "insignia"
+      },
+      {
+        "type": "box",
+        "roll": 0.785398,
+        "at": [
+          0,
+          4.79,
+          0
+        ],
+        "size": [
+          0.36,
+          0.36,
+          0.62
+        ],
+        "color": 2,
+        "id": "diamond"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji gate",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b72f25",
+      "#1c253a",
+      "#efa949"
+    ]
+  }
+}

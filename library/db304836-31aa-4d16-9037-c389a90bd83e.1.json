@@ -1,0 +1,36 @@
+{
+  "id": "db304836-31aa-4d16-9037-c389a90bd83e",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          2,
+          2,
+          2
+        ],
+        "color": 2,
+        "id": "vault",
+        "segments": 6
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji sky",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b72f25",
+      "#1c253a",
+      "#efa949"
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "29c3c593-cf5a-42d4-9c0d-3138e4c4211c",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.45,
+            0
+          ],
+          [
+            0.51,
+            0.4
+          ],
+          [
+            0.45,
+            0.91
+          ],
+          [
+            0,
+            0.91
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": "#edd2a1",
+        "id": "drum",
+        "segments": 6
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0.7,
+          0
+        ],
+        "at": [
+          0,
+          0.105,
+          0
+        ],
+        "size": [
+          0.98,
+          0.08,
+          0.98
+        ],
+        "color": "#432937",
+        "id": "band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.785398,
+        "at": [
+          0,
+          0.45,
+          0.51
+        ],
+        "size": [
+          0.26,
+          0.26,
+          0.045
+        ],
+        "color": "#c94026",
+        "id": "badge",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.933,
+          0
+        ],
+        "size": [
+          0.94,
+          0.055,
+          0.94
+        ],
+        "color": "#a98f6c",
+        "id": "cap"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji barrel",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b72f25",
+      "#1c253a",
+      "#efa949"
+    ]
+  }
+}

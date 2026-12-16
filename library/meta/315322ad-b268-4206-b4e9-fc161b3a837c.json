@@ -1,0 +1,16 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "315322ad-b268-4206-b4e9-fc161b3a837c",
+  "etag": 2,
+  "tags": [
+    "sh-frostwerk"
+  ],
+  "collections": [],
+  "favorite": false,
+  "status": "Draft",
+  "description": "Sky dome of Frostwerk (r=195 m via prop scale 195). The game replaces its material with the aurora shader (runtime exception frostwerk-aurora-sky).",
+  "alias": "sh-frost-sky",
+  "createdAt": "2026-12-16T01:09:19.540Z",
+  "updatedAt": "2026-12-16T01:09:30.726Z"
+}

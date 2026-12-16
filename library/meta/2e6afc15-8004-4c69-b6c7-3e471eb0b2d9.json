@@ -1,0 +1,15 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "2e6afc15-8004-4c69-b6c7-3e471eb0b2d9",
+  "etag": 2,
+  "tags": [
+    "sh-frostwerk"
+  ],
+  "collections": [],
+  "favorite": false,
+  "status": "Draft",
+  "alias": "sh-frost-generator",
+  "createdAt": "2026-12-15T22:17:42.788Z",
+  "updatedAt": "2026-12-15T22:17:42.823Z"
+}

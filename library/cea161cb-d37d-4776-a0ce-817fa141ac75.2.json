@@ -1,0 +1,112 @@
+{
+  "id": "cea161cb-d37d-4776-a0ce-817fa141ac75",
+  "revision": 2,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.1,
+          0
+        ],
+        "size": [
+          0.046,
+          0.62,
+          0.046
+        ],
+        "color": 1,
+        "id": "string"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.18,
+            0
+          ],
+          [
+            0.27,
+            0.12
+          ],
+          [
+            0.32,
+            0.4
+          ],
+          [
+            0.27,
+            0.68
+          ],
+          [
+            0.18,
+            0.8
+          ],
+          [
+            0,
+            0.8
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": "#ff5925",
+        "id": "paper",
+        "segments": 6
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0.69,
+          0
+        ],
+        "at": [
+          0,
+          0.055,
+          0
+        ],
+        "size": [
+          0.42,
+          0.14,
+          0.42
+        ],
+        "color": 1,
+        "id": "band"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.405,
+          0
+        ],
+        "size": [
+          0.652,
+          0.038,
+          0.652
+        ],
+        "color": "#ffae4f",
+        "id": "cord"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji light",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b72f25",
+      "#1c253a",
+      "#efa949"
+    ]
+  }
+}

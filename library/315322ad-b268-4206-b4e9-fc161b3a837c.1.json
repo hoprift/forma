@@ -1,0 +1,36 @@
+{
+  "id": "315322ad-b268-4206-b4e9-fc161b3a837c",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          2,
+          2,
+          2
+        ],
+        "color": 1,
+        "id": "vault",
+        "sides": 48
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk aurora dome",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#d6999a",
+      "#22477f",
+      "#0a1030"
+    ]
+  }
+}

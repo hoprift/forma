@@ -1,0 +1,105 @@
+{
+  "id": "39035d3c-742a-4849-ac98-4b2f40f78cf4",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          22,
+          6.4,
+          0
+        ],
+        "size": [
+          0.792,
+          12.8,
+          0.792
+        ],
+        "color": "#546781",
+        "id": "pole"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          1.31,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          22,
+          9.12,
+          0
+        ],
+        "size": [
+          0.814,
+          0.51,
+          0.814
+        ],
+        "color": "#ff6027",
+        "id": "band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          22,
+          12.7,
+          0
+        ],
+        "size": [
+          1.38,
+          0.49,
+          1.04
+        ],
+        "color": 1,
+        "id": "head"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          12.62,
+          0
+        ],
+        "size": [
+          44,
+          0.072,
+          0.077
+        ],
+        "color": 1,
+        "id": "line"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          22,
+          13.07,
+          0
+        ],
+        "size": [
+          0.36,
+          0.42,
+          0.36
+        ],
+        "color": 0,
+        "id": "beacon"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk cable",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffac19",
+      "#14253c",
+      "#e4f2fd"
+    ]
+  }
+}

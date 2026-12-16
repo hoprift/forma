@@ -1,0 +1,50 @@
+{
+  "id": "178c9f24-8add-4970-9116-a28c5a71f6b5",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.0425,
+          0
+        ],
+        "size": [
+          1.94,
+          0.085,
+          1.94
+        ],
+        "color": "#9e8275",
+        "id": "tile"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.085,
+          0
+        ],
+        "size": [
+          1.84,
+          0.02,
+          1.84
+        ],
+        "color": "#c5aa95",
+        "id": "inset"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji paver",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b72f25",
+      "#1c253a",
+      "#efa949"
+    ]
+  }
+}

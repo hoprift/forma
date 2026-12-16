@@ -1,0 +1,52 @@
+{
+  "id": "a8516778-c199-4109-a86f-f0193dfbff90",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.005,
+          0
+        ],
+        "size": [
+          0.092,
+          0.009,
+          0.052
+        ],
+        "yaw": 0.785398,
+        "color": "#f36a24",
+        "id": "leaf"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.04,
+          0.011,
+          0
+        ],
+        "size": [
+          0.08,
+          0.012,
+          0.05
+        ],
+        "yaw": -0.855211,
+        "color": "#f8a032",
+        "id": "leaflet"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji petal",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b72f25",
+      "#1c253a",
+      "#efa949"
+    ]
+  }
+}
