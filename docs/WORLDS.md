@@ -99,6 +99,8 @@ Die Erreichbarkeit nutzt einen Navigationsgraphen aus Türen, Durchgängen, offe
 
 ## Export · `forma.world.pack`
 
+Für Rust/WASM bietet `world_export` mit `kern:true` ein [reproduzierbares Kern-Profil](KERN-COMPATIBILITY.md) mit zusätzlicher Paketprüfung, Navigation und Oberflächen.
+
 `world_export` und der Export-Knopf im Workspace schreiben:
 
 | Datei | Inhalt |
