@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 316" width="1200" height="316">
+  <title>Forma Studio — low-poly props and worlds for Three.js</title>
+  <defs>
+    <linearGradient id="sky">
+      <stop stop-color="#16191e"/><stop offset="1" stop-color="#253447"/>
+    </linearGradient>
+    <pattern id="grid" width="96" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 24 48 0l48 24-48 24Z" fill="none" stroke="#688099" opacity=".23"/>
+    </pattern>
+    <g id="pine">
+      <path fill="#294749" opacity=".45" d="M0 0l38-5 9-7-28-1Z"/>
+      <path fill="#734839" d="M-4 0v-24h8V0Z"/>
+      <path fill="#21947a" d="M0-85-23-21 0-11 23-21Z"/>
+      <path fill="#14615f" d="M0-85v74l23-10Z"/>
+      <path fill="#7ddc89" d="M0-95-19-42 0-34 19-42Z"/>
+      <path fill="#339e76" d="M0-95v61l19-8Z"/>
+    </g>
+  </defs>
+  <rect width="1200" height="316" rx="18" fill="url(#sky)"/>
+  <path fill="url(#grid)" d="M560 0h640v316H560z"/>
+  <g transform="translate(62 68)">
+    <path fill="#bef572" d="M0 23 44 0l44 23-44 23ZM0 31l40 21v44L0 75Zm48 21 40-21v17L48 69zm0 24 40-21v20L48 96Z"/>
+    <g font-family="Arial, sans-serif" fill="#f4f7fb">
+      <text x="112" y="88" font-weight="700" font-size="108" letter-spacing="-6">Forma</text>
+      <text x="428" y="86" font-size="32" fill="#bef572">Studio</text>
+      <text x="2" y="158" font-size="28">Low-poly props and worlds for Three.js</text>
+    </g>
+  </g>
+  <!-- Isometric terrain tile -->
+  <path fill="#354354" d="M640 166 890 45l250 121v30L890 306 640 196Z"/>
+  <path fill="#556477" d="M640 166 890 276v30L640 196Z"/>
+  <path fill="#94d46e" d="M640 166 890 45l250 121-250 110Z"/>
+  <path fill="#b9eb79" d="M640 166 799 122l124 65-33 89Z"/>
+  <path fill="#62bbc7" d="m890 276 33-89 84-17 42-48 91 44Z"/>
+  <path fill="#4392b1" d="m890 276 117-106 36 39Z"/>
+  <path fill="none" stroke="#bceff0" stroke-width="3" d="M960 203h24m-8 9h15m47-38h34m-17-10h8"/>
+  <!-- Mountain ridge -->
+  <path fill="#748499" d="m724 137 88-99 54 50 42-65 76 103-119 34Z"/>
+  <path fill="#46566b" d="m812 38 11 109 43-59Zm96-15-43 137 119-34Z"/>
+  <path fill="#f0f7ff" d="m776 78 36-40 36 33-25-3-7 12-15-13Zm94 4 38-59 41 56-23-11-9 10-13-19-14 17-5-7Z"/>
+  <use xlink:href="#pine" transform="translate(996 124) scale(.8)"/>
+  <use xlink:href="#pine" transform="translate(1031 143) scale(.64)"/>
+  <use xlink:href="#pine" transform="translate(741 170) scale(.83)"/>
+  <use xlink:href="#pine" transform="translate(779 185) scale(1.08)"/>
+  <use xlink:href="#pine" transform="translate(708 181) scale(.53)"/>
+  <!-- Lakeside cabin -->
+  <path fill="#618f63" d="m828 185 63 29 86-35-27-33Z"/>
+  <path fill="#ffe4a9" d="M828 185v-48l32-44 32 73v48Z"/>
+  <path fill="#c38461" d="m892 214 66-31v-48l-66 31Z"/>
+  <path fill="#873c36" d="m817 142 43-60 43 90-11-6-32-66-32 47Z"/>
+  <path fill="#ff694b" d="m860 82 66-31 43 90-66 31Z"/>
+  <path fill="#ff9970" d="m817 142 66-31 43-60-66 31Z"/>
+  <path fill="#463841" d="M849 195v-39l19 9v38Zm56-21 15-7v19l-15 7Zm25-12 15-7v19l-15 7Z"/>
+  <path fill="#ffd075" d="m908 176 9-4v12l-9 4Zm25-12 9-4v12l-9 4Z"/>
+  <path fill="#fff1ce" d="m849 195 19 8-55 39-27-12Z"/>
+  <use xlink:href="#pine" transform="translate(880 246) scale(.63)"/>
+  <use xlink:href="#pine" transform="translate(853 249) scale(.42)"/>
+</svg>
