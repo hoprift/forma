@@ -372,10 +372,30 @@ export function validateWorld(w: World, opts: ValidateOptions = {}, compiled?: C
     const solidBoxes = c.solids.filter((s) => s.role === "wall" || s.role === "block" || s.role === "module" || s.role === "furniture").map((s) => ({ s, b: solidBounds(s) }))
     const spawns = w.markers.filter((m) => m.kind === "spawn")
     if (!spawns.length) warn("NO_SPAWN", "No spawn marker")
+    // Object markers anchor a runtime object at its pivot: its own elements (data.group/block/mesh/ref) do not block it.
+    const parentOf = new Map(w.groups.map((g) => [g.id, g.parent]))
+    const blockParent = new Map(w.blocks.map((b) => [b.id, b.parent]))
+    const ownedBy = (m: (typeof w.markers)[number]) => {
+        const d = m.data ?? {}
+        const ref = typeof d.ref === "string" ? d.ref.split(":") : []
+        const group = typeof d.group === "string" ? d.group : ref[0] === "group" ? ref[1] : undefined
+        const block = typeof d.block === "string" ? d.block : ref[0] === "block" ? ref[1] : undefined
+        return (src: string) => {
+            if (src === block) return true
+            if (!group) return false
+            const seen = new Set<string>()
+            for (let p = blockParent.get(src); p && !seen.has(p); p = parentOf.get(p)) {
+                if (p === group) return true
+                seen.add(p)
+            }
+            return false
+        }
+    }
     for (const m of w.markers) {
         if (m.kind === "trigger") continue
+        const own = m.kind === "object" ? ownedBy(m) : () => false
         const body: Box3 = { min: [m.position[0] - pl.radius, m.position[1] + 0.05, m.position[2] - pl.radius], max: [m.position[0] + pl.radius, m.position[1] + pl.height, m.position[2] + pl.radius] }
-        const inside = solidBoxes.find((x) => ov(x.b, body, 0.02) && !(x.s.role === "block" && Math.abs(x.b.max[1] - m.position[1]) < 0.06))
+        const inside = solidBoxes.find((x) => ov(x.b, body, 0.02) && !(x.s.role === "block" && Math.abs(x.b.max[1] - m.position[1]) < 0.06) && !own(x.s.src))
         if (inside) (m.kind === "spawn" ? err : warn)("MARKER_BLOCKED", m.id + " (" + m.kind + ") is inside " + inside.s.src, m.id)
         if (m.room && !w.rooms.some((r) => r.id === m.room)) err("UNKNOWN_ROOM", m.id + " refers to unknown room " + m.room, m.id)
     }

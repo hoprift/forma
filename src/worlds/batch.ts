@@ -31,11 +31,11 @@ export type BatchPlan = {
     mode: BatchMode
     /** Something differs from one node per block bucket and per mesh. */
     batched: boolean
-    /** Partition suffix per solid index: "" (bucket), "#k" (chunk k) or "block:<id>" (dynamic block). */
+    /** Partition suffix per solid index: "" (bucket), "#k" (chunk k), "block:<id>" (dynamic block) or "group:<id>" (in a dynamic group). */
     solidPart: string[]
     blockNodes: number
     meshes: MeshBatch[]
-    dynamic: { blocks: string[]; meshes: string[] }
+    dynamic: { blocks: string[]; meshes: string[]; /** Block and mesh ID → dynamic group it is exported with (node "group:<id>"). */ groups?: Record<string, string> }
     /** Draw calls of world.glb (one per mesh node; shadow passes not counted). */
     drawCalls: number
     stats: { blockBuckets: number; blockChunks: number; instancedBatches: number; instances: number; mergedBatches: number; mergedMeshes: number; singleMeshes: number }
@@ -45,7 +45,7 @@ const COVER = new Set(["ceiling", "roof"])
 export const solidBucket = (s: Solid) => s.level + "|" + s.mat + "|" + (COVER.has(s.role) ? 1 : 0) + (s.sh ? "|s" + s.sh : "")
 
 /** Element IDs that markers name in data.block / data.mesh (string or list): animated at runtime, never batched. */
-function markerTargets(w: World, key: "block" | "mesh"): Set<string> {
+function markerTargets(w: World, key: "block" | "mesh" | "group"): Set<string> {
     const out = new Set<string>()
     for (const m of w.markers) {
         const v = (m.data as Record<string, unknown> | undefined)?.[key]
@@ -102,6 +102,29 @@ export function planBatches(w: World, c: Compiled, opts: BatchOptions = {}): Bat
     }
     const dynBlocks = new Set([...w.blocks.filter((b) => b.dynamic).map((b) => b.id), ...markerTargets(w, "block")])
     const dynMeshes = new Set([...w.meshes.filter((m) => m.dynamic).map((m) => m.id), ...markerTargets(w, "mesh")])
+    // Dynamic groups (dynamic: true or a marker's data.group): everything under the outermost one moves as one node.
+    const groupById = new Map(w.groups.map((g) => [g.id, g]))
+    const dynGroups = new Set([...w.groups.filter((g) => g.dynamic).map((g) => g.id), ...markerTargets(w, "group")])
+    const outerDynamic = (parent?: string) => {
+        let found: string | undefined
+        const seen = new Set<string>()
+        for (let p = parent; p && !seen.has(p); p = groupById.get(p)?.parent) {
+            seen.add(p)
+            if (dynGroups.has(p)) found = p
+        }
+        return found
+    }
+    const groupOf: Record<string, string> = {}
+    if (dynGroups.size) {
+        for (const b of w.blocks) {
+            const g = outerDynamic(b.parent)
+            if (g) (groupOf[b.id] = g), dynBlocks.add(b.id)
+        }
+        for (const m of w.meshes) {
+            const g = outerDynamic(m.parent)
+            if (g) (groupOf[m.id] = g), dynMeshes.add(m.id)
+        }
+    }
     const stats = { blockBuckets: 0, blockChunks: 0, instancedBatches: 0, instances: 0, mergedBatches: 0, mergedMeshes: 0, singleMeshes: 0 }
     // ---------- Blocks ----------
     const solidPart: string[] = new Array(c.solids.length).fill("")
@@ -109,8 +132,8 @@ export function planBatches(w: World, c: Compiled, opts: BatchOptions = {}): Bat
     const dynParts = new Set<string>()
     c.solids.forEach((s, i) => {
         if (s.role === "block" && dynBlocks.has(s.src)) {
-            solidPart[i] = "block:" + s.src
-            dynParts.add(s.src)
+            solidPart[i] = groupOf[s.src] ? "group:" + groupOf[s.src] : "block:" + s.src
+            dynParts.add(solidPart[i] + "|" + solidBucket(s))
             return
         }
         const k = solidBucket(s)
@@ -205,7 +228,7 @@ export function planBatches(w: World, c: Compiled, opts: BatchOptions = {}): Bat
     }
     stats.singleMeshes = meshes.filter((b) => b.kind === "single").length
     const batched = dynParts.size > 0 || stats.blockChunks > stats.blockBuckets || stats.instancedBatches > 0 || stats.mergedBatches > 0
-    return { mode, batched, solidPart, blockNodes, meshes, dynamic: { blocks: [...dynBlocks], meshes: [...dynMeshes] }, drawCalls: blockNodes + meshes.length, stats }
+    return { mode, batched, solidPart, blockNodes, meshes, dynamic: { blocks: [...dynBlocks], meshes: [...dynMeshes], ...(Object.keys(groupOf).length ? { groups: groupOf } : {}) }, drawCalls: blockNodes + meshes.length, stats }
 }
 
 /** Three.js node for one mesh batch (instanced or merged), with glTF extras { batch, meshes, cast, receive }. */

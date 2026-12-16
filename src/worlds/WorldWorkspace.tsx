@@ -780,6 +780,16 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         </Row>
                     </>
                 )}
+                {(sel.coll === "blocks" || sel.coll === "meshes" || sel.coll === "groups") && (
+                    <Row label="Runtime">
+                        <Check
+                            label="Dynamic"
+                            title="Moved by the game: exported as its own node (groups: one node with everything inside), never batched"
+                            value={!!(el as { dynamic?: boolean }).dynamic}
+                            onChange={(dynamic) => upd(sel.coll as "blocks" | "meshes" | "groups", e.id, { dynamic: dynamic || undefined })}
+                        />
+                    </Row>
+                )}
                 {(el as TEl).import && (
                     <p className="sc-hint" title={(el as TEl).import!.key}>
                         Imported from {(el as TEl).import!.source} · {(el as TEl).import!.name ?? (el as TEl).import!.key.slice(0, 40)}

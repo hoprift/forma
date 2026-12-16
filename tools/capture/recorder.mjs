@@ -253,6 +253,27 @@ function colliderCallback(name) {
 const scene = new T.Scene()
 const updates = []
 const results = []
+// Scene objects a step returns (returns: "dynamic" moves them at runtime, "reference" only names them): path in the
+// return value, the object and the scalar data next to it (e.g. {root, radius}) plus the object's own scalar userData.
+const returnedRefs = []
+function collectReturned(value, source, mode) {
+    let n = 0
+    const scalars = (o) => Object.fromEntries(Object.entries(o ?? {}).filter(([k, v]) => !k.startsWith("__") && k.length <= 32 && (typeof v === "number" ? Number.isFinite(v) : typeof v === "string" ? v.length <= 200 : typeof v === "boolean")).slice(0, 16))
+    const walk = (v, p, holder, depth) => {
+        if (!v || typeof v !== "object" || returnedRefs.length >= 2000) return
+        if (v.isObject3D) {
+            if (v === scene) return
+            returnedRefs.push({ source, path: p || "$", mode, object: v, data: { ...scalars(holder), ...scalars(v.userData) } })
+            n++
+            return
+        }
+        if (depth >= 3) return
+        if (Array.isArray(v)) v.forEach((x, i) => walk(x, p + "[" + i + "]", v === value ? undefined : v, depth + 1))
+        else for (const [k, x] of Object.entries(v)) walk(x, p + "." + k, v, depth + 1)
+    }
+    walk(value, "", undefined, 0)
+    return n
+}
 for (const step of spec.steps) {
     const file = fs.realpathSync(path.join(project, step.module))
     if (!moduleFiles.has(file)) throw new Error("Module not allowed: " + step.module)
@@ -263,7 +284,10 @@ for (const step of spec.steps) {
     const out = await fn(...args)
     results.push({ module: step.module, export: step.export, returns: typeof out === "function" ? "function" : Array.isArray(out) ? "array" : out === undefined ? "undefined" : typeof out })
     if (typeof out === "function") updates.push(out)
-    if (step.returns === "dynamic" && out && typeof out === "object") warn("DYNAMIC_RESULT", step.module + "." + step.export + " returns runtime objects (" + (Array.isArray(out) ? out.length + " entries" : "object") + "); they are treated as dynamic")
+    if ((step.returns === "dynamic" || step.returns === "reference") && out && typeof out === "object") {
+        const found = collectReturned(out, step.module + "." + step.export, step.returns)
+        warn(step.returns === "dynamic" ? "DYNAMIC_RESULT" : "REFERENCE_RESULT", step.module + "." + step.export + " returns " + found + " scene object(s) (" + (Array.isArray(out) ? out.length + " entries" : "object") + "); imported as " + (step.returns === "dynamic" ? "dynamic elements" : "references") + " with object markers")
+    }
 }
 
 // ---------- Scene graph ----------
@@ -464,6 +488,7 @@ const doc = {
     colliders,
     environment,
     dynamic,
+    ...(returnedRefs.length ? { returned: returnedRefs.filter((r) => ids.has(r.object)).map((r) => ({ source: r.source, path: r.path, mode: r.mode, object: ids.get(r.object), ...(Object.keys(r.data).length ? { data: r.data } : {}) })) } : {}),
     samples,
     results,
     warnings,

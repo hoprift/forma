@@ -20,8 +20,8 @@ import type { World, ImportInfo } from "../worlds/schema"
 import { transformHash, localMatrix } from "../worlds/transform"
 import type { ImportReport } from "./convert"
 
-type Coll = "props" | "blocks" | "meshes" | "groups" | "lights" | "colliders"
-const COLLS: Coll[] = ["groups", "props", "blocks", "meshes", "lights", "colliders"]
+type Coll = "props" | "blocks" | "meshes" | "groups" | "lights" | "colliders" | "markers"
+const COLLS: Coll[] = ["groups", "props", "blocks", "meshes", "lights", "colliders", "markers"]
 type El = { id: string; import?: ImportInfo; position?: [number, number, number]; [k: string]: unknown }
 export type ReimportResult = {
     world: World

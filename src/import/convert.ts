@@ -15,7 +15,7 @@
  * Every element records its origin (import.source/key/hash) for the reimport.
  */
 import * as T from "three"
-import { parseWorld, emptyWorld, type World, type Block, type Prop, type EditableMesh, type Group, type WorldLight, type ManualCollider, type Vec3, type ImportInfo, type MaterialTexture } from "../worlds/schema"
+import { parseWorld, emptyWorld, type World, type Marker, type Block, type Prop, type EditableMesh, type Group, type WorldLight, type ManualCollider, type Vec3, type ImportInfo, type MaterialTexture } from "../worlds/schema"
 import { decompose, toFields, transformHash, yawOf, normAngle, SHEAR_TOLERANCE, type Quat } from "../worlds/transform"
 import { encodeF32, encodeU32, encodeU8 } from "../worlds/meshdata"
 import type { Capture, CaptureObject, CaptureMap } from "./capture"
@@ -492,7 +492,10 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
     const original = { meshes: 0, instancedMeshes: 0, triangles: 0 }
     let hidden = 0
     const propOfObject = new Map<number, string>()
+    const produced = new Map<number, { blocks: string[]; meshes: string[]; props: string[]; groups: string[] }>()
     for (const o of cap.objects) {
+        const mark = [blocks.length, meshes.length, props.length, groups.length]
+        try {
         if (o.parent < 0) continue
         const glbRoot = o.glb !== undefined
         if (o.geometry !== undefined) {
@@ -644,6 +647,55 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
             }
             deviations.push({ id: "object:" + o.id, kind: "unsupported", message: "Geometry of " + (o.name ?? "mesh " + o.id) + " was not recorded (too large); left out" })
         })
+        } finally {
+            // Elements this object produced (returned objects → markers and dynamic flags below).
+            produced.set(o.id, { blocks: blocks.slice(mark[0]).map((x) => x.id), meshes: meshes.slice(mark[1]).map((x) => x.id), props: props.slice(mark[2]).map((x) => x.id), groups: groups.slice(mark[3]).map((x) => x.id) })
+        }
+    }
+
+    // ---------- Returned runtime objects (1.3.0): marker "object" + dynamic flags ----------
+    const markers: Marker[] = []
+    const descendants = (id: number): number[] => (children.get(id) ?? []).flatMap((c) => [c.id, ...descendants(c.id)])
+    for (const r of cap.returned) {
+        const o = objs.get(r.object)
+        if (!o) continue
+        const got = { blocks: [] as string[], meshes: [] as string[], props: [] as string[], groups: [] as string[] }
+        for (const id of [r.object, ...descendants(r.object)]) {
+            const p = produced.get(id)
+            if (p) for (const k of ["blocks", "meshes", "props", "groups"] as const) got[k].push(...p[k])
+        }
+        const gid = keepGroup.get(r.object)
+        // One target: the kept group, else the single merged group / block / mesh the object became.
+        const target: Record<string, string> =
+            gid !== undefined
+                ? { group: gid }
+                : got.groups.length === 1
+                  ? { group: got.groups[0] }
+                  : got.blocks.length === 1 && !got.meshes.length && !got.groups.length
+                    ? { block: got.blocks[0] }
+                    : got.meshes.length === 1 && !got.blocks.length && !got.groups.length
+                      ? { mesh: got.meshes[0] }
+                      : {}
+        const what = r.source + (r.path === "$" ? "" : r.path)
+        if (!Object.keys(target).length) {
+            warnings.push({ code: "RETURNED_UNMAPPED", message: what + " (" + (o.name ?? o.type) + ") produced " + (got.blocks.length + got.meshes.length + got.props.length) + " elements without a common group; no marker" })
+            continue
+        }
+        const [kind, id] = Object.entries(target)[0]
+        if (r.mode === "dynamic") {
+            const coll = kind === "group" ? groups : kind === "block" ? blocks : meshes
+            const el = (coll as { id: string; dynamic?: boolean }[]).find((x) => x.id === id)
+            if (el) el.dynamic = true
+            if (got.props.length) warnings.push({ code: "RETURNED_PROPS", message: what + " holds " + got.props.length + " library props; they stay in props.glb and move via world.prop(id)" })
+        }
+        const m = worldOf(o)
+        const pos = new T.Vector3().setFromMatrixPosition(m)
+        const yaw = yawOf(decompose(m).quaternion)
+        const mkey = "returned:" + r.source + r.path
+        const mid = uniqueId(slug("obj-" + (r.source.split(".").pop() ?? "object")), mkey)
+        const data: Record<string, string | number | boolean> = { source: r.source.slice(0, 200), path: r.path.slice(0, 200), ...(r.mode === "dynamic" ? target : { ref: kind + ":" + id }) }
+        for (const [k, v] of Object.entries(r.data ?? {})) if (!(k in data) && Object.keys(data).length < 24) data[k.slice(0, 32)] = typeof v === "string" ? v.slice(0, 200) : v
+        markers.push({ id: mid, kind: "object", ...(o.name ? { name: o.name.slice(0, 48) } : {}), position: v3([pos.x, pos.y, pos.z]), yaw: yaw !== undefined ? normAngle(yaw) : 0, data, import: info(mkey, transformHash(m), o.name) } as Marker)
     }
 
     for (const r of runtimeMaterials) {
@@ -682,6 +734,7 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
     world.groups = [...world.groups.filter((x) => !fromSource(x)), ...groups]
     world.lights = [...world.lights.filter((x) => !fromSource(x)), ...lights]
     world.colliders = [...world.colliders.filter((x) => !fromSource(x)), ...colliders]
+    world.markers = [...world.markers.filter((x) => !fromSource(x)), ...markers]
 
     // ---------- Report ----------
     const classified: Record<string, number> = {}
@@ -738,6 +791,7 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
             materials: cap.materials.length,
             unresolvedAssets: unresolved.length,
             dynamic: cap.dynamic.length,
+            ...(markers.length ? { objectMarkers: markers.length } : {}),
             hidden,
             deviations: deviations.length,
         },

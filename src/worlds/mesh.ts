@@ -327,7 +327,7 @@ export function buildColliders(c: Compiled, filter?: (k: CompiledCollider) => bo
     sph.dispose()
     return group
 }
-export const MARKER_COLORS: Record<Marker["kind"], number> = { spawn: 0x2fd27a, npc: 0xf2c84b, checkpoint: 0x4ea8ff, interact: 0xc77dff, trigger: 0xffa133, item: 0xff6b6b, waypoint: 0x9aa4b2, emitter: 0x7ee0d8 }
+export const MARKER_COLORS: Record<Marker["kind"], number> = { spawn: 0x2fd27a, npc: 0xf2c84b, checkpoint: 0x4ea8ff, interact: 0xc77dff, trigger: 0xffa133, item: 0xff6b6b, waypoint: 0x9aa4b2, emitter: 0x7ee0d8, object: 0xe879f9 }
 /** Marker gizmos: a coloured pin with a direction arrow; trigger zones as translucent boxes. */
 export function buildMarkers(w: World, height = 1.8): T.Group {
     const group = new T.Group()

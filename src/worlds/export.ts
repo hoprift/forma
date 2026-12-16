@@ -64,13 +64,34 @@ export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPl
     const root = new T.Group()
     root.name = w.name
     const geo = buildSolids(w, c, { part: plan.solidPart, shadows: true })
+    // Dynamic groups (1.3.0): their blocks and meshes hang under one node "group:<id>" at the group's transform, so
+    // the game moves them as one (world.group(id)).
+    const tr = new TransformResolver(w.groups)
+    const groupNodes = new Map<string, T.Group>()
+    const toGroup: [T.Object3D, string][] = []
+    const groupNode = (gid: string) => {
+        let n = groupNodes.get(gid)
+        if (!n) {
+            n = new T.Group()
+            n.name = "group:" + gid
+            tr.group(gid).decompose(n.position, n.quaternion, n.scale)
+            n.userData = { group: gid, dynamic: true }
+            groupNodes.set(gid, n)
+        }
+        return n
+    }
     // glTF extras: level and material only (the picking tables stay in the editor); chunks and dynamic blocks say so.
     for (const m of geo.children) {
         const info = m.userData.world as { level: number; material: string; cover: boolean; part?: string; sh?: string }
         const dyn = info.part?.startsWith("block:") ? info.part.slice(6) : undefined
+        const grp = info.part?.startsWith("group:") ? info.part.slice(6) : undefined
         const mesh = m as T.Mesh
         const sh = info.sh ? { cast: mesh.castShadow, receive: mesh.receiveShadow } : {}
-        m.userData = { level: info.level, material: info.material, ...(info.cover ? { cover: true } : {}), ...(dyn ? { block: dyn, dynamic: true } : info.part ? { chunk: Number(info.part.slice(1)) } : {}), ...sh }
+        m.userData = { level: info.level, material: info.material, ...(info.cover ? { cover: true } : {}), ...(dyn ? { block: dyn, dynamic: true } : grp ? { group: grp, dynamic: true } : info.part ? { chunk: Number(info.part.slice(1)) } : {}), ...sh }
+        if (grp) {
+            m.name = "group:" + grp + "/" + info.material + (info.cover ? "_cover" : "")
+            toGroup.push([m, grp])
+        }
     }
     root.add(geo)
     if (w.meshes.length) {
@@ -87,8 +108,18 @@ export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPl
             // GLTFExporter reads matrix only through position/quaternion/scale.
             m.matrix.decompose(m.position, m.quaternion, m.scale)
             m.matrixAutoUpdate = true
+            const grp = plan.dynamic.groups?.[id]
+            if (grp) toGroup.push([m, grp])
         }
         root.add(em)
+    }
+    if (toGroup.length) {
+        const holder = new T.Group()
+        holder.name = "Dynamic groups"
+        for (const [, gid] of toGroup) holder.add(groupNode(gid))
+        root.add(holder)
+        root.updateMatrixWorld(true)
+        for (const [o, gid] of toGroup) groupNodes.get(gid)!.attach(o)
     }
     const lights = new T.Group()
     lights.name = "Lights"

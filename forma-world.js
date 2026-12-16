@@ -12,6 +12,7 @@
 //   world.spawn("spawn")                              // first marker of a kind: { position, yaw }
 //   world.prop("sky")                                 // { mesh, index, matrix } of a library prop by its world ID
 //   world.mesh("rock-1a2b3c")                         // { mesh, index?, matrix, batch? } of an editable mesh or dynamic block
+//   world.group("disc-1a2b3c")                        // Object3D of a dynamic group (markers kind "object" name it in data.group)
 //   world.dispose()                                   // frees geometry, materials and textures
 //
 // Pack version 2 (Forma 1.1.0): props.glb carries per-group shadow flags and prop IDs (glTF extras), lights.json may
@@ -195,8 +196,11 @@ export async function loadWorld(scene, base, options = {}) {
         })
     // Editable meshes and dynamic blocks by ID (Forma 1.3 batching: instanced and merged meshes list their IDs).
     const meshIndex = new Map()
+    const groupIndex = new Map()
     if (geo)
         geo.traverse((o) => {
+            // Dynamic groups (Forma 1.3): one node per group, moved by the game.
+            if (!o.isMesh && typeof o.userData.group === "string") groupIndex.set(o.userData.group, o)
             if (!o.isMesh) return
             const u = o.userData
             if (typeof u.mesh === "string") meshIndex.set(u.mesh, { mesh: o })
@@ -273,6 +277,10 @@ export async function loadWorld(scene, base, options = {}) {
             if (hit.index !== undefined) hit.mesh.getMatrixAt(hit.index, matrix)
             else matrix.copy(hit.mesh.matrixWorld)
             return { ...hit, matrix }
+        },
+        /** Node of a dynamic group (marker kind "object", data.group): move, rotate or hide it as one. null if unknown. */
+        group(id) {
+            return groupIndex.get(id) ?? null
         },
         lights: authored,
         spawn(kind = "spawn") {

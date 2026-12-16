@@ -354,6 +354,8 @@ export const group = z.object({
     yaw: num.min(-20).max(20).default(0),
     scale: scaleField.default(1),
     ...transformExt,
+    /** Moved at runtime (1.3.0): blocks and meshes under it are exported as one node "group:<id>", never batched. */
+    dynamic: z.boolean().optional(),
     import: importInfo.optional(),
 })
 export type Group = z.infer<typeof group>
@@ -421,7 +423,9 @@ export const worldLight = z.object({
 export type WorldLight = z.infer<typeof worldLight>
 
 /** emitter (1.1.0): start data of a dynamic runtime effect (particles, falling leaves); data names effect, asset and seed. */
-export const MARKER_KINDS = ["spawn", "npc", "checkpoint", "interact", "trigger", "item", "waypoint", "emitter"] as const
+/** object (1.3.0): a runtime object of the game (e.g. a moving target); data.group/block/mesh name its elements, which
+ * are then exported as their own movable node (world.group(id) / world.mesh(id)); data.ref names elements without that. */
+export const MARKER_KINDS = ["spawn", "npc", "checkpoint", "interact", "trigger", "item", "waypoint", "emitter", "object"] as const
 export type MarkerKind = (typeof MARKER_KINDS)[number]
 export const marker = z.object({
     id: sid,

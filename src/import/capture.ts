@@ -119,6 +119,10 @@ export const captureSchema = z.object({
     colliders: z.array(z.object({ callback: z.string(), kind: z.literal("box"), center: vec3, size: vec3, site: z.string().optional(), seq: z.number().int() })),
     environment: z.object({ background: z.union([z.string(), z.object({ type: z.string() })]).optional(), fog: z.object({ type: z.enum(["exp2", "linear"]), color: z.string(), density: z.number().optional(), near: z.number().optional(), far: z.number().optional() }).optional() }),
     dynamic: z.array(z.object({ object: z.number().int(), name: z.string().optional(), type: z.string().optional(), created: z.string().optional(), reason: z.string() })),
+    /** Scene objects returned by steps declared returns: "dynamic" | "reference" (1.3.0): path in the return value and scalar data. */
+    returned: z
+        .array(z.object({ source: z.string().max(200), path: z.string().max(200), mode: z.enum(["dynamic", "reference"]), object: z.number().int(), data: z.record(z.string(), z.union([z.string(), z.number(), z.boolean()])).optional() }))
+        .default([]),
     samples: z.array(z.object({ t: z.number(), instances: z.record(z.string(), z.string()) })).default([]),
     results: z.array(z.unknown()).default([]),
     warnings: z.array(z.object({ code: z.string(), message: z.string() }).passthrough()).default([]),
