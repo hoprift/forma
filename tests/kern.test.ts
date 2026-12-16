@@ -149,3 +149,27 @@ test("Kern rejects invalid references, ID collisions and zero rotations before w
     const w = applyWorldEdits(base, [{ op: "add", coll: "blocks", item: { id: "block", position: [0, 0, 0], size: [1, 1, 1], quaternion: [0, 0, 0, 0] } }])
     await assert.rejects(worldPack(w, opts), /quaternion/)
 })
+import { packZip } from "../src/worlds/export"
+
+test("grouped stairs link world-space endpoints and reproducible ZIP uses fixed calendar fields", async () => {
+    const w = applyWorldEdits(base, [
+        { op: "add", coll: "rooms", item: { id: "lower", min: [8, 0], size: [4, 4], y: 0 } },
+        { op: "add", coll: "rooms", item: { id: "upper", min: [8, -4], size: [4, 4], y: 3, level: 1 } },
+        { op: "add", coll: "groups", item: { id: "building", position: [10, 0, 0], scale: [1, 1.5, 1] } },
+        { op: "add", coll: "blocks", item: { id: "flight", parent: "building", shape: "stairs", position: [0, 0, 0], size: [1, 2, 4] } },
+        { op: "add", coll: "blocks", item: { id: "wedge", shape: "ramp", position: [0, 0, 0], rotation: [Math.PI / 2, 0, 0], size: [1, 2, 4] } },
+    ])
+    const { files } = await worldPack(w, opts)
+    const nav = read(files, "nav.json")
+    assert.deepEqual(
+        nav.edges.find((e: { via: string }) => e.via === "flight"),
+        { a: "lower", b: "upper", via: "flight", kind: "stairs", at: [10, 0, 0] }
+    )
+    const colliders = read(files, "colliders.json").colliders
+    const stairs = colliders.find((c: { src: string }) => c.src === "flight")
+    assert.deepEqual(stairs.points[2], [9.5, 3, -2])
+    const wedge = colliders.find((c: { src: string }) => c.src === "wedge")
+    assert.ok(Math.abs(wedge.points[2][2] - 2) < 1e-6)
+    const zip = packZip(files)
+    assert.equal(new DataView(zip.buffer, zip.byteOffset).getUint16(12, true), (20 << 9) + 33)
+})

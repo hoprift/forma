@@ -2,9 +2,10 @@
  * World analysis for agents and the editor: element bounds, regions, compact outlines, reachability and validation
  * (collisions, scale against the player reference, reachability and performance budget).
  */
+import { Vector3 } from "three"
 import { FURNITURE_DEFS } from "./furniture"
 import { planBatches, type BatchPlan } from "./batch"
-import { compile, solidBounds, solidTriangles, rotate, buildingTop, type Compiled, type CompileOptions, type Solid } from "./kit"
+import { compile, solidBounds, solidTriangles, buildingTop, type Compiled, type CompileOptions, type Solid } from "./kit"
 import { neighbours } from "./generate"
 import { OPPOSITE, SIDES, mm, sideLine, type Collection, type Room, type Side, type Vec2, type Vec3, type World } from "./schema"
 import { TransformResolver, decompose, hierarchyIssues, isMirrored, maxScale, minScale, scaleVec, transformedBounds, SHEAR_TOLERANCE } from "./transform"
@@ -158,18 +159,19 @@ export function navGraph(w: World): Graph {
             // Open sides towards the outside on ground level.
             if (openSide && !ns.length && r.y <= 0.5) edges.push({ a: r.id, b: OUT, via: r.id + ":open_" + side, kind: "open", at: l.along === "x" ? [mm((l.a + l.b) / 2), r.y, l.fixed] : [l.fixed, r.y, mm((l.a + l.b) / 2)] })
         }
+    const tr = new TransformResolver(w.groups)
     const flights = [
-        ...w.modules.filter((m) => m.kind === "stairs" || m.kind === "ramp").map((m) => ({ id: m.id, p: m.position, yaw: m.yaw, s: m.size })),
-        ...w.blocks.filter((b) => b.shape === "stairs" || b.shape === "ramp").map((b) => ({ id: b.id, p: b.position, yaw: b.yaw, s: b.size })),
+        ...w.modules.filter(m => m.kind === "stairs" || m.kind === "ramp"),
+        ...w.blocks.filter(b => b.shape === "stairs" || b.shape === "ramp"),
     ]
     for (const f of flights) {
-        const [bx, bz] = rotate(0, f.s[2] / 2 + 0.3, f.yaw)
-        const [tx, tz] = rotate(0, -f.s[2] / 2 - 0.3, f.yaw)
-        const bottom: Vec3 = [f.p[0] + bx, f.p[1], f.p[2] + bz]
-        const top: Vec3 = [f.p[0] + tx, f.p[1] + f.s[1], f.p[2] + tz]
+        const matrix = tr.world(f)
+        const point = (y: number, z: number) => new Vector3(0, y, z).applyMatrix4(matrix).toArray() as Vec3
+        const bottom = point(0, f.size[2] / 2 + 0.3)
+        const top = point(f.size[1], -f.size[2] / 2 - 0.3)
         const a = roomAt(w, bottom),
             b = roomAt(w, top)
-        if (a !== b) edges.push({ a, b, via: f.id, kind: "stairs", at: [mm(f.p[0]), mm(f.p[1]), mm(f.p[2])] })
+        if (a !== b) edges.push({ a, b, via: f.id, kind: "stairs", at: point(0, 0).map(mm) as Vec3 })
     }
     return { nodes: [OUT, ...w.rooms.map((r) => r.id)], edges }
 }

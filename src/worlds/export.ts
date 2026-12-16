@@ -465,7 +465,10 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     return { files, manifest }
 }
 export function packZip(files: PackFile[]) {
-    return zipSync(Object.fromEntries(files.map((f) => [f.name, f.data])), { level: 6 })
+    // ZIP stores local calendar fields. A fixed local date also survives timezone changes.
+    const manifest = files.find(f => f.name === "manifest.json")
+    const fixed = manifest && JSON.parse(new TextDecoder().decode(manifest.data)).export?.reproducible
+    return zipSync(Object.fromEntries(files.map((f) => [f.name, f.data])), { level: 6, ...(fixed ? { mtime: new Date(2000, 0, 1) } : {}) })
 }
 function dataUrlBytes(d: string) {
     const b64 = d.split(",")[1] ?? ""

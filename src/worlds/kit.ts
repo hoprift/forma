@@ -422,7 +422,17 @@ function compileBlock(b: Block, out: Solid[], tr: TransformResolver) {
         ;[W, H, D] = [W * sx, H * sy, D * sz]
         const c = new T.Vector3(0, b.size[1] / 2, 0).applyMatrix4(m)
         const yaw = yawOf(d.quaternion)
-        if (b.shape === "stairs" && yaw !== undefined) return stairsSolids(d.position, yaw, [W, H, D], b.steps ?? defaultSteps(H), b.material, b.id, level, "block", out)
+        if (b.shape === "stairs") {
+            if (yaw !== undefined) return stairsSolids(d.position, yaw, [W, H, D], b.steps ?? defaultSteps(H), b.material, b.id, level, "block", out)
+            const steps: Solid[] = []
+            stairsSolids([0, 0, 0], 0, [W, H, D], b.steps ?? defaultSteps(H), b.material, b.id, level, "block", steps)
+            const rotation = new T.Quaternion(...d.quaternion)
+            for (const step of steps) {
+                const center = new T.Vector3(...step.c).applyQuaternion(rotation).add(new T.Vector3(...d.position))
+                out.push({ ...step, c: center.toArray() as Vec3, q: d.quaternion })
+            }
+            return
+        }
         out.push({ kind: BLOCK_KIND[b.shape], c: [c.x, c.y, c.z], s: [W, H, D], yaw: yaw ?? 0, ...(yaw === undefined ? { q: d.quaternion } : {}), mat: b.material, src: b.id, level, role: "block", ...extra })
         return
     }
@@ -489,9 +499,10 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions, tr: T
         const block = w.blocks.find(b => b.id === r.id)
         if (block && (block.parent || block.rotation || block.quaternion)) {
             const m = tr.world(block)
+            const scale = decompose(m).scale
             const c = new T.Vector3(0, r.size[1] / 2, 0).applyMatrix4(m).toArray() as Vec3
             const points = wedgePoints({ c: [0, r.size[1] / 2, 0], s: r.size, yaw: 0 }).map(p => new T.Vector3(...p).applyMatrix4(m).toArray() as Vec3)
-            out.push({ id: id(), src: r.id, shape: "convex", c, s: r.size.map((v,i) => v * Math.abs(decompose(m).scale[i])) as Vec3, yaw: 0, points, trigger: false, level: r.level, auto: true })
+            out.push({ id: id(), src: r.id, shape: "convex", c, s: r.size.map((v,i) => v * Math.abs(scale[i])) as Vec3, yaw: 0, points, trigger: false, level: r.level, auto: true })
             continue
         }
         const c = at(r.position, r.yaw, 0, r.size[1] / 2, 0)
