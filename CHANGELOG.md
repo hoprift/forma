@@ -12,8 +12,9 @@ Abwärtskompatibel: Alle neuen Schemafelder sind optional und ohne Standardwert,
   - Primitive mit Farbverlauf werden Meshes mit Vertexfarben (`PRIMITIVE_COLORS`). Die Hafen-Himmelskuppel bleibt damit sichtbar.
   - Ebenen werden hinter ihrer Fläche aufgedickt, nicht mehr mittig. Ein Reimport verschiebt importierte Ebenen-Blöcke deshalb um 1 cm.
   - Die Schatten-Flags von Blöcken (`shadow`) gelten jetzt auch im Export und im Viewport. Vorher bekamen alle Blöcke Schatten.
+- **Laufzeitobjekte:** Capture-Schritte mit `returns: "dynamic"` oder `"reference"` erfassen ihre zurückgegebenen Szenenobjekte (Capture-Feld `returned`). Der Import legt je Objekt einen Marker vom neuen Typ `object` mit Quelle, Pfad und skalaren Daten an; bei `dynamic` werden Gruppe, Block oder Mesh `dynamic: true`. Gruppen haben das optionale Feld `dynamic`; der Export hängt ihren Inhalt an einen Knoten `group:<id>`, die Runtime liefert ihn mit `world.group(id)`. Im Studio: Schalter „Dynamic“. Hafen: 6 Zielscheiben als bewegliche Gruppen (25 Draw Calls einschließlich Scheiben).
 - **Hafen-Benchmark** (Dry Run, keine Migration): 2 368 → 20 Draw Calls für die statische Welt einschließlich Props, `world.glb` 16,1 → 10,4 MB, Laden 232 → 113 ms. Batching off und auto sind visuell gleich (höchstens 0,05 % geänderte Pixel). Gegen das Original weichen 0–3,6 % der Pixel ab (vor den Import-Korrekturen 3–28 %), siehe [docs/PERFORMANCE.md](docs/PERFORMANCE.md#hafen-benchmark-130).
-- 15 neue Tests (`tests/batch.test.ts`, `tests/performance.test.ts`, `tests/textures.test.ts`, `tests/render-state.test.ts`).
+- 16 neue Tests (`tests/batch.test.ts`, `tests/performance.test.ts`, `tests/textures.test.ts`, `tests/render-state.test.ts`, `tests/runtime-objects.test.ts`).
 
 ## 1.2.0 · 2026-12-16 · Game Bridge, Live Sync und Frostwerk
 

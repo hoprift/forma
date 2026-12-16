@@ -232,7 +232,7 @@ world.prop("sky-d5jun2") // { mesh, index, matrix } einer Instanz, z. B. für ei
 world.dispose()        // Geometrie, Materialien, Lichter; Hintergrund und Nebel zurück
 ```
 
-Seit 1.3.0 bündelt der Export die Geometrie (siehe [WORLDS.md](WORLDS.md#automatisches-batching-130)). `world.mesh("rock-1a2b3c")` liefert `{mesh, index?, matrix, batch?}` für Blöcke und Meshes, auch innerhalb eines Bündels (`batch: "instanced"` mit `index`, `"merged"`). Texturen sind in `world.glb` eingebettet; `loadWorld(..., {anisotropy: 8})` setzt ihre anisotrope Filterung (Standard 8).
+Seit 1.3.0 bündelt der Export die Geometrie (siehe [WORLDS.md](WORLDS.md#automatisches-batching-130)). `world.mesh("rock-1a2b3c")` liefert `{mesh, index?, matrix, batch?}` für Blöcke und Meshes, auch innerhalb eines Bündels (`batch: "instanced"` mit `index`, `"merged"`). `world.group(id)` liefert den Knoten einer dynamischen Gruppe (oder `null`); Marker `kind: "object"` nennen ihn in `data.group`, z. B. `for (const m of world.markers.filter((m) => m.kind === "object")) world.group(m.data.group)?.position.x += …`. Texturen sind in `world.glb` eingebettet; `loadWorld(..., {anisotropy: 8})` setzt ihre anisotrope Filterung (Standard 8).
 
 `verify: true` vergleicht jede Datei mit `manifest.hashes` (SHA-256) und bricht bei Abweichungen ab: Exporte werden nicht von Hand verändert. `environment: false` lässt Hintergrund und Nebel der Welt aus. Dieselbe Prüfung gibt es als Op `world_verify_export` ([IMPORT.md](IMPORT.md)).
 

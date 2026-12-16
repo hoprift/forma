@@ -54,19 +54,19 @@ Antwort-Tokens (o200k_base, minifiziert) auf einer Kopie von Momiji (974 Props, 
 
 ## Hafen-Benchmark (1.3.0)
 
-Dry Run am 2026-12-16, keine Migration: Der Riptide-Hafen (`map.js`, `range.js`, `props.js`) wurde neu aufgenommen und als Scratch-Welt importiert (`FORMA_WORLDS`, `FORMA_TEXTURES` im Scratchpad). Er wurde zweimal exportiert und mit `progress/hafen-benchmark.mjs` im Shooter gerendert (960 × 540, SwiftShader, Lichter wie in `main.js`, 9 Ansichten). Im Original sind die Zielscheiben ausgeblendet, weil sie dynamisch sind.
+Dry Run am 2026-12-16, keine Migration: Der Riptide-Hafen (`map.js`, `range.js`, `props.js`) wurde neu aufgenommen und als Scratch-Welt importiert (`FORMA_WORLDS`, `FORMA_TEXTURES` im Scratchpad). Er wurde zweimal exportiert und mit `progress/hafen-benchmark.mjs` im Shooter gerendert (960 × 540, SwiftShader, Lichter wie in `main.js`, 9 Ansichten). Die Zielscheiben stehen in beiden Varianten an ihrer Startposition; im Paket sind es dynamische Gruppen, die das Testbild über ihre Objekt-Marker und `world.group(id)` findet (6/6).
 
 | | Original (Spielcode) | Forma `batching: off` (≈ 1.2) | Forma `auto` (1.3) |
 | --- | --- | --- | --- |
-| Draw Calls der statischen Welt (ohne Culling, ohne Schatten) | 20 | 2 368 | **20** |
-| Draw Calls je Ansicht inkl. Schattenpass | 20–35 | 1 793–3 822 | 20–33 |
-| Dreiecke gesamt | 166 800 | 169 376 | 169 376 |
-| Mesh-Objekte | 26 | 2 368 | 20 |
-| `world.glb` | – | 16,1 MB | 10,4 MB |
-| Laden bis zur Szene | 353 ms | 232 ms | 113 ms |
+| Draw Calls der Welt mit Zielscheiben (ohne Culling, ohne Schatten) | 26 | 2 373 | **25** |
+| Draw Calls je Ansicht inkl. Schattenpass | 26–41 | 1 791–3 826 | 25–38 |
+| Dreiecke gesamt | 173 520 | 169 376 | 169 376 |
+| Mesh-Objekte | 26 | 2 373 | 25 |
+| `world.glb` | – | 16,4 MB | 10,7 MB |
+| Laden bis zur Szene | 380 ms | 286 ms | 148 ms |
 | Collider | 156 | 156 (exakt) | 156 (exakt) |
 
-`world_performance {measure:true}`: geschätzt 20 Draw Calls, 170 036 Dreiecke, 15,6 MB GPU-Speicher; gemessen 20, 169 376 und 15,2 MB. Das Ziel von höchstens 50 Draw Calls ist erreicht. Das Spiel hatte seine Geometrie bereits von Hand zusammengeführt; Forma erreicht diesen Wert jetzt automatisch aus editierbaren Elementen (6 026 Blöcke, 2 354 Meshes, 24 Props).
+Die Zahlen schließen seit der Übernahme der Laufzeitobjekte die sechs Zielscheiben ein (je ein eigener Knoten `group:<id>`, nie gebündelt); ohne sie waren es 20 Draw Calls. `world_performance {measure:true}` ohne Zielscheiben: geschätzt 20 Draw Calls, 170 036 Dreiecke, 15,6 MB GPU-Speicher; gemessen 20, 169 376 und 15,2 MB. Das Ziel von höchstens 50 Draw Calls ist erreicht. Das Spiel hatte seine Geometrie bereits von Hand zusammengeführt; Forma erreicht diesen Wert jetzt automatisch aus editierbaren Elementen (6 026 Blöcke, 2 354 Meshes, 24 Props).
 
 **Bild:** `off` gegen `auto` weicht in jeder Ansicht um höchstens 0,05 % der Pixel ab (Rundung zusammengeführter Vertexfarben). Gegen das Original weichen noch 0–3,6 % der Pixel ab, die mittlere Abweichung liegt unter 3/255. Der erste Benchmark hatte 3–28 % gezeigt, mit drei Ursachen im Import. Alle drei sind behoben:
 
@@ -75,7 +75,7 @@ Dry Run am 2026-12-16, keine Migration: Der Riptide-Hafen (`map.js`, `range.js`,
 - **Schatten auf dem Wasser:** Blöcke mit `shadow {cast:false, receive:false}` bekamen im Export trotzdem Schatten. Jetzt erhalten sie ein eigenes Mesh mit den richtigen Flags (`L0_<material>_shadowOff`, `extras.cast/receive`).
 
 Restabweichungen:
-- Die Zielscheiben stehen statisch im Paket. Dynamische Rückgaben von `createRange` werden noch nicht als Marker übernommen (offen für die Migration).
+- Ansicht `8-range` (Zielscheiben) weicht noch um 0,9 % ab (vorher 3,2 %, als die Scheiben im Original fehlten): Kantenglättung der unbeleuchteten Scheibenringe.
 - Einzelne Flächen der Inselfelsen sind leicht anders schattiert.
 
 Ergebnisse: `../shooter/progress/hafen-benchmark/` (`legacy`, `forma-off`, `forma-auto`, Vergleichsordner mit `report.md`). Erneut ausführen:
