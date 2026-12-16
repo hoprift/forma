@@ -36,6 +36,9 @@ import { addBuilding, addRoom, connect, createWorld, furnish, generate, GENERATE
 import { outline, regionKeys, slice, validateWorld, type Region } from "../worlds/analyze"
 import { snapModule } from "../worlds/sockets"
 import { worldPack, packZip } from "../worlds/export"
+import { planBatches } from "../worlds/batch"
+import { compile } from "../worlds/kit"
+import { analyzePerformance, measureGlbs } from "../worlds/performance"
 import { nodeStore } from "../terrain/tiles-node"
 import { settleWorld, terrainState } from "./terrain-session"
 import { terrainHashes } from "../terrain/tiles"
@@ -446,6 +449,46 @@ export const worldOps: Record<string, Op> = {
                 warnings: compact(v.warnings),
                 ...(v.errors.length + v.warnings.length > 2 * limit ? { errorCount: v.errors.length, warningCount: v.warnings.length } : {}),
                 stats: v.stats,
+            }
+        },
+    },
+    world_performance: {
+        description:
+            "Export performance of a world: draw calls (world.glb after batching + props.glb), triangles, materials, instances, textures, estimated GPU memory, the biggest offenders and concrete suggestions. estimate = from the batch plan (no geometry built); measure:true adds measured = counts parsed from a real export in memory. detail:true lists everything.",
+        input: z.object({
+            id: sid,
+            revision: z.number().int().positive().optional(),
+            measure: z.boolean().optional().describe("Also export in memory and count the GLB contents (slower, exact)"),
+            detail: z.boolean().optional().describe("All offenders, savings per suggestion and batch statistics"),
+            batching: z.enum(["auto", "off"]).optional().describe("Analyse as if settings.export.batching were this"),
+            max: z.number().int().min(1).max(200).optional().describe("Offenders and suggestions listed (default 5, detail 50)"),
+        }),
+        mcp: true,
+        browser: true,
+        run: async (i: { id: string; revision?: number; measure?: boolean; detail?: boolean; batching?: "auto" | "off"; max?: number }) => {
+            const w = load(i.id, i.revision)
+            const lib = await libraryProps(w)
+            const c = compile(w)
+            const plan = planBatches(w, c, { batching: i.batching })
+            const r = analyzePerformance(w, c, { ...lib, nameOf: (id) => (lib.entries.find((e) => e.id === id)?.asset as { name?: string } | undefined)?.name }, plan)
+            const max = i.max ?? (i.detail ? 50 : 5)
+            const e = r.estimate
+            let measured: Record<string, unknown> | undefined
+            if (i.measure) {
+                const { pack } = await buildWorldPack(w, { reproducible: true, preview: false, batching: i.batching })
+                const m = measureGlbs(pack.files)
+                measured = { drawCalls: m.drawCalls, triangles: m.triangles, materials: m.materials, instances: m.instances, textures: m.textures, gpuMB: m.gpuMB, ...(i.detail ? { files: m.files, textureMB: m.textureMB, instancedBatches: m.instancedBatches } : {}) }
+            }
+            return {
+                id: w.id,
+                revision: w.revision,
+                estimate: { drawCalls: e.drawCalls, world: e.world, props: e.props, triangles: e.triangles, materials: e.materials, instances: e.instances, textures: e.textures, gpuMB: e.gpuMB, ...(i.detail ? { textureMB: e.textureMB, shadowCasters: e.shadowCasters, instancedBatches: e.instancedBatches } : {}) },
+                ...(measured ? { measured } : {}),
+                budget: [e.drawCalls + "/" + r.budget.drawCalls, e.triangles + "/" + r.budget.triangles],
+                top: r.top.slice(0, max).map((o) => [o.kind, o.name, o.drawCalls, o.triangles, ...(o.instances ? [o.instances] : [])]),
+                suggestions: r.suggestions.slice(0, max).map((s) => (i.detail && s.saves ? [s.code, s.message, s.saves] : [s.code, s.message])),
+                ...(r.top.length > max || r.suggestions.length > max ? { more: { top: Math.max(0, r.top.length - max), suggestions: Math.max(0, r.suggestions.length - max) } } : {}),
+                ...(i.detail ? { plan: r.plan } : {}),
             }
         },
     },
