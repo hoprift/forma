@@ -1,3 +1,4 @@
+import { markerZone } from "./schema"
 /**
  * World compiler: turns a forma.world document into solids (boxes, wedges, cylinders), colliders and lights.
  * Pure and deterministic, runs in Node (agent ops, export) and in the browser (editor, preview).
@@ -568,11 +569,12 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions, tr: T
         }
         out.push({ id: c.id, src: c.for ?? c.id, shape, c: c.position, s, yaw: c.yaw, trigger: c.trigger, level: c.level ?? 0, auto: false })
     }
-    for (const m of w.markers)
-        if (m.kind === "trigger") {
-            const s = m.size ?? [2, 2, 2]
+    for (const m of w.markers) {
+        const s = markerZone(m)
+        if (s) {
             out.push({ id: m.id, src: m.id, shape: "box", c: [m.position[0], m.position[1] + s[1] / 2, m.position[2]], s, yaw: m.yaw, trigger: true, level: 0, auto: false })
         }
+    }
     return out
 }
 

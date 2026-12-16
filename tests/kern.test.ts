@@ -23,3 +23,15 @@ test("Kern transforms, radii, shear and reproducible files", async () => {
     assert.equal(hull.points.length,8)
     await assert.rejects(worldPack(w,{...opts,previousChunks:{}}),/complete/)
 })
+test("marker identity and scalar metadata survive edits, zones use feet", async () => {
+    const w = applyWorldEdits(base, ["spawn","checkpoint","goal","trigger"].map(kind => ({
+        op:"add",coll:"markers",item:{id:kind,kind,position:[1,2,3],yaw:1,data:{team:"red",index:2,active:true}}
+    })))
+    const {files} = await worldPack(applyWorldEdits(w,[{op:"update",coll:"markers",id:"checkpoint",patch:{id:"other",size:[4,6,2]}}]),opts)
+    const markers = read(files,"markers.json").markers
+    assert.deepEqual(markers[1].data,w.markers[1].data)
+    const zones = read(files,"colliders.json").colliders.filter((c:{trigger:boolean})=>c.trigger)
+    assert.deepEqual(zones.map((c:{id:string})=>c.id),["checkpoint","goal","trigger"])
+    assert.deepEqual(zones[0].c,[1,5,3])
+    assert.equal(zones[0].yaw,1)
+})

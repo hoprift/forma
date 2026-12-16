@@ -1,3 +1,4 @@
+import { markerZone } from "./schema"
 /**
  * Three.js objects for compiled worlds. Used by the World workspace, the headless preview and the GLB export.
  *
@@ -327,7 +328,7 @@ export function buildColliders(c: Compiled, filter?: (k: CompiledCollider) => bo
     sph.dispose()
     return group
 }
-export const MARKER_COLORS: Record<Marker["kind"], number> = { spawn: 0x2fd27a, npc: 0xf2c84b, checkpoint: 0x4ea8ff, interact: 0xc77dff, trigger: 0xffa133, item: 0xff6b6b, waypoint: 0x9aa4b2, emitter: 0x7ee0d8, object: 0xe879f9 }
+export const MARKER_COLORS: Record<Marker["kind"], number> = { spawn: 0x2fd27a, npc: 0xf2c84b, checkpoint: 0x4ea8ff, goal: 0x42ebdb, interact: 0xc77dff, trigger: 0xffa133, item: 0xff6b6b, waypoint: 0x9aa4b2, emitter: 0x7ee0d8, object: 0xe879f9 }
 /** Marker gizmos: a coloured pin with a direction arrow; trigger zones as translucent boxes. */
 export function buildMarkers(w: World, height = 1.8): T.Group {
     const group = new T.Group()
@@ -340,8 +341,8 @@ export function buildMarkers(w: World, height = 1.8): T.Group {
         o.position.set(...mk.position)
         o.rotation.y = mk.yaw
         const mat = new T.MeshBasicMaterial({ color, transparent: true, opacity: 0.9, depthTest: true })
-        if (mk.kind === "trigger") {
-            const s = mk.size ?? [2, 2, 2]
+        const s = markerZone(mk)
+        if (s) {
             const zone = new T.Mesh(new T.BoxGeometry(...s).translate(0, s[1] / 2, 0), new T.MeshBasicMaterial({ color, transparent: true, opacity: 0.18, depthWrite: false }))
             zone.userData = { marker: mk.id }
             o.add(zone)

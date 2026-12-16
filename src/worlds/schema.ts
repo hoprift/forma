@@ -425,7 +425,7 @@ export type WorldLight = z.infer<typeof worldLight>
 /** emitter (1.1.0): start data of a dynamic runtime effect (particles, falling leaves); data names effect, asset and seed. */
 /** object (1.3.0): a runtime object of the game (e.g. a moving target); data.group/block/mesh name its elements, which
  * are then exported as their own movable node (world.group(id) / world.mesh(id)); data.ref names elements without that. */
-export const MARKER_KINDS = ["spawn", "npc", "checkpoint", "interact", "trigger", "item", "waypoint", "emitter", "object"] as const
+export const MARKER_KINDS = ["spawn", "npc", "checkpoint", "goal", "interact", "trigger", "item", "waypoint", "emitter", "object"] as const
 export type MarkerKind = (typeof MARKER_KINDS)[number]
 export const marker = z.object({
     id: sid,
@@ -443,6 +443,10 @@ export const marker = z.object({
     import: importInfo.optional(),
 })
 export type Marker = z.infer<typeof marker>
+export function markerZone(m: Marker): Vec3 | undefined {
+    if (m.kind === "trigger" || m.kind === "goal") return m.size ?? [2, 2, 2]
+    return m.kind === "checkpoint" ? m.size : undefined
+}
 
 /** Manually authored collider. position = centre. box: size = full extents; sphere: size[0] = radius; capsule: size[0] = radius, size[1] = total height. */
 export const collider = z.object({
