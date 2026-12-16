@@ -23,6 +23,18 @@ import { reimport } from "../import/reimport"
 import { sourceKey } from "../import/capture"
 import type { ImportReport } from "../import/convert"
 import { libraryProps, quickCheck } from "./world-ops"
+import { putTexture } from "../textures/store"
+import type { Capture } from "../import/capture"
+
+/** Canvas textures the conversion used become texture assets (deduplicated by content hash). */
+function storeTextures(cap: Capture, report: ImportReport): number {
+    let created = 0
+    for (const t of report.textures ?? []) {
+        const src = cap.textures.find((x) => x.sha256 === t.id)
+        if (src) created += putTexture(Buffer.from(src.png, "base64"), { name: cap.source.map + "-canvas-" + src.canvas, source: sourceKey(cap) }).created ? 1 : 0
+    }
+    return created
+}
 
 const captureInput = z
     .union([z.string().max(400), z.record(z.string(), z.unknown())])
@@ -141,6 +153,7 @@ export const importOps: Record<string, Op> = {
             const w = parseWorld(r.world)
             const saved = store.save({ ...w, imports: w.imports.map((x) => (x.id === r.importId ? { ...x, revision: 1 } : x)) }, 0, i.dryRun)
             const file = i.dryRun ? undefined : saveReport(saved.id, r.report)
+            if (!i.dryRun) storeTextures(cap, r.report)
             return {
                 id: saved.id,
                 revision: saved.revision,
@@ -289,6 +302,7 @@ export const importOps: Record<string, Op> = {
                 ].slice(-200),
             }
             const saved = store.save(w, latest, i.dryRun)
+            if (!i.dryRun) storeTextures(cap, fresh.report)
             const file = i.dryRun
                 ? undefined
                 : saveReport(i.id, {

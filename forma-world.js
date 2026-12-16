@@ -202,6 +202,8 @@ export async function loadWorld(scene, base, options = {}) {
             if (typeof u.mesh === "string") meshIndex.set(u.mesh, { mesh: o })
             if (typeof u.block === "string") meshIndex.set(u.block, { mesh: o })
             if (Array.isArray(u.meshes)) u.meshes.forEach((id, index) => meshIndex.set(id, o.isInstancedMesh ? { mesh: o, index, batch: "instanced" } : { mesh: o, batch: "merged" }))
+            // Textured materials (Forma 1.3): sharp ground textures at grazing angles (options.anisotropy, default 8).
+            if (o.material?.map) o.material.map.anisotropy = options.anisotropy ?? 8
         })
     const authored = []
     if (lightsJson?.authored && options.lights !== false) for (const l of lightsJson.authored) authored.push(makeLight(l, root))

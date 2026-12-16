@@ -36,6 +36,17 @@ export default defineConfig({
                         res.end(JSON.stringify(payload))
                     }
                 })
+                // Texture assets for the viewport (Forma 1.3): PNG by content hash, read-only.
+                server.middlewares.use("/api/forma-textures/", async (req, res, next) => {
+                    const id = (req.url ?? "").replace(/^\//, "").replace(/\.png(\?.*)?$/, "")
+                    if (req.method !== "GET" || !/^[0-9a-f]{64}$/.test(id)) return next()
+                    const { getTexture } = await server.ssrLoadModule("/src/textures/store.ts")
+                    const png = getTexture(id)
+                    if (!png) return next()
+                    res.setHeader("Content-Type", "image/png")
+                    res.setHeader("Cache-Control", "public, max-age=31536000, immutable")
+                    res.end(Buffer.from(png))
+                })
                 server.middlewares.use("/api/library", async (req, res) => {
                     res.setHeader("Content-Type", "application/json")
                     try {

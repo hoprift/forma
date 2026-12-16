@@ -7,7 +7,7 @@
  */
 import * as T from "three"
 import { CYL_SEGMENTS, type Compiled, type CompiledCollider, type Solid } from "./kit"
-import { mat as materialOf, type World, type Marker, type Vec3 } from "./schema"
+import { mat as materialOf, type World, type Marker, type Vec3, type MaterialTexture } from "./schema"
 import { parseScene, SCENE_FORMAT, type Scene } from "../scenes/schema"
 import { TransformResolver, decompose } from "./transform"
 import { meshGeometry } from "./meshdata"
@@ -108,6 +108,58 @@ const tmpM = new T.Matrix4(),
     tmpN = new T.Matrix3(),
     one = new T.Vector3(1, 1, 1)
 
+/**
+ * World-projected UVs (Three.js convention) for non-indexed triangles: per triangle the dominant axis of its face
+ * normal picks the plane, see materialTexture in schema.ts. matrix: local → world for meshes with a transform.
+ */
+export function projectUV(pos: ArrayLike<number>, t: MaterialTexture, matrix?: T.Matrix4): Float32Array {
+    const n = Math.floor(pos.length / 9)
+    const uv = new Float32Array(n * 6)
+    const a = new T.Vector3(),
+        b = new T.Vector3(),
+        c = new T.Vector3(),
+        e1 = new T.Vector3(),
+        e2 = new T.Vector3()
+    for (let f = 0; f < n; f++) {
+        const o = f * 9
+        a.set(pos[o], pos[o + 1], pos[o + 2])
+        b.set(pos[o + 3], pos[o + 4], pos[o + 5])
+        c.set(pos[o + 6], pos[o + 7], pos[o + 8])
+        if (matrix) {
+            a.applyMatrix4(matrix)
+            b.applyMatrix4(matrix)
+            c.applyMatrix4(matrix)
+        }
+        e1.subVectors(b, a).cross(e2.subVectors(c, a))
+        const ax = Math.abs(e1.x),
+            ay = Math.abs(e1.y),
+            az = Math.abs(e1.z)
+        ;[a, b, c].forEach((p, i) => {
+            let u: number, v: number
+            if (ay >= ax && ay >= az) [u, v] = [p.x, -p.z]
+            else if (ax >= az) [u, v] = [-p.z * Math.sign(e1.x || 1), p.y]
+            else [u, v] = [p.x * Math.sign(e1.z || 1), p.y]
+            uv[f * 6 + i * 2] = u / t.tile[0] + t.offset[0]
+            uv[f * 6 + i * 2 + 1] = v / t.tile[1] + t.offset[1]
+        })
+    }
+    return uv
+}
+const texCache = new Map<string, T.Texture>()
+/** Editor viewport: the texture asset from the dev server (/api/forma-textures/<id>.png). Not used in Node. */
+function viewportTexture(t: MaterialTexture): T.Texture | undefined {
+    if (typeof document === "undefined") return undefined
+    const key = t.id + "|" + t.wrap + "|" + (t.anisotropy ?? 8)
+    let tex = texCache.get(key)
+    if (!tex) {
+        tex = new T.TextureLoader().load("/api/forma-textures/" + t.id + ".png")
+        tex.colorSpace = T.SRGBColorSpace
+        tex.wrapS = tex.wrapT = t.wrap === "mirror" ? T.MirroredRepeatWrapping : t.wrap === "clamp" ? T.ClampToEdgeWrapping : T.RepeatWrapping
+        tex.anisotropy = t.anisotropy ?? 8
+        texCache.set(key, tex)
+    }
+    return tex
+}
 export type BuildOptions = { shadows?: boolean; /** Export: partition per solid index ("#k" chunk, "block:<id>" own node), see batch.ts. */ part?: string[] }
 const matCache = new WeakMap<object, Map<string, T.MeshStandardMaterial>>()
 /** Shared materials per world material table (the editor rebuilds geometry often, materials rarely). */
@@ -115,10 +167,11 @@ export function materialFor(w: World, name: string, color?: string, vertexColors
     let cache = matCache.get(w.materials)
     if (!cache) matCache.set(w.materials, (cache = new Map()))
     const m = materialOf(w, name)
-    const key = name + (color ?? m.color) + m.roughness + m.metalness + m.opacity + (vertexColors ? "v" : "")
+    const key = name + (color ?? m.color) + m.roughness + m.metalness + m.opacity + (vertexColors ? "v" : "") + (m.texture ? "|" + m.texture.id + m.texture.wrap : "")
     let out = cache.get(key)
     if (!out) {
         out = new T.MeshStandardMaterial({ color: vertexColors ? "#ffffff" : (color ?? m.color), vertexColors, roughness: m.roughness, metalness: m.metalness, transparent: m.opacity < 1, opacity: m.opacity, depthWrite: m.opacity >= 1, flatShading: true })
+        if (m.texture) out.map = viewportTexture(m.texture) ?? null
         out.name = name
         cache.set(key, out)
     }
@@ -166,6 +219,8 @@ export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.G
         const g = new T.BufferGeometry()
         g.setAttribute("position", new T.Float32BufferAttribute(b.pos, 3))
         g.setAttribute("normal", new T.Float32BufferAttribute(b.nor, 3))
+        const tex = materialOf(w, b.mat).texture
+        if (tex) g.setAttribute("uv", new T.BufferAttribute(projectUV(b.pos, tex), 2))
         const single = b.colors.size === 1 ? [...b.colors][0] : undefined
         const mixed = b.colors.size > 1
         if (mixed) {
@@ -347,7 +402,12 @@ export function buildEditableMeshes(w: World, opts: BuildOptions = {}): T.Group 
     group.name = "Editable meshes"
     const tr = new TransformResolver(w.groups)
     for (const m of w.meshes) {
-        const g = meshGeometry(m.data)
+        let g = meshGeometry(m.data)
+        const tex = materialOf(w, m.material).texture
+        if (tex) {
+            if (g.index) g = g.toNonIndexed()
+            g.setAttribute("uv", new T.BufferAttribute(projectUV(g.getAttribute("position").array, tex, tr.world(m)), 2))
+        }
         const mesh = new T.Mesh(g, materialFor(w, m.material, m.color, !!m.data.colors))
         mesh.name = m.name ?? m.id
         mesh.matrixAutoUpdate = false

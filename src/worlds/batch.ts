@@ -17,6 +17,7 @@ import { solidTriangles, type Compiled, type Solid } from "./kit"
 import { mat as materialOf, type World, type EditableMesh } from "./schema"
 import { TransformResolver } from "./transform"
 import { meshGeometry, meshTriangles, meshDataBounds } from "./meshdata"
+import { projectUV } from "./mesh"
 
 export type BatchMode = "auto" | "off"
 export type BatchOptions = { batching?: BatchMode; instanceMin?: number; chunkTriangles?: number; chunkSize?: number }
@@ -156,7 +157,8 @@ export function planBatches(w: World, c: Compiled, opts: BatchOptions = {}): Bat
         }
         const loose: EditableMesh[] = []
         for (const g of groups.values()) {
-            if (g.length < o.instanceMin) {
+            // Textured materials map by world position: every copy needs its own UVs, so they merge instead.
+            if (g.length < o.instanceMin || materialOf(w, g[0].material).texture) {
                 loose.push(...g)
                 continue
             }
@@ -240,6 +242,8 @@ export function buildMeshBatch(w: World, b: Extract<MeshBatch, { kind: "instance
             g.applyMatrix4(mx)
             if (mx.determinant() < 0) g = flipped(g)
             for (const k of Object.keys(g.attributes)) if (k !== "position" && k !== "normal" && k !== "color") g.deleteAttribute(k)
+            const tex = materialOf(w, m.material).texture
+            if (tex) g.setAttribute("uv", new T.BufferAttribute(projectUV(g.getAttribute("position").array, tex), 2))
             if (mixed && !g.getAttribute("color")) {
                 const c = new T.Color(colorOf(m))
                 const a = new Float32Array(g.getAttribute("position").count * 3)

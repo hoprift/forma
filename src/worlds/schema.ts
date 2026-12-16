@@ -58,11 +58,25 @@ export const shadowFlags = z.object({ cast: z.boolean().default(true), receive: 
 
 /** Material slot name, resolved against DEFAULT_MATERIALS and world.materials. */
 export const matName = z.string().regex(/^[a-z][a-z0-9_]{0,31}$/, "Material names use a-z, 0-9 and _")
+/**
+ * Colour texture of a material slot (1.3.0): a texture asset (SHA-256 ID, see src/textures/store.ts) mapped by world
+ * projection: faces facing ±y use (x, -z), faces facing ±x use (-z·sign, y), faces facing ±z use (x·sign, y), each
+ * divided by tile (metres per repeat) plus offset (repeats). Coordinates follow Three.js (v up, flipY images).
+ */
+export const materialTexture = z.object({
+    id: z.string().regex(/^[0-9a-f]{64}$/),
+    tile: z.tuple([num.min(-1000).max(1000), num.min(-1000).max(1000)]).refine((t) => t[0] !== 0 && t[1] !== 0, "tile must not be 0").default([1, 1]),
+    offset: z.tuple([num, num]).default([0, 0]),
+    wrap: z.enum(["repeat", "mirror", "clamp"]).default("repeat"),
+    anisotropy: z.number().int().min(1).max(16).optional(),
+})
+export type MaterialTexture = z.infer<typeof materialTexture>
 export const material = z.object({
     color: z.string().regex(/^#[0-9a-fA-F]{6}$/),
     roughness: num.min(0).max(1).default(0.85),
     metalness: num.min(0).max(1).default(0),
     opacity: num.min(0.05).max(1).default(1),
+    texture: materialTexture.optional(),
 })
 export type Material = z.infer<typeof material>
 /** Built-in palette. A world can override or add slots in world.materials. */

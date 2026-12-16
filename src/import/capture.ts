@@ -23,6 +23,20 @@ export const captureGeometry = z.object({
     merged: z.object({ pieces: z.array(piece), coverage: z.number() }).optional(),
     data: z.object({ positions: z.string(), index: z.string().optional(), colors: z.string().optional(), rawFrom: z.number().int().optional() }).optional(),
 })
+export const captureMap = z.object({
+    canvas: z.number().int(),
+    repeat: z.tuple([z.number(), z.number()]),
+    offset: z.tuple([z.number(), z.number()]),
+    rotation: z.number(),
+    center: z.tuple([z.number(), z.number()]),
+    wrap: z.tuple([z.enum(["repeat", "mirror", "clamp"]), z.enum(["repeat", "mirror", "clamp"])]),
+    flipY: z.boolean(),
+    srgb: z.boolean(),
+    anisotropy: z.number(),
+})
+export type CaptureMap = z.infer<typeof captureMap>
+/** Canvas texture pixels (PNG, base64) with their SHA-256 (1.3.0). */
+export const captureTexture = z.object({ canvas: z.number().int(), width: z.number().int(), height: z.number().int(), sha256: z.string().length(64), png: z.string() })
 export const captureMaterial = z
     .object({
         id: z.number().int(),
@@ -35,7 +49,8 @@ export const captureMaterial = z
         transparent: z.boolean().optional(),
         vertexColors: z.boolean().optional(),
         flatShading: z.boolean().optional(),
-        map: z.string().optional(),
+        /** "texture" (file or other texture, not imported) or a recorded canvas texture with its sampling (1.3.0). */
+        map: z.union([z.string(), captureMap]).optional(),
         shader: z.string().optional(),
     })
     .passthrough()
@@ -93,6 +108,7 @@ export const captureSchema = z.object({
         })
     ),
     materials: z.array(captureMaterial),
+    textures: z.array(captureTexture).default([]),
     geometries: z.array(captureGeometry),
     objects: z.array(captureObject),
     colliders: z.array(z.object({ callback: z.string(), kind: z.literal("box"), center: vec3, size: vec3, site: z.string().optional(), seq: z.number().int() })),

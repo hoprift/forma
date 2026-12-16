@@ -31,6 +31,8 @@ import { navGraph, statsOf, worldBounds } from "./analyze"
 import { compile, type CompileOptions, type Compiled } from "./kit"
 import { buildEditableMeshes, buildSolids, materialFor } from "./mesh"
 import { planBatches, buildMeshBatch, type BatchPlan, type BatchMode } from "./batch"
+import { embedTextures } from "./glb"
+import { mat as materialOf } from "./schema"
 import { optimized } from "../../quality"
 import { resolveAll, type ResolvedAsset } from "../scenes/validate"
 import { refString } from "../scenes/schema"
@@ -56,7 +58,8 @@ function ensureFileReader() {
         })
 }
 /** World geometry, lights and marker nodes as one GLB. */
-export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPlan = planBatches(w, c)): Promise<ArrayBuffer> {
+/** textures: PNG bytes of a texture asset by ID (textured material slots); missing ones export untextured. */
+export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPlan = planBatches(w, c), textures?: (id: string) => Uint8Array | undefined): Promise<ArrayBuffer> {
     ensureFileReader()
     const root = new T.Group()
     root.name = w.name
@@ -106,8 +109,22 @@ export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPl
         markers.add(o)
     }
     if (markers.children.length) root.add(markers)
+    // glTF images are not flipped (v down); the world projection follows Three.js (v up).
+    root.traverse((o) => {
+        const uv = (o as T.Mesh).geometry?.getAttribute("uv") as T.BufferAttribute | undefined
+        if (uv) for (let i = 0; i < uv.count; i++) uv.setY(i, 1 - uv.getY(i))
+    })
     try {
-        return (await new GLTFExporter().parseAsync(root, { binary: true })) as ArrayBuffer
+        const glb = new Uint8Array((await new GLTFExporter().parseAsync(root, { binary: true })) as ArrayBuffer)
+        const slots = Object.keys(w.materials).filter((n) => materialOf(w, n).texture)
+        if (!slots.length) return glb.buffer as ArrayBuffer
+        const embed = slots.flatMap((n) => {
+            const t = materialOf(w, n).texture!
+            const png = textures?.(t.id)
+            return png ? [{ material: n, id: t.id, png, wrap: t.wrap }] : []
+        })
+        const out = embedTextures(glb, embed)
+        return out.buffer.slice(out.byteOffset, out.byteOffset + out.byteLength) as ArrayBuffer
     } finally {
         root.traverse((o) => (o as T.Mesh).geometry?.dispose())
     }
@@ -132,6 +149,8 @@ export type PackOptions = CompileOptions & {
     target?: { project: string; map: string }
     /** Override world.settings.export.batching (comparisons; "off" = one node per block bucket and per mesh). */
     batching?: BatchMode
+    /** PNG bytes of texture assets by ID (textured materials, Forma 1.3). */
+    textures?: (id: string) => Uint8Array | undefined
 }
 export type PackFile = { name: string; data: Uint8Array }
 
@@ -253,7 +272,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     const json = (name: string, v: unknown) => files.push({ name, data: strToU8(JSON.stringify(v, null, 1)) })
     json("world.json", w)
     const plan = planBatches(w, c, { batching: opts.batching })
-    files.push({ name: "world.glb", data: new Uint8Array(await worldGlb(w, c, plan)) })
+    files.push({ name: "world.glb", data: new Uint8Array(await worldGlb(w, c, plan, opts.textures)) })
     let propGroups: PropGroupInfo[] = []
     if (w.props.some((p) => p.ref)) {
         const pg = await worldPropsGlb(w, opts.entries, opts.approved)

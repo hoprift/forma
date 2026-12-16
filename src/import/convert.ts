@@ -15,10 +15,10 @@
  * Every element records its origin (import.source/key/hash) for the reimport.
  */
 import * as T from "three"
-import { parseWorld, emptyWorld, type World, type Block, type Prop, type EditableMesh, type Group, type WorldLight, type ManualCollider, type Vec3, type ImportInfo } from "../worlds/schema"
+import { parseWorld, emptyWorld, type World, type Block, type Prop, type EditableMesh, type Group, type WorldLight, type ManualCollider, type Vec3, type ImportInfo, type MaterialTexture } from "../worlds/schema"
 import { decompose, toFields, transformHash, yawOf, normAngle, SHEAR_TOLERANCE, type Quat } from "../worlds/transform"
 import { encodeF32, encodeU32, encodeU8 } from "../worlds/meshdata"
-import type { Capture, CaptureObject } from "./capture"
+import type { Capture, CaptureObject, CaptureMap } from "./capture"
 import type { AssetMatch } from "./match"
 
 export type Deviation = { id: string; kind: "shear" | "approximation" | "material" | "hidden" | "unsupported"; message: string }
@@ -40,6 +40,8 @@ export type ImportReport = {
     deviations: Deviation[]
     warnings: { code: string; message: string; id?: string }[]
     materials: { name: string; color: string; roughness: number; metalness: number; uses: number }[]
+    /** Canvas textures taken over as texture assets (1.3.0): content hash = texture ID, PNG bytes stay in the capture. */
+    textures?: { id: string; width: number; height: number; slots: string[]; approximate?: string }[]
     lights: { id: string; kind: string; intensity: number; castShadow: boolean }[]
     performance: { original: { meshes: number; instancedMeshes: number; triangles: number }; estimated: { triangles: number; drawCalls: number; colliders: number; props: number; blocks: number; meshes: number } }
     /** Import keys of every element (reimport: detect deletions on either side). */
@@ -125,6 +127,65 @@ export function primitiveGeometry(type: string, p: Record<string, unknown>): T.B
     return undefined
 }
 
+/**
+ * World projection (see materialTexture) that reproduces a primitive's UV mapping with the map's repeat and offset:
+ * fitted on its largest triangle. approx explains what the projection cannot reproduce (rotated maps, several faces).
+ */
+export function fitProjection(geo: T.BufferGeometry, M: T.Matrix4, map: CaptureMap): { tile: [number, number]; offset: [number, number]; approx?: string } | undefined {
+    const g = geo.index ? geo.toNonIndexed() : geo
+    const P = g.getAttribute("position"),
+        UV = g.getAttribute("uv")
+    if (!P || !UV) return undefined
+    const a = new T.Vector3(),
+        b = new T.Vector3(),
+        c = new T.Vector3(),
+        n = new T.Vector3(),
+        e = new T.Vector3()
+    let best = -1,
+        bestArea = 0
+    const axisArea = [0, 0, 0]
+    for (let f = 0; f < P.count / 3; f++) {
+        a.fromBufferAttribute(P, f * 3).applyMatrix4(M)
+        b.fromBufferAttribute(P, f * 3 + 1).applyMatrix4(M)
+        c.fromBufferAttribute(P, f * 3 + 2).applyMatrix4(M)
+        n.subVectors(b, a).cross(e.subVectors(c, a))
+        const area = n.length() / 2
+        const ax = Math.abs(n.x) >= Math.abs(n.y) && Math.abs(n.x) >= Math.abs(n.z) ? 0 : Math.abs(n.y) >= Math.abs(n.z) ? 1 : 2
+        axisArea[ax] += area
+        if (area > bestArea) {
+            bestArea = area
+            best = f
+        }
+    }
+    if (best < 0) return undefined
+    const pts = [0, 1, 2].map((k) => new T.Vector3().fromBufferAttribute(P, best * 3 + k).applyMatrix4(M))
+    n.subVectors(pts[1], pts[0]).cross(e.subVectors(pts[2], pts[0]))
+    // Projection plane coordinates as in projectUV (mesh.ts).
+    const plane = (p: T.Vector3): [number, number] =>
+        Math.abs(n.y) >= Math.abs(n.x) && Math.abs(n.y) >= Math.abs(n.z) ? [p.x, -p.z] : Math.abs(n.x) >= Math.abs(n.z) ? [-p.z * Math.sign(n.x || 1), p.y] : [p.x * Math.sign(n.z || 1), p.y]
+    const target = [0, 1, 2].map((k) => {
+        const u = UV.getX(best * 3 + k),
+            v = UV.getY(best * 3 + k)
+        return [u * map.repeat[0] + map.offset[0], v * map.repeat[1] + map.offset[1]]
+    })
+    const src = pts.map(plane)
+    // Solve [px py 1] · [k0 k1 k2] = t for u and v (Cramer's rule).
+    const det = (m: number[][]) => m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1]) - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0]) + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0])
+    const A = src.map(([x, y]) => [x, y, 1])
+    const D = det(A)
+    if (Math.abs(D) < 1e-12) return undefined
+    const solve = (t: number[]) => [0, 1, 2].map((col) => det(A.map((row, i) => row.map((v, j) => (j === col ? t[i] : v)))) / D)
+    const ku = solve(target.map((t) => t[0])),
+        kv = solve(target.map((t) => t[1]))
+    if (Math.abs(ku[0]) < 1e-9 || Math.abs(kv[1]) < 1e-9) return undefined
+    const notes: string[] = []
+    if (Math.abs(ku[1]) > 1e-6 * Math.abs(ku[0]) || Math.abs(kv[0]) > 1e-6 * Math.abs(kv[1]) || map.rotation) notes.push("the texture is rotated against the world axes")
+    const total = axisArea[0] + axisArea[1] + axisArea[2]
+    if (total > 0 && Math.max(...axisArea) / total < 0.9) notes.push("several faces carry the texture; the projection follows the largest one")
+    if (map.wrap[0] !== map.wrap[1]) notes.push("different wrap modes on u and v; " + map.wrap[0] + " is used")
+    const wrapFrac = (v: number, k: 0 | 1) => (map.wrap[k] === "repeat" ? r6(((v % 1) + 1) % 1) : r6(v))
+    return { tile: [r6(1 / ku[0]), r6(1 / kv[1])], offset: [wrapFrac(ku[2], 0), wrapFrac(kv[2], 1)], ...(notes.length ? { approx: notes.join("; ") } : {}) }
+}
 export function convertCapture(cap: Capture, matches: AssetMatch[], opts: ConvertOptions): { world: World; report: ImportReport } {
     const source = cap.source.project + "/" + cap.source.map
     const world: World = opts.base ? structuredClone(opts.base) : emptyWorld(opts.name, opts.id)
@@ -166,6 +227,36 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
         s.uses++
         if (opacity < 1) world.materials[s.name] = { color: s.color, roughness: rough, metalness: metal, opacity: Math.max(0.05, opacity) }
         return { slot: s.name, color: m && !m.vertexColors ? m.color : undefined, material: m }
+    }
+
+    // ---------- Canvas textures (1.3.0): one slot per base slot, texture and fitted world projection ----------
+    const texSlots = new Map<string, string>()
+    const texUse = new Map<string, { id: string; width: number; height: number; slots: Set<string>; approx?: string }>()
+    const texturedSlot = (base: string, map: CaptureMap, geo: T.BufferGeometry | undefined, M: T.Matrix4, what: string): string => {
+        const t = cap.textures.find((x) => x.canvas === map.canvas)
+        if (!t) return base
+        const fit = geo ? fitProjection(geo, M, map) : undefined
+        if (!fit) {
+            warnings.push({ code: "TEXTURE_NO_UV", message: what + " has a canvas texture but no UVs to fit a projection; imported untextured" })
+            return base
+        }
+        const tex = { id: t.sha256, tile: fit.tile, offset: fit.offset, wrap: map.wrap[0], ...(map.anisotropy > 1 ? { anisotropy: Math.min(16, Math.round(map.anisotropy)) } : {}) } as MaterialTexture
+        const key = base + "|" + JSON.stringify(tex)
+        let name = texSlots.get(key)
+        if (!name) {
+            const src = matSlots.get([...matSlots.keys()].find((k) => matSlots.get(k)!.name === base)!)!
+            name = "imp_" + (matSlots.size + texSlots.size + 1) + "_tex"
+            texSlots.set(key, name)
+            world.materials[name] = { color: src.color, roughness: src.roughness, metalness: src.metalness, opacity: world.materials[base]?.opacity ?? 1, texture: tex }
+        }
+        let u = texUse.get(t.sha256)
+        if (!u) texUse.set(t.sha256, (u = { id: t.sha256, width: t.width, height: t.height, slots: new Set() }))
+        u.slots.add(name)
+        if (fit.approx) {
+            u.approx ??= fit.approx
+            warnings.push({ code: "TEXTURE_APPROX", message: what + ": " + fit.approx })
+        }
+        return name
     }
 
     // ---------- Hierarchy ----------
@@ -471,7 +562,9 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
         const mid = Array.isArray(o.material) ? o.material[0] : o.material
         const { slot, color, material } = slotFor(mid)
         if (material?.shader) runtimeMaterials.push({ prop: "object:" + o.id, material: material.type, shader: material.shader })
-        if (material?.map) warnings.push({ code: "TEXTURE", message: (o.name ?? "Mesh " + o.id) + " uses a " + material.map + " texture; colours were imported, the texture was not" })
+        const canvasMap = material?.map && typeof material.map === "object" ? (material.map as CaptureMap) : undefined
+        if (material?.map && !canvasMap) warnings.push({ code: "TEXTURE", message: (o.name ?? "Mesh " + o.id) + " uses a " + material.map + " texture; colours were imported, the texture was not" })
+        if (canvasMap && !g.primitive) warnings.push({ code: "TEXTURE_RAW", message: (o.name ?? "Mesh " + o.id) + " (merged or raw geometry) uses a canvas texture; only primitives are mapped, this one is imported untextured" })
         const base = worldOf(o)
         // Instance matrices (static instanced meshes) or the mesh itself.
         const mats: T.Matrix4[] = []
@@ -490,7 +583,8 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
             }
             if (g.primitive) {
                 const pm = g.primitive.matrix ? M.clone().multiply(new T.Matrix4().fromArray(g.primitive.matrix)) : M
-                addPrimitive(g.primitive.type, g.primitive.parameters, pm, pid, ic ?? colorOfPiece(g.primitive.color, color), slot, o.name, shadow, extra)
+                const pslot = canvasMap ? texturedSlot(slot, canvasMap, primitiveGeometry(g.primitive.type, g.primitive.parameters), pm, o.name ?? "Mesh " + o.id) : slot
+                addPrimitive(g.primitive.type, g.primitive.parameters, pm, pid, ic ?? colorOfPiece(g.primitive.color, color), pslot, o.name, shadow, extra)
                 return
             }
             if (g.merged) {
@@ -645,6 +739,7 @@ export function convertCapture(cap: Capture, matches: AssetMatch[], opts: Conver
         deviations,
         warnings,
         materials: [...matSlots.values()],
+        ...(texUse.size ? { textures: [...texUse.values()].map((u) => ({ id: u.id, width: u.width, height: u.height, slots: [...u.slots], ...(u.approx ? { approximate: u.approx } : {}) })) } : {}),
         lights: lights.map((l) => ({ id: l.id, kind: l.kind, intensity: l.intensity, castShadow: l.castShadow })),
         performance: {
             original,

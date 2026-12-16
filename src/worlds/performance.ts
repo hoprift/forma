@@ -26,7 +26,7 @@ export type PerfReport = {
     suggestions: Suggestion[]
     plan: BatchPlan["stats"] & { mode: BatchPlan["mode"]; dynamic: number }
 }
-export type LibInfo = { propTriangles: (p: World["props"][number]) => number | undefined; nameOf?: (asset: string) => string | undefined; textureBytes?: (p: World["props"][number]) => number | undefined }
+export type LibInfo = { propTriangles: (p: World["props"][number]) => number | undefined; nameOf?: (asset: string) => string | undefined; textureBytes?: (p: World["props"][number]) => number | undefined; textureInfo?: (id: string) => { width: number; height: number } | undefined }
 
 const MB = 1024 * 1024
 const r1 = (n: number) => Math.round(n * 10) / 10
@@ -96,13 +96,13 @@ export function analyzePerformance(w: World, c: Compiled, lib: LibInfo, plan: Ba
         }
         top.push({ kind: "prop", name: g.asset + (key.includes("|m") ? " mirrored" : ""), drawCalls: 1, triangles: g.tris, instances: g.n })
     }
-    // World textures (P3: procedural textures as material maps).
-    let worldTextures = 0
-    for (const m of Object.values(w.materials) as { texture?: { size?: [number, number] } }[])
-        if (m.texture?.size) {
-            worldTextures++
-            texBytes += m.texture.size[0] * m.texture.size[1] * 4 * 1.33
-        }
+    // Texture assets of textured material slots: decoded RGBA with mipmaps (≈ 4 B/px x 1.33), each ID once.
+    const texIds = new Set(Object.values(w.materials).flatMap((m) => (m.texture ? [m.texture.id] : [])))
+    for (const id of texIds) {
+        const t = lib.textureInfo?.(id)
+        if (t) texBytes += t.width * t.height * 4 * 1.33
+    }
+    const worldTextures = texIds.size
     gpu += texBytes
     const worldDraws = plan.drawCalls
     const propDraws = groups.size
@@ -199,7 +199,7 @@ export function measureGlbs(files: { name: string; data: Uint8Array }[]): NonNul
         }
         let imageBytes = 0
         for (const im of j.images ?? []) if (im.bufferView !== undefined) imageBytes += j.bufferViews![im.bufferView].byteLength
-        out.textures += j.textures?.length ?? 0
+        out.textures += j.images?.length ?? 0
         out.materials += j.materials?.length ?? 0
         // Decoded textures: about 4 bytes per pixel x 1.33 mipmaps; compressed images expand ~6x on average (PNG).
         tex += imageBytes * 6

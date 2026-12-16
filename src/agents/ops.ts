@@ -56,6 +56,7 @@ import { worldOps } from "./world-ops"
 import { terrainOps } from "./terrain-ops"
 import { importOps } from "./import-ops"
 import { gameOps } from "./game-ops"
+import { textureOps } from "./texture-ops"
 
 export type Op = {
     description: string
@@ -560,7 +561,7 @@ export function compactDiff(d: ReturnType<typeof recipeDiff>) {
     }
 }
 // Feature modules register their ops here so every surface (browser, CLI, MCP) sees one registry.
-Object.assign(ops, variantOps, sceneOps, runtimeOps, batchOps, efficiencyOps, racingOps, workflowOps, modelingOps, graphOps, worldOps, terrainOps, importOps, gameOps)
+Object.assign(ops, variantOps, sceneOps, runtimeOps, batchOps, efficiencyOps, racingOps, workflowOps, modelingOps, graphOps, worldOps, terrainOps, importOps, gameOps, textureOps)
 
 /** Call an op by name with validation. Used by the dev server API, CLI and MCP. */
 /**

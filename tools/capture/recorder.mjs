@@ -9,6 +9,7 @@ import fs from "node:fs"
 import path from "node:path"
 import crypto from "node:crypto"
 import { pathToFileURL, fileURLToPath } from "node:url"
+import { Canvas2D } from "./canvas2d.mjs"
 
 const spec = JSON.parse(Buffer.from(process.argv[2], "base64").toString("utf8"))
 const project = fs.realpathSync(spec.project)
@@ -24,14 +25,15 @@ const T = await import(pathToFileURL(path.join(threeDir, coreEntry)).href)
 const addon = (p) => pathToFileURL(path.join(threeDir, addonsPattern.replace("*", p))).href
 const { GLTFLoader } = await import(addon("loaders/GLTFLoader.js"))
 
-// ---------- Minimal browser shims (no network, canvas drawing is recorded as unsupported) ----------
+// ---------- Minimal browser shims (no network; canvases draw in software, see canvas2d.mjs) ----------
+const canvases = []
 if (typeof globalThis.document === "undefined") {
-    const ctx = new Proxy({}, { get: (_, k) => (k === "canvas" ? undefined : typeof k === "string" && /^(measureText)$/.test(k) ? () => ({ width: 0 }) : () => {}), set: () => true })
     globalThis.document = {
         createElement: (tag) => {
             if (tag !== "canvas") throw new Error("document.createElement(" + tag + ") is not available while recording")
-            warn("CANVAS_TEXTURE", "A canvas was created (procedural texture). The recorder cannot draw it; the texture is reported, not imported.")
-            return { width: 0, height: 0, getContext: () => ctx, toDataURL: () => "", style: {} }
+            const cv = new Canvas2D()
+            canvases.push(cv)
+            return cv
         },
     }
 }
@@ -162,7 +164,14 @@ function materialFacts(m) {
     if (m.color) f.color = hex(m.color)
     for (const k of ["roughness", "metalness", "opacity", "transparent", "vertexColors", "flatShading", "side", "depthWrite"]) if (m[k] !== undefined) f[k] = m[k]
     if (m.emissive && m.emissive.getHex()) f.emissive = hex(m.emissive)
-    if (m.map) f.map = m.map.isCanvasTexture || m.map.image?.getContext ? "canvas" : "texture"
+    if (m.map) {
+        const t = m.map
+        const cv = t.image instanceof Canvas2D ? t.image : undefined
+        // Canvas textures are recorded as pixels (textures[]); the sampling parameters travel with the material.
+        f.map = cv
+            ? { canvas: canvases.indexOf(cv), repeat: [t.repeat.x, t.repeat.y], offset: [t.offset.x, t.offset.y], rotation: t.rotation, center: [t.center.x, t.center.y], wrap: [t.wrapS, t.wrapT].map((w) => (w === T.RepeatWrapping ? "repeat" : w === T.MirroredRepeatWrapping ? "mirror" : "clamp")), flipY: t.flipY, srgb: t.colorSpace === T.SRGBColorSpace, anisotropy: t.anisotropy }
+            : "texture"
+    }
     if (m.isShaderMaterial) f.shader = crypto.createHash("sha256").update((m.vertexShader ?? "") + "\n" + (m.fragmentShader ?? "")).digest("hex").slice(0, 16)
     materials.push(f)
     return id
@@ -415,6 +424,20 @@ if (scene.background?.isColor) environment.background = hex(scene.background)
 else if (scene.background) environment.background = { type: scene.background.isTexture ? "texture" : "other" }
 if (scene.fog) environment.fog = scene.fog.isFogExp2 ? { type: "exp2", color: hex(scene.fog.color), density: scene.fog.density } : { type: "linear", color: hex(scene.fog.color), near: scene.fog.near, far: scene.fog.far }
 
+// ---------- Canvas textures used by materials: PNG pixels, content hash ----------
+const textures = []
+for (const f of materials) {
+    if (!f.map || typeof f.map !== "object") continue
+    const cv = canvases[f.map.canvas]
+    let t = textures.find((x) => x.canvas === f.map.canvas)
+    if (!t) {
+        const png = cv.png()
+        t = { canvas: f.map.canvas, width: cv.width, height: cv.height, sha256: crypto.createHash("sha256").update(png).digest("hex"), png: png.toString("base64") }
+        textures.push(t)
+        if (cv.unsupported.size) warn("CANVAS_UNSUPPORTED", "Canvas " + f.map.canvas + " used drawing calls the recorder does not render: " + [...cv.unsupported].map(([k, n]) => k + " x" + n).join(", ") + "; the texture is approximate")
+    }
+}
+for (const cv of canvases) if (!textures.some((t) => canvases[t.canvas] === cv)) warn("CANVAS_UNUSED", "A canvas (" + cv.width + "x" + cv.height + ") is not used as a material map; it is not imported")
 const moduleHashes = Object.fromEntries(spec.steps.map((s) => [s.module, crypto.createHash("sha256").update(fs.readFileSync(path.join(project, s.module))).digest("hex")]))
 const doc = {
     format: "forma.capture",
@@ -424,6 +447,7 @@ const doc = {
     hints: spec.hints ?? [],
     assets,
     materials,
+    textures,
     geometries,
     objects,
     colliders,
@@ -432,6 +456,6 @@ const doc = {
     samples,
     results,
     warnings,
-    stats: { objects: objects.length, meshes: objects.filter((o) => o.geometry !== undefined).length, instancedMeshes: objects.filter((o) => o.instances).length, lights: objects.filter((o) => o.light).length, colliders: colliders.length, glbFiles: assets.length, primitivesInMerges: geometries.reduce((s, g) => s + (g.merged?.pieces.length ?? 0), 0) },
+    stats: { objects: objects.length, meshes: objects.filter((o) => o.geometry !== undefined).length, instancedMeshes: objects.filter((o) => o.instances).length, lights: objects.filter((o) => o.light).length, colliders: colliders.length, glbFiles: assets.length, canvasTextures: textures.length, primitivesInMerges: geometries.reduce((s, g) => s + (g.merged?.pieces.length ?? 0), 0) },
 }
 process.stdout.write(JSON.stringify(doc))

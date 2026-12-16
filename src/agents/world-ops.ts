@@ -38,6 +38,7 @@ import { snapModule } from "../worlds/sockets"
 import { worldPack, packZip } from "../worlds/export"
 import { planBatches } from "../worlds/batch"
 import { compile } from "../worlds/kit"
+import { getTexture, listTextures } from "../textures/store"
 import { analyzePerformance, measureGlbs } from "../worlds/performance"
 import { nodeStore } from "../terrain/tiles-node"
 import { settleWorld, terrainState } from "./terrain-session"
@@ -89,6 +90,7 @@ export async function buildWorldPack(w: World, i: { preview?: boolean; base?: st
     }
     const lib = await libraryProps(w)
     const notes = [...lib.missing.map((m) => "Missing asset skipped: " + m)]
+    for (const [n, m] of Object.entries(w.materials)) if (m.texture && !getTexture(m.texture.id)) notes.push("Material " + n + ": texture " + m.texture.id.slice(0, 12) + " missing, exported untextured")
     let preview: string | undefined
     if (i.preview !== false && !i.reproducible)
         try {
@@ -96,7 +98,7 @@ export async function buildWorldPack(w: World, i: { preview?: boolean; base?: st
         } catch (e) {
             notes.push("preview.png omitted: " + String((e as Error).message ?? e))
         }
-    const pack = await worldPack(w, { entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, batching: i.batching, runtime: w.terrain || i.runtime ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
+    const pack = await worldPack(w, { entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, batching: i.batching, textures: getTexture, runtime: w.terrain || i.runtime ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
     return { pack, notes, missing: lib.missing }
 }
 function load(id: string, revision?: number) {
@@ -470,7 +472,8 @@ export const worldOps: Record<string, Op> = {
             const lib = await libraryProps(w)
             const c = compile(w)
             const plan = planBatches(w, c, { batching: i.batching })
-            const r = analyzePerformance(w, c, { ...lib, nameOf: (id) => (lib.entries.find((e) => e.id === id)?.asset as { name?: string } | undefined)?.name }, plan)
+            const texMeta = new Map(listTextures().map((t) => [t.id, t]))
+            const r = analyzePerformance(w, c, { ...lib, textureInfo: (id) => texMeta.get(id), nameOf: (id) => (lib.entries.find((e) => e.id === id)?.asset as { name?: string } | undefined)?.name }, plan)
             const max = i.max ?? (i.detail ? 50 : 5)
             const e = r.estimate
             let measured: Record<string, unknown> | undefined
