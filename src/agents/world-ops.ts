@@ -31,6 +31,7 @@ import {
     type Prop,
     type Collection,
     COLLECTIONS,
+    worldRefs,
 } from "../worlds/schema"
 import { addBuilding, addRoom, connect, createWorld, furnish, generate, GENERATE_TEMPLATES, type Created, type GenResult } from "../worlds/generate"
 import { outline, regionKeys, slice, validateWorld, type Region } from "../worlds/analyze"
@@ -56,7 +57,7 @@ const approvedOf = (id: string) => {
 /** Bounds and triangles of the library assets a world uses. */
 export async function libraryProps(w: World) {
     // Library props plus terrain vegetation and road props.
-    const refs = [...w.props.filter((p) => p.ref).map((p) => p.ref!), ...(w.terrain?.foliage.flatMap((l) => l.assets.map((a) => a.ref)) ?? []), ...(w.terrain?.roads.flatMap((r) => r.props.map((p) => p.ref)) ?? [])]
+    const refs = worldRefs(w)
     const entries = libraryList()
     const resolved = resolveAll(refs, entries, approvedOf)
     const metrics = new Map<string, AssetMetrics>()
@@ -92,6 +93,7 @@ export async function buildWorldPack(w: World, i: { preview?: boolean; base?: st
     const lib = await libraryProps(w)
     const notes = [...lib.missing.map((m) => "Missing asset skipped: " + m)]
     for (const [n, m] of Object.entries(w.materials)) if (m.texture && !getTexture(m.texture.id)) notes.push("Material " + n + ": texture " + m.texture.id.slice(0, 12) + " missing, exported untextured")
+    if (i.kern && notes.length) throw new FormaError("INVALID", notes.join(", "))
     let preview: string | undefined
     if (i.preview !== false && !i.reproducible)
         try {
@@ -100,6 +102,7 @@ export async function buildWorldPack(w: World, i: { preview?: boolean; base?: st
             notes.push("preview.png omitted: " + String((e as Error).message ?? e))
         }
     const pack = await worldPack(w, { kern: i.kern, entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, batching: i.batching, textures: getTexture, runtime: w.terrain || i.runtime ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
+    notes.push(...(pack.warnings ?? []))
     return { pack, notes, missing: lib.missing }
 }
 function load(id: string, revision?: number) {

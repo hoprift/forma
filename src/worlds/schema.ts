@@ -588,6 +588,9 @@ export const worldSchema = z.object({
     terrain: terrainSchema.optional(),
 })
 export type World = z.infer<typeof worldSchema>
+export function worldRefs(w: World) {
+    return [...w.props.flatMap(p => p.ref ? [p.ref] : []), ...(w.terrain?.foliage.flatMap(l => l.assets.map(a => a.ref)) ?? []), ...(w.terrain?.roads.flatMap(r => r.props.map(p => p.ref)) ?? [])]
+}
 export type Collection = "buildings" | "rooms" | "modules" | "blocks" | "props" | "markers" | "colliders" | "connections" | "groups" | "meshes" | "lights"
 export const COLLECTIONS: Collection[] = ["buildings", "rooms", "modules", "blocks", "props", "markers", "colliders", "connections", "groups", "meshes", "lights"]
 const ITEM: Record<Collection, z.ZodTypeAny> = {

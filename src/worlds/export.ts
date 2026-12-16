@@ -27,13 +27,14 @@ import { zipSync, strToU8 } from "three/addons/libs/fflate.module.js"
 import type { Entry } from "../../catalog"
 import { sceneGlb } from "../scenes/export"
 import type { Approvals } from "../scenes/validate"
-import { navigation, surfaces } from "./kern"
+import { checkPackage } from "./verify"
+import { navigation, surfaces, roomFloors } from "./kern"
 import { navGraph, statsOf, worldBounds } from "./analyze"
 import { compile, type CompileOptions, type Compiled } from "./kit"
 import { buildEditableMeshes, buildSolids, materialFor } from "./mesh"
 import { planBatches, buildMeshBatch, type BatchPlan, type BatchMode } from "./batch"
 import { embedTextures } from "./glb"
-import { mat as materialOf } from "./schema"
+import { mat as materialOf, worldRefs } from "./schema"
 import { optimized } from "../../quality"
 import { resolveAll, type ResolvedAsset } from "../scenes/validate"
 import { refString } from "../scenes/schema"
@@ -350,7 +351,7 @@ export async function sha256(data: Uint8Array): Promise<string> {
     return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("")
 }
 /** All files of the package (caller writes them to a folder and/or zips them). */
-export async function worldPack(w: World, opts: PackOptions): Promise<{ files: PackFile[]; manifest: Record<string, unknown> }> {
+export async function worldPack(w: World, opts: PackOptions): Promise<{ files: PackFile[]; manifest: Record<string, unknown>; warnings?: string[] }> {
     if (opts.kern) {
         if (opts.previousChunks || (w.terrain && !opts.terrain)) throw new Error("Kern requires a complete terrain export")
         opts = { ...opts, reproducible: true, preview: undefined }
@@ -392,7 +393,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     json("nav.json", {
         units: "m",
         note: "Room graph for NPC navigation. Rooms carry their floor rectangle; edges carry the portal position.",
-        rooms: w.rooms.map((r) => ({ id: r.id, fn: r.fn, level: r.level, y: r.y, min: r.min, size: r.size, voids: r.voids.length ? r.voids : undefined })),
+        rooms: roomFloors(w),
         edges: g.edges,
         ...(opts.kern ? navigation(w, c, g.nodes) : {}),
         ...(tp ? { terrain: { walkable: "terrain/walkable.bin", slopeLimit: tp.manifest.walkSlope, nx: tp.manifest.nx, nz: tp.manifest.nz, cell: tp.manifest.cell, origin: tp.manifest.origin } } : {}),
@@ -405,6 +406,14 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     const instancesOf = new Map<string, number>()
     for (const g of propGroups) instancesOf.set(g.key, (instancesOf.get(g.key) ?? 0) + g.instances)
     const keyOf = new Map(propGroups.map((g) => [g.asset, g]))
+    const refs = worldRefs(w)
+    const resolved = new Map<string, OkAsset>()
+    if (opts.kern) for (const asset of resolveAll(refs, opts.entries, opts.approved).values()) {
+        if (!asset.ok) throw new Error(asset.message)
+        const previous = resolved.get(asset.id)
+        if (previous && previous.key !== asset.key) throw new Error("Ambiguous asset revisions: " + asset.id)
+        resolved.set(asset.id,asset)
+    }
     const manifest = {
         format: PACK_FORMAT,
         version: PACK_VERSION,
@@ -430,15 +439,17 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         ...(tp ? { terrain: { manifest: "terrain/manifest.json", size: w.terrain!.size, cell: w.terrain!.cell, chunks: tp.stats.chunks, ...(opts.previousChunks ? { patch: tp.manifest.patch } : {}) } } : {}),
         dependencies: {
             runtime: Object.keys(opts.runtime ?? {}).sort(),
-            assets: [...new Set([...w.props.flatMap((p) => (p.ref ? [p.ref.asset] : [])), ...(w.terrain?.foliage.flatMap((l) => l.assets.map((a) => a.ref.asset)) ?? []), ...(w.terrain?.roads.flatMap((r) => r.props.map((p) => p.ref.asset)) ?? [])])].map((id) => {
+            assets: [...new Set(refs.map(r => r.asset))].map((id) => {
                 const g = keyOf.get(id)
+                const r = resolved.get(id)
                 const lods = g ? opts.lodTriangles?.(g.key) : undefined
-                return { id, approved: opts.approved(id), ...(g ? { revision: g.revision, key: g.key, name: g.name, instances: instancesOf.get(g.key) ?? 0, ...(lods ? { lods } : {}) } : {}) }
+                return { id, approved: opts.approved(id), ...(r ? {key:r.key, revision:r.revision} : {}), ...(g ? { revision: g.revision, key: g.key, name: g.name, instances: instancesOf.get(g.key) ?? 0, ...(lods ? { lods } : {}) } : {}) }
             }),
         },
         colliders: {
             file: "colliders.json",
-            count: c.colliders.length + terrainShapes.length,
+            count: c.colliders.length + (opts.kern ? 0 : terrainShapes.length),
+            ...(opts.kern ? { total: c.colliders.length + terrainShapes.length } : {}),
             manual: c.colliders.filter((k) => !k.auto).length,
             auto: c.colliders.filter((k) => k.auto).length,
         },
@@ -446,6 +457,11 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         ...(opts.reproducible ? {} : { exportedAt: new Date().toISOString() }),
     }
     json("manifest.json", manifest)
+    if (opts.kern) {
+        const index = new Map(files.map(f => [f.name, f.data]))
+        const warnings = checkPackage(name => index.get(name))
+        return { files, manifest, warnings }
+    }
     return { files, manifest }
 }
 export function packZip(files: PackFile[]) {

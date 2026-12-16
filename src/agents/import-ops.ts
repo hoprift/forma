@@ -13,6 +13,7 @@ import type { Op } from "./ops"
 import { FormaError } from "../core/errors"
 import * as store from "../worlds/store"
 import { sid, parseWorld, COLLECTIONS, type World, type Collection } from "../worlds/schema"
+import { checkPackage, safePackPath } from "../worlds/verify"
 import { statsOf } from "../worlds/analyze"
 import { compile } from "../worlds/kit"
 import { TransformResolver, decompose } from "../worlds/transform"
@@ -476,7 +477,7 @@ export const importOps: Record<string, Op> = {
     },
     world_verify_export: {
         description:
-            "Verify an exported forma.world.pack folder: manifest format and version, every listed file present, SHA-256 hashes (manipulated files), extra files, world.json equals the stored Forma revision, pinned asset revisions exist, collider count.",
+            "Verify an exported forma.world.pack folder: Kern geometry, navigation, surfaces, terrain, manifest format and version, every listed file present, SHA-256 hashes (manipulated files), extra files, world.json equals the stored Forma revision, pinned asset revisions exist, collider count.",
         input: z.object({ dir: z.string().max(400) }),
         mcp: true,
         run: async (i: { dir: string }) => verifyPackDir(i.dir),
@@ -484,6 +485,13 @@ export const importOps: Record<string, Op> = {
 }
 /** Checks of an exported pack folder (world_verify_export, game_validate, game_sync before the swap). */
 export function verifyPackDir(packDir: string) {
+    try {
+        return verifyDirectory(packDir)
+    } catch (e) {
+        return { ok:false, errors:[(e as Error).message], warnings:[], world:undefined, version:undefined, files:0 }
+    }
+}
+function verifyDirectory(packDir: string) {
     const dir = path.resolve(packDir)
     const mf = path.join(dir, "manifest.json")
     if (!fs.existsSync(mf)) throw new FormaError("NOT_FOUND", "No manifest.json in " + packDir)
@@ -500,13 +508,16 @@ export function verifyPackDir(packDir: string) {
         warnings: string[] = []
     if (m.format !== "forma.world.pack") errors.push("manifest.format is " + m.format)
     if ((m.version ?? 1) < 2) warnings.push("Pack version " + (m.version ?? 1) + " has no file hashes; export again with Forma 1.1")
-    const listed = new Set(m.files ?? [])
+    if (!Array.isArray(m.files)) throw new Error("Missing manifest.files")
+    const listed = new Set(m.files)
     for (const f of listed) {
+        if (!safePackPath(f)) throw new Error("Invalid manifest path")
         const file = path.join(dir, f)
         if (!fs.existsSync(file)) {
             errors.push("Missing file " + f)
             continue
         }
+        if (!fs.realpathSync(file).startsWith(fs.realpathSync(dir) + path.sep)) throw new Error("File outside pack")
         const h = m.hashes?.[f]
         if (h && crypto.createHash("sha256").update(fs.readFileSync(file)).digest("hex") !== h) errors.push("Hash mismatch " + f + " (modified after export)")
     }
@@ -515,7 +526,7 @@ export function verifyPackDir(packDir: string) {
     const extra = walk(dir).filter((f) => !listed.has(f) && !/^forma-(world|terrain)\.js$/.test(f))
     if (extra.length) warnings.push("Files not in the manifest: " + first(extra, 6).join(", "))
     let source: string | undefined
-    if (m.world && listed.has("world.json")) {
+    if (m.world && sid.safeParse(m.world.id).success && listed.has("world.json")) {
         try {
             const stored = store.get(m.world.id, m.world.revision)
             const packed = parseWorld(JSON.parse(fs.readFileSync(path.join(dir, "world.json"), "utf8")))
@@ -532,9 +543,12 @@ export function verifyPackDir(packDir: string) {
     for (const a of m.dependencies?.assets ?? [])
         if (a.revision && !entries.some((e) => e.id === a.id && e.revision === a.revision))
             errors.push("Asset " + a.id + "@" + a.revision + " is not in the library")
-    if (listed.has("colliders.json") && m.colliders) {
-        const n = (JSON.parse(fs.readFileSync(path.join(dir, "colliders.json"), "utf8")).colliders ?? []).length
-        if (n !== m.colliders.count) errors.push("colliders.json has " + n + " colliders, manifest says " + m.colliders.count)
+    if (!errors.length) {
+        try {
+            warnings.push(...checkPackage(name => listed.has(name) ? fs.readFileSync(path.join(dir,name)) : undefined))
+        } catch (e) {
+            errors.push((e as Error).message)
+        }
     }
     return { ok: !errors.length, world: m.world, version: m.version, files: listed.size, ...(source ? { source } : {}), errors: first(errors, 20), warnings }
 }
