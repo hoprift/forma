@@ -248,6 +248,8 @@ export const block = z.object({
     quaternion: transformExt.quaternion,
     parent: transformExt.parent,
     shadow: shadowFlags.optional(),
+    /** Moved or changed at runtime (1.3.0): exported as its own node "block:<id>", never batched. */
+    dynamic: z.boolean().optional(),
     import: importInfo.optional(),
 })
 export type Block = z.infer<typeof block>
@@ -363,6 +365,8 @@ export const editableMesh = z.object({
     level: z.number().int().min(-10).max(200).optional(),
     collider: z.enum(["none", "box"]).default("none"),
     shadow: shadowFlags.optional(),
+    /** Moved or changed at runtime (1.3.0): exported as its own node "mesh:<id>", never batched or instanced. */
+    dynamic: z.boolean().optional(),
     import: importInfo.optional(),
 })
 export type EditableMesh = z.infer<typeof editableMesh>
@@ -471,6 +475,17 @@ export const settings = z.object({
         .default({ triangles: 400000, drawCalls: 400, colliders: 8000 }),
     /** Generate a point light under every ceiling (exported in lights.json). */
     roomLights: z.boolean().default(true),
+    /**
+     * Export batching (1.3.0, see batch.ts). Omitted = automatic. batching "off" exports one node per block bucket and
+     * per mesh as before; instanceMin = copies before identical meshes are instanced; chunkTriangles = split size.
+     */
+    export: z
+        .object({
+            batching: z.enum(["auto", "off"]).optional(),
+            instanceMin: z.number().int().min(2).max(100000).optional(),
+            chunkTriangles: z.number().int().min(1000).max(10_000_000).optional(),
+        })
+        .optional(),
 })
 export type Settings = z.infer<typeof settings>
 export const ground = z.object({

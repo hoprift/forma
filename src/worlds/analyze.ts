@@ -3,6 +3,7 @@
  * (collisions, scale against the player reference, reachability and performance budget).
  */
 import { FURNITURE_DEFS } from "./furniture"
+import { planBatches, type BatchPlan } from "./batch"
 import { compile, solidBounds, solidTriangles, rotate, buildingTop, type Compiled, type CompileOptions, type Solid } from "./kit"
 import { neighbours } from "./generate"
 import { OPPOSITE, SIDES, mm, sideLine, type Collection, type Room, type Side, type Vec2, type Vec3, type World } from "./schema"
@@ -245,7 +246,7 @@ function spawnNode(w: World) {
 export type Issue = { code: string; message: string; id?: string }
 export type Stats = { triangles: number; drawCalls: number; solids: number; colliders: number; lights: number; levels: number[]; materials: number; libraryProps: number }
 export type Validation = { ok: boolean; errors: Issue[]; warnings: Issue[]; stats: Stats }
-export type ValidateOptions = CompileOptions & { /** Extra triangles of library props (resolved by the caller). */ propTriangles?: (p: World["props"][number]) => number | undefined }
+export type ValidateOptions = CompileOptions & { /** Extra triangles of library props (resolved by the caller). */ propTriangles?: (p: World["props"][number]) => number | undefined; /** Export batch plan (computed when omitted). */ plan?: BatchPlan }
 
 const SEAT = new Set(["chair", "office_chair"])
 const SURFACE = new Set(["table", "dining_table", "meeting_table", "desk", "coffee_table", "counter", "workbench"])
@@ -407,9 +408,11 @@ export function statsOf(w: World, c: Compiled, opts: ValidateOptions = {}): Stat
     const lib = w.props.filter((p) => !p.kit)
     const libKinds = new Set(lib.map((p) => p.ref!.asset + "@" + (p.ref!.revision ?? p.ref!.mode)))
     const libTris = lib.reduce((s, p) => s + (opts.propTriangles?.(p) ?? 0), 0)
+    const plan = opts.plan ?? planBatches(w, c)
     return {
         triangles: c.solids.reduce((s, x) => s + solidTriangles(x), 0) + libTris + w.meshes.reduce((s, m) => s + meshTriangles(m.data), 0),
-        drawCalls: groups.size + libKinds.size + w.meshes.length,
+        // Batched exports (1.3.0): exact world.glb nodes from the batch plan; unbatched worlds keep the 1.2 estimate.
+        drawCalls: (plan.batched ? plan.drawCalls : groups.size + w.meshes.length) + libKinds.size,
         solids: c.solids.length,
         colliders: c.colliders.length,
         lights: c.lights.length,

@@ -11,6 +11,7 @@
 //   world.walkable(x, z)                              // slope and openings check (terrain/walkable.bin)
 //   world.spawn("spawn")                              // first marker of a kind: { position, yaw }
 //   world.prop("sky")                                 // { mesh, index, matrix } of a library prop by its world ID
+//   world.mesh("rock-1a2b3c")                         // { mesh, index?, matrix, batch? } of an editable mesh or dynamic block
 //   world.dispose()                                   // frees geometry, materials and textures
 //
 // Pack version 2 (Forma 1.1.0): props.glb carries per-group shadow flags and prop IDs (glTF extras), lights.json may
@@ -192,6 +193,16 @@ export async function loadWorld(scene, base, options = {}) {
             o.castShadow = o.userData.cast !== undefined ? o.userData.cast !== false : !/glass/.test(o.name)
             o.receiveShadow = o.userData.receive !== false
         })
+    // Editable meshes and dynamic blocks by ID (Forma 1.3 batching: instanced and merged meshes list their IDs).
+    const meshIndex = new Map()
+    if (geo)
+        geo.traverse((o) => {
+            if (!o.isMesh) return
+            const u = o.userData
+            if (typeof u.mesh === "string") meshIndex.set(u.mesh, { mesh: o })
+            if (typeof u.block === "string") meshIndex.set(u.block, { mesh: o })
+            if (Array.isArray(u.meshes)) u.meshes.forEach((id, index) => meshIndex.set(id, o.isInstancedMesh ? { mesh: o, index, batch: "instanced" } : { mesh: o, batch: "merged" }))
+        })
     const authored = []
     if (lightsJson?.authored && options.lights !== false) for (const l of lightsJson.authored) authored.push(makeLight(l, root))
     const env = lightsJson?.environment
@@ -246,6 +257,15 @@ export async function loadWorld(scene, base, options = {}) {
             if (!hit) return null
             const matrix = new T.Matrix4()
             if (hit.mesh.isInstancedMesh) hit.mesh.getMatrixAt(hit.index, matrix)
+            else matrix.copy(hit.mesh.matrixWorld)
+            return { ...hit, matrix }
+        },
+        /** Editable mesh or dynamic block by its world ID: { mesh, index (instanced), matrix, batch } or null. Merged meshes cannot move alone. */
+        mesh(id) {
+            const hit = meshIndex.get(id)
+            if (!hit) return null
+            const matrix = new T.Matrix4()
+            if (hit.index !== undefined) hit.mesh.getMatrixAt(hit.index, matrix)
             else matrix.copy(hit.mesh.matrixWorld)
             return { ...hit, matrix }
         },

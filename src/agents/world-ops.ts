@@ -77,7 +77,7 @@ export async function libraryProps(w: World) {
     }
 }
 /** The files of a forma.world.pack in memory (world_export, game_sync, live sync). */
-export async function buildWorldPack(w: World, i: { preview?: boolean; base?: string; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string } }) {
+export async function buildWorldPack(w: World, i: { preview?: boolean; base?: string; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string }; batching?: "auto" | "off" }) {
     let previousChunks: Record<string, string> | undefined
     if (i.base) {
         const mf = path.join(i.base, "terrain", "manifest.json")
@@ -93,7 +93,7 @@ export async function buildWorldPack(w: World, i: { preview?: boolean; base?: st
         } catch (e) {
             notes.push("preview.png omitted: " + String((e as Error).message ?? e))
         }
-    const pack = await worldPack(w, { entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, runtime: w.terrain || i.runtime ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
+    const pack = await worldPack(w, { entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, batching: i.batching, runtime: w.terrain || i.runtime ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
     return { pack, notes, missing: lib.missing }
 }
 function load(id: string, revision?: number) {
@@ -486,9 +486,10 @@ export const worldOps: Record<string, Op> = {
             reproducible: z.boolean().optional().describe("No timestamp and no preview: the same revision gives identical bytes"),
             runtime: z.boolean().optional().describe("Ship the Three.js runtime (forma-world.js, forma-terrain.js) in the pack; always on for terrain worlds"),
             target: z.object({ project: z.string().max(80), map: z.string().max(80) }).optional().describe("Game map the pack is for (manifest.target), e.g. {project:'riptide-shooter', map:'momiji'}"),
+            batching: z.enum(["auto", "off"]).optional().describe("Override settings.export.batching for this export (off = one node per block bucket and per mesh, for comparisons)"),
         }),
         mcp: true,
-        run: async (i: { id: string; revision?: number; zip?: boolean; preview?: boolean; base?: string; out?: string; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string } }) => {
+        run: async (i: { id: string; revision?: number; zip?: boolean; preview?: boolean; base?: string; out?: string; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string }; batching?: "auto" | "off" }) => {
             const w = load(i.id, i.revision)
             if (i.reproducible) i.preview = false
             const { pack, notes } = await buildWorldPack(w, i)

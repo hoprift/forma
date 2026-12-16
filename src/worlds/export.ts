@@ -29,7 +29,8 @@ import { sceneGlb } from "../scenes/export"
 import type { Approvals } from "../scenes/validate"
 import { navGraph, statsOf, worldBounds } from "./analyze"
 import { compile, type CompileOptions, type Compiled } from "./kit"
-import { buildEditableMeshes, buildSolids } from "./mesh"
+import { buildEditableMeshes, buildSolids, materialFor } from "./mesh"
+import { planBatches, buildMeshBatch, type BatchPlan, type BatchMode } from "./batch"
 import { optimized } from "../../quality"
 import { resolveAll, type ResolvedAsset } from "../scenes/validate"
 import { refString } from "../scenes/schema"
@@ -55,24 +56,29 @@ function ensureFileReader() {
         })
 }
 /** World geometry, lights and marker nodes as one GLB. */
-export async function worldGlb(w: World, c: Compiled = compile(w)): Promise<ArrayBuffer> {
+export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPlan = planBatches(w, c)): Promise<ArrayBuffer> {
     ensureFileReader()
     const root = new T.Group()
     root.name = w.name
-    const geo = buildSolids(w, c)
-    // glTF extras: level and material only (the picking tables stay in the editor).
+    const geo = buildSolids(w, c, { part: plan.solidPart })
+    // glTF extras: level and material only (the picking tables stay in the editor); chunks and dynamic blocks say so.
     for (const m of geo.children) {
-        const info = m.userData.world as { level: number; material: string; cover: boolean }
-        m.userData = { level: info.level, material: info.material, ...(info.cover ? { cover: true } : {}) }
+        const info = m.userData.world as { level: number; material: string; cover: boolean; part?: string }
+        const dyn = info.part?.startsWith("block:") ? info.part.slice(6) : undefined
+        m.userData = { level: info.level, material: info.material, ...(info.cover ? { cover: true } : {}), ...(dyn ? { block: dyn, dynamic: true } : info.part ? { chunk: Number(info.part.slice(1)) } : {}) }
     }
     root.add(geo)
     if (w.meshes.length) {
-        const em = buildEditableMeshes(w, { shadows: true })
+        const singles = new Set(plan.meshes.flatMap((b) => (b.kind === "single" ? [b.id] : [])))
+        const dynamic = new Set(plan.dynamic.meshes)
+        const em = buildEditableMeshes({ ...w, meshes: w.meshes.filter((m) => singles.has(m.id)) }, { shadows: true })
+        for (const b of plan.meshes) if (b.kind !== "single") em.add(buildMeshBatch(w, b, materialFor))
         for (const m of em.children as T.Mesh[]) {
+            if (m.userData.batch) continue
             const id = m.userData.worldMesh as string
             const src = w.meshes.find((x) => x.id === id)!
             m.name = "mesh:" + id
-            m.userData = { mesh: id, kind: src.kind, ...(src.draft ? { draft: true } : {}), cast: src.shadow?.cast !== false, receive: src.shadow?.receive !== false }
+            m.userData = { mesh: id, kind: src.kind, ...(src.draft ? { draft: true } : {}), ...(dynamic.has(id) ? { dynamic: true } : {}), cast: src.shadow?.cast !== false, receive: src.shadow?.receive !== false }
             // GLTFExporter reads matrix only through position/quaternion/scale.
             m.matrix.decompose(m.position, m.quaternion, m.scale)
             m.matrixAutoUpdate = true
@@ -124,6 +130,8 @@ export type PackOptions = CompileOptions & {
     lodTriangles?: (key: string) => [number, number, number] | undefined
     /** Game map this pack is exported for (manifest.target): project ID and map ID of the game's forma.config.json. */
     target?: { project: string; map: string }
+    /** Override world.settings.export.batching (comparisons; "off" = one node per block bucket and per mesh). */
+    batching?: BatchMode
 }
 export type PackFile = { name: string; data: Uint8Array }
 
@@ -244,7 +252,8 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     const files: PackFile[] = []
     const json = (name: string, v: unknown) => files.push({ name, data: strToU8(JSON.stringify(v, null, 1)) })
     json("world.json", w)
-    files.push({ name: "world.glb", data: new Uint8Array(await worldGlb(w, c)) })
+    const plan = planBatches(w, c, { batching: opts.batching })
+    files.push({ name: "world.glb", data: new Uint8Array(await worldGlb(w, c, plan)) })
     let propGroups: PropGroupInfo[] = []
     if (w.props.some((p) => p.ref)) {
         const pg = await worldPropsGlb(w, opts.entries, opts.approved)
@@ -276,7 +285,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     })
     if (opts.preview) files.push({ name: "preview.png", data: dataUrlBytes(opts.preview) })
     const b = worldBounds(w, opts)
-    const stats = statsOf(w, c, opts)
+    const stats = statsOf(w, c, { ...opts, plan })
     const hashes: Record<string, string> = {}
     for (const f of files) hashes[f.name] = await sha256(f.data)
     const instancesOf = new Map<string, number>()
@@ -290,7 +299,13 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         world: { id: w.id, name: w.name, revision: w.revision },
         ...(opts.target ? { target: opts.target } : {}),
         source: { world: w.id, revision: w.revision, worldHash: hashes["world.json"] },
-        export: { packVersion: PACK_VERSION, reproducible: !!opts.reproducible, props: "props.glb: LOD0, one instanced mesh per asset revision, exact matrices" },
+        export: {
+            packVersion: PACK_VERSION,
+            reproducible: !!opts.reproducible,
+            props: "props.glb: LOD0, one instanced mesh per asset revision, exact matrices",
+            // Only when batching changed world.glb, so packs of unchanged worlds stay byte-identical to Forma 1.2.
+            ...(plan.batched ? { batching: { mode: plan.mode, worldDrawCalls: plan.drawCalls, ...plan.stats, dynamic: plan.dynamic.blocks.length + plan.dynamic.meshes.length } } : {}),
+        },
         bounds: b ? { min: b.min, max: b.max } : undefined,
         levels: [...new Set(w.rooms.map((r) => r.level))].sort((a, b) => a - b).map((level) => ({ level, y: Math.min(...w.rooms.filter((r) => r.level === level).map((r) => r.y)) })),
         player: w.settings.player,

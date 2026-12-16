@@ -13,7 +13,7 @@ import { TransformResolver, decompose } from "./transform"
 import { meshGeometry } from "./meshdata"
 
 const COVER = new Set(["ceiling", "roof"])
-export type WorldMeshInfo = { level: number; material: string; cover: boolean; sources: string[]; faceSource: Uint32Array }
+export type WorldMeshInfo = { level: number; material: string; cover: boolean; sources: string[]; faceSource: Uint32Array; part?: string }
 
 function pushQuad(pos: number[], nor: number[], a: Vec3, b: Vec3, c: Vec3, d: Vec3) {
     pushTri(pos, nor, a, b, c)
@@ -108,7 +108,7 @@ const tmpM = new T.Matrix4(),
     tmpN = new T.Matrix3(),
     one = new T.Vector3(1, 1, 1)
 
-export type BuildOptions = { shadows?: boolean }
+export type BuildOptions = { shadows?: boolean; /** Export: partition per solid index ("#k" chunk, "block:<id>" own node), see batch.ts. */ part?: string[] }
 const matCache = new WeakMap<object, Map<string, T.MeshStandardMaterial>>()
 /** Shared materials per world material table (the editor rebuilds geometry often, materials rarely). */
 export function materialFor(w: World, name: string, color?: string, vertexColors = false): T.MeshStandardMaterial {
@@ -125,20 +125,23 @@ export function materialFor(w: World, name: string, color?: string, vertexColors
     return out
 }
 
+/** Bucket order: unsplit first, then chunks #0, #1 … in number order, then dynamic blocks by ID. */
+const cmpPart = (a: string, b: string) => (a === b ? 0 : !a ? -1 : !b ? 1 : a[0] === "#" && b[0] === "#" ? Number(a.slice(1)) - Number(b.slice(1)) : a[0] === "#" ? -1 : b[0] === "#" ? 1 : a < b ? -1 : 1)
 /** Merge solids into meshes. Returns a group whose children are named "L<level>_<material>[_cover]". */
 export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.Group {
     const group = new T.Group()
     group.name = "World geometry"
     // One bucket per level, material and cover. Blocks with their own colours share it: a bucket with more than one
     // colour gets vertex colours (one draw call, like a merged mesh) instead of one mesh per colour.
-    const buckets = new Map<string, { level: number; mat: string; colors: Set<string | undefined>; vertexColor: (string | undefined)[]; cover: boolean; pos: number[]; nor: number[]; faces: number[]; sources: string[]; srcIndex: Map<string, number> }>()
+    const buckets = new Map<string, { part: string; level: number; mat: string; colors: Set<string | undefined>; vertexColor: (string | undefined)[]; cover: boolean; pos: number[]; nor: number[]; faces: number[]; sources: string[]; srcIndex: Map<string, number> }>()
     const lp: number[] = [],
         ln: number[] = []
-    for (const s of c.solids) {
+    c.solids.forEach((s, si0) => {
         const cover = COVER.has(s.role)
-        const key = s.level + "|" + s.mat + "|" + (cover ? 1 : 0)
+        const part = opts.part?.[si0] ?? ""
+        const key = s.level + "|" + s.mat + "|" + (cover ? 1 : 0) + (part ? "|" + part : "")
         let b = buckets.get(key)
-        if (!b) buckets.set(key, (b = { level: s.level, mat: s.mat, colors: new Set(), vertexColor: [], cover, pos: [], nor: [], faces: [], sources: [], srcIndex: new Map() }))
+        if (!b) buckets.set(key, (b = { part, level: s.level, mat: s.mat, colors: new Set(), vertexColor: [], cover, pos: [], nor: [], faces: [], sources: [], srcIndex: new Map() }))
         b.colors.add(s.color)
         lp.length = 0
         ln.length = 0
@@ -158,8 +161,8 @@ export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.G
         if (si === undefined) b.srcIndex.set(s.src, (si = b.sources.push(s.src) - 1))
         for (let t = 0; t < lp.length / 9; t++) b.faces.push(si)
         for (let i = 0; i < lp.length / 3; i++) b.vertexColor.push(s.color)
-    }
-    for (const b of [...buckets.values()].sort((x, y) => x.level - y.level || x.mat.localeCompare(y.mat))) {
+    })
+    for (const b of [...buckets.values()].sort((x, y) => x.level - y.level || x.mat.localeCompare(y.mat) || cmpPart(x.part, y.part))) {
         const g = new T.BufferGeometry()
         g.setAttribute("position", new T.Float32BufferAttribute(b.pos, 3))
         g.setAttribute("normal", new T.Float32BufferAttribute(b.nor, 3))
@@ -182,8 +185,8 @@ export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.G
         g.computeBoundingSphere()
         g.computeBoundingBox()
         const mesh = new T.Mesh(g, materialFor(w, b.mat, single, mixed))
-        mesh.name = "L" + b.level + "_" + b.mat + (single ? "_" + single.slice(1) : "") + (b.cover ? "_cover" : "")
-        const info: WorldMeshInfo = { level: b.level, material: b.mat, cover: b.cover, sources: b.sources, faceSource: Uint32Array.from(b.faces) }
+        mesh.name = b.part.startsWith("block:") ? b.part : "L" + b.level + "_" + b.mat + (single ? "_" + single.slice(1) : "") + (b.cover ? "_cover" : "") + b.part
+        const info: WorldMeshInfo = { level: b.level, material: b.mat, cover: b.cover, sources: b.sources, faceSource: Uint32Array.from(b.faces), ...(b.part ? { part: b.part } : {}) }
         mesh.userData = { world: info }
         mesh.castShadow = !!opts.shadows && b.mat !== "glass"
         mesh.receiveShadow = !!opts.shadows
