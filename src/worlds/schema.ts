@@ -457,6 +457,7 @@ export const collider = z.object({
     yaw: num.min(-20).max(20).default(0),
     size: size3,
     scale: scaleField.optional(),
+    surface: matName.optional(),
     trigger: z.boolean().default(false),
     level: z.number().int().min(-10).max(200).optional(),
     rotation: transformExt.rotation,
@@ -503,6 +504,10 @@ export const settings = z.object({
         })
         .default({ triangles: 400000, drawCalls: 400, colliders: 8000 }),
     /** Generate a point light under every ceiling (exported in lights.json). */
+    surfaces: z.record(matName, z.object({
+        friction: num.nonnegative().optional(),
+        rollingResistance: num.nonnegative().optional(),
+    })).optional(),
     navigation: z.record(sid, z.enum(["walk", "drive", "both", "obstacle", "ignore"])).optional(),
     roomLights: z.boolean().default(true),
     /**

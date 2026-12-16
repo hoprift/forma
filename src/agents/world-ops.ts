@@ -238,7 +238,7 @@ export const worldOps: Record<string, Op> = {
     },
     world_edit: {
         description:
-            "Batch edits, saved as one revision. edits: add{coll,item} update{coll,id,patch} remove{coll,id} (coll: buildings rooms modules blocks props markers colliders connections), add_opening{room,opening} update_opening remove_opening, set_settings, set_ground, set_environment, set_material{name,material|null}, rename. Markers: spawn, checkpoint (size adds zone), goal, trigger. Feet position, yaw radians, optional tags and scalar data. snap:true snaps added/updated modules to sockets (else grid).",
+            "Batch edits, saved as one revision. edits: add{coll,item} update{coll,id,patch} remove{coll,id} (coll: buildings rooms modules blocks props markers colliders connections), add_opening{room,opening} update_opening remove_opening, set_settings, set_ground, set_environment, set_material{name,material|null}, rename. set_settings supports navigation by source ID (walk/drive/both/obstacle/ignore) and surfaces by material ID (friction, rollingResistance). Markers: spawn, checkpoint (size adds zone), goal, trigger. Feet position, yaw radians, optional tags and scalar data. snap:true snaps added/updated modules to sockets (else grid).",
         input: z.object({
             ...writeBase,
             edits: z.array(z.object({ op: z.string() }).passthrough()).min(1).max(500),

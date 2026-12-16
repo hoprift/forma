@@ -58,3 +58,14 @@ test("navigation references solid geometry, excludes triggers and preserves terr
     assert.equal(colliders[0].holes,"terrain/holes.bin")
     assert.equal(read(files,"nav.json").terrain.nx,65)
 })
+test("surface coefficients are optional, nonnegative and profile-specific", async () => {
+    const w = applyWorldEdits(base, [
+        {op:"set_settings",settings:{surfaces:{grass:{friction:0,rollingResistance:0.03}}}},
+        {op:"add",coll:"colliders",item:{id:"road",position:[0,0,0],size:[3,1,4],surface:"asphalt"}}
+    ])
+    const s = read((await worldPack(w,opts)).files,"surfaces.json")
+    assert.deepEqual(s.materials.find((m:{id:string})=>m.id==="grass"),{id:"grass",friction:0,rollingResistance:0.03})
+    assert.deepEqual(s.colliders,[{id:"col1",surface:"grass"},{id:"road",surface:"asphalt"}])
+    assert.throws(()=>applyWorldEdits(w,[{op:"set_settings",settings:{surfaces:{grass:{friction:-1}}}}]))
+    assert.ok(!(await worldPack(w,{...opts,kern:false})).files.some(f=>f.name==="surfaces.json"))
+})
