@@ -27,6 +27,8 @@
         "benchmark:terrain": "tsx benchmark-terrain.ts",
         "benchmark:workflow": "tsx benchmark-workflow.ts",
         "benchmark:game": "tsx benchmark-game.ts",
+        "benchmark:context": "tsx benchmark-context.ts",
+        "test:workshop": "node tools/kern-sdk.mjs && node tests/e2e/workshop.mjs",
         "capture": "node tools/capture/capture-threejs.mjs"
     },
     "dependencies": {

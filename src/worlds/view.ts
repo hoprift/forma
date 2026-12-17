@@ -9,7 +9,7 @@
  * floors at the exact same heights the runtime and the colliders use.
  */
 import * as T from "three"
-import { loadKern, type PlaySession } from "./play"
+import { implicitFloor, loadKern, type PlaySession } from "./play"
 import { OrbitControls } from "three/addons/controls/OrbitControls.js"
 import { TransformControls } from "three/addons/controls/TransformControls.js"
 import type { Entry } from "../../catalog"
@@ -101,7 +101,7 @@ export class WorldView {
         if (this.disposed || !this.active || w !== this.world || this.walk) return false
         const pos=this.camera.position.clone(), target=this.orbit.target.clone(), top=this.cam===this.top
         const marker=w.markers.find(m=>m.kind==="spawn"&&m.id===spawnId)??w.markers.find(m=>m.kind==="spawn")
-        const spawn:Vec3=marker?.position??[target.x,this.groundAt(target.x,target.z,target.y+2),target.z]
+        const spawn:Vec3=marker?.position??[target.x,implicitFloor(w)?0:this.groundAt(target.x,target.z,target.y+2),target.z]
         this.play=start(w,this.compiled,spawn,this.terrainOn?this.terrain.state:undefined,drive,marker?.yaw??0)
         this.restore=()=>{this.camera.position.copy(pos);this.orbit.target.copy(target);this.setTopView(top);this.orbit.update()}
         this.setWalk(true)

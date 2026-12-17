@@ -12,6 +12,8 @@ Beim Start mit `npm run dev` und beim Build prüft Forma das lokale Archiv `../g
 
 Die Simulation nutzt Kern-WASM mit 60 Hz, statische Collider und das geladene Höhenfeld. Der Fahrtest verwendet Kerns planares Fahrzeugmodell. Trigger, Spielskripte, bewegliche Plattformen, Multiplayer und Spielregeln bleiben Aufgaben der Spiele. Die Vorschau liest den aktiven Entwurf direkt.
 
+Die drei importierten Riptide-Maps haben eine zusätzliche Bodenregel im Spiel. Bei Riptide-Importen ohne Terrain und mit ausgeblendeter Bodenplatte legt Kern Play deshalb eine unsichtbare Testfläche auf Y = 0 über die eingestellte Bodenfläche. Das HUD zeigt diese aktive Regel an. Gespeicherte Collider und Exporte bleiben unverändert.
+
 ## Werkzeuge
 
 | Bereich | Bedienung |
@@ -74,3 +76,9 @@ Für eine bestehende Testwelt mit ID demo und Revision 1 an `world_macro` senden
 ```
 
 Der Index enthält nur Schlüssel. Hole einzelne Inhalte per key. Entfernen mit remove und expected. Die Gedächtnisrevision ist unabhängig von der Weltrevision. Projektdateien liegen unter `worlds/agent-memory/<project>/`. Die Notizen werden als Daten gelesen. Makros enthalten ausschließlich validierte Forma-Schritte. Keine Zugangsdaten speichern.
+
+## Nachprüfen
+
+- `npm run test:workshop` startet den Browserlauf mit temporärer Bibliothek. Dafür werden das lokale SDK und Edge benötigt.
+- `npm test` prüft unter anderem die reproduzierbare Ausgabe nach dem erneuten Öffnen einer Welt. Die WASM-Tests laufen bei installiertem SDK. Bei Bedarf vorher `node tools/kern-sdk.mjs` aufrufen.
+- `npm run benchmark:context` misst Eingabe, Antwort und Laufzeit für vier feste Abfragen. Gezählt wird kompaktes JSON mit o200k_base ohne MCP-Hülle. Im lokalen Lauf benötigte die Übersicht von Cala Sol 305 Ausgabetokens, das Licht-Delta seit Revision 1 benötigte 48, acht Treffer im Suchkreis 234 und zwei Asset-Vorschläge 73. Diese Abfragen liefern unterschiedliche Informationen. Die Zahlen sind keine Claude-Abrechnungswerte.

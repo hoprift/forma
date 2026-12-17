@@ -89,6 +89,7 @@ import terrainSource from "../../forma-terrain.js?raw"
 import worldSource from "../../forma-world.js?raw"
 import { WorldView, type Hover, type PerfStats, type Sel, type ViewState } from "./view"
 import { WorkshopPanel } from "./WorkshopPanel"
+import { implicitFloor } from "./play"
 import { Check, fmt, IB, Num, Row, Section, Select, Vec, ColorField } from "./controls"
 import { ImportPanel } from "./ImportPanel"
 import { GamesPanel } from "./GamesPanel"
@@ -1301,6 +1302,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
                     <div ref={hostRef} className={"sc-viewport wd-viewport tool-" + tool} tabIndex={0} />
                     {terrainMode && world.terrain && ready && <Minimap world={world} view={viewRef.current} version={viewRef.current?.terrain.state.version ?? 0} />}
                     <div className="tr-hud">
+                        {playing&&implicitFloor(world)&&<span>Riptide · preview floor Y = 0</span>}
                         {walking && <span>{playing&&drive?"WASD · Space to brake · Planar vehicle":"WASD · Drag to look · Space to jump"} · Esc to leave</span>}
                         {terrainMode && hover && (
                             <span>

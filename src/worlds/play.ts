@@ -2,6 +2,12 @@ import type { Compiled } from "./kit"
 import type { World, Vec3 } from "./schema"
 import type { TerrainState } from "../terrain/compose"
 
+// Riptide supplies its y=0 floor in movement code. Replicate that contract
+// only in the preview, without adding geometry or changing exported colliders.
+export function implicitFloor(world: World) {
+    return !world.terrain && !world.ground.visible && world.imports.some((record) => record.source.startsWith("riptide-shooter/"))
+}
+
 // Load the optional SDK only when Play is requested. Never write into Kern.
 export async function loadKern(base = import.meta.env.BASE_URL + "kern-sdk/", bytes?: Uint8Array) {
     const load = (path: string) => import(/* @vite-ignore */ new URL(path, new URL(base, import.meta.url)).href)
@@ -13,6 +19,13 @@ export async function loadKern(base = import.meta.env.BASE_URL + "kern-sdk/", by
         try {
             const shapes = adapter.convertColliders(compiled.colliders)
             const result = collision.addStatics(raw, shapes.statics)
+            if (implicitFloor(world)) {
+                const {
+                    center: [x, z],
+                    size: [width, depth],
+                } = world.ground
+                if (!raw.add_static_box(x, -0.1, z, width / 2, 0.1, depth / 2, 0)) throw Error("Kern rejected the preview floor")
+            }
             if (shapes.skipped.length || result.rejected.length)
                 throw Error("Kern rejected colliders: " + JSON.stringify([...shapes.skipped, ...result.rejected].slice(0, 2)))
             if (terrain) {
