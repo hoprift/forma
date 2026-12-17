@@ -9,6 +9,7 @@
  * floors at the exact same heights the runtime and the colliders use.
  */
 import * as T from "three"
+import { loadKern, type PlaySession } from "./play"
 import { OrbitControls } from "three/addons/controls/OrbitControls.js"
 import { TransformControls } from "three/addons/controls/TransformControls.js"
 import type { Entry } from "../../catalog"
@@ -89,6 +90,26 @@ export class WorldView {
     private proxy = new T.Object3D()
     private world?: World
     private compiled?: Compiled
+    readonly boundsOf: import("./kit").PropBounds = p=>p.ref?this.props.boundsOf(p.ref):undefined
+    private play?: PlaySession
+    private restore?: () => void
+    private disposed = false
+    async playKern(spawnId?: string,drive=false) {
+        const w = this.world
+        if (!w || !this.compiled || this.walk) return false
+        const start = await loadKern()
+        if (this.disposed || !this.active || w !== this.world || this.walk) return false
+        const pos=this.camera.position.clone(), target=this.orbit.target.clone(), top=this.cam===this.top
+        const marker=w.markers.find(m=>m.kind==="spawn"&&m.id===spawnId)??w.markers.find(m=>m.kind==="spawn")
+        const spawn:Vec3=marker?.position??[target.x,this.groundAt(target.x,target.z,target.y+2),target.z]
+        this.play=start(w,this.compiled,spawn,this.terrainOn?this.terrain.state:undefined,drive,marker?.yaw??0)
+        this.restore=()=>{this.camera.position.copy(pos);this.orbit.target.copy(target);this.setTopView(top);this.orbit.update()}
+        this.setWalk(true)
+        if(marker && this.walk) (this.walk as {yaw:number}).yaw=marker.yaw
+        return true
+    }
+    pauseKern(){if(this.play)return this.play.paused=!this.play.paused}
+    resetKern(){this.play?.reset()}
     private bounds = new Map<string, WBox>()
     private view: ViewState = { collision: false, player: false, markers: true, hidden: [], snap: true, covers: true }
     private sel: Sel
@@ -253,15 +274,16 @@ export class WorldView {
     }
     /** Rebuild all world geometry. */
     setWorld(w: World, library: { entries: Entry[]; approved: (id: string) => number | undefined }) {
+        if (this.play) this.setWalk(false)
         const first = !this.world || this.world.id !== w.id
         this.world = w
         if (this.geo) (this.scene.remove(this.geo), disposeObject(this.geo))
-        const c = (this.compiled = compile(w))
+        this.props.sync(propsScene(w), { entries: library.entries, approved: library.approved })
+        const c = (this.compiled = compile(w,{boundsOf:this.boundsOf}))
         this.geo = buildSolids(w, c, { shadows: w.environment.shadows !== "off" })
         if (w.meshes.length) this.geo.add(buildEditableMeshes(w, { shadows: w.environment.shadows !== "off" }))
         this.scene.add(this.geo)
-        this.props.sync(propsScene(w), { entries: library.entries, approved: library.approved })
-        this.bounds = elementBounds(w)
+        this.bounds = elementBounds(w,{boundsOf:this.boundsOf})
         this.rebuildOverlays()
         const box = new T.Box3().setFromObject(this.geo)
         this.terrainOn = false
@@ -445,8 +467,12 @@ export class WorldView {
             const fwd = new T.Vector3(0, 0, -1).applyEuler(new T.Euler(this.walk!.pitch, this.walk!.yaw, 0, "YXZ"))
             this.orbit.target.copy(this.camera.position).addScaledVector(fwd, 10)
             this.walk = undefined
+            this.play?.dispose()
+            this.play=undefined
             this.orbit.enabled = true
             this.orbit.update()
+            this.restore?.()
+            this.restore=undefined
             this.cb.walkEnded?.()
         }
         this.invalidate()
@@ -497,6 +523,20 @@ export class WorldView {
         const p = this.camera.position
         const eye = this.eye()
         const feet = p.y - eye
+        if(this.play){
+            if(this.play.drive){
+                const [x,y,z]=this.play.step(dt,r,f,false,k.has(" "))
+                this.camera.position.set(x,y+1,z)
+                this.camera.rotation.set(w.pitch,this.play.heading+Math.PI,0,"YXZ")
+                this.dirty=true
+                return
+            }
+            const [x,y,z]=this.play.step(dt,-Math.sin(w.yaw)*f+Math.cos(w.yaw)*r,-Math.cos(w.yaw)*f-Math.sin(w.yaw)*r,k.has("shift"),k.has(" "))
+            p.set(x,y+this.world!.settings.player.eye,z)
+            this.camera.rotation.set(w.pitch,w.yaw,0,"YXZ")
+            this.dirty=true
+            return
+        }
         const nx = p.x + (-Math.sin(w.yaw) * f + Math.cos(w.yaw) * r) * speed,
             nz = p.z + (-Math.cos(w.yaw) * f - Math.sin(w.yaw) * r) * speed
         // Step height 0.45 m; steeper or higher obstacles block (terrain slope above the walk limit too).
@@ -749,6 +789,7 @@ export class WorldView {
         return undefined
     }
     dispose() {
+        this.disposed=true
         cancelAnimationFrame(this.raf)
         if (this.walk) this.setWalk(false)
         this.terrain.dispose()

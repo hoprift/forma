@@ -560,6 +560,16 @@ export const importRecord = z.object({
 })
 export type ImportRecord = z.infer<typeof importRecord>
 
+const recipePart = z.object({
+    at: vec3.default([0,0,0]), yaw:num.min(-20).max(20).default(0),
+    content:z.discriminatedUnion("type",[
+        z.object({type:z.literal("recipe"),name:sid}),
+        z.object({type:z.literal("kit"),kit:z.enum(FURNITURE),material:matName.optional()}),
+        z.object({type:z.literal("asset"),asset:z.string().min(1).max(80),revision:z.number().int().positive()}),
+        z.object({type:z.literal("block"),shape:z.enum(BLOCK_SHAPES).default("box"),size:size3,material:matName.default("wood")})
+    ])
+})
+export const recipe=z.array(recipePart).min(1).max(128)
 export const worldSchema = z.object({
     format: z.literal(WORLD_FORMAT),
     version: z.number().int().min(1).default(WORLD_VERSION),
@@ -584,6 +594,8 @@ export const worldSchema = z.object({
     meshes: z.array(editableMesh).max(5000).default([]),
     lights: z.array(worldLight).max(500).default([]),
     imports: z.array(importRecord).max(200).default([]),
+    recipes:z.record(sid,recipe).optional(),
+    paths:z.record(sid,z.object({points:z.array(vec3).min(2).max(128),spacing:num.min(.1).max(100),width:num.min(.02).max(50),height:num.min(.02).max(50),material:matName,closed:z.boolean()})).optional(),
     /** Optional heightmap terrain (src/terrain/schema.ts). Without it the ground is the flat plane above. */
     terrain: terrainSchema.optional(),
 })
@@ -662,13 +674,15 @@ export type WorldEdit = z.infer<typeof worldEdit>
 /** Apply edits immutably. Throws FormaError (NOT_FOUND / INVALID / CONFLICT) and leaves the input untouched. */
 export function applyWorldEdits(w: World, edits: WorldEdit[]): World {
     const next = structuredClone(w)
+    let used: Set<string> | undefined
     for (const e of edits) {
         if (e.op === "add") {
             const list = next[e.coll] as { id: string }[]
-            const used = usedIds(next)
+            used ??= usedIds(next)
             const item = { ...e.item } as { id?: string }
             if (item.id !== undefined && used.has(item.id)) throw new FormaError("CONFLICT", "ID " + item.id + " is already used")
             item.id ??= nextId(used, PREFIX[e.coll])
+            used.add(item.id)
             list.push(parseItem(e.coll, item))
         } else if (e.op === "update") {
             const list = next[e.coll] as { id: string }[]
@@ -680,6 +694,7 @@ export function applyWorldEdits(w: World, edits: WorldEdit[]): World {
             const i = list.findIndex((x) => x.id === e.id)
             if (i < 0) throw new FormaError("NOT_FOUND", "Unknown " + e.coll.replace(/s$/, "") + " " + e.id)
             list.splice(i, 1)
+            used = undefined
             if (e.coll === "buildings") {
                 // Removing a building removes its rooms and kit pieces.
                 next.rooms = next.rooms.filter((r) => r.building !== e.id)

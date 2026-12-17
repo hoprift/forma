@@ -327,6 +327,7 @@ export function validateWorld(w: World, opts: ValidateOptions = {}, compiled?: C
     // Props: inside walls, overlaps, outside their room, scale.
     const walls = c.solids.filter((s) => s.role === "wall")
     const wallBoxes = walls.map((s) => ({ s, b: solidBounds(s) }))
+    const tr = new TransformResolver(w.groups)
     const propBoxes: { id: string; b: Box3; rug: boolean; kit: string }[] = []
     for (const p of w.props) {
         if (!p.kit) {
@@ -341,7 +342,7 @@ export function validateWorld(w: World, opts: ValidateOptions = {}, compiled?: C
             sa = Math.abs(Math.sin(p.yaw))
         const ex = (size[0] * ca + size[2] * sa) / 2,
             ez = (size[0] * sa + size[2] * ca) / 2
-        const b: Box3 = { min: [p.position[0] - ex, p.position[1], p.position[2] - ez], max: [p.position[0] + ex, p.position[1] + size[1], p.position[2] + ez] }
+        const b: Box3 = p.parent||p.rotation||p.quaternion?transformedBounds([-size[0]/2,0,-size[2]/2],[size[0]/2,size[1],size[2]/2],tr.world({...p,scale:1})): { min: [p.position[0] - ex, p.position[1], p.position[2] - ez], max: [p.position[0] + ex, p.position[1] + size[1], p.position[2] + ez] }
         propBoxes.push({ id: p.id, b, rug: p.kit === "rug", kit: p.kit })
         const hitWall = wallBoxes.find((x) => ov(x.b, b, 0.03))
         if (hitWall) warn("PROP_IN_WALL", p.id + " (" + p.kit + ") intersects a wall of " + hitWall.s.src, p.id)

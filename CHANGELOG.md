@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17 · World Workshop und Kern Play
+
+- Cala Sol liegt als `sh-hafen@2` vor. Die Aufnahme aus Riptide `0c434d5` bleibt Revision 1. Revision 2 enthält Stationen, Beleuchtung und die Zuordnung der Markt-Collider. 24 Instanzen aus sieben gepinnten Assets, 156 Collider und sechs dynamische Gruppen. Der gemessene Export umfasst 25 Draw Calls und 169 376 Dreiecke. Rohe Meshes behalten den Entwurfsstatus.
+- [World Workshop](docs/STUDIO-TOOLS.md) ergänzt Gebäude- und Modulwerkzeuge, verschachtelte Vorlagen, Spline-Pfade, Scatter, Beleuchtung, Materialübernahme und Überschneidungsprüfung. Die optionalen Weltfelder `recipes` und `paths` halten Vorlagen und Kurven fest. Kit-Möbel berücksichtigen Elterntransformationen auch in Geometrie, Validierung und Kollision.
+- Kern Play nutzt das lokal installierte SDK 0.11.0 für Geh- und Fahrtests im Editor.
+- Neue Agentenbefehle `world_context`, `world_macro`, `world_feedback`, `asset_match`, `studio_library` und `agent_memory`.
+
 ## 1.3.0 · 2026-12-16 · World Export Performance & Optimization
 
 Abwärtskompatibel: Alle neuen Schemafelder sind optional und ohne Standardwert, alle Ops behalten ihre Antworten. Welten ohne dynamische Elemente, Instanzgruppen oder Texturen exportieren byte-identisch (Momiji `sh-momiji@4` und Frostwerk `sh-frostwerk@5`: `game_validate reexport` gleich bis auf die Runtime). Keine Asset- oder Weltrevision wurde verändert.

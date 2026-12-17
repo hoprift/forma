@@ -238,5 +238,6 @@ Auftrag 2026-12-16. Commits je Phase (P1 7f8ac47, P2 a4d0521, P3 b124d53, P4 und
 - Damit erledigt aus der Hafen-Analyse: H2 (Canvas-Texturen). H1 (Polyeder-Blöcke) ist für die Draw Calls nicht mehr nötig: 2 351 Polyeder werden 2 instanzierte Batches. Für die Qualität bleibt die Überarbeitung zu Assets.
 - [x] P4b Import-Treue: Render-Zustand der Materialien (`unlit`, `side`, `fog`, `depthWrite`), Farbverlaufs-Primitive als Vertexfarben-Meshes, Ebenen hinter der Fläche, Block-Schatten-Flags im Export; Hafen danach 2 368 → 20 Draw Calls und 0–3,6 % Bildabweichung zum Original (vorher 3–28 %); `tests/render-state.test.ts`
 - [x] H3 Laufzeitobjekte: Rückgaben mit `returns: "dynamic"`/`"reference"` als Marker `object`, dynamische Gruppen als eigener Knoten (`world.group(id)`), Studio-Schalter „Dynamic“; Hafen 6/6 Zielscheiben, 25 Draw Calls einschließlich Scheiben; `tests/runtime-objects.test.ts`
-- Offen für die Hafen-Migration: Migration nach Plan oben (H2 und H3 erledigt, H1 für die Draw Calls nicht mehr nötig).
+- [x] Hafen über die Game Bridge als `sh-hafen@2` migriert. Riptide `e496f4d`, 0 Legacy-Befunde. Rohgeometrie bleibt Entwurf.
+- [x] [Workshop, Kern Play und kompakte Agentenbefehle](docs/STUDIO-TOOLS.md). Projektverwaltung und produktive Shooter-Kern-Umstellung sind separate Aufgaben.
 

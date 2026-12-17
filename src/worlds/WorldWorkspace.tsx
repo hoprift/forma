@@ -88,6 +88,7 @@ import { fetchBlobs, uploadBlobs, installBrowserEnv, primeGenerators } from "../
 import terrainSource from "../../forma-terrain.js?raw"
 import worldSource from "../../forma-world.js?raw"
 import { WorldView, type Hover, type PerfStats, type Sel, type ViewState } from "./view"
+import { WorkshopPanel } from "./WorkshopPanel"
 import { Check, fmt, IB, Num, Row, Section, Select, Vec, ColorField } from "./controls"
 import { ImportPanel } from "./ImportPanel"
 import { GamesPanel } from "./GamesPanel"
@@ -95,7 +96,7 @@ import { eulerDegrees, gizmoEdits, reparentPatch, rotationPatch, scaleField, TRA
 import { decompose, scaleVec, SHEAR_TOLERANCE, TransformResolver, type ScaleField } from "./transform"
 import { LIGHT_KINDS } from "./schema"
 
-type Tool = "terrain" | "select" | "rotate" | "scale" | "block" | "room" | "building" | "module" | "prop" | "marker" | "collider" | "player"
+type Tool = "terrain" | "select" | "rotate" | "scale" | "block" | "room" | "building" | "module" | "prop" | "marker" | "collider" | "player" | "point"
 type Saved = { id: string; revision: number }
 type Summary = { id: string; name: string; revision: number; rooms: number; buildings: number; props: number }
 const DRAFT_KEY = "forma.worldDraft"
@@ -114,6 +115,9 @@ export function WorldWorkspace(props: WorkspaceProps) {
     const [savedJson, setSavedJson] = useState<string>(() => (memory?.saved ? "" : JSON.stringify(history.current)))
     const [sel, setSel] = useState<Sel>(memory?.sel)
     const [tool, setTool] = useState<Tool>("select")
+    const [workshopOpen,setWorkshopOpen]=useState(false)
+    const picker=useRef<((v:Vec3)=>void)|undefined>(undefined)
+    const pick=(fn?:(v:Vec3)=>void)=>{picker.current=fn;setTool(fn?"point":"select")}
     const [blockShape, setBlockShape] = useState<(typeof BLOCK_SHAPES)[number]>("box")
     const [blockSize, setBlockSize] = useState<Vec3>([2, 2, 2])
     const [roomSize, setRoomSize] = useState<[number, number]>([5, 4])
@@ -137,6 +141,8 @@ export function WorldWorkspace(props: WorkspaceProps) {
     const [perf, setPerf] = useState(false)
     const [stats, setStats] = useState<PerfStats>()
     const [walking, setWalking] = useState(false)
+    const [drive,setDrive]=useState(false)
+    const [playing,setPlaying]=useState<"play"|"pause">()
     const [importOpen, setImportOpen] = useState(false)
     const [gamesOpen, setGamesOpen] = useState(false)
     const [top, setTop] = useState(false)
@@ -156,13 +162,13 @@ export function WorldWorkspace(props: WorkspaceProps) {
             viewRef.current?.setWalk(false)
             return
         }
-        if (!terrainMode && !perf) return
+        if (!terrainMode && !perf && !playing) return
         const timer = setInterval(() => {
             if (terrainMode) setHover(probe.current)
-            if (perf) setStats(viewRef.current?.perf)
+            if (perf || playing) setStats(viewRef.current?.perf)
         }, 180)
         return () => clearInterval(timer)
-    }, [terrainMode, perf, props.active])
+    }, [terrainMode, perf, props.active,playing])
     useEffect(() => viewRef.current?.setTerrainView(tv), [tv])
     useEffect(() => {
         if (!terrainMode) handlers.current = {}
@@ -337,7 +343,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
             probe: (h) => {
                 probe.current = h
             },
-            walkEnded: () => setWalking(false),
+            walkEnded: () => {setWalking(false);setPlaying(undefined)},
             pick: (s) => setSel(s),
             place: (p, n) => placeAt(p, n),
             moved: (d, yaw, scale) => moveSelection(d, yaw, scale),
@@ -380,7 +386,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
         if (!v) return
         v.setTool(tool === "rotate" ? "rotate" : tool === "scale" ? "scale" : "translate")
         const size: Vec3 | undefined =
-            tool === "block"
+            tool === "point" ? [.16,.16,.16] : tool === "block"
                 ? blockSize
                 : tool === "room"
                   ? [roomSize[0], 2.8, roomSize[1]]
@@ -423,6 +429,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
         // Points on vertical faces drop to the floor below.
         const y = n[1] > 0.5 ? mm(p[1]) : 0
         const t = toolRef.current
+        if(t==="point"){picker.current?.([s(p[0]),mm(p[1]),s(p[2])]);pick();return}
         if (t === "player") {
             viewRef.current?.setPlayer([p[0], y, p[2]])
             setView((v) => ({ ...v, player: true }))
@@ -1171,6 +1178,18 @@ export function WorldWorkspace(props: WorkspaceProps) {
             </aside>
             <main className="sc-center">
                 <div className="sc-toolbar" role="toolbar">
+                    <button className="sc-btn" disabled={walking||terrainMode} onClick={()=>{pick();setWorkshopOpen(!workshopOpen)}}>Workshop</button>
+                    <div className="sc-tb-group">
+                        {!walking&&<select aria-label="Kern mode" value={drive?"Drive":"Walk"} onChange={e=>setDrive(e.target.value==="Drive")}><option>Walk</option><option>Drive</option></select>}
+                        <button className="sc-btn" disabled={!ready||walking&&!playing} onClick={async()=>{
+                            if(playing)return viewRef.current?.setWalk(false)
+                            setTool("select")
+                            try {
+                                if(await viewRef.current?.playKern(sel?.coll==="markers"?sel.id:undefined,drive)){setPlaying("play");setWalking(true)}
+                            } catch(e){notify("Kern Play · "+String(e)+" · Check local SDK and restart Studio","error")}
+                        }}>{playing?"■ Stop":"▶ Kern Play"}</button>
+                        {playing&&<><button className="sc-btn" onClick={()=>setPlaying(viewRef.current?.pauseKern()?"pause":"play")}>{playing==="play"?"Pause":"Resume"}</button><button className="sc-btn" onClick={()=>viewRef.current?.resetKern()}>Respawn</button></>}
+                    </div>
                     <div className="sc-tb-group">
                         <IB icon={<Undo2 size={15} />} label="Undo" shortcut="Ctrl+Z" disabled={!history.canUndo} onClick={() => history.undo()} />
                         <IB icon={<Redo2 size={15} />} label="Redo" shortcut="Ctrl+Y" disabled={!history.canRedo} onClick={() => history.redo()} />
@@ -1278,16 +1297,17 @@ export function WorldWorkspace(props: WorkspaceProps) {
                     </div>
                 </div>
                 <div className="tr-stage">
+                    {workshopOpen&&!terrainMode&&!walking&&<WorkshopPanel view={viewRef.current} boundsOf={viewRef.current?.boundsOf} key={world.id} world={world} sel={sel} select={setSel} commit={commitWorld} pick={pick} moduleSize={moduleSize} height={world.terrain?(x,z)=>viewRef.current!.terrain.state.data.heightAt(x,z):undefined} close={()=>{pick();setWorkshopOpen(false)}}/>}
                     <div ref={hostRef} className={"sc-viewport wd-viewport tool-" + tool} tabIndex={0} />
                     {terrainMode && world.terrain && ready && <Minimap world={world} view={viewRef.current} version={viewRef.current?.terrain.state.version ?? 0} />}
                     <div className="tr-hud">
-                        {walking && <span>WASD · Drag to look · Esc to leave</span>}
+                        {walking && <span>{playing&&drive?"WASD · Space to brake · Planar vehicle":"WASD · Drag to look · Space to jump"} · Esc to leave</span>}
                         {terrainMode && hover && (
                             <span>
                                 XYZ {hover.point.map((x) => x.toFixed(1)).join(" / ")} m · {hover.slope.toFixed(1)}° {hover.material}
                             </span>
                         )}
-                        {perf && stats && (
+                        {(perf||playing) && stats && (
                             <span>
                                 {stats.fps} fps · {stats.calls} draws · {stats.triangles} tris · {stats.visible}/{stats.chunks} chunks · {stats.terrainMB} MB
                             </span>

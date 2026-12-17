@@ -3,6 +3,8 @@
     "private": true,
     "type": "module",
     "scripts": {
+        "predev": "node tools/kern-sdk.mjs",
+        "prebuild": "node tools/kern-sdk.mjs",
         "dev": "vite",
         "racing:sync": "node sync-track.mjs && node racing-preview.mjs",
         "build": "tsc --noEmit && vite build",

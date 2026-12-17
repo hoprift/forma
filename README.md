@@ -1,6 +1,6 @@
 ![Forma Studio — low-poly props and worlds for Three.js](docs/images/forma.svg)
 
-[Quick start](#quick-start) · [Studio guide](docs/STUDIO.md) · [Three.js](#use-a-prop-in-threejs) · [CLI & MCP](#cli-and-mcp) · [Changelog](CHANGELOG.md)
+[Quick start](#quick-start) · [Studio guide](docs/STUDIO.md) · [World Workshop & Kern Play](docs/STUDIO-TOOLS.md) · [Three.js](#use-a-prop-in-threejs) · [CLI & MCP](#cli-and-mcp) · [Changelog](CHANGELOG.md)
 
 Forma is a local 3D editor for Three.js games. Build a prop from editable parts, test its silhouette at a distance, then place it in a scene or a playable environment. The editor, CLI and MCP server share one versioned library.
 

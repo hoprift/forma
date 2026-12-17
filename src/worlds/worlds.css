@@ -1,4 +1,25 @@
 /* World workspace. Builds on the scene workspace classes (sc-*); prefix wd-. */
+.ws-panel {
+    position:absolute; z-index:6; top:10px; left:10px; width:min(298px,90%); max-height:calc(100% - 20px);
+    display:flex; flex-direction:column; background:var(--panel,#202328); color:var(--text,#e3e7ed);
+    border:1px solid var(--line); border-radius:9px; box-shadow:0 12px 40px #0005; overflow:hidden; font-size:12px;
+}
+.ws-panel .ws-heading,.ws-point {display:flex;align-items:center;justify-content:space-between;gap:6px}
+.ws-panel .ws-heading {padding:10px 12px}
+.ws-panel .ws-tabs,.ws-panel .ws-heading {flex-shrink:0}
+.ws-panel button {margin:0}
+.ws-panel .ws-tabs {display:grid;grid-template-columns:repeat(4,1fr);padding:0 8px 10px;gap:3px;border-bottom:1px solid var(--line)}
+.ws-panel .ws-tabs button {font:inherit;font-size:11px;background:#8882;border:0;border-radius:4px;padding:7px 0;color:inherit;cursor:pointer}
+.ws-panel .ws-tabs button[aria-pressed=true] {background:#387d74;color:white}
+.ws-tools {padding:12px;display:flex;flex-direction:column;gap:9px;overflow:auto}
+.ws-tools>* {flex-shrink:0}
+.ws-tools input,.ws-tools select,.ws-point>* {min-width:0;max-width:100%}
+.ws-part {border:1px solid var(--line);border-radius:6px;padding:7px;overflow-wrap:anywhere}
+.ws-part strong {margin-right:12px}
+.ws-swatches {display:grid;grid-template-columns:repeat(8,1fr);gap:4px}
+.ws-swatches button {height:24px;border:1px solid #9994;border-radius:4px;cursor:pointer}
+.ws-swatches button:hover {outline:2px solid currentColor}
+.ws-panel output {padding:10px 12px;background:#8882;overflow:auto;max-height:80px;overflow-wrap:anywhere}
 .wd-root {
     grid-template-columns: 272px minmax(0, 1fr) 320px;
 }

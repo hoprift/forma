@@ -1,5 +1,7 @@
 # Forma Studio für das Shooter-Projekt
 
+Alle drei Maps werden aus Forma geladen. Verwende für Cala Sol die vorhandene Welt `sh-hafen`. Lies für einen Bereich zuerst `world_context` mit center und radius oder seit dem letzten Stand mit since. Verwende für mehrere Änderungen `world_macro` mit expectedRevision. [Rezepte, lokale Suche, Vorschauen und Projektgedächtnis](STUDIO-TOOLS.md).
+
 Lies diese Anleitung bei Arbeiten an Props, Maps und Weltpaketen. Forma verwaltet die editierbaren Quellen. Das Spiel lädt versionierte Exporte und ordnet Markern die Spiellogik zu. Ändere generierte GLBs und Paketdateien nur über einen neuen Export. Bewahre die Projektregeln beider Repos.
 
 ## Verbindlich
@@ -56,14 +58,14 @@ Für importierte Maps genügen Bericht und Abhängigkeiten in Abschnitten statt 
 1. Lege eine Welt nur einmal an. Starte für eine eigene Map mit `empty` oder nutze eine Vorlage mit festem Seed. Bei bestehenden Maps beginne mit `world_outline` und einem regionalen Ausschnitt.
 
 ```jsonl
-{"op":"world_create","a":{"id":"sh-hafen","name":"Hafen","template":"empty"}}
+{"op":"world_create","a":{"id":"sh-demo","name":"Demo","template":"empty"}}
 ```
 
 2. Baue zuerst Gelände und grobe Gebäudevolumen. Prüfe Wege, Eingänge, Treppen und Höhen mit der Spielerfigur (P) und der Kollisionsansicht (C). Nutze `world_building`, `world_room`, `world_connect` und `world_furnish` für wiederkehrende Strukturen. Ergänze danach Props und Marker mit stabilen lokalen IDs.
 3. Bündele zusammengehörige Änderungen in `world_edit` oder begrenze sie mit `world_region`. Nutze die letzte bestätigte `expectedRevision`. Das Beispiel setzt eine geprüfte Bank auf ebenen Boden. Ersetze die UUID und beide Revisionsnummern unabhängig voneinander.
 
 ```jsonl
-{"op":"world_edit","a":{"id":"sh-hafen","expectedRevision":1,"dryRun":true,"edits":[{"op":"add","coll":"props","item":{"id":"bank-01","ref":{"asset":"<asset-id>","mode":"pinned","revision":3},"position":[4,0,6],"yaw":0,"collider":"auto"}}]}}
+{"op":"world_edit","a":{"id":"sh-demo","expectedRevision":1,"dryRun":true,"edits":[{"op":"add","coll":"props","item":{"id":"bank-01","ref":{"asset":"<asset-id>","mode":"pinned","revision":3},"position":[4,0,6],"yaw":0,"collider":"auto"}}]}}
 ```
 
 4. Prüfe die Vorschau der Änderung. Sende denselben Aufruf ohne `dryRun` und übernimm die zurückgegebene Weltrevision. Bei `CONFLICT` lade den relevanten Ausschnitt neu und gleiche Änderungen ab. Nutze für vorhandene Instanzen `update` mit ID und Patch. Fixiere für reproduzierbare Builds alle Bibliotheksreferenzen auf konkrete Revisionen.
@@ -73,16 +75,16 @@ Für importierte Maps genügen Bericht und Abhängigkeiten in Abschnitten statt 
 Öffne **World → Terrain**. Nutze bei bestehenden Maps zuerst `terrain_outline`, dann `terrain_region` oder einzelne Höhenproben. Terrain und Gebäude teilen sich eine Weltrevision. Ein erfolgreiches Terrain-Batch erhöht deshalb auch die Revision für den nächsten `world_edit`.
 
 ```jsonl
-{"op":"terrain_outline","a":{"world":"sh-hafen"},"max":450}
-{"op":"terrain_sample","a":{"world":"sh-hafen","points":[[4,6],[8,6]]}}
-{"op":"terrain_preview","a":{"world":"sh-hafen","views":["map","slope"],"px":320}}
+{"op":"terrain_outline","a":{"world":"sh-demo"},"max":450}
+{"op":"terrain_sample","a":{"world":"sh-demo","points":[[4,6],[8,6]]}}
+{"op":"terrain_preview","a":{"world":"sh-demo","views":["map","slope"],"px":320}}
 ```
 
 Lege Gelände für eine neue Karte einmal mit `terrain_generate` an. Bündele Geländeänderungen wie folgt. Die Zahlen sind Beispiele. Prüfe Höhe, Lage und Revision vor jedem Schreibvorgang.
 
 ```jsonl
-{"op":"terrain_generate","a":{"world":"sh-hafen","expectedRevision":1,"preset":"mediterranean","size":512,"seed":42,"water":0}}
-{"op":"terrain_batch","a":{"world":"sh-hafen","expectedRevision":2,"ops":[{"op":"terrain_flatten","a":{"at":[0,0],"height":5,"size":[24,20],"blend":6}},{"op":"terrain_paint","a":{"at":[0,0],"size":[18,14],"material":"gravel"}}]}}
+{"op":"terrain_generate","a":{"world":"sh-demo","expectedRevision":1,"preset":"mediterranean","size":512,"seed":42,"water":0}}
+{"op":"terrain_batch","a":{"world":"sh-demo","expectedRevision":2,"ops":[{"op":"terrain_flatten","a":{"at":[0,0],"height":5,"size":[24,20],"blend":6}},{"op":"terrain_paint","a":{"at":[0,0],"size":[18,14],"material":"gravel"}}]}}
 ```
 
 `terrain_sample` liefert Höhe, Neigung, Material und ggf. ein Loch. Nutze für Außenobjekte bei Bedarf `ground: {"offset":0,"align":false}`. Prüfe vor dem Export zusätzlich `terrain_validate` für dieselbe Revision. Details stehen in Formas `docs/TERRAIN.md`.

@@ -1,0 +1,76 @@
+import { chromium } from "playwright"
+import assert from "node:assert/strict"
+import { startServer } from "./server.mjs"
+if (process.env.FORMA_CHECK_URL) throw Error("Run in isolation")
+const server = await startServer(5246)
+let browser, p
+try {
+    browser = await chromium.launch({ channel: "msedge", args: ["--enable-unsafe-swiftshader"] })
+    p = await browser.newPage({ viewport: { width: 1500, height: 940 } })
+    p.setDefaultTimeout(25000)
+    const errors = []
+    p.on("pageerror", (e) => {
+        errors.push(e.message)
+        console.error(e.message)
+    })
+    p.on("response", (r) => {
+        if (r.status() >= 400) console.log(r.url(), r.status())
+    })
+    await p.goto(server.url)
+    await p.getByText("World", { exact: true }).first().click()
+    const click = (label) => p.getByRole("button", { name: label, exact: true }).first().click()
+    await click("▶ Kern Play")
+    await click("Pause")
+    await click("Resume")
+    await p.keyboard.down("w")
+    await p.waitForTimeout(300)
+    await p.keyboard.up("w")
+    await click("Respawn")
+    await p.keyboard.press("Escape")
+    await p.getByLabel("Kern mode").selectOption("Drive")
+    await click("▶ Kern Play")
+    await p.keyboard.down("w")
+    await p.waitForTimeout(300)
+    await p.keyboard.up("w")
+    await click("■ Stop")
+    await click("Workshop")
+    const panel = p.locator(".ws-panel")
+    const choose = (name) => panel.getByRole("button", { name, exact: true }).click()
+    for (const name of ["Modules", "Lighting", "Materials", "Inspect", "Spline", "Scatter", "Prefabs"]) await choose(name)
+    await choose("Save recipe in world")
+    await panel.getByText(/Applied/).waitFor()
+    await choose("Place editable group")
+    await panel.getByText(/Applied/).waitFor()
+    await choose("Spline")
+    const box = await p.locator(".wd-canvas").boundingBox()
+    for (const dx of [0, 70, 120]) {
+        await choose("+ Pick point")
+        await p.mouse.click(box.x + box.width * 0.55 + dx, box.y + box.height * 0.5)
+    }
+    await choose("Build / update path")
+    await panel.getByText(/Applied/).waitFor()
+    await choose("Lighting")
+    await choose("Add / update light")
+    await panel.getByText(/Applied/).waitFor()
+    await choose("Materials")
+    await choose("Save slot")
+    await panel.getByText(/Applied/).waitFor()
+    await choose("Scatter")
+    await choose("Scatter prefab")
+    await panel.getByText(/Applied/).waitFor()
+    await choose("Buildings")
+    if (process.env.WORKSHOP_IMAGE) await p.screenshot({ path: process.env.WORKSHOP_IMAGE })
+    await choose("Build editable rooms")
+    await panel.getByText(/Applied/).waitFor()
+    await choose("Inspect")
+    await choose("Check intersections")
+    await panel.locator("output").waitFor()
+    assert.deepEqual(errors, [])
+    console.log("Kern walk/drive, pause, respawn, stop, recipe, spline, lighting, material, scatter, building and inspection passed")
+} catch (e) {
+    console.error((await p?.locator("body").innerText())?.slice(-650))
+    throw e
+} finally {
+    await browser?.close()
+    await server.close()
+}

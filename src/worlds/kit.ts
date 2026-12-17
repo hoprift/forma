@@ -447,13 +447,21 @@ export function propSize(p: Prop): Vec3 | undefined {
     const sc = scaleVec(p.scale).map(Math.abs)
     return p.size ?? [d.size[0] * sc[0], d.size[1] * sc[1], d.size[2] * sc[2]]
 }
-function compileProp(p: Prop, out: Solid[]) {
+function kitTransform(p: Prop, tr: TransformResolver, c: Vec3, s: Vec3) {
+    // propSize already includes the kit's local scale.
+    const m=tr.world({...p,scale:1})
+    const d=decompose(m)
+    const yaw=yawOf(d.quaternion)
+    return {c:new T.Vector3(...c).applyMatrix4(m).toArray() as Vec3,
+        s:s.map((n,i)=>n*Math.abs(d.scale[i])) as Vec3,yaw:yaw??0,...(yaw===undefined?{q:d.quaternion}:{})}
+}
+function compileProp(p: Prop, out: Solid[],tr:TransformResolver) {
     if (!p.kit) return
     const def = FURNITURE_DEFS[p.kit]
     const [W, H, D] = propSize(p)!
     const level = p.level ?? 0
     for (const part of def.build(W, H, D, p.material ?? def.main))
-        out.push({ kind: part.kind, c: at(p.position, p.yaw, part.c[0], part.c[1], part.c[2]), s: part.s, yaw: p.yaw, mat: part.mat, src: p.id, level, role: "furniture" })
+        out.push({ kind: part.kind, ...(p.parent||p.quaternion||p.rotation?kitTransform(p,tr,part.c,part.s):{c: at(p.position, p.yaw, part.c[0], part.c[1], part.c[2]), s: part.s, yaw: p.yaw}), mat: part.mat, src: p.id, level, role: "furniture" })
 }
 
 // ---------- Colliders ----------
@@ -520,6 +528,10 @@ function compileColliders(w: World, solids: Solid[], opts: CompileOptions, tr: T
         const size = propSize(p)
         if (size) {
             if (p.kit === "rug") continue
+            if(p.parent||p.quaternion||p.rotation){
+                out.push({id:id(),src:p.id,shape:"box",...kitTransform(p,tr,[0,size[1]/2,0],size),trigger:false,level:p.level??0,auto:true})
+                continue
+            }
             const c = at(p.position, p.yaw, 0, size[1] / 2, 0)
             out.push({ id: id(), src: p.id, shape: "box", c: c.map(mm) as Vec3, s: size.map(mm) as Vec3, yaw: mm(p.yaw), trigger: false, level: p.level ?? 0, auto: true })
             continue
@@ -604,7 +616,7 @@ export function compile(w: World, opts: CompileOptions = {}): Compiled {
     for (const m of w.modules) compileModule(w, m, solids)
     const tr = new TransformResolver(w.groups)
     for (const b of w.blocks) compileBlock(b, solids, tr)
-    for (const p of w.props) compileProp(p, solids)
+    for (const p of w.props) compileProp(p, solids,tr)
     for (const s of solids) {
         s.c = s.c.map(mm) as Vec3
         s.s = s.s.map((v) => Math.max(0.001, mm(v))) as Vec3
