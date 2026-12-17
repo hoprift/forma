@@ -577,8 +577,9 @@ export async function call(name: string, input: unknown) {
     return op.run(op.input.parse(expandInput(input ?? {}, op.refs ?? [])) as never)
 }
 export function expandInput(input: unknown, paths: string[]): unknown {
-    const index = aliasIndex()
-    const lookup = (n: string) => index.get(n)
+    let cache: ReturnType<typeof aliasIndex> | undefined
+    const index = () => (cache ??= aliasIndex())
+    const lookup = (n: string) => index().get(n)
     const walkRefs = (v: unknown): unknown => {
         if (Array.isArray(v)) return v.map(walkRefs)
         if (!v || typeof v !== "object") return v
@@ -586,14 +587,14 @@ export function expandInput(input: unknown, paths: string[]): unknown {
         for (const [k, x] of Object.entries(v)) {
             if (k === "ref" && x && typeof x === "object" && typeof (x as { asset?: unknown }).asset === "string") {
                 const r = x as { asset: string }
-                out[k] = { ...r, asset: index.size ? expandRef(r.asset, lookup) : r.asset }
+                out[k] = { ...r, asset: index().size ? expandRef(r.asset, lookup) : r.asset }
             } else out[k] = walkRefs(x)
         }
         return out
     }
     const strict = (value: unknown) => {
         if (typeof value !== "string") return value
-        const id = index.size ? expandRef(value, lookup) : value
+        const id = index().size ? expandRef(value, lookup) : value
         if (!isUuid(id)) throw new FormaError("NOT_FOUND", "Unknown asset ID or alias " + value + ". Use assets_search.")
         return id
     }

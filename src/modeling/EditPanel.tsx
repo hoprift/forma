@@ -32,11 +32,14 @@ export function EditPanel(props: { ctx: ModelCtx; ui: EditUi; setUi(u: EditUi): 
     const id = ctx.selection.length === 1 ? ctx.selection[0] : undefined
     const part = id ? P.findPart(ctx.asset, id) : undefined
     const mesh = part?.type === "mesh" ? part.mesh : undefined
-    const run = (op: MeshOp) => {
+    const [last,setLast]=useState<MeshOp[]>()
+    const run = (op: MeshOp|MeshOp[]) => {
         if (!id || !mesh) return
         try {
-            const r = meshOp(ctx.asset, id, ui.mode, ui.selection, op)
-            if (r.asset !== ctx.asset) ctx.change(r.asset)
+            const steps=Array.isArray(op)?op:[op]
+            let r={asset:ctx.asset,mode:ui.mode,selection:ui.selection}
+            for(const step of steps)r=meshOp(r.asset,id,r.mode,r.selection,step)
+            if(r.asset!==ctx.asset){ctx.change(r.asset);setLast(steps)}
             setUi({ ...ui, mode: r.mode, selection: r.selection })
         } catch (e) {
             ctx.notify((e as Error).message, "error")
@@ -199,6 +202,9 @@ export function EditPanel(props: { ctx: ModelCtx; ui: EditUi; setUi(u: EditUi): 
             {!compact && (
                 <>
                     <div className="ep-row">
+                        <button disabled={!last} onClick={()=>last&&run(last)} title="Repeat last geometry operation on this selection">Repeat</button>
+                        <button disabled={ui.mode!=="face"} onClick={()=>run([{op:"inset",thickness:amount.inset},{op:"extrude",distance:amount.extrude}])} title="Inset and extrude in a single undo step">Raised panel</button>
+                        <button disabled={ui.mode!=="face"} onClick={()=>run([{op:"inset",thickness:amount.inset},{op:"extrude",distance:-Math.abs(amount.extrude)}])}>Recess</button>
                         <button onClick={() => run({ op: "extrude", distance: amount.extrude })} title="Extrude region (E)">
                             Extrude
                         </button>

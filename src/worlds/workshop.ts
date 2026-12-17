@@ -12,6 +12,7 @@ import {
     sid,
     worldSchema,
     BUILDING_TYPES,
+    ROOM_FUNCTIONS,
     MODULE_KINDS,
     kitModule,
     worldLight,
@@ -25,14 +26,23 @@ import {
 import { elementBounds } from "./analyze"
 import { type CompileOptions } from "./kit"
 import { snapModule } from "./sockets"
-import { addBuilding, prng } from "./generate"
+import { checkGraph, captureGroup, refresh, placeLinked, importBundle, bundleSchema } from "./prefabs"
+import { prng } from "./generate"
+import { architecture } from "./architecture"
 import { TransformResolver } from "./transform"
 
 const position = vec3.default([0, 0, 0])
 const pathSchema = worldSchema.shape.paths.unwrap().valueType
 const positive = z.number().positive().max(500)
+import { production, produce } from "./production"
 export const action = z.discriminatedUnion("op", [
-    z.object({ op: z.literal("define"), name: sid, parts: recipe }),
+    ...production.options,
+    z.object({ op: z.literal("define"), name: sid, parts: recipe, extends: sid.optional() }),
+    z.object({ op: z.literal("variant"), name: sid, base: sid, parts: recipe.optional() }),
+    z.object({ op: z.literal("capture"), name: sid, group: sid }),
+    z.object({ op: z.literal("unlink"), root: sid }),
+    z.object({ op: z.literal("reset"), root: sid }),
+    z.object({ op: z.literal("import_prefab"), bundle: bundleSchema, revision: z.number().int().positive(), replace: z.boolean().default(false) }),
     z.object({ op: z.literal("place"), name: sid, position, yaw: z.number().default(0) }),
     z.object({
         op: z.literal("scatter"),
@@ -46,6 +56,14 @@ export const action = z.discriminatedUnion("op", [
     z.object({ op: z.literal("spline"), name: sid, ...pathSchema.shape }),
     z.object({
         op: z.literal("building"),
+        style: z.enum(["mediterranean", "industrial", "modern", "japanese"]).optional(),
+        seed: z.number().int().default(1),
+        shell: z.boolean().default(false),
+        program: z
+            .array(z.array(z.enum(ROOM_FUNCTIONS)).min(1).max(16))
+            .min(1)
+            .max(20)
+            .optional(),
         type: z.enum(BUILDING_TYPES),
         position,
         width: positive.min(6),
@@ -71,17 +89,6 @@ export const action = z.discriminatedUnion("op", [
     z.object({ op: z.literal("edit"), edits: z.array(worldEdit).min(1).max(500) }),
 ])
 export type Action = z.input<typeof action>
-function checkGraph(w: World, name: string, path: string[] = []): number {
-    if (path.includes(name) || path.length >= 12) throw Error("Circular or deep recipe: " + [...path, name].join(" / "))
-    const parts = w.recipes?.[name]
-    if (!Array.isArray(parts)) throw Error("Unknown recipe " + name)
-    let n = 1
-    for (const { content: c } of parts) {
-        n += c.type === "recipe" ? checkGraph(w, c.name, [...path, name]) : 1
-        if (n > 4096) throw Error("Recipe exceeds 4096 elements")
-    }
-    return n
-}
 export const splineCurve = (points: Vec3[], closed: boolean) =>
     new CatmullRomCurve3(
         points.map((p) => new Vector3(...p)),
@@ -132,20 +139,35 @@ export function workshop(input: World, commands: unknown[], opts: CompileOptions
             edits.push({ op: "add", coll, item: { ...item, id } })
             return id
         }
-        function place(name: string, position: Vec3, yaw: number, parent?: string) {
-            const group = add("groups", { name, position, yaw, parent })
-            for (const { content: c, at, yaw } of w.recipes![name]) {
-                const common = { position: at, yaw, parent: group }
-                if (c.type === "recipe") place(c.name, at, yaw, group)
-                else if (c.type === "block") add("blocks", { ...common, ...c })
-                else if (c.type === "kit") add("props", { ...common, kit: c.kit, material: c.material })
-                else add("props", { ...common, ref: { asset: c.asset, revision: c.revision, mode: "pinned" } })
-            }
+        function place(name: string, position: Vec3, yaw: number) {
+            remaining -= checkGraph(w, name)
+            if (remaining < 0) throw Error("Too many generated elements")
+            placeLinked(w, name, position, yaw, ids)
         }
         switch (a.op) {
+            case "import_prefab":
+                w = importBundle(w, a.bundle, a.revision, a.replace)
+                break
+            case "capture":
+                captureGroup(w, a.group, a.name)
+                break
+            case "reset":
+                refresh(w, a.root, true)
+                break
+            case "unlink":
+                if (!w.prefabLinks?.[a.root]) throw Error("Select a linked root group")
+                delete w.prefabLinks[a.root]
+                break
+            case "variant":
+                w.variants = { ...w.variants, [a.name]: a.base }
+                if (a.parts) w.recipes = { ...w.recipes, [a.name]: a.parts }
+                refresh(w)
+                break
             case "define":
                 w.recipes = { ...w.recipes, [a.name]: a.parts }
-                checkGraph(w, a.name)
+                if (a.extends) w.variants = { ...w.variants, [a.name]: a.extends }
+                else if (w.variants) delete w.variants[a.name]
+                refresh(w)
                 break
             case "place":
                 checkGraph(w, a.name)
@@ -209,16 +231,7 @@ export function workshop(input: World, commands: unknown[], opts: CompileOptions
                 break
             }
             case "building":
-                w = addBuilding(w, {
-                    type: a.type,
-                    center: [a.position[0], a.position[2]],
-                    y: a.position[1] + w.settings.slab,
-                    size: [a.width, a.depth],
-                    storeys: a.floors,
-                    facade: a.facade,
-                    roof: { type: a.roof },
-                    furnish: a.furnish,
-                }).world
+                w = architecture(w, a)
                 break
             case "module": {
                 const m = kitModule.parse({ ...a, id: nextId(ids, "mod") })
@@ -255,6 +268,9 @@ export function workshop(input: World, commands: unknown[], opts: CompileOptions
             }
             case "edit":
                 edits.push(...a.edits)
+                break
+            default:
+                w = produce(w, a, opts)
         }
         if (edits.length) w = applyWorldEdits(w, edits)
     }
@@ -262,7 +278,14 @@ export function workshop(input: World, commands: unknown[], opts: CompileOptions
 }
 
 /** Sweep in X, reject touching faces, narrow phase on oriented block bounds. */
-export function intersections(w: World, opts: CompileOptions = {}, limit = 20, epsilon = 0.005, region?: { min: number[]; max: number[] }) {
+export function intersections(
+    w: World,
+    opts: CompileOptions = {},
+    limit = 20,
+    epsilon = 0.005,
+    region?: { min: number[]; max: number[] },
+    ignoreSameBuilding = false
+) {
     const boxes = elementBounds(w, opts)
     const tr = new TransformResolver(w.groups)
     const entries = [...boxes]
@@ -295,6 +318,8 @@ export function intersections(w: World, opts: CompileOptions = {}, limit = 20, e
         for (let j = i + 1; j < entries.length; j++) {
             const [kb, b] = entries[j]
             if (b.min[0] >= a.max[0] - epsilon) break
+            if (ignoreSameBuilding && (blocks.get(ka)?.decorative || blocks.get(kb)?.decorative)) continue
+            if (ignoreSameBuilding && blocks.get(ka)?.building && blocks.get(ka)?.building === blocks.get(kb)?.building) continue
             const depth = Math.min(...[0, 1, 2].map((n) => Math.min(a.max[n], b.max[n]) - Math.max(a.min[n], b.min[n])))
             if (depth > epsilon && obb(ka).intersectsOBB(obb(kb))) {
                 pairs.push([ka, kb, Math.round(depth * 1000) / 1000])

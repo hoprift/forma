@@ -18,9 +18,14 @@ import {
 } from "./schema"
 import type { z } from "zod"
 import type { Sel } from "./view"
+import { inspectWorld, type Finding } from "./inspection"
+import { styles } from "./architecture"
+import { prefabBundle, overrides, type Bundle } from "./prefabs"
+import { ROOM_FUNCTIONS, type RoomFunction } from "./schema"
 import { workshop, splineCurve, intersections, type Action } from "./workshop"
 
-const tools = ["Buildings", "Modules", "Prefabs", "Spline", "Scatter", "Lighting", "Materials", "Inspect"] as const
+import { productionTabs, ProductionPanel } from "./ProductionPanel"
+const tools = ["Buildings", "Modules", "Prefabs", "Spline", "Scatter", "Lighting", "Materials", "Inspect", ...productionTabs] as const
 type Parts = z.input<typeof recipe>
 type Props = {
     view: import("./view").WorldView | null
@@ -67,10 +72,27 @@ export function WorkshopPanel({ world: w, view, boundsOf, sel, select, commit, c
     const [paint, setPaint] = useState<Material>(mat(w, "wood"))
     const [dest, saveAs] = useState("oak")
     const [pairs, show] = useState<ReturnType<typeof intersections>>([])
-    const names = Object.keys(w.recipes ?? {})
+    const [style, setStyle] = useState("classic"),
+        [shell, setShell] = useState(false),
+        [program, setProgram] = useState(""),
+        [custom, setCustom] = useState(false)
+    const [findings, setFindings] = useState<Finding[]>([]),
+        [preview, setPreview] = useState<Finding>()
+    const [shared, setShared] = useState<[string, number][]>([]),
+        [replace, setReplace] = useState(false)
+    const names = [...new Set([...Object.keys(w.recipes ?? {}), ...Object.keys(w.variants ?? {})])]
+    const root = sel && w.prefabLinks?.[sel.id] ? sel.id : undefined
+    useEffect(() => {
+        if (!view || !preview) return
+        view.setMeasure([preview.at, preview.to ?? [preview.at[0], preview.at[1] + 1, preview.at[2]]], "path")
+        return () => view.setMeasure([], "path")
+    }, [preview, view])
+    useEffect(() => setPreview(undefined), [tool])
     const slots = Object.keys({ ...DEFAULT_MATERIALS, ...w.materials })
     useEffect(() => {
         show([])
+        setFindings([])
+        setPreview(undefined)
     }, [w])
     useEffect(() => {
         if (tool !== "Spline" || !view) return
@@ -148,6 +170,25 @@ export function WorkshopPanel({ world: w, view, boundsOf, sel, select, commit, c
     }
     let body: ReactNode
     switch (tool) {
+        case "Audio":
+        case "Physics":
+        case "Surfaces":
+        case "Compose":
+        case "Gameplay":
+            body = (
+                <ProductionPanel
+                    w={w}
+                    sel={sel}
+                    view={view}
+                    apply={apply}
+                    tab={tool}
+                    commit={commit}
+                    options={{ height, boundsOf }}
+                    pick={pick}
+                    message={message}
+                />
+            )
+            break
         case "Buildings":
             body = (
                 <>
@@ -161,8 +202,20 @@ export function WorkshopPanel({ world: w, view, boundsOf, sel, select, commit, c
                     <Row label="Roof">
                         <Select value={roof} options={["gable", "flat"] as const} onChange={cover} />
                     </Row>
-                    {material}
-                    <Check label="Furnish rooms" value={furnish} onChange={furniture} />
+                    <Row label="Style">
+                        <Select value={style} options={["classic", ...Object.keys(styles)]} onChange={setStyle} />
+                    </Row>
+                    {num("Building seed", seed, setSeed, 1, 999999, 1)}
+                    <Check label="Exterior only" value={shell} onChange={setShell} />
+                    {!shell && (
+                        <>
+                            {text("Floor layouts", program, setProgram)}
+                            <small>Comma between rooms, / between floors. {ROOM_FUNCTIONS.join(", ")}</small>
+                        </>
+                    )}
+                    {style !== "classic" && <Check label="Custom facade" value={custom} onChange={setCustom} />}
+                    {(style === "classic" || custom) && material}
+                    {!shell && <Check label="Furnish rooms" value={furnish} onChange={furniture} />}
                     {button("Build editable rooms", () =>
                         apply({
                             op: "building",
@@ -172,7 +225,14 @@ export function WorkshopPanel({ world: w, view, boundsOf, sel, select, commit, c
                             floors: size[1],
                             roof,
                             type: building,
-                            facade: slot,
+                            facade: style === "classic" || custom ? slot : "facade",
+                            style: style === "classic" ? undefined : (style as keyof typeof styles),
+                            shell,
+                            seed,
+                            program:
+                                !shell && program.trim()
+                                    ? program.split("/").map((f) => f.split(",").map((s) => s.trim() as RoomFunction))
+                                    : undefined,
                             furnish,
                         })
                     )}
@@ -208,7 +268,7 @@ export function WorkshopPanel({ world: w, view, boundsOf, sel, select, commit, c
                 <>
                     {pickRecipe}
                     {button("Load parts", () => {
-                        const p = w.recipes?.[child]
+                        const p = w.recipes?.[child] ?? (w.variants?.[child] ? [] : undefined)
                         if (p) {
                             compose(p)
                             rename(child)
@@ -217,6 +277,7 @@ export function WorkshopPanel({ world: w, view, boundsOf, sel, select, commit, c
                     {text("Recipe", name, rename)}
                     {parts.map((p, i) => (
                         <div className="ws-part" key={i}>
+                            {text("Part key", p.key ?? "slot" + i, (key) => compose(parts.map((part, j) => (j === i ? { ...part, key } : part))))}
                             <strong>
                                 {p.content.type === "recipe" ? p.content.name : p.content.type === "kit" ? p.content.kit : p.content.type}
                             </strong>
@@ -247,11 +308,57 @@ export function WorkshopPanel({ world: w, view, boundsOf, sel, select, commit, c
                         </div>
                     ))}
                     {button("Save recipe in world", () => {
-                        apply({ op: "define", name, parts })
+                        apply({ op: "define", name, parts, extends: w.variants?.[name] })
                         childName(name)
                     })}
                     {spot}
                     {button("Place editable group", () => apply({ op: "place", name: child, position: pos }))}
+                    {child &&
+                        name !== child &&
+                        button("Inherit from " + child, () => {
+                            apply({ op: "variant", name, base: child })
+                            childName(name)
+                            compose([])
+                        })}
+                    {sel?.coll === "groups" &&
+                        button("Capture selected group", () => {
+                            apply({ op: "capture", name, group: sel.id })
+                            childName(name)
+                        })}
+                    {root && (
+                        <>
+                            <small>
+                                {w.prefabLinks![root].recipe} ·{" "}
+                                {overrides(w, root)
+                                    .map((o) => o.id + " " + o.fields.join(","))
+                                    .join(" / ") || "No overrides"}
+                            </small>
+                            {button("Reset overrides", () => apply({ op: "reset", root }))}
+                            {button("Unlink instance", () => apply({ op: "unlink", root }))}
+                        </>
+                    )}
+                    {button("List shared prefabs", async () => setShared((await api<{ prefabs: [string, number][] }>("prefab_library")).prefabs))}
+                    {child &&
+                        button("Publish " + child, async () => {
+                            const result = await api<{ revision: number }>("prefab_library", {
+                                publish: true,
+                                name: child,
+                                bundle: prefabBundle(w, child),
+                                expected: shared.find(([n]) => n === child)?.[1] ?? 0,
+                            })
+                            setShared([...shared.filter(([n]) => n !== child), [child, result.revision]])
+                            message("Published " + child + " r" + result.revision)
+                        })}
+                    {!!shared.length && <Check label="Replace local definitions" value={replace} onChange={setReplace} />}
+                    {shared.map(([n, revision]) => (
+                        <div key={n}>
+                            {button("Import " + n + " r" + revision, async () => {
+                                const { bundle } = await api<{ bundle: Bundle }>("prefab_library", { name: n, revision })
+                                apply({ op: "import_prefab", bundle, revision, replace })
+                                childName(n)
+                            })}
+                        </div>
+                    ))}
                 </>
             )
             break
@@ -401,6 +508,24 @@ export function WorkshopPanel({ world: w, view, boundsOf, sel, select, commit, c
                         First 30 overlap candidates. Box blocks use oriented bounds. Other meshes use approximate bounds. Depth is measured along
                         world axes.
                     </small>
+                    {button("Inspect world", () => {
+                        const { issues } = inspectWorld(w, { boundsOf, height, geometryOf: view?.geometryOf })
+                        setFindings(issues)
+                        show([])
+                        setPreview(undefined)
+                        message(issues.length + " findings shown")
+                    })}
+                    {findings.map((f, i) => (
+                        <div className="ws-part" key={i}>
+                            {button(f.code + " · " + f.key, () => {
+                                const [coll, id] = f.key.split(":")
+                                select({ coll: coll as Collection, id })
+                                setPreview(f)
+                            })}
+                            <small>{f.hint}</small>
+                            {preview === f && f.fix && button("Apply previewed move", () => apply({ op: "edit", edits: [f.fix!] }))}
+                        </div>
+                    ))}
                     {button("Check intersections", () => {
                         const p = intersections(w, { boundsOf }, 30)
                         show(p)

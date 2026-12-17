@@ -17,17 +17,32 @@ import type { Entry } from "../../catalog"
 import { ready } from "../../quality"
 import { SceneContent, EnvironmentRig } from "../scenes/engine"
 import { compile } from "./kit"
-import { applyLevels, buildColliders, buildMarkers, buildSolids, disposeObject, propsScene } from "./mesh"
+import { applyLevels, buildEditableMeshes, buildWorldLights, buildColliders, buildMarkers, buildSolids, disposeObject, propsScene } from "./mesh"
 import { parseWorld, type World } from "./schema"
 import { TerrainScene } from "../terrain/scene"
 import { TileStore } from "../terrain/tiles"
 
-export type WorldPreviewOptions = { views?: string[]; cell?: number; cols?: number; markers?: boolean; region?: { min: [number, number]; max: [number, number] }; blobs?: Record<string, string> }
+export type WorldPreviewOptions = {
+    focus?: { min: number[]; max: number[] }
+    pins?: number[][]
+    eyeHeight?: number
+    views?: string[]
+    cell?: number
+    cols?: number
+    markers?: boolean
+    region?: { min: [number, number]; max: [number, number] }
+    blobs?: Record<string, string>
+}
 const b64 = (s: string) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0))
 export const DEFAULT_VIEWS = ["iso_se", "iso_nw", "top", "plan:0", "eye"]
 let renderer: T.WebGLRenderer | undefined
 
-export async function worldPreview(worldInput: unknown, entries: Entry[], approvals: Record<string, number>, opts: WorldPreviewOptions = {}): Promise<string> {
+export async function worldPreview(
+    worldInput: unknown,
+    entries: Entry[],
+    approvals: Record<string, number>,
+    opts: WorldPreviewOptions = {}
+): Promise<string> {
     await ready
     const w: World = parseWorld(worldInput)
     const views = (opts.views?.length ? opts.views : DEFAULT_VIEWS).slice(0, 16)
@@ -40,12 +55,13 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
     renderer.setSize(cell, ch, false)
     renderer.toneMapping = T.ACESFilmicToneMapping
     const three = new T.Scene()
-    const c = compile(w, { ground: true })
-    const geo = buildSolids(w, c, { shadows: w.environment.shadows !== "off" })
-    three.add(geo)
     const props = new SceneContent()
     three.add(props.root)
     props.sync(propsScene(w), { entries, approved: (id) => approvals[id] })
+    const c = compile(w, { ground: true, boundsOf: (p) => (p.ref ? props.boundsOf(p.ref) : undefined) })
+    const geo = buildSolids(w, c, { shadows: w.environment.shadows !== "off" })
+    geo.add(buildEditableMeshes(w), buildWorldLights(w, { shadows: w.environment.shadows !== "off" }))
+    three.add(geo)
     const markers = opts.markers === false ? undefined : buildMarkers(w, w.settings.player.height)
     if (markers) three.add(markers)
     const colliders = views.includes("collision") ? buildColliders(c) : undefined
@@ -69,9 +85,17 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
     props.root.updateMatrixWorld(true)
     content.union(props.bounds())
     if (terrain) content.union(terrain.bounds())
-    if (opts.region) content.set(new T.Vector3(opts.region.min[0], 0, opts.region.min[1]), new T.Vector3(opts.region.max[0], Math.max(3, content.max.y), opts.region.max[1]))
+    if (opts.region)
+        content.set(
+            new T.Vector3(opts.region.min[0], 0, opts.region.min[1]),
+            new T.Vector3(opts.region.max[0], Math.max(3, content.max.y), opts.region.max[1])
+        )
+    if (opts.focus) content.set(new T.Vector3().fromArray(opts.focus.min), new T.Vector3().fromArray(opts.focus.max))
     if (content.isEmpty()) content.copy(box.isEmpty() ? new T.Box3(new T.Vector3(-10, 0, -10), new T.Vector3(10, 4, 10)) : box)
+    renderer.toneMappingExposure = 1
     env.apply(w.environment, content)
+    env.hemi.visible = env.sun.visible = env.fill.visible = w.environment.presetLights !== false
+    renderer.toneMappingExposure = w.environment.exposure ?? renderer.toneMappingExposure
     const canvas = document.createElement("canvas")
     canvas.width = cols * cell
     canvas.height = rows * ch
@@ -96,14 +120,16 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
                 cam.lookAt(center)
                 camera = cam
             } else if (v.startsWith("iso") || v === "collision") {
-                const dir = { iso_ne: [1, 0.75, -1], iso_nw: [-1, 0.75, -1], iso_se: [1, 0.75, 1], iso_sw: [-1, 0.75, 1], collision: [1, 0.8, 1] }[v as "iso_ne"] ?? [1, 0.75, 1]
+                const dir = { iso_ne: [1, 0.75, -1], iso_nw: [-1, 0.75, -1], iso_se: [1, 0.75, 1], iso_sw: [-1, 0.75, 1], collision: [1, 0.8, 1] }[
+                    v as "iso_ne"
+                ] ?? [1, 0.75, 1]
                 const cam = new T.PerspectiveCamera(40, aspect, 0.1, 20000)
                 cam.position.copy(center).add(new T.Vector3(...dir).normalize().multiplyScalar(radius / Math.sin((20 * Math.PI) / 180)))
                 cam.lookAt(center)
                 camera = cam
                 if (v === "collision" && colliders) {
                     three.add(colliders)
-                    label = "collision (" + c.colliders.length + ")"
+                    label = opts.focus ? "collision" : "collision (" + c.colliders.length + ")"
                 }
             } else if (v === "top" || v.startsWith("plan")) {
                 const level = v.startsWith("plan") ? Number(v.split(":")[1] ?? 0) : undefined
@@ -115,6 +141,11 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
                 cam.lookAt(center.x, 0, center.z)
                 camera = cam
                 if (level !== undefined) label = "plan level " + level
+            } else if (v === "player") {
+                const cam = new T.PerspectiveCamera(70, aspect, 0.05, 6000)
+                cam.position.set(center.x, content.min.y + (opts.eyeHeight ?? w.settings.player.eye), content.max.z + Math.max(2, size.x * 0.5))
+                cam.lookAt(center)
+                camera = cam
             } else if (v === "eye") {
                 const s = w.markers.find((m) => m.kind === "spawn")
                 const cam = new T.PerspectiveCamera(70, aspect, 0.05, 6000)
@@ -145,7 +176,8 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
             ;(camera as T.PerspectiveCamera).updateProjectionMatrix?.()
             camera.updateMatrixWorld()
             // Landscape views from far away: cap the exponential fog by the camera distance so the terrain stays visible.
-            if (three.fog instanceof T.FogExp2 && terrain) three.fog.density = Math.min(baseFog, 0.45 / Math.max(1, camera.position.distanceTo(center)))
+            if (three.fog instanceof T.FogExp2 && terrain)
+                three.fog.density = Math.min(baseFog, 0.45 / Math.max(1, camera.position.distanceTo(center)))
             props.update(camera)
             if (terrain) for (let k = 0; k < 64 && (k === 0 || terrain.pending); k++) terrain.update(camera, 0)
             renderer.render(three, camera)
@@ -156,9 +188,21 @@ export async function worldPreview(worldInput: unknown, entries: Entry[], approv
             ctx.fillStyle = "rgba(15,17,21,0.72)"
             ctx.font = "600 13px Inter, system-ui, sans-serif"
             const tw = ctx.measureText(label).width
-            ctx.fillRect(x + 6, y + 6, tw + 14, 22)
+            ctx.fillRect(x + 6, y + 6, tw + 42, 22)
             ctx.fillStyle = "#e8ebef"
-            ctx.fillText(label, x + 13, y + 22)
+            ctx.fillText(i + 1 + " · " + label, x + 13, y + 22)
+            opts.pins?.forEach((point, j) => {
+                const p = new T.Vector3().fromArray(point).project(camera)
+                if (Math.abs(p.x) > 0.93 || Math.abs(p.y) > 0.9 || Math.abs(p.z) > 1) return
+                const px = x + ((1 + p.x) * cell) / 2,
+                    py = y + ((1 - p.y) * ch) / 2
+                ctx.beginPath()
+                ctx.arc(px, py, 10, 0, Math.PI * 2)
+                ctx.fillStyle = "#b91c1c"
+                ctx.fill()
+                ctx.fillStyle = "white"
+                ctx.fillText(String(j + 1), px - ctx.measureText(String(j + 1)).width / 2, py + 5)
+            })
         }
         return canvas.toDataURL("image/png")
     } finally {

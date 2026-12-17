@@ -31,6 +31,10 @@ import { checkPackage } from "./verify"
 import { navigation, surfaces, roomFloors } from "./kern"
 import { navGraph, statsOf, worldBounds } from "./analyze"
 import { compile, type CompileOptions, type Compiled } from "./kit"
+import {streamPack} from "./stream-pack"
+import {bakeNav,navData,walkSurface} from "./navigation"
+import {runtimeExtension,interactiveData} from "./runtime-extension"
+import {buildingLevels,buildingLoader} from "./building-lod"
 import { buildEditableMeshes, buildSolids, materialFor } from "./mesh"
 import { planBatches, buildMeshBatch, type BatchPlan, type BatchMode } from "./batch"
 import { embedTextures } from "./glb"
@@ -89,7 +93,7 @@ export async function worldGlb(w: World, c: Compiled = compile(w), plan: BatchPl
         const grp = info.part?.startsWith("group:") ? info.part.slice(6) : undefined
         const mesh = m as T.Mesh
         const sh = info.sh ? { cast: mesh.castShadow, receive: mesh.receiveShadow } : {}
-        m.userData = { level: info.level, material: info.material, ...(info.cover ? { cover: true } : {}), ...(dyn ? { block: dyn, dynamic: true } : grp ? { group: grp, dynamic: true } : info.part ? { chunk: Number(info.part.slice(1)) } : {}), ...sh }
+        m.userData = { level: info.level, material: info.material, ...(info.cover ? { cover: true } : {}), ...(dyn ? { block: dyn, dynamic: true } : grp ? { group: grp, dynamic: true } : info.part?.startsWith("architecture:")?{buildingLod:info.part.slice(13)}: info.part ? { chunk: Number(info.part.slice(1)) } : {}), ...sh }
         if (grp) {
             m.name = "group:" + grp + "/" + info.material + (info.cover ? "_cover" : "")
             toGroup.push([m, grp])
@@ -246,7 +250,7 @@ export type PropGroupInfo = { key: string; asset: string; revision?: number; nam
  * flags); glTF extras: asset key, prop IDs in instance order, cast/receive. Sheared matrices (not representable as
  * glTF TRS) become baked mesh nodes "prop:<id>".
  */
-export async function worldPropsGlb(w: World, entries: Entry[], approved: Approvals): Promise<{ glb: ArrayBuffer; groups: PropGroupInfo[]; skipped: { id: string; message: string }[] }> {
+export async function worldPropsGlb(w: World, entries: Entry[], approved: Approvals,lod=0): Promise<{ glb: ArrayBuffer; groups: PropGroupInfo[]; skipped: { id: string; message: string }[] }> {
     ensureFileReader()
     const props = w.props.filter((p) => p.ref)
     const resolved = resolveAll(props.map((p) => p.ref!), entries, approved)
@@ -283,7 +287,7 @@ export async function worldPropsGlb(w: World, entries: Entry[], approved: Approv
     const meshOf = async (r: OkAsset) => {
         let m = base.get(r.key)
         if (!m) {
-            base.set(r.key, (m = await optimized(r.asset, 0)))
+            base.set(r.key, (m = await optimized(r.asset, lod)))
             dispose.push(m.geometry, m.material as T.Material)
         }
         return m
@@ -361,7 +365,20 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     const json = (name: string, v: unknown) => files.push({ name, data: strToU8(JSON.stringify(v, null, 1)) })
     json("world.json", w)
     const plan = planBatches(w, c, { batching: opts.batching })
-    files.push({ name: "world.glb", data: new Uint8Array(await worldGlb(w, c, plan, opts.textures)) })
+    const levels=buildingLevels(w,c)
+    function partition(scene:Compiled,batch:BatchPlan){
+     if(!levels)return batch
+     return {...batch,solidPart:scene.solids.map((s,i)=>levels.owner.has(s.src)&&!w.bodies?.[s.src]?"architecture:"+levels.owner.get(s.src):batch.solidPart[i])}
+    }
+    files.push({ name:"world.glb",data:new Uint8Array(await worldGlb(w,c,partition(c,plan),opts.textures))})
+    if(levels){
+     const bare={...w,props:[],meshes:[],markers:[],lights:[],groups:[]}
+     for(const [i,solids] of [levels.mid,levels.far].entries()){
+      const scene={...c,solids,lights:[],colliders:[]}
+      files.push({name:"buildings-"+(i+1)+".glb",data:new Uint8Array(await worldGlb(bare,scene,partition(scene,planBatches(bare,scene)),opts.textures))})
+     }
+     if(opts.runtime?.["forma-world.js"])opts={...opts,runtime:{...opts.runtime,"forma-world-core.js":opts.runtime["forma-world.js"],"forma-world.js":buildingLoader}}
+    }
     let propGroups: PropGroupInfo[] = []
     if (w.props.some((p) => p.ref)) {
         const pg = await worldPropsGlb(w, opts.entries, opts.approved)
@@ -369,6 +386,29 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         files.push({ name: "props.glb", data: new Uint8Array(pg.glb) })
     }
     const tp = w.terrain && opts.terrain ? await terrainPack(w, opts.terrain, { previous: opts.previousChunks }) : undefined
+    if(w.navigation){
+     const nav=bakeNav(w,w.navigation,{walkable:opts.terrain?walkSurface(w,opts.terrain):undefined,boundsOf:opts.boundsOf,height:opts.terrain?(x,z)=>opts.terrain!.data.heightAt(x,z):undefined})
+     json("navmesh.json",navData(nav))
+    }
+    const extended=!!(w.streaming||w.audioZones||w.bodies||w.atmosphere)
+    if(extended){
+     const tiles=await streamPack(w,c,plan,levels?.owner,opts,files,
+      (world,scene)=>worldGlb(world,scene,partition(scene,planBatches(world,scene,{batching:opts.batching})),opts.textures),
+      async(world,lod)=>(await worldPropsGlb(world,opts.entries,opts.approved,lod)).glb)
+     json("studio.json",{...interactiveData(w,c),streaming:w.streaming,...tiles})
+     if(opts.runtime?.["forma-world.js"]){
+       const runtime={...opts.runtime}
+       const name=levels?"forma-world-core.js":"forma-base.js"
+       runtime["forma-base.js"]=runtime["forma-world.js"]
+       if(w.streaming){
+        const source=runtime[name]
+        if(!source.includes('glb("world.glb")')||!source.includes('if (has("props.glb"))'))throw Error("Streaming requires the Forma runtime")
+        runtime[name]=source.replace('glb("world.glb")','glb(options.streaming?"resident.glb":"world.glb")').replace('if (has("props.glb"))','if (!options.streaming && has("props.glb"))')
+       }
+       runtime["forma-world.js"]=runtimeExtension
+       opts={...opts,runtime}
+     }
+    }
     // Three.js runtime (forma-world.js imports forma-terrain.js): terrain worlds and game exports with runtime: true.
     for (const [name, text] of Object.entries(opts.runtime ?? {})) files.push({ name, data: strToU8(text) })
     if (tp) {
@@ -421,6 +461,9 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         units: "m",
         up: "y",
         world: { id: w.id, name: w.name, revision: w.revision },
+        ...(extended?{studio:"studio.json"}:{}),
+        ...(w.navigation?{navmesh:"navmesh.json"}:{}),
+        ...(levels?{buildingLods:levels.ranges}:{}),
         ...(opts.target ? { target: opts.target } : {}),
         source: { world: w.id, revision: w.revision, worldHash: hashes["world.json"] },
         export: {

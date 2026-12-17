@@ -11,6 +11,7 @@ import { CYL_SEGMENTS, type Compiled, type CompiledCollider, type Solid } from "
 import { mat as materialOf, type World, type Marker, type Vec3, type MaterialTexture } from "./schema"
 import { parseScene, SCENE_FORMAT, type Scene } from "../scenes/schema"
 import { TransformResolver, decompose } from "./transform"
+import {lightField,finishGeometry} from "./finish"
 import { meshGeometry } from "./meshdata"
 
 const COVER = new Set(["ceiling", "roof"])
@@ -38,7 +39,7 @@ function pushTri(pos: number[], nor: number[], a: Vec3, b: Vec3, c: Vec3) {
     nor.push(nx, ny, nz, nx, ny, nz, nx, ny, nz)
 }
 /** Local (centred) triangles of one solid, counter-clockwise from outside. */
-function localTris(s: Solid, pos: number[], nor: number[]) {
+export function localTris(s: Solid, pos: number[], nor: number[]) {
     const [w, h, d] = s.s
     const x = w / 2,
         y = h / 2,
@@ -220,6 +221,7 @@ export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.G
         for (let t = 0; t < lp.length / 9; t++) b.faces.push(si)
         for (let i = 0; i < lp.length / 3; i++) b.vertexColor.push(s.color)
     })
+    const field=lightField(w,c)
     for (const b of [...buckets.values()].sort((x, y) => x.level - y.level || x.mat.localeCompare(y.mat) || (x.sh ?? "").localeCompare(y.sh ?? "") || cmpPart(x.part, y.part))) {
         const g = new T.BufferGeometry()
         g.setAttribute("position", new T.Float32BufferAttribute(b.pos, 3))
@@ -244,7 +246,8 @@ export function buildSolids(w: World, c: Compiled, opts: BuildOptions = {}): T.G
         }
         g.computeBoundingSphere()
         g.computeBoundingBox()
-        const mesh = new T.Mesh(g, materialFor(w, b.mat, single, mixed))
+        const painted=finishGeometry(w,g,b.mat,single,field)
+        const mesh = new T.Mesh(g, materialFor(w, b.mat, single, mixed||painted))
         mesh.name = b.part.startsWith("block:") ? b.part : "L" + b.level + "_" + b.mat + (single ? "_" + single.slice(1) : "") + (b.cover ? "_cover" : "") + (b.sh ? "_shadow" + (b.sh === "c" ? "Cast" : b.sh === "r" ? "Receive" : "Off") : "") + b.part
         const info: WorldMeshInfo = { level: b.level, material: b.mat, cover: b.cover, sources: b.sources, faceSource: Uint32Array.from(b.faces), ...(b.part ? { part: b.part } : {}), ...(b.sh ? { sh: b.sh } : {}) }
         mesh.userData = { world: info }
@@ -413,7 +416,8 @@ export function buildEditableMeshes(w: World, opts: BuildOptions = {}): T.Group 
             if (g.index) g = g.toNonIndexed()
             g.setAttribute("uv", new T.BufferAttribute(projectUV(g.getAttribute("position").array, tex, tr.world(m)), 2))
         }
-        const mesh = new T.Mesh(g, materialFor(w, m.material, m.color, !!m.data.colors))
+        const painted=finishGeometry(w,g,m.material,m.color)
+        const mesh = new T.Mesh(g, materialFor(w, m.material, m.color, !!m.data.colors||painted))
         mesh.name = m.name ?? m.id
         mesh.matrixAutoUpdate = false
         mesh.matrix.copy(tr.world(m))

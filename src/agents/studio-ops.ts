@@ -1,3 +1,4 @@
+import { productionOps } from "./production-ops"
 import fs from "node:fs"
 import path from "node:path"
 import { z } from "zod"
@@ -6,16 +7,20 @@ import { call } from "./ops"
 import { base, commit, libraryProps, quickCheck } from "./world-ops"
 import { terrainState } from "./terrain-session"
 import { COLLECTIONS, sid, vec2, vec3, type World, DEFAULT_MATERIALS } from "../worlds/schema"
-import { action, intersections, workshop } from "../worlds/workshop"
-import { elementBounds } from "../worlds/analyze"
+import { inspectWorld } from "../worlds/inspection"
+import { review } from "./visual-review"
+import { action, workshop } from "../worlds/workshop"
+import { contextOptions, indexedContext, spatialIndex, lookup } from "./context-index"
 import * as store from "../worlds/store"
 import { FormaError } from "../core/errors"
 import { list } from "../../library"
+import { prefabLibrary } from "./prefab-library"
 import { readMeta } from "../library/store"
 
 const rev = z.number().int().positive()
 const take = z.number().int().min(1).max(50).default(12)
 const query = z.object({
+    ...contextOptions,
     id: sid,
     revision: rev.optional(),
     since: rev.optional(),
@@ -55,83 +60,19 @@ const words = (s: string) =>
         .split(/[^\p{L}\d]+/u)
         .filter((x) => x && !["zeige", "alle", "im", "der", "die", "das", "in", "the", "all", "show"].includes(x))
 const round = (x: number) => Math.round(x * 100) / 100
-export async function context(i: z.infer<typeof query>) {
-    const w = store.get(i.id, i.revision)
-    if (i.since && i.since > w.revision) throw Error("since exceeds revision")
-    const prev = i.since ? store.get(i.id, i.since) : undefined
-    const lib = await libraryProps(w)
-    const names = new Map(list().map((e) => [e.id, e.asset.name]))
-    const q = words(i.q ?? "").map((t) => [t, ...words(concepts[t] ?? "")])
-    function index(world: World, boundsOf: typeof lib.boundsOf) {
-        const bounds = elementBounds(world, { boundsOf })
-        const out = new Map<string, { value: unknown; row: unknown[]; distance: number }>()
-        const groups = new Map(world.groups.map((g) => [g.id, g.name ?? g.id]))
-        for (const k of COLLECTIONS)
-            for (const e of world[k]) {
-                const key = k + ":" + e.id
-                const b = bounds.get(key)
-                const obj = e as unknown as Record<string, unknown>
-                const ref = "ref" in e ? e.ref : undefined
-                const label = [
-                    obj.name,
-                    obj.kind,
-                    obj.kit,
-                    obj.type,
-                    obj.fn,
-                    obj.shape,
-                    ref && names.get(ref.asset),
-                    obj.material,
-                    groups.get(String(obj.parent)),
-                    ...(Array.isArray(obj.tags) ? obj.tags : []),
-                ]
-                    .filter(Boolean)
-                    .join(" ")
-                const text = (key + " " + label + " " + (obj.building ?? "") + " " + (obj.room ?? "") + " " + (ref?.asset ?? "")).toLowerCase()
-                if (!q.every((or) => or.some((t) => text.includes(t)))) continue
-                const p = b ? b.min.map((x, j) => round((x + b.max[j]) / 2)) : "position" in e ? e.position : undefined
-                let distance = 0
-                if (i.center) {
-                    if (!p) continue
-                    const [x, z] = i.center
-                    distance = b
-                        ? Math.hypot(Math.max(0, b.min[0] - x, x - b.max[0]), Math.max(0, b.min[2] - z, z - b.max[2]))
-                        : Math.hypot(p[0] - x, p[2] - z)
-                    if (distance > i.radius) continue
-                }
-                out.set(key, { value: e, row: [key, label.slice(0, 72), p], distance })
-            }
-        return out
-    }
-    const now = index(w, lib.boundsOf)
-    const before = prev ? index(prev, (await libraryProps(prev)).boundsOf) : undefined
-    const rows: { distance: number; row: unknown[] }[] = []
-    for (const [key, v] of now) {
-        const old = before?.get(key)
-        if (old && JSON.stringify(old.value) === JSON.stringify(v.value) && JSON.stringify(old.row) === JSON.stringify(v.row)) continue
-        rows.push({ ...v, row: before ? [old ? "~" : "+", ...v.row] : v.row })
-    }
-    if (before) for (const [k, v] of before) if (!now.has(k)) rows.push({ distance: v.distance, row: ["-", k] })
-    const changed = prev
-        ? ["environment", "settings", "materials", "terrain", "paths", "recipes", "ground", "name"].filter(
-              (k) => JSON.stringify(prev[k as keyof World]) !== JSON.stringify(w[k as keyof World])
-          )
-        : undefined
-    return {
-        revision: w.revision,
-        changed,
-        total: rows.length,
-        next: i.offset + i.limit < rows.length ? i.offset + i.limit : undefined,
-        rows: rows
-            .sort((a, b) => a.distance - b.distance)
-            .slice(i.offset, i.offset + i.limit)
-            .map((x) => x.row),
-    }
-}
+export const context = (i: z.infer<typeof query>) => indexedContext(i, words, concepts)
+const pull = z.object({ op: z.literal("pull_prefab"), name: sid, revision: rev, replace: z.boolean().default(false) })
 const autoMatch = z.object({ op: z.literal("match"), query: z.string().trim().min(1).max(80), position: vec3, yaw: z.number().default(0) })
 async function resolveSteps(commands: Record<string, unknown>[]) {
     const resolved = []
     const matches: string[] = []
     for (const step of commands) {
+        if (step.op === "pull_prefab") {
+            const { name, revision, replace } = pull.parse(step)
+            const item = (await call("prefab_library", { name, revision })) as { bundle: unknown }
+            resolved.push({ op: "import_prefab", bundle: item.bundle, revision, replace })
+            continue
+        }
         if (step.op !== "match") {
             resolved.push(step)
             continue
@@ -176,12 +117,25 @@ function read(project: string) {
         : ({ revision, notes: {}, macros: {} } as z.infer<typeof memorySchema>)
     return { dir, data }
 }
-const run = z.object({ id: sid, expectedRevision: rev, steps: steps.optional(), project, macro: sid.optional(), dryRun: z.boolean().optional() })
+const run = z.object({
+    id: sid,
+    expectedRevision: rev,
+    steps: steps.optional(),
+    project,
+    macro: sid.optional(),
+    origin: vec3.optional(),
+    seed: z.number().int().optional(),
+    span: z.number().min(56).max(350).optional(),
+    dryRun: z.boolean().optional(),
+})
 const inspect = z.object({
     id: sid,
     revision: rev.optional(),
     limit: take,
     tolerance: z.number().min(0).max(1).default(0.005),
+    since: rev.optional(),
+    changedOnly: z.boolean().optional(),
+    maxDiff: z.number().min(0).max(1).optional(),
     visual: z.boolean().default(false),
     min: vec2.optional(),
     max: vec2.optional(),
@@ -189,17 +143,19 @@ const inspect = z.object({
 const match = z.object({ query: z.string().min(1).max(80), limit: take, size: z.tuple([z.number(), z.number(), z.number()]).optional() })
 const shared = { mcp: true, browser: true }
 export const studioOps: Record<string, Op> = {
+    ...productionOps,
+    prefab_library: prefabLibrary,
     world_context: {
         ...shared,
         description:
-            "Compact semantic search (q, DE/EN), nearest bounds to center [x,z] within radius. since revision returns only +/~/- changes to query results. Rows [collection:id,label,center].",
+            "Indexed semantic search (q, DE/EN), task ranking, graph/related, short IDs, budget in o200k tokens, session + resume for incremental reads, nearest bounds to center [x,z] within radius. since revision returns only +/~/- changes to query results. Rows [collection:id,label,center].",
         input: query,
         run: context,
     },
     world_macro: {
         ...shared,
         description:
-            "Execute saved project macro or steps in one guarded revision. Ops define/place nested recipes, match (exact asset name), module, building, snap, spline, scatter, material, light, environment, edit. See docs/STUDIO-TOOLS.md. dryRun supported.",
+            "Execute saved project macro or steps in one guarded revision. District blueprints accept origin, seed, span. Ops district, interior, grove, arrange, sky, decal, finish, audio, body, optimize, navmesh, define/place linked recipes, variant, reset/unlink, capture, pull_prefab (name, revision), import_prefab, match (exact asset name), module, building, snap, spline, scatter, material, light, environment, edit. See docs/STUDIO-TOOLS.md. dryRun supported.",
         input: run,
         run: async (i: z.infer<typeof run>) => {
             const w = base(i.id, i.expectedRevision)
@@ -208,7 +164,36 @@ export const studioOps: Record<string, Op> = {
             if (!Array.isArray(commands)) throw Error("Unknown macro")
             const terrain = w.terrain ? terrainState(w) : undefined
             const lib = await libraryProps(w)
-            const { resolved, matches } = await resolveSteps(commands)
+            let cmds = commands
+            if (JSON.stringify(commands).includes('"@')) {
+                const index = await spatialIndex(w.id, w.revision)
+                cmds = JSON.parse(JSON.stringify(commands), (k, v) =>
+                    ["id", "parent", "root", "group", "target", "room", "building", "for"].includes(k) &&
+                    typeof v === "string" &&
+                    /^@[a-f0-9]{8}$/.test(v)
+                        ? lookup(index, v).key.split(":")[1]
+                        : v
+                )
+            }
+            if (i.origin || i.seed !== undefined || i.span !== undefined)
+                cmds = cmds.map((s, index) => {
+                    const step = { ...s }
+                    if (i.origin) {
+                        const move = (p: number[]) => p.map((x, j) => x + i.origin![j])
+                        if (Array.isArray(s.position) || ["district", "place", "building", "decal", "grove", "scatter", "module"].includes(s.op))
+                            step.position = move((s.position ?? [0, 0, 0]) as number[])
+                        else if (s.op === "spline") step.points = (s.points as number[][]).map(move)
+                        else if (s.op === "audio" || s.op === "light") {
+                            const item = s.item as { position: number[] }
+                            step.item = { ...item, position: move(item.position) }
+                        } else if (!["define", "variant", "pull_prefab", "material", "optimize", "sky", "finish"].includes(s.op))
+                            throw Error("Unsupported blueprint translation: " + s.op)
+                    }
+                    if (i.seed !== undefined) step.seed = i.seed + index
+                    if (i.span !== undefined && s.op === "district") step.span = i.span
+                    return step
+                })
+            const { resolved, matches } = await resolveSteps(cmds)
             const result = workshop(w, resolved, { boundsOf: lib.boundsOf, height: terrain ? (x, z) => terrain.data.heightAt(x, z) : undefined })
             const missing = (await libraryProps(result)).missing
             if (missing.length) throw Error("Missing assets: " + missing.slice(0, 3).join(", "))
@@ -235,7 +220,8 @@ export const studioOps: Record<string, Op> = {
                     : { revision: data.revision, notes: Object.keys(data.notes), macros: Object.keys(data.macros) }
             if (!key || writes !== 1 || Object.hasOwn(Object.prototype, key)) throw Error("Give one note, macro or removal and a valid key")
             if (i.expected !== data.revision) throw new FormaError("CONFLICT", "Memory at revision " + data.revision)
-            if (i.macro) for (const command of i.macro) (command.op === "match" ? autoMatch : action).parse(command)
+            if (i.macro)
+                for (const command of i.macro) (command.op === "match" ? autoMatch : command.op === "pull_prefab" ? pull : action).parse(command)
             delete data.notes[key]
             delete data.macros[key]
             if (i.note) data.notes[key] = i.note
@@ -249,23 +235,24 @@ export const studioOps: Record<string, Op> = {
     world_feedback: {
         mcp: true,
         description:
-            "Compact check and candidate intersections (OBB boxes, otherwise bounds). visual:true adds contact sheet of top, perspective and collision views, optionally cropped by min/max.",
+            "Geometry, support, clearance and collider issues. Preview proposed fixes before world_macro edit. visual:true renders numbered views. since compares revisions, changedOnly crops differences, maxDiff sets pixel ratio tolerance.",
         input: inspect,
         run: async (i: z.infer<typeof inspect>) => {
             const w = store.get(i.id, i.revision)
             if (!!i.min !== !!i.max) throw Error("Supply min and max together")
-            const pairs = intersections(w, await libraryProps(w), i.limit, i.tolerance, i.min && i.max ? { min: i.min, max: i.max } : undefined)
-            const sheet = i.visual
-                ? await call("world_preview", {
-                      id: w.id,
-                      revision: w.revision,
-                      cell: 384,
-                      cols: 2,
-                      views: ["iso_se", "iso_nw", "top", "collision"],
-                      region: i.min && i.max ? { min: i.min, max: i.max } : undefined,
-                  })
-                : undefined
-            return { revision: w.revision, check: quickCheck(w), pairs, sheet }
+            if ((i.changedOnly || i.maxDiff !== undefined) && !i.since) throw Error("Comparison requires since")
+            if (i.min && i.max && i.min.some((x, j) => x >= i.max![j])) throw Error("Invalid region")
+            const terrain = w.terrain ? terrainState(w) : undefined
+            const lib = await libraryProps(w)
+            const { pairs, issues } = inspectWorld(
+                w,
+                { boundsOf: lib.boundsOf, geometryOf: lib.geometryOf, height: terrain ? (x, z) => terrain.data.heightAt(x, z) : undefined },
+                i.limit,
+                i.tolerance,
+                i.min && i.max ? { min: i.min, max: i.max } : undefined
+            )
+            const sheet = i.visual || i.since ? await review(w, issues, i) : undefined
+            return { revision: w.revision, check: quickCheck(w), pairs, issues, sheet }
         },
     },
     asset_match: {

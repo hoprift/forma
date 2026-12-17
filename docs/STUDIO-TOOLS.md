@@ -2,6 +2,8 @@
 
 Öffne **World** mit Alt+7. Mit **Workshop** bearbeitest du die aktuelle Welt. Änderungen gehen in die Undo-Historie. Speichere die Welt anschließend als Revision. Ein Sync ins Spiel erfolgt separat.
 
+Die Anleitung [Map-Produktion](PRODUCTION.md) beschreibt Compose, Gameplay, Surfaces, Physics, Audio und die zugehörigen Agentenbefehle.
+
 ## Spielen
 
 Beim Start mit `npm run dev` und beim Build prüft Forma das lokale Archiv `../gameengine/.engine/sdk/kern-runtime-0.11.0.tgz` per SHA-512 und entpackt es nach `public/kern-sdk/`. Setze bei abweichendem Speicherort `FORMA_KERN_SDK` auf die Archivdatei. Ohne Archiv funktioniert der übrige Editor. Der SDK-Ordner ist ein lokales Build-Artefakt. Kern wird weder gebaut noch verändert.
@@ -20,12 +22,12 @@ Die drei importierten Riptide-Maps haben eine zusätzliche Bodenregel im Spiel. 
 | --- | --- |
 | Buildings | Grundriss, Breite, Tiefe, Etagen, Dach, Fassade und Möblierung wählen. Das Ergebnis enthält editierbare Räume, Öffnungen und Treppen. |
 | Modules | Bauteil auswählen und positionieren. Anschlussstellen haben Vorrang vor Rasterpunkten. Snap selected nutzt bei freien Blöcken, Props und Meshes die nächste passende Begrenzungsfläche. |
-| Prefabs | Bauteile mit lokalen Offsets und Winkel kombinieren. Über Match vorhandene Assets auswählen. Für Verschachtelung erst eine Rezeptur speichern, dann als Kind in eine zweite einfügen. Beim Platzieren entstehen editierbare Gruppen. Änderungen der Vorlage gelten für neue Platzierungen. |
+| Prefabs | Bauteile mit lokalen Offsets und Winkel kombinieren. Über Match vorhandene Assets auswählen. Für Verschachtelung erst eine Rezeptur speichern, dann als Kind in eine zweite einfügen. Beim Platzieren entstehen editierbare Gruppen. Neu platzierte Gruppen bleiben mit der lokalen Vorlage verknüpft. Änderungen erreichen auch bestehende Instanzen. Lokal geänderte Felder bleiben erhalten. |
 | Spline | Punkte in der Ansicht aufnehmen und Koordinaten korrigieren. Die Vorschau zeigt eine Catmull-Rom-Kurve. Der Bau erzeugt einzelne Segmente mit Collider. Erneutes Bauen derselben Pfad-ID ersetzt deren Segmente einschließlich manueller Änderungen. |
 | Scatter | Gespeichertes Prefab wählen. Radius, Abstand der Mittelpunkte, Anzahl und Seed bestimmen die Verteilung. Gelände liefert die Höhe. Bei Platzmangel wird der Vorgang verworfen. |
 | Lighting | Preset, Nebel, eigenes Licht, Ziel, Farbe, Intensität und Schatten anpassen. Eine vorhandene Licht-ID aktualisiert dieses Licht. |
 | Materials | Farbslot wählen oder benennen. Farbe, Rauheit, Metallanteil und Deckkraft bearbeiten. Über From world importierst du einen gespeicherten Slot als Kopie. Bestehende Nutzer desselben Slots ändern sich gemeinsam. |
-| Inspect | Prüft Module, Blöcke, Props und Meshes. Berührung zählt nicht als Überlappung. Boxen nutzen orientierte Volumen, komplexe Formen ihre Hüllbox. Treffen können gewollt sein. Die Tiefenangabe ist die kleinste Überlappung entlang einer Weltachse. |
+| Inspect | Prüft Module, Blöcke, Props und Meshes. Berührung zählt nicht als Überlappung. Die Schnellsuche verwendet orientierte Boxen und Hüllboxen. Inspect world prüft zusätzlich Dreiecke innerhalb eines Rechenbudgets. Treffen können gewollt sein. Die Tiefenangabe ist die kleinste Überlappung entlang einer Weltachse. |
 
 ## Agenten
 
@@ -77,8 +79,29 @@ Für eine bestehende Testwelt mit ID demo und Revision 1 an `world_macro` senden
 
 Der Index enthält nur Schlüssel. Hole einzelne Inhalte per key. Entfernen mit remove und expected. Die Gedächtnisrevision ist unabhängig von der Weltrevision. Projektdateien liegen unter `worlds/agent-memory/<project>/`. Die Notizen werden als Daten gelesen. Makros enthalten ausschließlich validierte Forma-Schritte. Keine Zugangsdaten speichern.
 
+## Vorlagen und Gebäude
+
+- `define` unterstützt einen dauerhaften `key` je Bauteil. Ohne Schlüssel gilt die Position in der Liste. Für Änderungen an der Reihenfolge immer explizite Schlüssel verwenden. Eine Variante mit `{"op":"variant","name":"cafe","base":"seat"}` erbt die Basis. Eigene `parts` ersetzen gleichnamige Bauteile oder ergänzen neue. Verschachtelte Vorlagen und Varianten dürfen keine Zyklen bilden.
+- Mit `capture` und `group` eine bestehende Gruppe als Vorlage speichern. Die Quellgruppe bleibt erhalten. Bei einer Instanz setzt `reset` mit `root` die lokalen Anpassungen zurück. `unlink` löst die Verknüpfung. Ältere Platzierungen ohne Verknüpfung bleiben unabhängig.
+- Über **List shared prefabs** den Bibliotheksstand laden. **Publish** legt eine unveränderliche Revision unter `worlds/prefabs` an. **Import** übernimmt die Definitionen samt Abhängigkeiten und eigenen Materialien. Gleiche Namen bei abweichenden Inhalten erfordern **Replace local definitions**. Spiele erhalten Änderungen erst beim nächsten freigegebenen Sync.
+- Agenten veröffentlichen über `prefab_library` mit `id`, `name`, `publish:true` und `expected` (erstmals 0). Ohne Argumente kommen Namen und Revisionen zurück. Für die kompakte Übernahme reicht ein `world_macro`-Schritt `{"op":"pull_prefab","name":"seat","revision":1}`. Mit `name` und optionaler `revision` kommen `bundle` und `revision` für den Schritt `import_prefab` zurück.
+- `building` unterstützt `style` mit `mediterranean`, `industrial`, `modern` oder `japanese`, dazu `seed`, `shell` für reine Außenhüllen und `program` mit einer Liste von Raumfunktionen je Etage. Mit `facade:"facade"` gilt die Stilpalette. Bei Gebäuden mit Stil schaltet der mitgelieferte Runtime-Loader in `world.update(camera,time)` zwischen drei Detailstufen um. `buildingLod:false` lädt nur die volle Geometrie. Collider bleiben unabhängig von der Entfernung.
+
+## Prüfen und gezielt nachladen
+
+1. Mit `world_context` eine Aufgabe eingrenzen. `task` priorisiert passende Begriffe. `graph:true` ergänzt Nachbarn, `related` begrenzt auf ein Objekt und seine Beziehungen. `short:true` liefert Kurz-IDs, die `world_macro` in ID-Feldern auflöst. `budget` begrenzt das kompakte Antwort-JSON in o200k-Tokens. Bei knappem Platz bleibt nur der Schlüssel einer Zeile.
+2. Für Folgeläufe dieselbe `session` und `resume:true` angeben. Nach der letzten Seite wird der Stand pro Abfrage lokal gespeichert. Die Dateien in `worlds/.context` sind entbehrlich. Änderungen an der Quelldatei oder den Bibliotheksabhängigkeiten lösen einen Neuaufbau aus.
+3. **Inspect world** im Workshop prüft unter anderem Spielerfreiheit an Türen und entlang von Splines, Erreichbarkeit, Collider und Bodenabstand. Einen Befund auswählen, die vorgeschlagene Verschiebung in der Ansicht prüfen und bei Bedarf übernehmen. Bewusst aufgehängte Objekte und überlappende Bauteile können Hinweise auslösen. Die Freiraumprüfung nutzt Hüllboxen und ersetzt keinen Lauf im Play Mode. `BOUNDS_ONLY` kennzeichnet unbestätigte Paare bei fehlender Geometrie oder ausgeschöpftem Dreiecksbudget.
+4. `world_feedback` liefert Befunde mit Position, Hinweisen und gegebenenfalls einem `fix` für einen `edit`-Schritt. Erst per `dryRun` prüfen. `visual:true` liefert eine nummerierte Bildtafel mit Spielerperspektive. `sheet.pins` ordnet den roten Nummern die Befunde zu, beginnend bei 1.
+5. Mit `since` werden zwei gespeicherte Revisionen im selben Ausschnitt verglichen. `maxDiff` ist der zulässige Anteil veränderter Pixel zwischen 0 und 1. Farbunterschiede bis 8 je RGB-Kanal werden ignoriert. `changedOnly:true` beschneidet den Vorher-Nachher-Vergleich je Ansicht. Bei identischen Bildern entfällt die Vergleichsdatei. Ein expliziter XZ-Bereich über `min` und `max` hat Vorrang.
+
+```json
+{"op":"world_context","a":{"id":"sh-hafen","task":"Deckung","short":true,"graph":true,"budget":320,"session":"kai","resume":true}}
+{"op":"world_feedback","a":{"id":"sh-hafen","revision":2,"since":1,"changedOnly":true,"maxDiff":0.01,"limit":5}}
+```
+
 ## Nachprüfen
 
 - `npm run test:workshop` startet den Browserlauf mit temporärer Bibliothek. Dafür werden das lokale SDK und Edge benötigt.
 - `npm test` prüft unter anderem die reproduzierbare Ausgabe nach dem erneuten Öffnen einer Welt. Die WASM-Tests laufen bei installiertem SDK. Bei Bedarf vorher `node tools/kern-sdk.mjs` aufrufen.
-- `npm run benchmark:context` misst Eingabe, Antwort und Laufzeit für vier feste Abfragen. Gezählt wird kompaktes JSON mit o200k_base ohne MCP-Hülle. Im lokalen Lauf benötigte die Übersicht von Cala Sol 305 Ausgabetokens, das Licht-Delta seit Revision 1 benötigte 48, acht Treffer im Suchkreis 234 und zwei Asset-Vorschläge 73. Diese Abfragen liefern unterschiedliche Informationen. Die Zahlen sind keine Claude-Abrechnungswerte.
+- `npm run benchmark:context` misst Eingabe, Antwort und Laufzeit für vier feste Abfragen. Gezählt wird kompaktes JSON mit o200k_base ohne MCP-Hülle. Im lokalen Lauf benötigte die Übersicht von Cala Sol 305 Ausgabetokens, das Licht-Delta seit Revision 1 benötigte 48, acht Treffer im Suchkreis 204 und zwei Asset-Vorschläge 73. Diese Abfragen liefern unterschiedliche Informationen. Die Zahlen sind keine Claude-Abrechnungswerte.

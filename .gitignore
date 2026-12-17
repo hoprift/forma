@@ -13,3 +13,4 @@ output/
 Thumbs.db
 .DS_Store
 /public/kern-sdk/
+/worlds/.context/

@@ -222,6 +222,18 @@ export function ModifierStack({ ctx, id }: { ctx: ModelCtx; id: string }) {
                     {p.type} · {sourceFaces(p)} faces
                 </code>
             </div>
+            {others.some(o=>P.findPart(a,o.id)?.modifiers?.length)&&<select aria-label="Append modifier stack" value="" onChange={event=>{
+                const source=P.findPart(a,event.target.value)
+                if(!source?.modifiers)return
+                const stack=structuredClone(source.modifiers)
+                run(()=>{
+                    if(stack.some(m=>m.type==="boolean"&&m.target===id))throw Error("A Boolean cannot target its own part")
+                    return stack.reduce((asset,m)=>addModifier(asset,id,m),a)
+                })
+            }}>
+                <option value="">Append stack from…</option>
+                {others.filter(o=>P.findPart(a,o.id)?.modifiers?.length).map(o=><option key={o.id} value={o.id}>{o.name}</option>)}
+            </select>}
             {mods.map((m, i) => {
                 const r = report.find((x) => x.index === i)
                 const off = m.enabled === false
@@ -242,6 +254,7 @@ export function ModifierStack({ ctx, id }: { ctx: ModelCtx; id: string }) {
                                 disabled={i === mods.length - 1}
                                 onClick={() => run(() => moveModifier(a, id, i, i + 1))}
                             />
+                            <button type="button" disabled={mods.length>=16} title="Duplicate modifier" onClick={()=>run(()=>moveModifier(addModifier(a,id,structuredClone(m)),id,mods.length,i+1))}>×2</button>
                             <IconButton label="Apply (bake into mesh)" icon={<Check />} disabled={off} onClick={() => run(() => applyModifierAt(a, id, i))} />
                             <IconButton label="Remove modifier" icon={<Trash2 />} onClick={() => run(() => removeModifier(a, id, i))} />
                         </header>

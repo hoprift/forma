@@ -77,6 +77,7 @@ export const material = z.object({
     metalness: num.min(0).max(1).default(0),
     opacity: num.min(0.05).max(1).default(1),
     texture: materialTexture.optional(),
+    finish:z.object({pattern:z.enum(["rust","dirt","grain","concrete","wear"]),scale:num.min(.01).max(100),amount:num.min(0).max(1),color:z.string().regex(/^#[0-9a-f]{6}$/i),seed:z.number().int()}).optional(),
     /** Render state (1.3.0, optional, imported sky domes and backdrops): unlit = no lighting (glTF KHR_materials_unlit), side
      * "back" = only inner faces (exported with reversed winding), fog false = not fogged, depthWrite false. */
     unlit: z.boolean().optional(),
@@ -201,6 +202,9 @@ export const roof = z.object({
 })
 export const BUILDING_TYPES = ["house", "apartment", "office", "shop", "warehouse", "tower", "school", "custom"] as const
 export const building = z.object({
+    style:z.enum(["mediterranean","industrial","modern","japanese"]).optional(),
+    shell:z.boolean().optional(),
+    seed:z.number().int().optional(),
     id: sid,
     name: z.string().trim().min(1).max(48),
     type: z.enum(BUILDING_TYPES).default("custom"),
@@ -249,6 +253,9 @@ export const BLOCK_SHAPES = ["box", "cylinder", "ramp", "stairs", "wedge", "cone
  * rotation/quaternion/parent (1.1.0) rotate around the bottom centre.
  */
 export const block = z.object({
+    decorative:z.boolean().optional(),
+    building:sid.optional(),
+    detail:z.enum(["trim","window","balcony","gutter","shell"]).optional(),
     id: sid,
     name: z.string().trim().max(48).optional(),
     shape: z.enum(BLOCK_SHAPES).default("box"),
@@ -561,8 +568,10 @@ export const importRecord = z.object({
 export type ImportRecord = z.infer<typeof importRecord>
 
 const recipePart = z.object({
+    key:sid.optional(),
     at: vec3.default([0,0,0]), yaw:num.min(-20).max(20).default(0),
     content:z.discriminatedUnion("type",[
+        z.object({type:z.literal("member"),coll:z.enum(["groups","props","blocks","colliders","meshes"]),parentKey:sid.optional(),item:z.record(z.string(),z.unknown())}),
         z.object({type:z.literal("recipe"),name:sid}),
         z.object({type:z.literal("kit"),kit:z.enum(FURNITURE),material:matName.optional()}),
         z.object({type:z.literal("asset"),asset:z.string().min(1).max(80),revision:z.number().int().positive()}),
@@ -570,7 +579,24 @@ const recipePart = z.object({
     ])
 })
 export const recipe=z.array(recipePart).min(1).max(128)
+export const navArea=z.object({center:vec2,size:size2,cell:num.min(.15).max(4).default(.5)})
+export const bodySettings=z.object({
+ kind:z.enum(["door","lift","switch","movable","breakable","fixed"]),
+ mass:num.min(0).max(100000).default(5),friction:num.min(0).max(2).default(.6),bounce:num.min(0).max(1).default(.1),
+ joint:z.enum(["none","hinge","slider","fixed"]).default("none"),axis:vec3.default([0,1,0]),pivot:vec3.optional(),travel:num.min(-500).max(500).default(1.57),
+ target:sid.optional(),health:num.positive().default(100),pieces:z.number().int().min(2).max(64).default(8)
+})
+export const audioSettings=z.object({
+ position:vec3,size:size3,kind:z.enum(["source","room","outside"]),clip:z.string().regex(/^[\w/-]+\.(wav|mp3|ogg)$/i).optional(),
+ volume:num.min(0).max(2).default(.6),reverb:num.min(0).max(1).default(.2),loop:z.boolean().default(true)
+})
+export const streamingSettings=z.object({tile:num.min(8).max(256).default(32),radius:num.min(12).max(2000).default(120),near:num.positive().default(24),far:num.positive().default(65),occlusion:z.boolean().default(true)}).refine(v=>v.near<v.far,"Require near < far")
 export const worldSchema = z.object({
+ navigation:navArea.optional(),
+ bodies:z.record(sid,bodySettings).optional(),
+ audioZones:z.record(sid,audioSettings).optional(),
+ streaming:streamingSettings.optional(),
+ atmosphere:z.object({hour:num.min(0).max(24),wind:num.min(0).max(5),mist:num.min(0).max(1),bake:z.boolean()}).optional(),
     format: z.literal(WORLD_FORMAT),
     version: z.number().int().min(1).default(WORLD_VERSION),
     id: sid,
@@ -595,6 +621,9 @@ export const worldSchema = z.object({
     lights: z.array(worldLight).max(500).default([]),
     imports: z.array(importRecord).max(200).default([]),
     recipes:z.record(sid,recipe).optional(),
+    variants:z.record(sid,sid).optional(),
+    prefabLinks:z.record(sid,z.object({recipe:sid,slots:z.array(z.object({path:z.string().max(800),coll:z.enum(["groups","props","blocks","colliders","meshes"]),id:sid,base:z.record(z.string(),z.unknown())})).max(4096)})).optional(),
+    prefabSources:z.record(sid,z.number().int().positive()).optional(),
     paths:z.record(sid,z.object({points:z.array(vec3).min(2).max(128),spacing:num.min(.1).max(100),width:num.min(.02).max(50),height:num.min(.02).max(50),material:matName,closed:z.boolean()})).optional(),
     /** Optional heightmap terrain (src/terrain/schema.ts). Without it the ground is the flat plane above. */
     terrain: terrainSchema.optional(),
@@ -695,8 +724,13 @@ export function applyWorldEdits(w: World, edits: WorldEdit[]): World {
             if (i < 0) throw new FormaError("NOT_FOUND", "Unknown " + e.coll.replace(/s$/, "") + " " + e.id)
             list.splice(i, 1)
             used = undefined
+            if(next.bodies){delete next.bodies[e.id];for(const body of Object.values(next.bodies))if(body.target===e.id)delete body.target}
+            if(e.coll==="groups"&&next.prefabLinks)delete next.prefabLinks[e.id]
             if (e.coll === "buildings") {
                 // Removing a building removes its rooms and kit pieces.
+                const rooms=new Set(next.rooms.filter(r=>r.building===e.id).map(r=>r.id))
+                next.props=next.props.filter(p=>!p.room||!rooms.has(p.room))
+                next.blocks=next.blocks.filter(b=>b.building!==e.id)
                 next.rooms = next.rooms.filter((r) => r.building !== e.id)
                 next.modules = next.modules.filter((m) => m.building !== e.id)
             }

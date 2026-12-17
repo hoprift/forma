@@ -18,6 +18,7 @@ import { elementBounds, type Box3 as WBox } from "./analyze"
 import { compile, type Compiled } from "./kit"
 import { applyLevels, buildColliders, buildEditableMeshes, buildMarkers, buildSolids, buildWorldLights, disposeObject, playerFigure, propsScene, sourceOf } from "./mesh"
 import { worldMatrixOf } from "./transform-edit"
+import {refString} from "../scenes/schema"
 import type { Collection, Vec3, World } from "./schema"
 import { TerrainScene, type TerrainView } from "../terrain/scene"
 import { editorStore, terrainHashes } from "../terrain/client"
@@ -90,6 +91,10 @@ export class WorldView {
     private proxy = new T.Object3D()
     private world?: World
     private compiled?: Compiled
+    readonly geometryOf=(p:World["props"][number])=>{
+        const r=p.ref&&this.props.resolved.get(refString(p.ref))
+        return r?.ok?this.props.cache.get(r).lods[0].geometry:undefined
+    }
     readonly boundsOf: import("./kit").PropBounds = p=>p.ref?this.props.boundsOf(p.ref):undefined
     private play?: PlaySession
     private restore?: () => void

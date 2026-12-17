@@ -364,6 +364,8 @@ export function validateWorld(w: World, opts: ValidateOptions = {}, compiled?: C
     // Floating blocks and modules.
     const tops = c.solids.filter((s) => s.role !== "glass" && s.role !== "frame").map((s) => solidBounds(s))
     for (const k of [...w.blocks, ...w.modules]) {
+        if ("decorative" in k && k.decorative)continue
+        if ("detail" in k && k.detail && k.building && w.buildings.some(b=>b.id===k.building)) continue
         const y = k.position[1]
         if (y < 0.05) continue
         const fp = { x0: k.position[0] - 0.2, x1: k.position[0] + 0.2, z0: k.position[2] - 0.2, z1: k.position[2] + 0.2 }

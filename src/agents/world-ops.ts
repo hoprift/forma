@@ -15,6 +15,7 @@ import { readMeta } from "../library/store"
 import { FormaError } from "../core/errors"
 import { withRenderPage, dataUrlToBuffer } from "./browser"
 import { resolveAll, assetMetrics, type AssetMetrics } from "../scenes/validate"
+import {build as buildLibraryProp} from "../../model"
 import { refString } from "../scenes/schema"
 import * as store from "../worlds/store"
 import {
@@ -58,7 +59,7 @@ const approvedOf = (id: string) => {
 export async function libraryProps(w: World) {
     // Library props plus terrain vegetation and road props.
     const refs = worldRefs(w)
-    const entries = libraryList()
+    const entries = refs.length ? libraryList() : []
     const resolved = resolveAll(refs, entries, approvedOf)
     const metrics = new Map<string, AssetMetrics>()
     for (const r of resolved.values()) if (r.ok && !metrics.has(r.ref)) metrics.set(r.ref, await assetMetrics(r.key, r.asset))
@@ -76,6 +77,15 @@ export async function libraryProps(w: World) {
         approvals,
         missing,
         boundsOf: (p: Prop) => (p.ref ? metrics.get(refString(p.ref))?.bounds : undefined),
+        geometryOf:(p:Prop)=>{
+            const r=p.ref&&resolved.get(refString(p.ref))
+            if(!r?.ok)return
+            const mesh=buildLibraryProp(r.asset)
+            mesh.material.dispose()
+            // CPU attributes remain available after releasing GPU resources.
+            mesh.geometry.dispose()
+            return mesh.geometry
+        },
         propTriangles: (p: Prop) => (p.ref ? metrics.get(refString(p.ref))?.triangles[0] : undefined),
         /** LOD0/1/2 triangles per resolved key (id@revision). */
         lodTriangles: (key: string) => byKey.get(key)?.triangles,
@@ -101,7 +111,7 @@ export async function buildWorldPack(w: World, i: { preview?: boolean; base?: st
         } catch (e) {
             notes.push("preview.png omitted: " + String((e as Error).message ?? e))
         }
-    const pack = await worldPack(w, { kern: i.kern, entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, batching: i.batching, textures: getTexture, runtime: w.terrain || i.runtime ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
+    const pack = await worldPack(w, { kern: i.kern, entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, batching: i.batching, textures: getTexture, runtime: w.terrain || (i.runtime ?? !!(w.streaming||w.audioZones||w.bodies||w.atmosphere)) ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
     notes.push(...(pack.warnings ?? []))
     return { pack, notes, missing: lib.missing }
 }
@@ -483,8 +493,9 @@ export const worldOps: Record<string, Op> = {
             let measured: Record<string, unknown> | undefined
             if (i.measure) {
                 const { pack } = await buildWorldPack(w, { reproducible: true, preview: false, batching: i.batching })
-                const m = measureGlbs(pack.files)
-                measured = { drawCalls: m.drawCalls, triangles: m.triangles, materials: m.materials, instances: m.instances, textures: m.textures, gpuMB: m.gpuMB, ...(i.detail ? { files: m.files, textureMB: m.textureMB, instancedBatches: m.instancedBatches } : {}) }
+                // Full-res fallback and alternative streaming levels are mutually exclusive.
+                const m=measureGlbs(pack.files.filter(f=>!f.name.startsWith("tiles/")&&f.name!=="resident.glb"&&!/^buildings-[12]\.glb$/.test(f.name)))
+                measured = { ...(w.streaming?{basis:"full resolution, streaming disabled",tileFiles:pack.files.filter(f=>f.name.startsWith("tiles/")).length}:{}), drawCalls: m.drawCalls, triangles: m.triangles, materials: m.materials, instances: m.instances, textures: m.textures, gpuMB: m.gpuMB, ...(i.detail ? { files: m.files, textureMB: m.textureMB, instancedBatches: m.instancedBatches } : {}) }
             }
             return {
                 id: w.id,
