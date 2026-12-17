@@ -1,0 +1,17 @@
+{
+ "format": "forma.textures",
+ "version": 1,
+ "textures": {
+  "f2982ffd1801a2f3107ca82d5d350f94b05270f56bbd7fb6ac597bc871f90ac7": {
+   "id": "f2982ffd1801a2f3107ca82d5d350f94b05270f56bbd7fb6ac597bc871f90ac7",
+   "name": "hafen-canvas-0",
+   "width": 1024,
+   "height": 1024,
+   "bytes": 868055,
+   "sources": [
+    "riptide-shooter/hafen"
+   ],
+   "created": "2026-12-17T16:56:07.399Z"
+  }
+ }
+}
