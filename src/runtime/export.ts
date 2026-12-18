@@ -319,6 +319,7 @@ export async function writePackage(dir: string, plan: Plan, opts: WriteOptions =
     await put("forma.json", undefined, () => JSON.stringify(final, null, 2))
     await put("runtime.js", undefined, () => fs.readFileSync("runtime.js", "utf8"))
     await put("forma-runtime.js", undefined, () => fs.readFileSync("forma-runtime.js", "utf8"))
+    for (const file of ["game-cache.js", "forma-game.js"]) await put(file, undefined, () => fs.readFileSync("src/runtime/" + file, "utf8"))
     // Obsolete: written by an earlier export into this folder, not part of this one.
     for (const rel of Object.keys(previous).sort()) {
         if (rel in cache.files || report.added.includes(rel) || report.changed.includes(rel) || report.unchanged.includes(rel)) continue

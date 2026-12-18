@@ -4,9 +4,34 @@ Die Runtime liest ein exportiertes Paket, erstellt Three.js-Objekte, aktualisier
 
 ## Gemeinsame Module
 
-Die Quellen liegen in `src/runtime/game-cache.js`, `racing-codec.js` und `racing-build.js`. Die Spiele enthalten eigenständig baubare Kopien. `node tools/game-runtime.mjs` vergleicht sie im lokalen Aufbau mit den Geschwisterprojekten `../shooter` und `../racing`. `node tools/game-runtime.mjs --sync` überschreibt ausschließlich die vier bekannten JS-Kopien. Lokale Änderungen vorher prüfen. Die gepinnten Weltpakete laufen weiterhin über die Game Bridge.
+Die Quellen liegen in `src/runtime/forma-game.js`, `game-cache.js`, `racing-codec.js` und `racing-build.js`. Die Spiele enthalten eigenständig baubare Kopien. `node tools/game-runtime.mjs` vergleicht sie im lokalen Aufbau mit den Geschwisterprojekten `../shooter` und `../racing`. `node tools/game-runtime.mjs --sync` schreibt ausschließlich die sechs bekannten JS-Kopien. Lokale Änderungen vorher prüfen. Die gepinnten Weltpakete laufen weiterhin über die Game Bridge.
 
 Jedes Spiel besitzt einen eigenen Cache. Gleichzeitige Leser desselben Schlüssels können einen Download teilen. Der Cache entfernt bei Platzbedarf die am längsten ungenutzten Einträge. Bereits ausgegebene Referenzen bleiben gültig. Das Bytebudget bezieht sich auf die gespeicherten Nutzdaten und begrenzt weder den gesamten JavaScript-Heap noch den Grafikspeicher. Cacheinstanzen nur innerhalb derselben Spielversion und Sitzung verwenden. Bei einem Versionswechsel oder Logout leeren.
+
+## Eine Runtime pro Spielsitzung
+
+`runtime_export` liefert die gemeinsamen Module direkt mit. Bei Weltpaketen importiert das Spiel den Loader des jeweiligen Pakets. Der Aufrufer wählt pro Frame, welche Welt aktiv ist. So lassen sich Lobby und Match gleichzeitig im Speicher halten.
+
+```js
+import { createGameRuntime } from "./forma-game.js"
+import { loadWorld } from "./worlds/yard/forma-world.js"
+import { createForma } from "./forma-runtime.js"
+
+const game = createGameRuntime({ budget: 32 * 1024 * 1024 })
+const yard = await game.mount(loadWorld, scene, "/worlds/yard/")
+const props = await game.mount(createForma, scene, "/props/forma.json")
+props.world.spawn("bench", [0, 0, 0])
+renderer.setAnimationLoop(time => {
+    yard.update(camera, time / 1000)
+    props.update(camera, time / 1000)
+    renderer.render(scene, camera)
+})
+// Beim Beenden zuerst die Schleife stoppen, dann game.dispose() aufrufen.
+```
+
+`mount` reicht Loader-Optionen durch. Der optionale synchrone Callback `bind(world, cleanup)` kann weitere Ressourcen anlegen und für jede eine Aufräumfunktion registrieren. Die Runtime ruft zuerst `binding.dispose()`, danach die registrierten Funktionen in umgekehrter Reihenfolge und zuletzt `world.dispose()` auf. `handle.dispose()` gibt eine Szene frei. `game.dispose()` beendet die gesamte Sitzung. Bei Live Sync verhindert `cacheRequests: false`, dass alte Paketdaten erneut verwendet werden.
+
+Für eigenständige Datenpakete lädt `await game.prepare(id, read)` einmalig `{value, bytes}` über den asynchronen Callback `read`. Das Spiel liest das Ergebnis mit `game.get(id)` und entfernt es mit `game.release(id)`. Die Option `keep: true` hält Kernbestände außerhalb des Bytebudgets. `game.stats()` liefert die Anzahl aktiver Szenen, offener Anfragen und dauerhaft geladener Pakete sowie Cachebelegung und Budget.
 
 ## Shooter
 

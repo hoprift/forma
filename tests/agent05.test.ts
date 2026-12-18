@@ -539,7 +539,9 @@ test("incremental export: changed, unchanged, obsolete; prune deletes only files
         await call("assets_batch", { update: [{ id: RIO_BENCH, patch: { width: 1.2 } }] })
         const second = (await call("runtime_track_pack", { tracks: ["Rio"], dir: "inc", detail: true })) as Any
         assert.equal(second.changes.added, 3, "new bench revision")
-        assert.equal(second.changes.unchanged, 3 + 2, "crate LODs + runtime scripts")
+        assert.equal(second.changes.unchanged, 3 + 4, "crate LODs + runtime scripts")
+        for (const script of ["runtime.js", "forma-runtime.js", "forma-game.js", "game-cache.js"])
+            assert.ok(second.report.unchanged.includes(script), script)
         assert.equal(second.changes.changed, 2, "forma.json + track-rio.json")
         assert.equal(second.changes.obsolete, 3, "old bench revision")
         assert.ok(
@@ -552,12 +554,12 @@ test("incremental export: changed, unchanged, obsolete; prune deletes only files
         assert.equal(fs.existsSync(path.join(dir, second.report.obsolete[0])), false)
         assert.equal(fs.readFileSync(path.join(dir, "notes-by-the-game-team.txt"), "utf8"), "keep me")
         assert.equal(fs.readFileSync(path.join(dir, "assets", "custom", "mine.glb"), "utf8"), "keep me too")
-        assert.equal(first.files, 3 * 2 + 4)
+        assert.equal(first.files, 3 * 2 + 2 + 4)
         // runtime_export uses the same cache.
         const r1 = (await call("runtime_export", { assets: [CRATE], dir: "rt", lods: [0] })) as Any
         const r2 = (await call("runtime_export", { assets: [CRATE], dir: "rt", lods: [0] })) as Any
-        assert.equal(r1.changes.added, 4)
-        assert.equal(r2.changes.unchanged, 3, "GLB and scripts; forma.json carries a timestamp")
+        assert.equal(r1.changes.added, 6)
+        assert.equal(r2.changes.unchanged, 5, "GLB and scripts; forma.json carries a timestamp")
     } finally {
         box.close()
     }

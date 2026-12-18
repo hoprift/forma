@@ -1,6 +1,7 @@
 import test from "node:test"
 import assert from "node:assert/strict"
 import { AssetCache, boxDimensions } from "../src/runtime/game-cache.js"
+import { createGameRuntime } from "../src/runtime/forma-game.js"
 import { encodeRacing, decodeRacing } from "../src/runtime/racing-codec.js"
 
 test("Racing binary retains joints, LODs, floats and wide indices", () => {
@@ -50,4 +51,73 @@ test("Shooter bounds preserve axis alignment and reject unsupported collider sha
     assert.deepEqual(boxDimensions(box).map(Math.round), [3, 2, 1])
     assert.throws(() => boxDimensions(box, false))
     assert.throws(() => boxDimensions({ ...box, trigger: true }))
+})
+
+test("Runtime shares pending reads and ignores released results", async () => {
+    const game = createGameRuntime({ budget: 4 })
+    let reads = 0
+    const read = async () => ({ value: ++reads, bytes: 4 })
+    const task = game.prepare("track", read)
+    assert.equal(game.prepare("track", read), task)
+    await task
+    assert.equal(game.get("track"), 1)
+    await game.prepare("fleet", read, { keep: true })
+    await game.prepare("another", read)
+    assert.equal(game.get("track"), undefined)
+    assert.equal(game.get("fleet"), 2)
+    const stale = game.prepare("old", read)
+    game.release("old")
+    await stale
+    assert.equal(game.get("old"), undefined)
+    await assert.rejects(
+        game.prepare("retry", async () => {
+            throw Error("offline")
+        }),
+        /offline/
+    )
+    await game.prepare("retry", read)
+    assert.equal(game.get("retry"), 5)
+    game.dispose()
+    assert.equal(game.stats().bytes, 0)
+    assert.equal(game.get("fleet"), undefined)
+})
+
+test("Mounted worlds update independently and unwind bindings before disposing", async () => {
+    const log: string[] = []
+    let requests = 0
+    const game = createGameRuntime({
+        request: async () => {
+            requests++
+            return new Response("world")
+        },
+    })
+    const loader = async (_scene: unknown, base: string, options: { fetch: typeof fetch }) => {
+        assert.equal(await (await options.fetch(base)).text(), "world")
+        return { update: () => log.push("frame"), dispose: () => log.push("world") }
+    }
+    const handle = await game.mount(loader, null, "one", {
+        bind: (_world: unknown, release: (fn: () => void) => void) => {
+            release(() => log.push("boxes"))
+            return { dispose: () => log.push("effects") }
+        },
+    })
+    handle.update(null, 1)
+    handle.dispose()
+    handle.update(null, 2)
+    handle.dispose()
+    assert.deepEqual(log, ["frame", "effects", "boxes", "world"])
+    await assert.rejects(
+        game.mount(loader, null, "one", {
+            bind: () => {
+                throw Error("invalid")
+            },
+        }),
+        /invalid/
+    )
+    assert.equal(requests, 1)
+    assert.equal(game.stats().mounted, 0)
+    const loading = game.mount(loader, null, "two")
+    game.dispose()
+    await assert.rejects(loading, /disposed/)
+    assert.equal(log.filter((v) => v === "world").length, 3)
 })

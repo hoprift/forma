@@ -65,13 +65,14 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-/
  *             load(url)    custom loader returning a THREE.Mesh (default GLTFLoader)
  */
 export async function createForma(scene, manifest, options = {}) {
+    const fetcher = options.fetch ?? globalThis.fetch
     let baseUrl = options.baseUrl ?? ""
     if (baseUrl && !baseUrl.endsWith("/")) baseUrl += "/"
     if (typeof manifest === "string") {
         baseUrl ||= manifest.slice(0, manifest.lastIndexOf("/") + 1)
         let res
         try {
-            res = await fetch(manifest)
+            res = await fetcher(manifest)
         } catch (e) {
             throw new FormaError("MANIFEST_FAILED", "Forma manifest " + manifest + ": " + e.message, { url: manifest })
         }
@@ -90,7 +91,12 @@ export async function createForma(scene, manifest, options = {}) {
     const loadMesh =
         options.load ??
         (async (url) => {
-            const g = await gltf.loadAsync(url)
+            let g
+            if (options.fetch) {
+                const response = await fetcher(url)
+                if (!response.ok) throw Error("HTTP " + response.status + " for " + url)
+                g = await gltf.parseAsync(await response.arrayBuffer(), url.slice(0, url.lastIndexOf("/") + 1))
+            } else g = await gltf.loadAsync(url)
             let mesh
             g.scene.traverse((o) => (mesh ??= o.isMesh ? o : undefined))
             if (!mesh) throw new Error("No mesh in " + url)

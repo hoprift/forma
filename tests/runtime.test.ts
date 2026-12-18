@@ -177,7 +177,7 @@ test("runtime export writes each revision once; createForma spawns assets and cl
         assert.equal(manifest.format, "forma.runtime")
         assert.equal(manifest.names["sole-scooter"], SCOOTER + "@2")
         assert.equal(fs.readdirSync(path.join(out.dir, "assets")).length, 3)
-        for (const f of ["runtime.js", "forma-runtime.js"]) assert.ok(fs.existsSync(path.join(out.dir, f)))
+        for (const f of ["runtime.js", "forma-runtime.js", "forma-game.js", "game-cache.js"]) assert.ok(fs.existsSync(path.join(out.dir, f)))
 
         const scene = new T.Scene()
         const loads = { n: 0 }
