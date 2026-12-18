@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "114d7d3b-b644-4619-920a-737ddbd958d8",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Hallenfeld mit Pendelleuchte",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.872Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:14.149Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:41.907Z",
-  "updatedAt": "2026-12-18T20:40:11.879Z"
+  "updatedAt": "2026-12-18T21:15:14.155Z"
 }

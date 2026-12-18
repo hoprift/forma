@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6cff0aea-c52f-4e63-8bf2-437f6a051c7c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "30 m hohes Widerlager unter dem Absprung, mit oberer Abschlusskante.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:00.726Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:02.710Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:27.190Z",
-  "updatedAt": "2026-12-18T20:40:00.732Z"
+  "updatedAt": "2026-12-18T21:47:02.718Z"
 }

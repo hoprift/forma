@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3774f0bf-8ec0-4ff2-93dd-1eb7936ce1e6",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Felskopf mit einzelnem windgeformtem Baum an der Abzweigung.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.801Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:09.377Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:05.504Z",
-  "updatedAt": "2026-12-18T20:40:06.808Z"
+  "updatedAt": "2026-12-18T21:15:09.383Z"
 }

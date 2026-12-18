@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f7b5202f-4779-4c19-88ea-b6af61ff0d66",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Freier Sammelring ohne Kristall",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.746Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:17.530Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:21.301Z",
-  "updatedAt": "2026-12-18T20:40:15.753Z"
+  "updatedAt": "2026-12-18T21:15:17.537Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b948e2d3-0712-4233-a6ce-205a415d5c4b",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Feststehende Wasserbögen",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.786Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:10.927Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:09.641Z",
-  "updatedAt": "2026-12-18T20:58:36.796Z"
+  "updatedAt": "2026-12-18T21:15:10.934Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "18c6d52d-667b-4749-ac19-4ff3a64b2471",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Variante für das Wrack mit geneigten Masten, ohne Segel und mit gebrochenen Spanten.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.597Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.721Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:08.636Z",
-  "updatedAt": "2026-12-18T20:40:10.603Z"
+  "updatedAt": "2026-12-18T21:47:10.728Z"
 }

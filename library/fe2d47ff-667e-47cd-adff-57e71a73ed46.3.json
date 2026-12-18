@@ -1,0 +1,1709 @@
+{
+  "id": "fe2d47ff-667e-47cd-adff-57e71a73ed46",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          4.77,
+          0
+        ],
+        "size": [
+          5.21,
+          0.29,
+          8.21
+        ],
+        "color": 1,
+        "id": "roof",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4.99,
+          0
+        ],
+        "size": [
+          5.26,
+          0.15,
+          8.26
+        ],
+        "color": 2,
+        "id": "snow",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -7.8
+        ],
+        "mirror": true,
+        "at": [
+          2.4,
+          2.34,
+          3.9
+        ],
+        "size": [
+          0.23,
+          4.68,
+          0.23
+        ],
+        "color": 1,
+        "id": "post"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -7.8
+        ],
+        "mirror": true,
+        "at": [
+          1.85,
+          1.505,
+          3.9
+        ],
+        "size": [
+          1.3,
+          2.99,
+          0.2
+        ],
+        "color": 0,
+        "id": "entry",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          3.816,
+          3.9
+        ],
+        "size": [
+          4.8,
+          1.64,
+          0.204
+        ],
+        "color": 0,
+        "id": "lintel",
+        "finish": "chamfer",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -7.8
+        ],
+        "mirror": true,
+        "at": [
+          1.28,
+          1.52,
+          3.9
+        ],
+        "size": [
+          0.18,
+          3,
+          0.24
+        ],
+        "color": 1,
+        "id": "jamb",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -7.8
+        ],
+        "mirror": true,
+        "at": [
+          1.306,
+          0.44,
+          3.9
+        ],
+        "size": [
+          0.2,
+          0.8,
+          0.26
+        ],
+        "color": "#ffac20",
+        "id": "guard",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          3.12,
+          3.9
+        ],
+        "size": [
+          2.88,
+          0.27,
+          0.25
+        ],
+        "color": 1,
+        "id": "cap",
+        "finish": "chamfer",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          3.14,
+          3.9
+        ],
+        "size": [
+          1.65,
+          0.14,
+          0.27
+        ],
+        "color": "#83ffeb",
+        "id": "lamp",
+        "finish": "chamfer",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          3.52,
+          3.96
+        ],
+        "size": [
+          3.6,
+          0.15,
+          0.65
+        ],
+        "color": 1,
+        "id": "awning",
+        "finish": "chamfer",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          3.63,
+          3.96
+        ],
+        "size": [
+          3.6,
+          0.07,
+          0.63
+        ],
+        "color": 2,
+        "id": "canopy",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.4,
+          2.355,
+          -3.36
+        ],
+        "size": [
+          0.206,
+          4.64,
+          0.92
+        ],
+        "color": 0,
+        "id": "rear",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.4,
+          0.56,
+          -1.75
+        ],
+        "size": [
+          0.2,
+          1.06,
+          2.3
+        ],
+        "color": 1,
+        "id": "sill",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.4,
+          3.5,
+          -1.75
+        ],
+        "size": [
+          0.2,
+          2.32,
+          2.3
+        ],
+        "color": 0,
+        "id": "windowHead",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.4,
+          1.04,
+          -1.75
+        ],
+        "size": [
+          0.28,
+          0.13,
+          2.39
+        ],
+        "color": "#ffac20",
+        "id": "windowTrim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.4,
+          2.337,
+          -0.3
+        ],
+        "size": [
+          0.21,
+          4.63,
+          0.6
+        ],
+        "color": 0,
+        "id": "middle",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.4,
+          2.345,
+          3.01
+        ],
+        "size": [
+          0.21,
+          4.63,
+          1.62
+        ],
+        "color": 0,
+        "id": "exit",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.4,
+          3.82,
+          1.1
+        ],
+        "size": [
+          0.2,
+          1.64,
+          2.2
+        ],
+        "color": 0,
+        "id": "sideHead",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          2.36
+        ],
+        "at": [
+          -2.4,
+          1.513,
+          -0.08
+        ],
+        "size": [
+          0.24,
+          3,
+          0.18
+        ],
+        "color": 1,
+        "id": "sideFrame",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.4,
+          3.16,
+          1.1
+        ],
+        "size": [
+          0.26,
+          0.16,
+          1.8
+        ],
+        "color": "#83ffeb",
+        "id": "sideLamp",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.4,
+          2.35,
+          0
+        ],
+        "size": [
+          0.2,
+          4.64,
+          7.6
+        ],
+        "color": 0,
+        "id": "outside",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.4,
+          0.49,
+          0
+        ],
+        "size": [
+          0.24,
+          0.87,
+          7.64
+        ],
+        "color": 1,
+        "id": "base",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.4,
+          1.06,
+          0
+        ],
+        "size": [
+          0.26,
+          0.23,
+          7.65
+        ],
+        "color": 2,
+        "id": "stripe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.51,
+          3.84,
+          0
+        ],
+        "size": [
+          0.16,
+          1.4,
+          6.86
+        ],
+        "color": 1,
+        "id": "frame",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0,
+          0,
+          0.95
+        ],
+        "at": [
+          2.6,
+          3.84,
+          -2.85
+        ],
+        "size": [
+          0.06,
+          1.14,
+          0.86
+        ],
+        "color": "#ffcf69",
+        "id": "glass",
+        "finish": "glass"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.026,
+          0
+        ],
+        "size": [
+          4.68,
+          0.049,
+          7.99
+        ],
+        "color": "#43556e",
+        "id": "floor"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.95,
+          0.055,
+          0
+        ],
+        "size": [
+          0.09,
+          0.012,
+          7.96
+        ],
+        "color": "#ffbf29",
+        "id": "lanes"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "step": [
+          0,
+          0,
+          0.65
+        ],
+        "mirror": true,
+        "at": [
+          0.69,
+          0.056,
+          -3.61
+        ],
+        "size": [
+          0.26,
+          0.015,
+          0.13
+        ],
+        "color": 2,
+        "id": "steps"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.27,
+          1.71,
+          0
+        ],
+        "size": [
+          0.08,
+          2.56,
+          6.85
+        ],
+        "color": "#304866",
+        "id": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0,
+          0,
+          1.14
+        ],
+        "at": [
+          2.22,
+          1.76,
+          -3.42
+        ],
+        "size": [
+          0.135,
+          2.79,
+          0.11
+        ],
+        "color": 1,
+        "id": "batten"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          2.4
+        ],
+        "at": [
+          0,
+          4.546,
+          -2.4
+        ],
+        "size": [
+          3.55,
+          0.18,
+          0.49
+        ],
+        "color": "#304866",
+        "id": "housing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          2.4
+        ],
+        "at": [
+          0,
+          4.41,
+          -2.4
+        ],
+        "size": [
+          3.19,
+          0.13,
+          0.36
+        ],
+        "color": "#fff9c2",
+        "id": "light"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.570796,
+        "at": [
+          1.88,
+          4.05,
+          0
+        ],
+        "size": [
+          0.32,
+          7.65,
+          0.32
+        ],
+        "color": "#ffaa22",
+        "id": "duct",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 5,
+        "step": [
+          0,
+          0,
+          1.7
+        ],
+        "pitch": 1.570796,
+        "at": [
+          1.88,
+          4.05,
+          -3.4
+        ],
+        "size": [
+          0.386,
+          0.12,
+          0.386
+        ],
+        "color": 1,
+        "id": "bracket",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.14,
+          1.55,
+          1.7
+        ],
+        "size": [
+          0.21,
+          1.19,
+          0.85
+        ],
+        "color": 1,
+        "id": "console",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.05,
+          1.67,
+          1.7
+        ],
+        "size": [
+          0.05,
+          0.63,
+          0.66
+        ],
+        "color": "#53ebdd",
+        "id": "screen"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          0.2
+        ],
+        "at": [
+          2.05,
+          1.16,
+          1.5
+        ],
+        "size": [
+          0.06,
+          0.12,
+          0.12
+        ],
+        "color": "#ffb521",
+        "id": "button"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.51,
+          0
+        ],
+        "size": [
+          2.5,
+          0.9,
+          2.2
+        ],
+        "color": "#304866",
+        "id": "vent",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          0.14,
+          0
+        ],
+        "at": [
+          0,
+          5.2,
+          0
+        ],
+        "size": [
+          2.56,
+          0.075,
+          2.3
+        ],
+        "color": 1,
+        "id": "grill"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.97,
+          0
+        ],
+        "size": [
+          2.65,
+          0.13,
+          2.3
+        ],
+        "color": 2,
+        "id": "cover",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          1.68,
+          5.98,
+          -1.6
+        ],
+        "size": [
+          0.38,
+          1.9,
+          0.38
+        ],
+        "color": "#304866",
+        "id": "pipe",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          1.68,
+          6.9,
+          -1.6
+        ],
+        "size": [
+          0.48,
+          0.21,
+          0.48
+        ],
+        "color": 1,
+        "id": "collar",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          4.085,
+          4.049
+        ],
+        "size": [
+          2.33,
+          0.719,
+          0.201
+        ],
+        "color": 1,
+        "name": "Service fascia",
+        "finish": "chamfer",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          4.085,
+          4.151
+        ],
+        "size": [
+          1.526,
+          0.343,
+          0.066
+        ],
+        "color": 2,
+        "name": "Fascia insert",
+        "finish": "chamfer",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -8.36
+        ],
+        "mirror": true,
+        "roll": -0.336,
+        "at": [
+          0.812,
+          4.085,
+          4.18
+        ],
+        "size": [
+          0.149,
+          0.454,
+          0.077
+        ],
+        "color": "#ffb135",
+        "name": "Trail blazes",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -8.022
+        ],
+        "mirror": true,
+        "at": [
+          1.841,
+          1.704,
+          4.011
+        ],
+        "size": [
+          0.811,
+          1.328,
+          0.137
+        ],
+        "color": "#485e82",
+        "name": "Door panel",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.59,
+          3.481,
+          0
+        ],
+        "size": [
+          0.144,
+          0.156,
+          6.869
+        ],
+        "color": 1,
+        "name": "Window louver",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0,
+          0,
+          2.12
+        ],
+        "at": [
+          2.51,
+          1.681,
+          -3.18
+        ],
+        "size": [
+          0.218,
+          2.975,
+          0.184
+        ],
+        "color": 1,
+        "name": "Side buttress",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk Transit Lab",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#f45221",
+      "#1e2d4d",
+      "#e6f7ff"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            4.77,
+            0
+          ],
+          "size": [
+            5.21,
+            0.29,
+            8.21
+          ],
+          "color": 1,
+          "id": "roof"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            4.99,
+            0
+          ],
+          "size": [
+            5.26,
+            0.15,
+            8.26
+          ],
+          "color": 2,
+          "id": "snow"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -7.8
+          ],
+          "mirror": true,
+          "at": [
+            2.4,
+            2.34,
+            3.9
+          ],
+          "size": [
+            0.23,
+            4.68,
+            0.23
+          ],
+          "color": 1,
+          "id": "post"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -7.8
+          ],
+          "mirror": true,
+          "at": [
+            1.85,
+            1.505,
+            3.9
+          ],
+          "size": [
+            1.3,
+            2.99,
+            0.2
+          ],
+          "color": 0,
+          "id": "entry"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0,
+            3.816,
+            3.9
+          ],
+          "size": [
+            4.8,
+            1.64,
+            0.204
+          ],
+          "color": 0,
+          "id": "lintel",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -7.8
+          ],
+          "mirror": true,
+          "at": [
+            1.28,
+            1.52,
+            3.9
+          ],
+          "size": [
+            0.18,
+            3,
+            0.24
+          ],
+          "color": 1,
+          "id": "jamb"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -7.8
+          ],
+          "mirror": true,
+          "at": [
+            1.306,
+            0.44,
+            3.9
+          ],
+          "size": [
+            0.2,
+            0.8,
+            0.26
+          ],
+          "color": "#ffac20",
+          "id": "guard"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0,
+            3.12,
+            3.9
+          ],
+          "size": [
+            2.88,
+            0.27,
+            0.25
+          ],
+          "color": 1,
+          "id": "cap",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0,
+            3.14,
+            3.9
+          ],
+          "size": [
+            1.65,
+            0.14,
+            0.27
+          ],
+          "color": "#83ffeb",
+          "id": "lamp",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0,
+            3.52,
+            3.96
+          ],
+          "size": [
+            3.6,
+            0.15,
+            0.65
+          ],
+          "color": 1,
+          "id": "awning",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0,
+            3.63,
+            3.96
+          ],
+          "size": [
+            3.6,
+            0.07,
+            0.63
+          ],
+          "color": 2,
+          "id": "canopy",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.4,
+            2.355,
+            -3.36
+          ],
+          "size": [
+            0.206,
+            4.64,
+            0.92
+          ],
+          "color": 0,
+          "id": "rear"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.4,
+            0.56,
+            -1.75
+          ],
+          "size": [
+            0.2,
+            1.06,
+            2.3
+          ],
+          "color": 1,
+          "id": "sill"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.4,
+            3.5,
+            -1.75
+          ],
+          "size": [
+            0.2,
+            2.32,
+            2.3
+          ],
+          "color": 0,
+          "id": "windowHead"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.4,
+            1.04,
+            -1.75
+          ],
+          "size": [
+            0.28,
+            0.13,
+            2.39
+          ],
+          "color": "#ffac20",
+          "id": "windowTrim"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.4,
+            2.403,
+            -1.75
+          ],
+          "size": [
+            0.24,
+            0.14,
+            2.37
+          ],
+          "color": 1,
+          "id": "windowTop"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.4,
+            2.337,
+            -0.3
+          ],
+          "size": [
+            0.21,
+            4.63,
+            0.6
+          ],
+          "color": 0,
+          "id": "middle"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.4,
+            2.345,
+            3.01
+          ],
+          "size": [
+            0.21,
+            4.63,
+            1.62
+          ],
+          "color": 0,
+          "id": "exit"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.4,
+            3.82,
+            1.1
+          ],
+          "size": [
+            0.2,
+            1.64,
+            2.2
+          ],
+          "color": 0,
+          "id": "sideHead"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            2.36
+          ],
+          "at": [
+            -2.4,
+            1.513,
+            -0.08
+          ],
+          "size": [
+            0.24,
+            3,
+            0.18
+          ],
+          "color": 1,
+          "id": "sideFrame"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.4,
+            3.16,
+            1.1
+          ],
+          "size": [
+            0.26,
+            0.16,
+            1.8
+          ],
+          "color": "#83ffeb",
+          "id": "sideLamp"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.4,
+            2.35,
+            0
+          ],
+          "size": [
+            0.2,
+            4.64,
+            7.6
+          ],
+          "color": 0,
+          "id": "outside"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.4,
+            0.49,
+            0
+          ],
+          "size": [
+            0.24,
+            0.87,
+            7.64
+          ],
+          "color": 1,
+          "id": "base"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.4,
+            1.06,
+            0
+          ],
+          "size": [
+            0.26,
+            0.23,
+            7.65
+          ],
+          "color": 2,
+          "id": "stripe"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.51,
+            3.84,
+            0
+          ],
+          "size": [
+            0.16,
+            1.4,
+            6.86
+          ],
+          "color": 1,
+          "id": "frame"
+        },
+        {
+          "type": "box",
+          "repeat": 7,
+          "step": [
+            0,
+            0,
+            0.95
+          ],
+          "at": [
+            2.6,
+            3.84,
+            -2.85
+          ],
+          "size": [
+            0.06,
+            1.14,
+            0.86
+          ],
+          "color": "#ffcf69",
+          "id": "glass"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.64,
+            4,
+            0
+          ],
+          "size": [
+            0.034,
+            0.06,
+            6.84
+          ],
+          "color": 1,
+          "id": "divider"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.026,
+            0
+          ],
+          "size": [
+            4.68,
+            0.049,
+            7.99
+          ],
+          "color": "#43556e",
+          "id": "floor"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0.95,
+            0.055,
+            0
+          ],
+          "size": [
+            0.09,
+            0.012,
+            7.96
+          ],
+          "color": "#ffbf29",
+          "id": "lanes"
+        },
+        {
+          "type": "box",
+          "repeat": 12,
+          "step": [
+            0,
+            0,
+            0.65
+          ],
+          "mirror": true,
+          "at": [
+            0.69,
+            0.056,
+            -3.61
+          ],
+          "size": [
+            0.26,
+            0.015,
+            0.13
+          ],
+          "color": 2,
+          "id": "steps"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            1.78
+          ],
+          "at": [
+            -1.62,
+            0.056,
+            0.21
+          ],
+          "size": [
+            1.28,
+            0.012,
+            0.09
+          ],
+          "color": "#ffbf29",
+          "id": "cross"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.27,
+            1.71,
+            0
+          ],
+          "size": [
+            0.08,
+            2.56,
+            6.85
+          ],
+          "color": "#304866",
+          "id": "panel"
+        },
+        {
+          "type": "box",
+          "repeat": 7,
+          "step": [
+            0,
+            0,
+            1.14
+          ],
+          "at": [
+            2.22,
+            1.76,
+            -3.42
+          ],
+          "size": [
+            0.135,
+            2.79,
+            0.11
+          ],
+          "color": 1,
+          "id": "batten"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.19,
+            3.18,
+            0
+          ],
+          "size": [
+            0.1,
+            0.15,
+            7.05
+          ],
+          "color": 2,
+          "id": "upper"
+        },
+        {
+          "type": "box",
+          "repeat": 3,
+          "step": [
+            0,
+            0,
+            2.4
+          ],
+          "at": [
+            0,
+            4.546,
+            -2.4
+          ],
+          "size": [
+            3.55,
+            0.18,
+            0.49
+          ],
+          "color": "#304866",
+          "id": "housing"
+        },
+        {
+          "type": "box",
+          "repeat": 3,
+          "step": [
+            0,
+            0,
+            2.4
+          ],
+          "at": [
+            0,
+            4.41,
+            -2.4
+          ],
+          "size": [
+            3.19,
+            0.13,
+            0.36
+          ],
+          "color": "#fff9c2",
+          "id": "light"
+        },
+        {
+          "type": "cylinder",
+          "pitch": 1.570796,
+          "at": [
+            1.88,
+            4.05,
+            0
+          ],
+          "size": [
+            0.32,
+            7.65,
+            0.32
+          ],
+          "color": "#ffaa22",
+          "id": "duct"
+        },
+        {
+          "type": "cylinder",
+          "repeat": 5,
+          "step": [
+            0,
+            0,
+            1.7
+          ],
+          "pitch": 1.570796,
+          "at": [
+            1.88,
+            4.05,
+            -3.4
+          ],
+          "size": [
+            0.386,
+            0.12,
+            0.386
+          ],
+          "color": 1,
+          "id": "bracket"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.14,
+            1.55,
+            1.7
+          ],
+          "size": [
+            0.21,
+            1.19,
+            0.85
+          ],
+          "color": 1,
+          "id": "console"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.05,
+            1.67,
+            1.7
+          ],
+          "size": [
+            0.05,
+            0.63,
+            0.66
+          ],
+          "color": "#53ebdd",
+          "id": "screen"
+        },
+        {
+          "type": "box",
+          "repeat": 3,
+          "step": [
+            0,
+            0,
+            0.2
+          ],
+          "at": [
+            2.05,
+            1.16,
+            1.5
+          ],
+          "size": [
+            0.06,
+            0.12,
+            0.12
+          ],
+          "color": "#ffb521",
+          "id": "button"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            5.51,
+            0
+          ],
+          "size": [
+            2.5,
+            0.9,
+            2.2
+          ],
+          "color": "#304866",
+          "id": "vent"
+        },
+        {
+          "type": "box",
+          "repeat": 5,
+          "step": [
+            0,
+            0.14,
+            0
+          ],
+          "at": [
+            0,
+            5.2,
+            0
+          ],
+          "size": [
+            2.56,
+            0.075,
+            2.3
+          ],
+          "color": 1,
+          "id": "grill"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            5.97,
+            0
+          ],
+          "size": [
+            2.65,
+            0.13,
+            2.3
+          ],
+          "color": 2,
+          "id": "cover"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.68,
+            5.98,
+            -1.6
+          ],
+          "size": [
+            0.38,
+            1.9,
+            0.38
+          ],
+          "color": "#304866",
+          "id": "pipe"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.68,
+            6.9,
+            -1.6
+          ],
+          "size": [
+            0.48,
+            0.21,
+            0.48
+          ],
+          "color": 1,
+          "id": "collar"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk Transit Lab",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#f45221",
+        "#122239",
+        "#e6f7ff"
+      ]
+    }
+  }
+}

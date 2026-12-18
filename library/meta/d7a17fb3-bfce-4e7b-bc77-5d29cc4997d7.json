@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d7a17fb3-bfce-4e7b-bc77-5d29cc4997d7",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Schriftband des Restaurants am Fuß des City-Hochhauses.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.075Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.999Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:05.086Z",
-  "updatedAt": "2026-12-18T20:40:14.082Z"
+  "updatedAt": "2026-12-18T21:47:13.006Z"
 }

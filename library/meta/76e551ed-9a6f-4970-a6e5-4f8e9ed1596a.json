@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "76e551ed-9a6f-4970-a6e5-4f8e9ed1596a",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Drei Felsbrocken der Passsperre, ohne Schranke.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:20:45.898Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:18.374Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:06.538Z",
-  "updatedAt": "2026-12-18T20:20:47.772Z"
+  "updatedAt": "2026-12-18T21:15:18.380Z"
 }

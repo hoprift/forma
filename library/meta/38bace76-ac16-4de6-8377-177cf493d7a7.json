@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "38bace76-ac16-4de6-8377-177cf493d7a7",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fische innen auf dem Glas als Relief. Deckenrahmen lässt den Blick nach oben frei.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:00.764Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:02.731Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:50:01.032Z",
-  "updatedAt": "2026-12-18T20:40:00.770Z"
+  "updatedAt": "2026-12-18T21:47:02.739Z"
 }

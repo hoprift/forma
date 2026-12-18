@@ -1,0 +1,642 @@
+{
+  "id": "d0b3533a-fba9-453d-95d1-c607d43ec542",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -1.22,
+          3.54,
+          0.6
+        ],
+        "size": [
+          0.26,
+          0.34,
+          9
+        ],
+        "color": "#794634",
+        "name": "Stringer",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          3.4
+        ],
+        "at": [
+          -1.22,
+          2.2,
+          -3.66
+        ],
+        "size": [
+          0.39610000000000006,
+          4.4,
+          0.39610000000000006
+        ],
+        "color": "#794634",
+        "name": "Pile",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          3.4
+        ],
+        "at": [
+          -1.22,
+          4.38,
+          -3.66
+        ],
+        "size": [
+          0.37,
+          0.19,
+          0.37
+        ],
+        "color": "#fff6d8",
+        "name": "Cap"
+      },
+      {
+        "type": "box",
+        "at": [
+          1.22,
+          3.54,
+          0.6
+        ],
+        "size": [
+          0.26,
+          0.34,
+          9
+        ],
+        "color": "#794634",
+        "name": "Stringer",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          3.4
+        ],
+        "at": [
+          1.22,
+          2.2,
+          -3.66
+        ],
+        "size": [
+          0.39610000000000006,
+          4.4,
+          0.39610000000000006
+        ],
+        "color": "#794634",
+        "name": "Pile",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          3.4
+        ],
+        "at": [
+          1.22,
+          4.38,
+          -3.66
+        ],
+        "size": [
+          0.37,
+          0.19,
+          0.37
+        ],
+        "color": "#fff6d8",
+        "name": "Cap"
+      },
+      {
+        "type": "box",
+        "repeat": 19,
+        "step": [
+          0,
+          0,
+          0.4
+        ],
+        "at": [
+          0,
+          3.8,
+          -3.72
+        ],
+        "size": [
+          2.98,
+          0.2,
+          0.39
+        ],
+        "color": "#c5793f",
+        "name": "Footway",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "pitch": 0.27,
+        "at": [
+          0,
+          4.44,
+          -5.95
+        ],
+        "size": [
+          2.97,
+          0.25,
+          4.42
+        ],
+        "color": "#e9b36c",
+        "name": "Ramp",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.53,
+          5.48
+        ],
+        "size": [
+          8,
+          0.43,
+          3.55
+        ],
+        "color": "#794634",
+        "name": "Crossbeam",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 21,
+        "step": [
+          0.39,
+          0,
+          0
+        ],
+        "at": [
+          -3.92,
+          3.82,
+          5.48
+        ],
+        "size": [
+          0.38,
+          0.2,
+          3.72
+        ],
+        "color": "#e9b36c",
+        "name": "Pier planks",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          3.79,
+          2.36,
+          3.94
+        ],
+        "size": [
+          0.50095,
+          4.72,
+          0.50095
+        ],
+        "color": "#794634",
+        "name": "Mooring pile",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          3.79,
+          4.64,
+          3.94
+        ],
+        "size": [
+          0.46,
+          0.27,
+          0.46
+        ],
+        "color": "#fff6d8",
+        "name": "White tips",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          3.79,
+          4.22,
+          3.94
+        ],
+        "size": [
+          0.51,
+          0.19,
+          0.51
+        ],
+        "color": "#ffd47d",
+        "name": "Hawser",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          3.79,
+          2.36,
+          7.02
+        ],
+        "size": [
+          0.50095,
+          4.72,
+          0.50095
+        ],
+        "color": "#794634",
+        "name": "Mooring pile",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          3.79,
+          4.64,
+          7.02
+        ],
+        "size": [
+          0.46,
+          0.27,
+          0.46
+        ],
+        "color": "#fff6d8",
+        "name": "White tips",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          3.79,
+          4.22,
+          7.02
+        ],
+        "size": [
+          0.51,
+          0.19,
+          0.51
+        ],
+        "color": "#ffd47d",
+        "name": "Hawser",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          2.76,
+          0,
+          0
+        ],
+        "at": [
+          -3.43,
+          5.36,
+          4.1
+        ],
+        "size": [
+          0.13,
+          3,
+          0.13
+        ],
+        "color": "#794634",
+        "name": "Sunshade poles",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          2.76,
+          0,
+          0
+        ],
+        "at": [
+          -3.43,
+          5.36,
+          6.91
+        ],
+        "size": [
+          0.13,
+          3,
+          0.13
+        ],
+        "color": "#794634",
+        "name": "Sunshade poles",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.05,
+          6.85,
+          5.5
+        ],
+        "size": [
+          3.86998,
+          0.2743,
+          4.09827
+        ],
+        "color": "#ef3757",
+        "name": "Sunshade",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0.73,
+          0,
+          0
+        ],
+        "at": [
+          -3.51,
+          6.86,
+          5.5
+        ],
+        "size": [
+          0.34075,
+          0.34102,
+          4.168740000000001
+        ],
+        "color": "#fff6d8",
+        "name": "Canvas stripes",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.05,
+          6.69,
+          7.539
+        ],
+        "size": [
+          3.6,
+          0.33,
+          0.15
+        ],
+        "color": "#b82148",
+        "name": "Hem",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.84
+        ],
+        "at": [
+          -2.79,
+          4.22,
+          5.12
+        ],
+        "size": [
+          1.06,
+          0.61,
+          0.8
+        ],
+        "color": "#c5793f",
+        "name": "Fish boxes",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.84
+        ],
+        "at": [
+          -2.79,
+          4.49,
+          5.12
+        ],
+        "size": [
+          1.11,
+          0.12,
+          0.83
+        ],
+        "color": "#fbd593",
+        "name": "Box rims",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -1.53,
+          4.27,
+          5.84
+        ],
+        "size": [
+          0.8,
+          0.72,
+          0.8
+        ],
+        "color": "#ffbe3b",
+        "name": "Basket",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -1.53,
+          4.63,
+          5.84
+        ],
+        "size": [
+          0.84,
+          0.09,
+          0.84
+        ],
+        "color": "#794634",
+        "name": "Lid",
+        "finish": "rim"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.058,
+        "path": [
+          [
+            -1.22,
+            4.27,
+            -3.66
+          ],
+          [
+            -1.22,
+            4,
+            -2
+          ],
+          [
+            -1.22,
+            4.27,
+            -0.26
+          ],
+          [
+            -1.22,
+            4,
+            1.5
+          ],
+          [
+            -1.22,
+            4.27,
+            3.14
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": "#ffd47d",
+        "name": "Safety rope"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -3.54,
+          6.57,
+          7.552
+        ],
+        "size": [
+          0.682068,
+          0.6436999999999999,
+          0.1683
+        ],
+        "color": "#ef3757",
+        "name": "Scallop"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -2.966,
+          6.57,
+          7.552
+        ],
+        "size": [
+          0.682068,
+          0.6436999999999999,
+          0.1683
+        ],
+        "color": "#fff4d8",
+        "name": "Scallop"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -2.3920000000000003,
+          6.57,
+          7.552
+        ],
+        "size": [
+          0.682068,
+          0.6436999999999999,
+          0.1683
+        ],
+        "color": "#ef3757",
+        "name": "Scallop"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.818,
+          6.57,
+          7.552
+        ],
+        "size": [
+          0.682068,
+          0.6436999999999999,
+          0.1683
+        ],
+        "color": "#fff4d8",
+        "name": "Scallop"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.2440000000000002,
+          6.57,
+          7.552
+        ],
+        "size": [
+          0.682068,
+          0.6436999999999999,
+          0.1683
+        ],
+        "color": "#ef3757",
+        "name": "Scallop"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.6700000000000004,
+          6.57,
+          7.552
+        ],
+        "size": [
+          0.682068,
+          0.6436999999999999,
+          0.1683
+        ],
+        "color": "#fff4d8",
+        "name": "Scallop"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.05,
+          6.661,
+          3.546
+        ],
+        "size": [
+          3.86,
+          0.332,
+          0.173
+        ],
+        "color": "#ef3757",
+        "name": "Rear hem",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Fishing Jetty",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ]
+  }
+}

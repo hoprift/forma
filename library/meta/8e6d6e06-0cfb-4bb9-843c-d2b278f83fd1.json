@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8e6d6e06-0cfb-4bb9-843c-d2b278f83fd1",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "sh-frostwerk"
   ],
@@ -10,9 +10,9 @@
   "favorite": false,
   "status": "Approved",
   "alias": "sh-frost-cylinders",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:58:39.888Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:19.048Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T22:17:40.680Z",
-  "updatedAt": "2026-12-18T20:58:39.896Z"
+  "updatedAt": "2026-12-18T21:15:19.054Z"
 }

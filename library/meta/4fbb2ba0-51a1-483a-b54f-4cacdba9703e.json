@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4fbb2ba0-51a1-483a-b54f-4cacdba9703e",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Autoträger mit zwei Radanschlägen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.118Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:13.477Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:53.411Z",
-  "updatedAt": "2026-12-18T20:40:11.126Z"
+  "updatedAt": "2026-12-18T21:15:13.484Z"
 }

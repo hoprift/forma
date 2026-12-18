@@ -1,0 +1,850 @@
+{
+  "id": "3c1ccab1-8c82-4b11-8faf-38f8bb954c37",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.14,
+        "at": [
+          0,
+          1.35,
+          0
+        ],
+        "size": [
+          3.92,
+          2.4,
+          2.91
+        ],
+        "color": "#ce660f",
+        "id": "body",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          4,
+          0.22,
+          3
+        ],
+        "color": 1,
+        "id": "foot",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.53,
+          0
+        ],
+        "size": [
+          4,
+          0.22,
+          3
+        ],
+        "color": 1,
+        "id": "rim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.67,
+          0
+        ],
+        "size": [
+          4.03,
+          0.06,
+          3.04
+        ],
+        "color": 2,
+        "id": "snow"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.81
+        ],
+        "mirror": true,
+        "at": [
+          1.905,
+          1.32,
+          1.405
+        ],
+        "size": [
+          0.19,
+          2.26,
+          0.19
+        ],
+        "color": "#485e82",
+        "id": "post"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.893,
+          1.325,
+          -1.46
+        ],
+        "size": [
+          1.68,
+          2.105,
+          0.098
+        ],
+        "color": 0,
+        "name": "Pressed door",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.88,
+        "at": [
+          0.893,
+          1.314,
+          -1.508
+        ],
+        "size": [
+          2.181,
+          0.175,
+          0.094
+        ],
+        "color": "#ffdb54",
+        "name": "Cross brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.88,
+        "at": [
+          0.893,
+          1.314,
+          -1.52
+        ],
+        "size": [
+          2.181,
+          0.175,
+          0.094
+        ],
+        "color": "#ffdb54",
+        "name": "Cross brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.32,
+          -1.4849999999999999
+        ],
+        "size": [
+          0.127,
+          2.24,
+          0.104
+        ],
+        "color": "#7b97b8",
+        "name": "Door bolt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.39,
+          -1.51
+        ],
+        "size": [
+          0.296,
+          0.169,
+          0.145
+        ],
+        "color": "#485e82",
+        "name": "Bolt housing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.27,
+          -1.51
+        ],
+        "size": [
+          0.296,
+          0.169,
+          0.145
+        ],
+        "color": "#485e82",
+        "name": "Bolt housing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.17,
+        "at": [
+          0,
+          1.317,
+          -1.533
+        ],
+        "size": [
+          0.403,
+          0.117,
+          0.141
+        ],
+        "color": "#ffb135",
+        "name": "Turn latch",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.893,
+          1.325,
+          1.46
+        ],
+        "size": [
+          1.68,
+          2.105,
+          0.098
+        ],
+        "color": 0,
+        "name": "Pressed door",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.88,
+        "at": [
+          0.893,
+          1.314,
+          1.508
+        ],
+        "size": [
+          2.181,
+          0.175,
+          0.094
+        ],
+        "color": "#ffdb54",
+        "name": "Cross brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.88,
+        "at": [
+          0.893,
+          1.314,
+          1.52
+        ],
+        "size": [
+          2.181,
+          0.175,
+          0.094
+        ],
+        "color": "#ffdb54",
+        "name": "Cross brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.32,
+          1.4849999999999999
+        ],
+        "size": [
+          0.127,
+          2.24,
+          0.104
+        ],
+        "color": "#7b97b8",
+        "name": "Door bolt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.39,
+          1.51
+        ],
+        "size": [
+          0.296,
+          0.169,
+          0.145
+        ],
+        "color": "#485e82",
+        "name": "Bolt housing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.27,
+          1.51
+        ],
+        "size": [
+          0.296,
+          0.169,
+          0.145
+        ],
+        "color": "#485e82",
+        "name": "Bolt housing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.17,
+        "at": [
+          0,
+          1.317,
+          1.533
+        ],
+        "size": [
+          0.403,
+          0.117,
+          0.141
+        ],
+        "color": "#ffb135",
+        "name": "Turn latch",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.95,
+          1.317,
+          0
+        ],
+        "size": [
+          0.103,
+          2.09,
+          2.493
+        ],
+        "color": 0,
+        "name": "End panel",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": -0.68,
+        "at": [
+          1.971,
+          1.318,
+          0
+        ],
+        "size": [
+          0.11,
+          0.19,
+          2.919
+        ],
+        "color": "#ffdb54",
+        "name": "Side brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.68,
+        "at": [
+          1.987,
+          1.318,
+          0
+        ],
+        "size": [
+          0.11,
+          0.19,
+          2.919
+        ],
+        "color": "#ffdb54",
+        "name": "Side brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.642
+        ],
+        "mirror": true,
+        "at": [
+          1.801,
+          0.194,
+          1.321
+        ],
+        "size": [
+          0.502,
+          0.378,
+          0.451
+        ],
+        "color": "#485e82",
+        "name": "Impact casting",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.074
+        ],
+        "mirror": true,
+        "at": [
+          1.779,
+          0.194,
+          1.537
+        ],
+        "size": [
+          0.48,
+          0.21,
+          0.057
+        ],
+        "color": "#7b97b8",
+        "name": "Cast rim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.136
+        ],
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          1.865,
+          0.194,
+          1.568
+        ],
+        "size": [
+          0.124,
+          0.043,
+          0.124
+        ],
+        "color": "#192740",
+        "name": "Hex bolt"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.64
+        ],
+        "mirror": true,
+        "at": [
+          2.049,
+          0.194,
+          1.32
+        ],
+        "size": [
+          0.062,
+          0.137,
+          0.282
+        ],
+        "color": "#ffb135",
+        "name": "End tab",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.642
+        ],
+        "mirror": true,
+        "at": [
+          1.801,
+          2.451,
+          1.321
+        ],
+        "size": [
+          0.502,
+          0.378,
+          0.451
+        ],
+        "color": "#485e82",
+        "name": "Impact casting",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.074
+        ],
+        "mirror": true,
+        "at": [
+          1.779,
+          2.451,
+          1.537
+        ],
+        "size": [
+          0.48,
+          0.21,
+          0.057
+        ],
+        "color": "#7b97b8",
+        "name": "Cast rim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.136
+        ],
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          1.865,
+          2.451,
+          1.568
+        ],
+        "size": [
+          0.124,
+          0.043,
+          0.124
+        ],
+        "color": "#192740",
+        "name": "Hex bolt"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.64
+        ],
+        "mirror": true,
+        "at": [
+          2.049,
+          2.451,
+          1.32
+        ],
+        "size": [
+          0.062,
+          0.137,
+          0.282
+        ],
+        "color": "#ffb135",
+        "name": "End tab",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.7853981633974483,
+        "at": [
+          2.027,
+          1.326,
+          0
+        ],
+        "size": [
+          0.106,
+          0.544,
+          0.54
+        ],
+        "color": "#ce660f",
+        "name": "Freight emblem",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.112,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          2.08,
+          1.214,
+          0
+        ],
+        "size": [
+          0.037,
+          0.067,
+          0.336
+        ],
+        "color": "#fff0bb",
+        "name": "Weight class",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk Polar Cargo yellow",
+    "width": 0.96,
+    "height": 1,
+    "depth": 0.97,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffb122",
+      "#1e2d4d",
+      "#e6f7ff"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.35,
+            0
+          ],
+          "size": [
+            3.92,
+            2.4,
+            2.91
+          ],
+          "color": 0,
+          "id": "body"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.11,
+            0
+          ],
+          "size": [
+            4,
+            0.22,
+            3
+          ],
+          "color": 1,
+          "id": "foot"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.53,
+            0
+          ],
+          "size": [
+            4,
+            0.22,
+            3
+          ],
+          "color": 1,
+          "id": "rim"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.67,
+            0
+          ],
+          "size": [
+            4.03,
+            0.06,
+            3.04
+          ],
+          "color": 2,
+          "id": "snow"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -2.81
+          ],
+          "mirror": true,
+          "at": [
+            1.905,
+            1.32,
+            1.405
+          ],
+          "size": [
+            0.19,
+            2.26,
+            0.19
+          ],
+          "color": 1,
+          "id": "post"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -2.81
+          ],
+          "mirror": true,
+          "at": [
+            1.905,
+            0.39,
+            1.405
+          ],
+          "size": [
+            0.2,
+            0.15,
+            0.2
+          ],
+          "color": "#ffb52e",
+          "id": "stripe"
+        },
+        {
+          "type": "box",
+          "repeat": 12,
+          "step": [
+            0.3,
+            0,
+            0
+          ],
+          "mirror": true,
+          "at": [
+            -1.65,
+            1.32,
+            1.44
+          ],
+          "size": [
+            0.145,
+            2.22,
+            0.11
+          ],
+          "color": 0,
+          "id": "rib",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "repeat": 9,
+          "step": [
+            0,
+            0,
+            0.3
+          ],
+          "mirror": true,
+          "at": [
+            1.94,
+            1.32,
+            -1.2
+          ],
+          "size": [
+            0.11,
+            2.22,
+            0.145
+          ],
+          "color": 0,
+          "id": "side"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            1.23,
+            1.99,
+            1.51
+          ],
+          "size": [
+            0.66,
+            0.44,
+            0.03
+          ],
+          "color": 2,
+          "id": "plate",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "repeat": 3,
+          "step": [
+            0,
+            0.1,
+            0
+          ],
+          "mirror": true,
+          "at": [
+            1.23,
+            1.89,
+            1.53
+          ],
+          "size": [
+            0.51,
+            0.05,
+            0.025
+          ],
+          "color": 1,
+          "id": "mark",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -2.78
+          ],
+          "mirror": true,
+          "at": [
+            1.31,
+            0.2,
+            1.39
+          ],
+          "size": [
+            0.21,
+            0.08,
+            0.28
+          ],
+          "color": "#ffb52e",
+          "id": "hinge"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk Polar Cargo yellow",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#ffac20",
+        "#122239",
+        "#e6f7ff"
+      ]
+    }
+  }
+}

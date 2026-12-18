@@ -1,0 +1,226 @@
+{
+  "id": "36e1a977-56f6-4c33-a641-f1e00167c09e",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.032,
+          0
+        ],
+        "size": [
+          0.466,
+          0.064,
+          0.466
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.068,
+          0
+        ],
+        "size": [
+          0.418,
+          0.04,
+          0.418
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.35,
+          0
+        ],
+        "size": [
+          0.078,
+          0.571,
+          0.078
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.186,
+          0
+        ],
+        "size": [
+          0.101,
+          0.072,
+          0.101
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.632,
+          0
+        ],
+        "size": [
+          0.418,
+          0.06,
+          0.418
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.695,
+          0
+        ],
+        "size": [
+          0.461,
+          0.096,
+          0.461
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.738,
+          0
+        ],
+        "size": [
+          0.443,
+          0.022,
+          0.443
+        ],
+        "color": "#ff4f8e",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.757,
+          0
+        ],
+        "size": [
+          0.431,
+          0.037,
+          0.431
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0.146,
+            0
+          ],
+          [
+            0.176,
+            0
+          ],
+          [
+            0.176,
+            0.028
+          ],
+          [
+            0.146,
+            0.028
+          ],
+          [
+            0.146,
+            0
+          ]
+        ],
+        "at": [
+          0,
+          0.255,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          0.267,
+          0.079
+        ],
+        "size": [
+          0.023,
+          0.02,
+          0.157
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          0.11931599999999998,
+          0
+        ],
+        "size": [
+          0.10608000000000001,
+          0.048672,
+          0.10608000000000001
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          0.580684,
+          0
+        ],
+        "size": [
+          0.10608000000000001,
+          0.048672,
+          0.10608000000000001
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Casino Velvet Stool",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#bc1945",
+      "#ffb63d",
+      "#243049"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "830cfd95-98da-4006-8ec2-538558f7ca4c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Stehende Figur mit Hut und Schärpe.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.560Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.684Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:58.850Z",
-  "updatedAt": "2026-12-18T20:40:10.567Z"
+  "updatedAt": "2026-12-18T21:47:10.690Z"
 }

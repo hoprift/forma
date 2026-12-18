@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "71fcafc4-c758-44ad-b4e1-91a08b670eaf",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-22",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Offene Turmkrone mit acht Zinnen und schmalen Scharten.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.374Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.115Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:09:37.752Z",
-  "updatedAt": "2026-12-18T20:40:11.380Z"
+  "updatedAt": "2026-12-18T21:47:11.122Z"
 }

@@ -1,0 +1,265 @@
+{
+  "id": "28af7e9a-133e-48cf-8c86-d3f01fe350fd",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -14,
+          10,
+          0
+        ],
+        "size": [
+          1.067,
+          20,
+          1.2
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -13.5,
+          9,
+          0
+        ],
+        "size": [
+          0.32,
+          17,
+          0.57
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "roll": -0.55,
+        "at": [
+          -12.9,
+          17.3,
+          0
+        ],
+        "size": [
+          0.38,
+          8,
+          0.35
+        ],
+        "color": "#ffb63d",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -14,
+          0.857,
+          0
+        ],
+        "size": [
+          1.89,
+          1.714,
+          2.324
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -14,
+          2.161,
+          0
+        ],
+        "size": [
+          1.218,
+          0.482,
+          1.542
+        ],
+        "color": "#ffb63d"
+      },
+      {
+        "type": "box",
+        "at": [
+          14,
+          10,
+          0
+        ],
+        "size": [
+          1.067,
+          20,
+          1.2
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          13.5,
+          9,
+          0
+        ],
+        "size": [
+          0.32,
+          17,
+          0.57
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "roll": 0.55,
+        "at": [
+          12.9,
+          17.3,
+          0
+        ],
+        "size": [
+          0.38,
+          8,
+          0.35
+        ],
+        "color": "#ffb63d"
+      },
+      {
+        "type": "box",
+        "at": [
+          14,
+          0.857,
+          0
+        ],
+        "size": [
+          1.89,
+          1.714,
+          2.324
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          14,
+          2.161,
+          0
+        ],
+        "size": [
+          1.218,
+          0.482,
+          1.542
+        ],
+        "color": "#ffb63d"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          20,
+          0
+        ],
+        "size": [
+          29,
+          0.7,
+          1.47
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          19.58,
+          0
+        ],
+        "size": [
+          26,
+          0.26,
+          1.51
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          14,
+          3,
+          0
+        ],
+        "size": [
+          1.64,
+          5.33,
+          1.64
+        ],
+        "color": "#243253",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          14,
+          1.0812,
+          0
+        ],
+        "size": [
+          1.7056,
+          0.6929000000000001,
+          1.7056
+        ],
+        "color": "#ffb83c",
+        "name": "Band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          14,
+          4.9188,
+          0
+        ],
+        "size": [
+          1.7056,
+          0.6929000000000001,
+          1.7056
+        ],
+        "color": "#ffb83c",
+        "name": "Band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.7854,
+        "at": [
+          14,
+          3,
+          0.8528
+        ],
+        "size": [
+          0.4428,
+          0.4428,
+          0.26239999999999997
+        ],
+        "color": "#8eaecd",
+        "name": "Bolt"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Messe Light Portal",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#243049",
+      "#0f88ba",
+      "#87fbff"
+    ]
+  }
+}

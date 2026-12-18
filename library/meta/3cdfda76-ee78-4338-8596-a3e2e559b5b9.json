@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3cdfda76-ee78-4338-8596-a3e2e559b5b9",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Servicebox mit zwei Frontverschlüssen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:00.929Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:02.832Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:15.368Z",
-  "updatedAt": "2026-12-18T20:40:00.935Z"
+  "updatedAt": "2026-12-18T21:47:02.838Z"
 }

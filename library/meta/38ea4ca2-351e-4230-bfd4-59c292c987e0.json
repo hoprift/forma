@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "38ea4ca2-351e-4230-bfd4-59c292c987e0",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "13 Wimpel über der Festmeile, Stützen für die Fernansicht verstärkt.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:12.351Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.826Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:03.595Z",
-  "updatedAt": "2026-12-18T20:40:12.358Z"
+  "updatedAt": "2026-12-18T21:47:11.833Z"
 }

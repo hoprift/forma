@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "85706966-fe6d-4a2a-94e9-1cf63a0c2458",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Torbalken mit gedecktem First",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.113Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:07.807Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:22.347Z",
-  "updatedAt": "2026-12-18T20:40:05.122Z"
+  "updatedAt": "2026-12-18T21:15:07.814Z"
 }

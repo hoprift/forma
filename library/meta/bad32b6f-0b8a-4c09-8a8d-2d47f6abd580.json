@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "bad32b6f-0b8a-4c09-8a8d-2d47f6abd580",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "sh-frostwerk"
   ],
@@ -10,9 +10,9 @@
   "favorite": false,
   "status": "Approved",
   "alias": "sh-frost-mast",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:58:39.911Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:19.064Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T22:12:27.379Z",
-  "updatedAt": "2026-12-18T20:58:39.919Z"
+  "updatedAt": "2026-12-18T21:15:19.071Z"
 }

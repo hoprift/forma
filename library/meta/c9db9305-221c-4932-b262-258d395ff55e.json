@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c9db9305-221c-4932-b262-258d395ff55e",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Mittlere Waldhöhe mit drei gestuften Nadelkränzen.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.449Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.195Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:04.888Z",
-  "updatedAt": "2026-12-18T20:40:11.457Z"
+  "updatedAt": "2026-12-18T21:47:11.202Z"
 }

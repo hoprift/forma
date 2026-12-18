@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ea213f60-7b38-4825-bc7b-6436bab6f19d",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fünf zurückspringende Etagen ohne Fahrbahn",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.295Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:04.712Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:15.500Z",
-  "updatedAt": "2026-12-18T20:58:34.304Z"
+  "updatedAt": "2026-12-18T21:15:04.718Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "01483306-96f0-49c7-8325-ffab56246b93",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Statische Raumfahrtkulisse vor dem Abheben, ohne Flammen oder Staub.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.400Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:08.042Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:18.239Z",
-  "updatedAt": "2026-12-18T20:40:07.406Z"
+  "updatedAt": "2026-12-18T21:47:08.049Z"
 }

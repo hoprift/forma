@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ac32c321-4f77-4299-a60b-0221394581af",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gebäude mit Markise und Balkon",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:21:41.724Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.797Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.861Z",
-  "updatedAt": "2026-12-18T20:21:42.753Z"
+  "updatedAt": "2026-12-18T21:47:14.804Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "cb446e3c-9c70-4266-b017-c53fea58596e",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Basaltzacken mit leuchtenden Rissen.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.691Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:06.670Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:19.962Z",
-  "updatedAt": "2026-12-18T20:40:05.697Z"
+  "updatedAt": "2026-12-18T21:47:06.678Z"
 }

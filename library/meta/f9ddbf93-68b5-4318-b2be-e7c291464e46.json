@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f9ddbf93-68b5-4318-b2be-e7c291464e46",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Pfeiler für das 35 Meter hohe Viadukt",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:08.655Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:09.083Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:55.302Z",
-  "updatedAt": "2026-12-18T20:40:08.662Z"
+  "updatedAt": "2026-12-18T21:47:09.097Z"
 }

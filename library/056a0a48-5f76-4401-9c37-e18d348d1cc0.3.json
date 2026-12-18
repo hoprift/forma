@@ -1,0 +1,225 @@
+{
+  "id": "056a0a48-5f76-4401-9c37-e18d348d1cc0",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          1.13,
+          0.24,
+          1.13
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.95,
+          0
+        ],
+        "size": [
+          1.22,
+          1.58,
+          1.22
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          0,
+          0.5,
+          0
+        ],
+        "at": [
+          0,
+          0.22,
+          0
+        ],
+        "size": [
+          1.28,
+          0.08,
+          1.28
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.04,
+          0
+        ],
+        "size": [
+          1.24,
+          0.07,
+          1.24
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.32,
+          1.77,
+          0
+        ],
+        "size": [
+          0.25,
+          0.08,
+          0.25
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0,
+          0.46,
+          0.61
+        ],
+        "size": [
+          0.23,
+          0.09,
+          0.23
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0,
+          0.46,
+          0.73
+        ],
+        "size": [
+          0.11,
+          0.21,
+          0.11
+        ],
+        "color": "#f2bd4f",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.41,
+          0.81
+        ],
+        "size": [
+          0.11,
+          0.18,
+          0.11
+        ],
+        "color": "#f2bd4f"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.54,
+          0.76
+        ],
+        "size": [
+          0.2,
+          0.05,
+          0.07
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.4175399999999999,
+          0
+        ],
+        "size": [
+          1.27124,
+          0.13114,
+          1.27124
+        ],
+        "color": "#56302a",
+        "name": "Joint",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.4175399999999999,
+          0
+        ],
+        "size": [
+          1.28466,
+          0.0537674,
+          1.28466
+        ],
+        "color": "#f59e43",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.48246,
+          0
+        ],
+        "size": [
+          1.27124,
+          0.13114,
+          1.27124
+        ],
+        "color": "#56302a",
+        "name": "Joint",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.48246,
+          0
+        ],
+        "size": [
+          1.28466,
+          0.0537674,
+          1.28466
+        ],
+        "color": "#f59e43",
+        "name": "Gilt seam"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Mesa Rain Drum",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b85024",
+      "#323f51",
+      "#f0ac60"
+    ]
+  }
+}

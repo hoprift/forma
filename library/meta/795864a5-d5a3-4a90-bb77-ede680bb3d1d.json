@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "795864a5-d5a3-4a90-bb77-ede680bb3d1d",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Freistehender Marktstand mit Kupferdach",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:38.503Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:15.272Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:55.571Z",
-  "updatedAt": "2026-12-18T20:58:38.513Z"
+  "updatedAt": "2026-12-18T21:15:15.279Z"
 }

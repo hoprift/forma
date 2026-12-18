@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7ecbc029-6b78-47f2-b299-d7db9442a6d7",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Uhr und Glockenstuhl",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:21:37.460Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.774Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.928Z",
-  "updatedAt": "2026-12-18T20:21:38.186Z"
+  "updatedAt": "2026-12-18T21:47:14.781Z"
 }

@@ -1,0 +1,273 @@
+{
+  "id": "5c11679a-2ba0-4738-a507-82221cecbf13",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.486,
+          0
+        ],
+        "size": [
+          0.378,
+          0.087,
+          0.378
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.164,
+          0
+        ],
+        "size": [
+          0.054,
+          0.629,
+          0.054
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.85,
+          0
+        ],
+        "size": [
+          1.398,
+          0.108,
+          1.398
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.709,
+          0
+        ],
+        "size": [
+          1.29,
+          0.19,
+          1.29
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.593,
+          0
+        ],
+        "size": [
+          1.311,
+          0.049,
+          1.311
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.487,
+          0
+        ],
+        "size": [
+          0.958,
+          0.179,
+          0.958
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.379,
+          0
+        ],
+        "size": [
+          1.008,
+          0.053,
+          1.008
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.249,
+          0
+        ],
+        "size": [
+          0.653,
+          0.211,
+          0.653
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.129,
+          0
+        ],
+        "size": [
+          0.712,
+          0.045,
+          0.712
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          0.207,
+          0.19,
+          0.207
+        ],
+        "color": 2,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "repeat": 16,
+        "radial": true,
+        "at": [
+          0,
+          0.71,
+          0.64
+        ],
+        "size": [
+          0.071,
+          0.232,
+          0.08
+        ],
+        "color": 0
+      },
+      {
+        "type": "sphere",
+        "repeat": 12,
+        "radial": true,
+        "at": [
+          0,
+          0.487,
+          0.471
+        ],
+        "size": [
+          0.064,
+          0.211,
+          0.066
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          0.9098839999999999,
+          0
+        ],
+        "size": [
+          0.07344,
+          0.033696,
+          0.07344
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          1.418116,
+          0
+        ],
+        "size": [
+          0.07344,
+          0.033696,
+          0.07344
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.85,
+          0
+        ],
+        "size": [
+          1.487472,
+          0.07129799999999999,
+          1.487472
+        ],
+        "color": "#ffbe25",
+        "name": "Rim"
+      },
+      {
+        "type": "sphere",
+        "repeat": 14,
+        "radial": true,
+        "at": [
+          0,
+          0.87097,
+          0.644478
+        ],
+        "size": [
+          0.25164,
+          0.262824,
+          0.24325199999999997
+        ],
+        "color": "#ffbe25",
+        "name": "Bloom",
+        "radialCenter": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "kind": "assembly",
+    "name": "Grand Hotel Pendant",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffb63d",
+      "#fff2d6",
+      "#ff4f8e"
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "id": "47350d69-c98d-43fb-b831-a36bbb8830ad",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "sphere",
+        "pitch": -0.37,
+        "at": [
+          0,
+          1.76,
+          0.08
+        ],
+        "size": [
+          0.92,
+          1.25,
+          0.78
+        ],
+        "color": 0,
+        "name": "Vest",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.46,
+          -0.22
+        ],
+        "size": [
+          0.84,
+          0.83,
+          0.82
+        ],
+        "color": 2,
+        "name": "Helmet",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.49,
+          -0.43
+        ],
+        "size": [
+          0.79,
+          0.38,
+          0.48
+        ],
+        "color": 1,
+        "name": "Visor"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0.45,
+        "at": [
+          0.35,
+          1.08,
+          0.27
+        ],
+        "size": [
+          0.46,
+          1.38,
+          0.54
+        ],
+        "color": 1,
+        "name": "Leg",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": -0.43,
+        "at": [
+          0.38,
+          1.82,
+          -0.42
+        ],
+        "size": [
+          0.33,
+          0.31,
+          1.39
+        ],
+        "color": 0,
+        "name": "Arm"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.36,
+          1.58,
+          -0.91
+        ],
+        "size": [
+          0.33,
+          0.34,
+          0.34
+        ],
+        "color": 1,
+        "name": "Glove"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.49,
+          0.18
+        ],
+        "size": [
+          0.72,
+          0.15,
+          0.55
+        ],
+        "color": 1,
+        "name": "Vest belt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.174,
+          2.548,
+          -0.617
+        ],
+        "size": [
+          0.251,
+          0.061,
+          0.071
+        ],
+        "color": "#63ebff",
+        "name": "Visor reflection",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.361,
+          2.47,
+          -0.182
+        ],
+        "size": [
+          0.118,
+          0.24,
+          0.224
+        ],
+        "color": "#ef3445",
+        "name": "Helmet vent",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.388,
+          2.47,
+          -0.182
+        ],
+        "size": [
+          0.113,
+          0.151,
+          0.151
+        ],
+        "color": "#1b1835",
+        "name": "Ear cap",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.221,
+          1.842,
+          -0.114
+        ],
+        "size": [
+          0.518,
+          1.074,
+          0.678
+        ],
+        "color": "#ef3757",
+        "name": "Life vest",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.245,
+          1.883,
+          -0.414
+        ],
+        "size": [
+          0.385,
+          0.134,
+          0.109
+        ],
+        "color": "#fff4d7",
+        "name": "Reflective band",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.805,
+          -0.371
+        ],
+        "size": [
+          0.095,
+          0.722,
+          0.111
+        ],
+        "color": "#ffbb2a",
+        "name": "Zip",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.291,
+          -0.21
+        ],
+        "size": [
+          0.821,
+          0.166,
+          0.829
+        ],
+        "color": "#ef3757",
+        "name": "Chin trim",
+        "finish": "rim"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Jet Rider",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffffff",
+      "#1f2149",
+      "#fff7eb"
+    ]
+  }
+}

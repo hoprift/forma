@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f47173b6-3c3c-438d-beb6-4e903d808f7f",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Jubelpose mit erhobener Hand",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.920Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.164Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:40.001Z",
-  "updatedAt": "2026-12-18T20:40:15.928Z"
+  "updatedAt": "2026-12-18T21:47:14.170Z"
 }

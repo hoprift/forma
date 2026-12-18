@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3b32736a-249e-438c-ac65-8a2d6ee7edb8",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vorderwagen des Güterzugs mit Führerstand nach +X.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.753Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:05.571Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:06.239Z",
-  "updatedAt": "2026-12-18T20:40:02.759Z"
+  "updatedAt": "2026-12-18T21:15:05.578Z"
 }

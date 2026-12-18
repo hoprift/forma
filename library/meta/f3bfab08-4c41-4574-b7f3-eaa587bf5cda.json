@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f3bfab08-4c41-4574-b7f3-eaa587bf5cda",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Basaltzahn am Rand der Welle mit Wasserlinie als Farbband.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.149Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.011Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:06.835Z",
-  "updatedAt": "2026-12-18T20:40:06.157Z"
+  "updatedAt": "2026-12-18T21:47:07.019Z"
 }

@@ -1,0 +1,260 @@
+{
+  "id": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -0.54,
+          0.018,
+          0
+        ],
+        "size": [
+          0.448,
+          0.034,
+          1.83
+        ],
+        "yaw": -0.68,
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.54,
+          0.043,
+          0
+        ],
+        "size": [
+          0.407,
+          0.028,
+          1.798
+        ],
+        "yaw": -0.68,
+        "color": "#ffab18",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.54,
+          0.064,
+          0
+        ],
+        "size": [
+          0.136,
+          0.021,
+          1.721
+        ],
+        "yaw": -0.68,
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.138,
+          0.081,
+          -0.497
+        ],
+        "size": [
+          0.167,
+          0.018,
+          0.091
+        ],
+        "yaw": -0.68,
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.942,
+          0.081,
+          0.497
+        ],
+        "size": [
+          0.167,
+          0.018,
+          0.091
+        ],
+        "yaw": -0.68,
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.54,
+          0.018,
+          0
+        ],
+        "size": [
+          0.448,
+          0.034,
+          1.83
+        ],
+        "yaw": 0.68,
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.54,
+          0.043,
+          0
+        ],
+        "size": [
+          0.407,
+          0.028,
+          1.798
+        ],
+        "yaw": 0.68,
+        "color": "#ffab18",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.54,
+          0.064,
+          0
+        ],
+        "size": [
+          0.136,
+          0.021,
+          1.721
+        ],
+        "yaw": 0.68,
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.138,
+          0.081,
+          -0.497
+        ],
+        "size": [
+          0.167,
+          0.018,
+          0.091
+        ],
+        "yaw": 0.68,
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.942,
+          0.081,
+          0.497
+        ],
+        "size": [
+          0.167,
+          0.018,
+          0.091
+        ],
+        "yaw": 0.68,
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          -0.161,
+          0,
+          0.199
+        ],
+        "at": [
+          -0.311,
+          0.077,
+          -0.287
+        ],
+        "size": [
+          0.186,
+          0.02,
+          0.133
+        ],
+        "yaw": -0.68,
+        "color": "#fff4c9",
+        "name": "Reflective studs"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.528,
+          0.018,
+          0
+        ],
+        "size": [
+          0.52,
+          0.025,
+          1.843
+        ],
+        "yaw": -0.68,
+        "color": "#16264a",
+        "name": "Border",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0.161,
+          0,
+          0.199
+        ],
+        "at": [
+          0.311,
+          0.077,
+          -0.287
+        ],
+        "size": [
+          0.186,
+          0.02,
+          0.133
+        ],
+        "yaw": 0.68,
+        "color": "#fff4c9",
+        "name": "Reflective studs"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.528,
+          0.018,
+          0
+        ],
+        "size": [
+          0.52,
+          0.025,
+          1.843
+        ],
+        "yaw": 0.68,
+        "color": "#16264a",
+        "name": "Border",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sole Road Chevron",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fff9db",
+      "#ffae14",
+      "#172340"
+    ]
+  }
+}

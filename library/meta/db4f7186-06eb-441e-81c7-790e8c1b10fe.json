@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "db4f7186-06eb-441e-81c7-790e8c1b10fe",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Stehend mit geschwungenem Gehörn",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.475Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.282Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.995Z",
-  "updatedAt": "2026-12-18T20:40:06.483Z"
+  "updatedAt": "2026-12-18T21:47:07.289Z"
 }

@@ -1,0 +1,567 @@
+{
+  "id": "066ef299-0702-49f2-a8c5-35d0c25670e7",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          1.48,
+          0
+        ],
+        "size": [
+          0.09,
+          2.96,
+          0.09
+        ],
+        "color": "#794634",
+        "name": "Pole",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.9,
+          0
+        ],
+        "size": [
+          1.39,
+          0.14,
+          1.39
+        ],
+        "color": "#fff6d8",
+        "name": "Table",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.08,
+          0
+        ],
+        "size": [
+          0.63,
+          0.16,
+          0.63
+        ],
+        "color": "#1f576a",
+        "name": "Foot",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.46,
+          0
+        ],
+        "size": [
+          0.162,
+          0.84,
+          0.162
+        ],
+        "color": "#1f576a",
+        "name": "Stem"
+      },
+      {
+        "type": "cone",
+        "at": [
+          -1.84,
+          2.98,
+          0
+        ],
+        "size": [
+          3.32,
+          0.72,
+          3.32
+        ],
+        "color": 0,
+        "name": "Parasol"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -1.84,
+          2.59,
+          0
+        ],
+        "size": [
+          3.32,
+          0.14,
+          3.32
+        ],
+        "color": 1,
+        "name": "Border",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.84,
+          3.35,
+          0
+        ],
+        "size": [
+          0.19,
+          0.19,
+          0.19
+        ],
+        "color": 1,
+        "name": "Tip",
+        "finish": "round"
+      },
+      {
+        "type": "cone",
+        "at": [
+          1.84,
+          2.98,
+          0
+        ],
+        "size": [
+          3.32,
+          0.72,
+          3.32
+        ],
+        "color": 2,
+        "name": "Parasol"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          1.84,
+          2.59,
+          0
+        ],
+        "size": [
+          3.32,
+          0.14,
+          3.32
+        ],
+        "color": 1,
+        "name": "Border",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.84,
+          3.35,
+          0
+        ],
+        "size": [
+          0.19,
+          0.19,
+          0.19
+        ],
+        "color": 1,
+        "name": "Tip",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.52,
+          -1.15
+        ],
+        "size": [
+          0.72,
+          0.15,
+          0.66
+        ],
+        "color": 2,
+        "name": "Seat",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.82,
+          -1.46
+        ],
+        "size": [
+          0.72,
+          0.8,
+          0.1
+        ],
+        "color": "#c5793f",
+        "name": "Back",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0.185,
+          0,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          1.56,
+          1,
+          -1.46
+        ],
+        "size": [
+          0.07,
+          0.38,
+          0.14
+        ],
+        "color": "#fbd593",
+        "name": "Slats"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.48
+        ],
+        "mirror": true,
+        "at": [
+          1.57,
+          0.25,
+          -1.39
+        ],
+        "size": [
+          0.085,
+          0.5,
+          0.085
+        ],
+        "color": "#794634",
+        "name": "Legs"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.48
+        ],
+        "mirror": true,
+        "at": [
+          2.11,
+          0.25,
+          -1.39
+        ],
+        "size": [
+          0.085,
+          0.5,
+          0.085
+        ],
+        "color": "#794634",
+        "name": "Legs"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          1.09,
+          -0.45
+        ],
+        "size": [
+          0.18,
+          0.24,
+          0.18
+        ],
+        "color": "#dd4a38",
+        "name": "Tea glass"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.52,
+          1.15
+        ],
+        "size": [
+          0.72,
+          0.15,
+          0.66
+        ],
+        "color": 2,
+        "name": "Seat",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.82,
+          1.46
+        ],
+        "size": [
+          0.72,
+          0.8,
+          0.1
+        ],
+        "color": "#c5793f",
+        "name": "Back",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0.185,
+          0,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          1.56,
+          1,
+          1.46
+        ],
+        "size": [
+          0.07,
+          0.38,
+          0.14
+        ],
+        "color": "#fbd593",
+        "name": "Slats"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.48
+        ],
+        "mirror": true,
+        "at": [
+          1.57,
+          0.25,
+          0.9099999999999999
+        ],
+        "size": [
+          0.085,
+          0.5,
+          0.085
+        ],
+        "color": "#794634",
+        "name": "Legs"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.48
+        ],
+        "mirror": true,
+        "at": [
+          2.11,
+          0.25,
+          0.9099999999999999
+        ],
+        "size": [
+          0.085,
+          0.5,
+          0.085
+        ],
+        "color": "#794634",
+        "name": "Legs"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          1.09,
+          0.45
+        ],
+        "size": [
+          0.18,
+          0.24,
+          0.18
+        ],
+        "color": "#dd4a38",
+        "name": "Tea glass"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.28415999999999997,
+          0
+        ],
+        "size": [
+          0.12240000000000001,
+          0.056159999999999995,
+          0.12240000000000001
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          2.67584,
+          0
+        ],
+        "size": [
+          0.12240000000000001,
+          0.056159999999999995,
+          0.12240000000000001
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.12064000000000002,
+          0
+        ],
+        "size": [
+          0.22032000000000002,
+          0.101088,
+          0.22032000000000002
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          1.84,
+          0.7993600000000001,
+          0
+        ],
+        "size": [
+          0.22032000000000002,
+          0.101088,
+          0.22032000000000002
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.48
+        ],
+        "mirror": true,
+        "at": [
+          1.57,
+          0.04799999999999999,
+          -1.39
+        ],
+        "size": [
+          0.11560000000000002,
+          0.053040000000000004,
+          0.11560000000000002
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.48
+        ],
+        "mirror": true,
+        "at": [
+          1.57,
+          0.452,
+          -1.39
+        ],
+        "size": [
+          0.11560000000000002,
+          0.053040000000000004,
+          0.11560000000000002
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.48
+        ],
+        "mirror": true,
+        "at": [
+          2.11,
+          0.04799999999999999,
+          -1.39
+        ],
+        "size": [
+          0.11560000000000002,
+          0.053040000000000004,
+          0.11560000000000002
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          0.48
+        ],
+        "mirror": true,
+        "at": [
+          2.11,
+          0.452,
+          -1.39
+        ],
+        "size": [
+          0.11560000000000002,
+          0.053040000000000004,
+          0.11560000000000002
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Cafe",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#dd4a38",
+      "#ffbe3b",
+      "#0ea5a4"
+    ]
+  }
+}

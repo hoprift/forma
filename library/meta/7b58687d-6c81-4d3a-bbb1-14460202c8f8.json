@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7b58687d-6c81-4d3a-bbb1-14460202c8f8",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "2,85 × 4,8 m, Richtung −Z, ohne Spieleffekt",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.789Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.093Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:23.977Z",
-  "updatedAt": "2026-12-18T20:40:15.797Z"
+  "updatedAt": "2026-12-18T21:47:14.099Z"
 }

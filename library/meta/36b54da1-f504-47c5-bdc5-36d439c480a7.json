@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "36b54da1-f504-47c5-bdc5-36d439c480a7",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Dreistufige Tribüne mit fünf Sitzplätzen je Reihe",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.459Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:16.362Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:05.700Z",
-  "updatedAt": "2026-12-18T20:40:14.466Z"
+  "updatedAt": "2026-12-18T21:15:16.368Z"
 }

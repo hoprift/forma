@@ -1,0 +1,118 @@
+{
+  "id": "b5b01ada-7dae-42c2-b1a1-91af7d93658b",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.568,
+            0.55
+          ],
+          [
+            0.55,
+            0.61
+          ],
+          [
+            0,
+            1.14
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.56,
+          0
+        ],
+        "size": [
+          1.21,
+          0.077,
+          1.21
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0
+          ],
+          [
+            0.006,
+            0.24
+          ],
+          [
+            0,
+            0.24
+          ]
+        ],
+        "at": [
+          0,
+          0.91,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 2
+      },
+      {
+        "type": "sphere",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.572,
+          0.574
+        ],
+        "size": [
+          0.142,
+          0.142,
+          0.142
+        ],
+        "color": "#fff38a",
+        "name": "Raised bead"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Circuit Pickup Crystal",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffee70",
+      "#ffb02a",
+      "#fffaee"
+    ]
+  }
+}

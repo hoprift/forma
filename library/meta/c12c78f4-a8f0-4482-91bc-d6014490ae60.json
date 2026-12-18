@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c12c78f4-a8f0-4482-91bc-d6014490ae60",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "Racing",
     "Red Mesa",
@@ -14,9 +14,9 @@
   "style": "Western",
   "favorite": false,
   "status": "Approved",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.710Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:04.381Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T16:09:32.432Z",
-  "updatedAt": "2026-12-18T20:58:34.720Z"
+  "updatedAt": "2026-12-18T21:47:04.388Z"
 }

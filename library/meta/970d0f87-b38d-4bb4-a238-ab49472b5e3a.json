@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "970d0f87-b38d-4bb4-a238-ab49472b5e3a",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Rumpfsektion mit Stützböcken",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.611Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:10.739Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.066Z",
-  "updatedAt": "2026-12-18T20:58:37.620Z"
+  "updatedAt": "2026-12-18T21:47:10.746Z"
 }

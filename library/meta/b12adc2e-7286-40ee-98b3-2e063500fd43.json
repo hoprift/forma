@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b12adc2e-7286-40ee-98b3-2e063500fd43",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Stahlbrücke der Straßenbahn mit durchgehenden Schienen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:12.867Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.174Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:59.190Z",
-  "updatedAt": "2026-12-18T20:40:12.875Z"
+  "updatedAt": "2026-12-18T21:47:12.183Z"
 }

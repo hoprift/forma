@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "df478668-30a1-4f1d-8ac2-41dfdd504bdd",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gruppe in drei Größen am Spiegelbecken.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.775Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.782Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:05.504Z",
-  "updatedAt": "2026-12-18T20:40:13.784Z"
+  "updatedAt": "2026-12-18T21:47:12.789Z"
 }

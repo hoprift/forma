@@ -1,0 +1,187 @@
+{
+  "id": "6fb35085-983c-49fd-bb45-e8f79c147d79",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "size": [
+          0.5,
+          2,
+          0.5
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.41,
+          -0.264
+        ],
+        "size": [
+          0.841,
+          0.781,
+          0.217
+        ],
+        "color": "#743b26"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.723,
+          0
+        ],
+        "size": [
+          0.619,
+          0.197,
+          0.62
+        ],
+        "color": "#ffb63d"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2,
+          0
+        ],
+        "size": [
+          0.837,
+          0.365,
+          0.837
+        ],
+        "color": "#243049",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.179,
+          0
+        ],
+        "size": [
+          0.966,
+          0.123,
+          0.966
+        ],
+        "color": "#ffb63d",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.836,
+          0
+        ],
+        "size": [
+          1.17,
+          2.356,
+          1.13
+        ],
+        "color": 1,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.58,
+          0.29
+        ],
+        "size": [
+          0.813,
+          1.366,
+          0.792
+        ],
+        "color": 2,
+        "finish": "round"
+      },
+      {
+        "type": "cone",
+        "roll": -0.36,
+        "at": [
+          0.153,
+          3.498,
+          0
+        ],
+        "size": [
+          0.517,
+          1.049,
+          0.521
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.64,
+          0
+        ],
+        "size": [
+          0.58,
+          0.23,
+          0.58
+        ],
+        "color": "#352840",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.6950000000000001,
+          0
+        ],
+        "size": [
+          0.595,
+          0.0625,
+          0.595
+        ],
+        "color": "#ffc14e",
+        "name": "Wrap"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          0.6085,
+          0.292
+        ],
+        "size": [
+          0.0825,
+          0.0825,
+          0.045
+        ],
+        "color": "#ffc14e",
+        "name": "Pin"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Canal Torch",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#c96a36",
+      "#ff5a1a",
+      "#ffd772"
+    ]
+  }
+}

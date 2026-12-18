@@ -1,0 +1,163 @@
+{
+  "id": "32e9482a-69c6-40e2-b749-86e7d2dd3b8c",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.458,
+          0.165,
+          -0.32
+        ],
+        "size": [
+          0.033,
+          0.033,
+          0.016
+        ],
+        "color": "#344865",
+        "name": "Iron tack"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.458,
+          0.165,
+          0.32
+        ],
+        "size": [
+          0.033,
+          0.033,
+          0.016
+        ],
+        "color": "#344865",
+        "name": "Iron tack"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -0.642
+        ],
+        "mirror": true,
+        "at": [
+          0.444,
+          0.137,
+          0.321
+        ],
+        "size": [
+          0.087,
+          0.272,
+          0.036
+        ],
+        "color": "#9a4e25",
+        "name": "Staves"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          0.152,
+          0.334
+        ],
+        "size": [
+          0.35,
+          0.206,
+          0.038
+        ],
+        "color": "#fff0ad",
+        "name": "Label",
+        "finish": "chamfer",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0,
+          0.145,
+          0.356
+        ],
+        "size": [
+          0.145,
+          0.147,
+          0.046
+        ],
+        "color": "#ff8621",
+        "name": "Orange",
+        "finish": "round",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "roll": 0.42,
+        "at": [
+          0.049,
+          0.212,
+          0.356
+        ],
+        "size": [
+          0.099,
+          0.044,
+          0.036
+        ],
+        "color": "#699534",
+        "name": "Leaf",
+        "finish": "round",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.503,
+          0.139,
+          0
+        ],
+        "size": [
+          0.047,
+          0.07,
+          0.29
+        ],
+        "color": "#944221",
+        "name": "Grip",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "crate",
+    "name": "Sirocco crate",
+    "width": 1,
+    "height": 1,
+    "depth": 0.91,
+    "count": 5,
+    "seed": 42,
+    "colors": [
+      "#f99821",
+      "#76ad44",
+      "#bd723c"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "kind": "crate",
+      "name": "Sirocco crate",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 5,
+      "seed": 42,
+      "colors": [
+        "#f99821",
+        "#76ad44",
+        "#bd723c"
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d5fa061b-f63c-43af-a608-d672da3d192d",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Pony und Reiter in Ruhepose",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.595Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.279Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:42.207Z",
-  "updatedAt": "2026-12-18T20:40:11.603Z"
+  "updatedAt": "2026-12-18T21:47:11.286Z"
 }

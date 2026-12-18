@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2e4f969b-e3a4-4d80-b1c0-68c34df17181",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Freistehend mit Leiter",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.116Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:07.579Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.251Z",
-  "updatedAt": "2026-12-18T20:58:36.126Z"
+  "updatedAt": "2026-12-18T21:47:07.586Z"
 }

@@ -1,0 +1,732 @@
+{
+  "id": "b621d842-a14b-45ab-af06-8fad1eca9845",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "size": [
+          31,
+          8,
+          31
+        ],
+        "color": "#869ba5",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          10,
+          0
+        ],
+        "size": [
+          33,
+          5,
+          33
+        ],
+        "color": "#243049",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          8.35,
+          0
+        ],
+        "size": [
+          33.2,
+          0.51,
+          33.2
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          12.8,
+          0
+        ],
+        "size": [
+          34,
+          1.15,
+          34
+        ],
+        "color": "#f1f5f8",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          4.35,
+          15
+        ],
+        "size": [
+          3,
+          7.44,
+          2
+        ],
+        "color": "#305d87"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          0.57,
+          15
+        ],
+        "size": [
+          3.54,
+          0.766,
+          2.117
+        ],
+        "color": "#f1f5f8"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          24,
+          0
+        ],
+        "size": [
+          14,
+          22,
+          14
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          36,
+          0
+        ],
+        "size": [
+          23,
+          6,
+          23
+        ],
+        "color": "#243049",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          36,
+          0
+        ],
+        "size": [
+          23.5,
+          2.1,
+          23.5
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          39.7,
+          0
+        ],
+        "size": [
+          25,
+          1.5,
+          25
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          47,
+          0
+        ],
+        "size": [
+          0.84,
+          15,
+          0.84
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          55,
+          0
+        ],
+        "size": [
+          1.55,
+          1.63,
+          1.55
+        ],
+        "color": "#ffb63d"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          0,
+          4
+        ],
+        "roll": -0.34,
+        "at": [
+          -11,
+          20,
+          -8
+        ],
+        "size": [
+          7.8,
+          0.45,
+          3.8
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -11,
+          19.65,
+          0
+        ],
+        "size": [
+          0.56,
+          0.58,
+          20
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "at": [
+          -7,
+          18.55,
+          0
+        ],
+        "size": [
+          2.34,
+          1.11,
+          4.31
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          0,
+          4
+        ],
+        "roll": 0.34,
+        "at": [
+          11,
+          20,
+          -8
+        ],
+        "size": [
+          7.8,
+          0.45,
+          3.8
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          11,
+          19.65,
+          0
+        ],
+        "size": [
+          0.56,
+          0.58,
+          20
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "at": [
+          7,
+          18.55,
+          0
+        ],
+        "size": [
+          2.34,
+          1.11,
+          4.31
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          40.805,
+          0
+        ],
+        "size": [
+          0.9575999999999999,
+          0.5963999999999999,
+          0.9575999999999999
+        ],
+        "color": "#6d7e87",
+        "name": "Base casting"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          5.61,
+          0
+        ],
+        "size": [
+          31.9,
+          1.8183,
+          31.9
+        ],
+        "color": "#352840",
+        "name": "Banded rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          6.6627,
+          0
+        ],
+        "size": [
+          32.506099999999996,
+          0.8932,
+          32.506099999999996
+        ],
+        "color": "#55f7ef",
+        "name": "Banded rim"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          4.015000000000001,
+          15.184399999999998
+        ],
+        "size": [
+          2.4562999999999997,
+          3.1262,
+          2.1373
+        ],
+        "color": "#55f7ef",
+        "name": "Dentils"
+      },
+      {
+        "type": "box",
+        "repeat": 14,
+        "radial": true,
+        "at": [
+          0,
+          4.44,
+          14.163900000000002
+        ],
+        "size": [
+          1.6378200000000003,
+          6.74,
+          1.2132
+        ],
+        "color": "#31273e",
+        "name": "Binding"
+      },
+      {
+        "type": "box",
+        "repeat": 14,
+        "radial": true,
+        "at": [
+          0,
+          4.44,
+          14.770500000000002
+        ],
+        "size": [
+          0.8007120000000001,
+          5.6616,
+          0.23050800000000002
+        ],
+        "color": "#32ebff",
+        "name": "Binding"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.2722000000000007,
+          0
+        ],
+        "size": [
+          31.43056,
+          0.9220320000000001,
+          31.43056
+        ],
+        "color": "#31273e",
+        "name": "Collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          7.6078,
+          0
+        ],
+        "size": [
+          31.43056,
+          0.6672600000000001,
+          31.43056
+        ],
+        "color": "#32ebff",
+        "name": "Collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          9.682,
+          0
+        ],
+        "size": [
+          33.92,
+          1.96,
+          33.92
+        ],
+        "color": "#32ebff",
+        "name": "Collar"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Lunar Solar Observatory",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#f1f5f8",
+      "#53ecff",
+      "#2239a4"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            4,
+            0
+          ],
+          "size": [
+            31,
+            8,
+            31
+          ],
+          "color": "#869ba5"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            10,
+            0
+          ],
+          "size": [
+            33,
+            5,
+            33
+          ],
+          "color": "#243049"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            8.35,
+            0
+          ],
+          "size": [
+            33.2,
+            0.51,
+            33.2
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            12.8,
+            0
+          ],
+          "size": [
+            34,
+            1.15,
+            34
+          ],
+          "color": "#f1f5f8"
+        },
+        {
+          "type": "box",
+          "repeat": 10,
+          "radial": true,
+          "at": [
+            0,
+            4.35,
+            15
+          ],
+          "size": [
+            3,
+            7.44,
+            2
+          ],
+          "color": "#305d87"
+        },
+        {
+          "type": "box",
+          "repeat": 10,
+          "radial": true,
+          "at": [
+            0,
+            0.57,
+            15
+          ],
+          "size": [
+            3.54,
+            0.766,
+            2.117
+          ],
+          "color": "#f1f5f8"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            24,
+            0
+          ],
+          "size": [
+            14,
+            22,
+            14
+          ],
+          "color": 0
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            36,
+            0
+          ],
+          "size": [
+            23,
+            6,
+            23
+          ],
+          "color": "#243049"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            36,
+            0
+          ],
+          "size": [
+            23.5,
+            2.1,
+            23.5
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            39.7,
+            0
+          ],
+          "size": [
+            25,
+            1.5,
+            25
+          ],
+          "color": 0
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            47,
+            0
+          ],
+          "size": [
+            0.84,
+            15,
+            0.84
+          ],
+          "color": "#869ba5"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            55,
+            0
+          ],
+          "size": [
+            1.55,
+            1.63,
+            1.55
+          ],
+          "color": "#ffb63d"
+        },
+        {
+          "type": "box",
+          "repeat": 5,
+          "step": [
+            0,
+            0,
+            4
+          ],
+          "roll": -0.34,
+          "at": [
+            -11,
+            20,
+            -8
+          ],
+          "size": [
+            7.8,
+            0.45,
+            3.8
+          ],
+          "color": 2
+        },
+        {
+          "type": "box",
+          "at": [
+            -11,
+            19.65,
+            0
+          ],
+          "size": [
+            0.56,
+            0.58,
+            20
+          ],
+          "color": "#869ba5"
+        },
+        {
+          "type": "box",
+          "at": [
+            -7,
+            18.55,
+            0
+          ],
+          "size": [
+            2.34,
+            1.11,
+            4.31
+          ],
+          "color": "#869ba5"
+        },
+        {
+          "type": "box",
+          "repeat": 5,
+          "step": [
+            0,
+            0,
+            4
+          ],
+          "roll": 0.34,
+          "at": [
+            11,
+            20,
+            -8
+          ],
+          "size": [
+            7.8,
+            0.45,
+            3.8
+          ],
+          "color": 2
+        },
+        {
+          "type": "box",
+          "at": [
+            11,
+            19.65,
+            0
+          ],
+          "size": [
+            0.56,
+            0.58,
+            20
+          ],
+          "color": "#869ba5"
+        },
+        {
+          "type": "box",
+          "at": [
+            7,
+            18.55,
+            0
+          ],
+          "size": [
+            2.34,
+            1.11,
+            4.31
+          ],
+          "color": "#869ba5"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Lunar Solar Observatory",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#f1f5f8",
+        "#53ecff",
+        "#2239a4"
+      ]
+    }
+  }
+}

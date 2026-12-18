@@ -1,0 +1,70 @@
+{
+  "id": "3c135898-5f85-48fc-94d9-1941f5d4ab79",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.05,
+          0
+        ],
+        "size": [
+          1.99,
+          0.1,
+          1.99
+        ],
+        "color": "#e0b597",
+        "id": "base",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji tile",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e53629",
+      "#322745",
+      "#ffbb36"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.05,
+            0
+          ],
+          "size": [
+            1.99,
+            0.1,
+            1.99
+          ],
+          "color": "#cfaf94",
+          "id": "base"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Momiji tile",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#b72f25",
+        "#1c253a",
+        "#efa949"
+      ]
+    }
+  }
+}

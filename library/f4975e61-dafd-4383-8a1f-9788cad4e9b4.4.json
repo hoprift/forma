@@ -1,0 +1,387 @@
+{
+  "id": "f4975e61-dafd-4383-8a1f-9788cad4e9b4",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          21,
+          0,
+          0
+        ],
+        "at": [
+          -10.5,
+          4,
+          0
+        ],
+        "size": [
+          1,
+          8,
+          2
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          8,
+          0
+        ],
+        "size": [
+          22,
+          1.5,
+          2
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          10,
+          0
+        ],
+        "size": [
+          26,
+          1,
+          7
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9,
+          0
+        ],
+        "size": [
+          22,
+          0.59,
+          0.9
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          10,
+          0,
+          0
+        ],
+        "at": [
+          -5,
+          9.34,
+          0
+        ],
+        "size": [
+          1,
+          0.36,
+          6
+        ],
+        "color": "#f1f5f8",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          21,
+          0,
+          0
+        ],
+        "at": [
+          -10.5,
+          4,
+          1.03
+        ],
+        "size": [
+          0.37,
+          5.9,
+          0.13
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          2,
+          0,
+          0
+        ],
+        "at": [
+          -8,
+          7.97,
+          1
+        ],
+        "size": [
+          0.83,
+          0.57,
+          0.23
+        ],
+        "color": "#172531"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 9,
+        "step": [
+          2,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -8,
+          7.97,
+          1.16
+        ],
+        "size": [
+          0.32,
+          0.1216,
+          0.32
+        ],
+        "color": "#cfdbd8"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          21,
+          0,
+          0
+        ],
+        "at": [
+          -10.5,
+          0.5,
+          0
+        ],
+        "size": [
+          1.52,
+          1,
+          2.31
+        ],
+        "color": "#172531",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          21,
+          0,
+          0
+        ],
+        "at": [
+          -10.5,
+          1,
+          0
+        ],
+        "size": [
+          1.64,
+          0.19,
+          2.43
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          21,
+          0,
+          0
+        ],
+        "mirror": false,
+        "at": [
+          -10.5,
+          0.7679999999999998,
+          0
+        ],
+        "size": [
+          1.36,
+          0.624,
+          2.72
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          21,
+          0,
+          0
+        ],
+        "mirror": false,
+        "at": [
+          -10.5,
+          7.232,
+          0
+        ],
+        "size": [
+          1.36,
+          0.624,
+          2.72
+        ],
+        "color": 2,
+        "name": "Capital"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.686,
+          3.444
+        ],
+        "size": [
+          26.312,
+          0.2508,
+          0.29733000000000004
+        ],
+        "color": "#2d3745",
+        "name": "Front lip"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          10.379,
+          3.465
+        ],
+        "size": [
+          26.493999999999996,
+          0.19305,
+          0.26169000000000003
+        ],
+        "color": "#ffc857",
+        "name": "Bright inlay"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          11.049999999999999,
+          10,
+          3.521
+        ],
+        "size": [
+          0.48576,
+          1.061,
+          0.41052
+        ],
+        "color": 2,
+        "name": "Mount",
+        "finish": "chamfer",
+        "mirrorOffset": 0
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          11.049999999999999,
+          10,
+          3.73352
+        ],
+        "size": [
+          0.23859,
+          0.23859,
+          0.10593000000000001
+        ],
+        "color": "#442941",
+        "name": "Pin",
+        "mirrorOffset": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.529,
+          0.984
+        ],
+        "size": [
+          22.264,
+          0.3762,
+          0.44599500000000003
+        ],
+        "color": "#394092",
+        "name": "Front lip"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          8.5685,
+          0.99
+        ],
+        "size": [
+          22.418,
+          0.28957499999999997,
+          0.392535
+        ],
+        "color": "#ffc857",
+        "name": "Bright inlay"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          9.35,
+          8,
+          1.006
+        ],
+        "size": [
+          0.72864,
+          1.5915,
+          0.61578
+        ],
+        "color": 2,
+        "name": "Mount",
+        "finish": "chamfer",
+        "mirrorOffset": 0
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          9.35,
+          8,
+          1.32478
+        ],
+        "size": [
+          0.357885,
+          0.357885,
+          0.158895
+        ],
+        "color": "#442941",
+        "name": "Pin",
+        "mirrorOffset": 0
+      }
+    ],
+    "kind": "assembly",
+    "name": "Factory Paint Curtain Gate",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#5c68ec",
+      "#495970",
+      "#87fbff"
+    ]
+  }
+}

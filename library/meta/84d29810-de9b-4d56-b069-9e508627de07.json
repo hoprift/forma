@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "84d29810-de9b-4d56-b069-9e508627de07",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fähranleger mit zwei überdachten Wartezonen",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.345Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:08.218Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:55.179Z",
-  "updatedAt": "2026-12-18T20:58:36.355Z"
+  "updatedAt": "2026-12-18T21:47:08.227Z"
 }

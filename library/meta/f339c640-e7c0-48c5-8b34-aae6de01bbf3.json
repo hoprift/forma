@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f339c640-e7c0-48c5-8b34-aae6de01bbf3",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vorsatz für das Parkservice-Vordach mit seitlichen Flügeln.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:08.919Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:09.432Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:25.719Z",
-  "updatedAt": "2026-12-18T20:40:08.925Z"
+  "updatedAt": "2026-12-18T21:47:09.441Z"
 }

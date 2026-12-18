@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3e314980-6b79-4d57-9dfb-bf79f493ce8a",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Schmaler Durchgang mit Glockennische",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.813Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:10.299Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:54.937Z",
-  "updatedAt": "2026-12-18T20:40:07.820Z"
+  "updatedAt": "2026-12-18T21:15:10.306Z"
 }

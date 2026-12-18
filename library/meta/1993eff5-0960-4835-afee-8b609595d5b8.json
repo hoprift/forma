@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1993eff5-0960-4835-afee-8b609595d5b8",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kleine Leuchtbake mit Galerie",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.368Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:12.794Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:06.968Z",
-  "updatedAt": "2026-12-18T20:40:10.376Z"
+  "updatedAt": "2026-12-18T21:15:12.801Z"
 }

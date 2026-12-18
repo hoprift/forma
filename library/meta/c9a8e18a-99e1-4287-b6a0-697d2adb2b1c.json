@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c9a8e18a-99e1-4287-b6a0-697d2adb2b1c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Breiter Tafelberg mit drei Sedimentschichten.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.239Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.652Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:07.882Z",
-  "updatedAt": "2026-12-18T20:40:03.246Z"
+  "updatedAt": "2026-12-18T21:47:04.659Z"
 }

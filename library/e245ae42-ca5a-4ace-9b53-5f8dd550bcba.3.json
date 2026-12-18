@@ -1,0 +1,262 @@
+{
+  "id": "e245ae42-ca5a-4ace-9b53-5f8dd550bcba",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.74,
+          0
+        ],
+        "size": [
+          5,
+          1.48,
+          1.21
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.47,
+          0.51
+        ],
+        "size": [
+          5.05,
+          0.08,
+          0.23
+        ],
+        "color": "#fff0c8",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.88,
+          -1.2
+        ],
+        "size": [
+          5,
+          1.76,
+          1.21
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.75,
+          -0.69
+        ],
+        "size": [
+          5.05,
+          0.08,
+          0.23
+        ],
+        "color": "#fff0c8",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.02,
+          -2.4
+        ],
+        "size": [
+          5,
+          2.04,
+          1.21
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.03,
+          -1.89
+        ],
+        "size": [
+          5.05,
+          0.08,
+          0.23
+        ],
+        "color": "#fff0c8",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.16,
+          -3.6
+        ],
+        "size": [
+          5,
+          2.32,
+          1.21
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.31,
+          -3.09
+        ],
+        "size": [
+          5.05,
+          0.08,
+          0.23
+        ],
+        "color": "#fff0c8",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.3,
+          -4.8
+        ],
+        "size": [
+          5,
+          2.6,
+          1.21
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.59,
+          -4.29
+        ],
+        "size": [
+          5.05,
+          0.08,
+          0.23
+        ],
+        "color": "#fff0c8",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.25,
+          3.44,
+          -4.8
+        ],
+        "size": [
+          0.14,
+          1.74,
+          0.14
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          2.25,
+          2.76,
+          -4.8
+        ],
+        "size": [
+          0.32,
+          0.35,
+          0.32
+        ],
+        "color": 1
+      },
+      {
+        "type": "extrude",
+        "profile": [
+          [
+            -0.16,
+            -0.14
+          ],
+          [
+            0.16,
+            -0.14
+          ],
+          [
+            0.22,
+            -0.08
+          ],
+          [
+            0.22,
+            0.08
+          ],
+          [
+            0.16,
+            0.14
+          ],
+          [
+            -0.16,
+            0.14
+          ],
+          [
+            -0.22,
+            0.08
+          ],
+          [
+            -0.22,
+            -0.08
+          ]
+        ],
+        "at": [
+          2.25,
+          4.41,
+          -5.02
+        ],
+        "size": [
+          1,
+          1,
+          0.44
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          2.25,
+          4.6,
+          -4.8
+        ],
+        "size": [
+          0.51,
+          0.1,
+          0.51
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Rio Hillside Steps",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#d6b08e",
+      "#243049",
+      "#fff2d6"
+    ]
+  }
+}

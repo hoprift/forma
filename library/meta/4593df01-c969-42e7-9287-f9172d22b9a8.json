@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4593df01-c969-42e7-9287-f9172d22b9a8",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Überdachung mit geometrischem V-Signet",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:08.883Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:09.407Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:54.742Z",
-  "updatedAt": "2026-12-18T20:40:08.889Z"
+  "updatedAt": "2026-12-18T21:47:09.417Z"
 }

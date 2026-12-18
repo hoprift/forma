@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "56bfc106-d411-45a4-8867-adca29387b4c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "17-m-Rollbahn mit 15 Walzen. Pakete separat platzieren.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.660Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:05.065Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:09.116Z",
-  "updatedAt": "2026-12-18T20:40:03.668Z"
+  "updatedAt": "2026-12-18T21:47:05.073Z"
 }

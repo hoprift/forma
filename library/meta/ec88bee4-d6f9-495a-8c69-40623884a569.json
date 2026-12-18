@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ec88bee4-d6f9-495a-8c69-40623884a569",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "8-m-Fachwerk für den Straßenrand.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.547Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.070Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:05.376Z",
-  "updatedAt": "2026-12-18T20:40:02.553Z"
+  "updatedAt": "2026-12-18T21:47:04.082Z"
 }

@@ -1,0 +1,282 @@
+{
+  "id": "869e43a3-51b2-4112-a1cd-98adf9e33caa",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          5,
+          1.5,
+          8
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.3,
+          0
+        ],
+        "size": [
+          3.1,
+          10.6,
+          3.1
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          10.7,
+          0
+        ],
+        "size": [
+          5,
+          1.9,
+          8
+        ],
+        "color": "#589734",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.603,
+          0
+        ],
+        "size": [
+          5.25,
+          0.573,
+          6.996
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.46,
+          0
+        ],
+        "size": [
+          4.6,
+          0.66,
+          4.6
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          8.2,
+          0
+        ],
+        "size": [
+          4.6,
+          0.66,
+          4.6
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.2,
+          0
+        ],
+        "size": [
+          4.6,
+          0.66,
+          4.6
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          4.78,
+          1.55
+        ],
+        "size": [
+          1.719,
+          5.651,
+          0.227
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "roll": 0.7854,
+        "at": [
+          0,
+          5.04,
+          1.69
+        ],
+        "size": [
+          1.17,
+          1.17,
+          0.216
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.75,
+          4
+        ],
+        "size": [
+          4.905,
+          0.6166666666666667,
+          0.23333333333333336
+        ],
+        "color": "#352840",
+        "name": "Apron",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.9366666666666666,
+          4.118333333333333
+        ],
+        "size": [
+          4.765,
+          0.10833333333333334,
+          0.07166666666666667
+        ],
+        "color": "#ffc14e",
+        "name": "Rail",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0.8800000000000001,
+          0,
+          0
+        ],
+        "at": [
+          -2.2,
+          0.6783333333333333,
+          4.116666666666666
+        ],
+        "size": [
+          0.2833333333333334,
+          0.1875,
+          0.08583333333333333
+        ],
+        "color": "#fff6d5",
+        "name": "Lights"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.3,
+          0
+        ],
+        "size": [
+          3.782,
+          8.745,
+          3.3945
+        ],
+        "color": "#31273e",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -1.488,
+          5.3,
+          0
+        ],
+        "size": [
+          0.5456,
+          7.9394,
+          3.5433000000000003
+        ],
+        "color": "#ffbc34",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          1.488,
+          5.3,
+          0
+        ],
+        "size": [
+          0.5456,
+          7.9394,
+          3.5433000000000003
+        ],
+        "color": "#ffbc34",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          1.166,
+          0
+        ],
+        "at": [
+          0,
+          2.9468,
+          1.7174000000000003
+        ],
+        "size": [
+          2.108,
+          0.424,
+          0.2604
+        ],
+        "color": "#653047",
+        "name": "Binding"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Angkor Processional Pier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#7a6045",
+      "#b68554",
+      "#ffb63d"
+    ]
+  }
+}

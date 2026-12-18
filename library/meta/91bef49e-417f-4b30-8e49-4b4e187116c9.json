@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "91bef49e-417f-4b30-8e49-4b4e187116c9",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-22",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "3,7 Meter langes Rumpfmodul unter der Fahrbahn, ohne Reling.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.247Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.528Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:09:36.163Z",
-  "updatedAt": "2026-12-18T20:40:10.254Z"
+  "updatedAt": "2026-12-18T21:47:10.535Z"
 }

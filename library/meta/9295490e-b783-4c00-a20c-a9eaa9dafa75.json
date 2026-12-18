@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9295490e-b783-4c00-a20c-a9eaa9dafa75",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein Wagen mit Seitenfenstern",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.855Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:09.023Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:09.766Z",
-  "updatedAt": "2026-12-18T20:58:36.864Z"
+  "updatedAt": "2026-12-18T21:47:09.031Z"
 }

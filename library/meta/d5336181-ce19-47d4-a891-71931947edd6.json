@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d5336181-ce19-47d4-a891-71931947edd6",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "sh-frostwerk"
   ],
@@ -10,9 +10,9 @@
   "favorite": false,
   "status": "Approved",
   "alias": "sh-frost-tower",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:58:39.984Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:19.117Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T22:12:20.062Z",
-  "updatedAt": "2026-12-18T20:58:39.993Z"
+  "updatedAt": "2026-12-18T21:15:19.123Z"
 }

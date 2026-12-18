@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3cffcc40-0727-48f4-949d-61c246f31f11",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Neun Meter hoher Warenblock auf der Aufschüttung.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.995Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:05.189Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:22.788Z",
-  "updatedAt": "2026-12-18T20:58:35.005Z"
+  "updatedAt": "2026-12-18T21:47:05.197Z"
 }

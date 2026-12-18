@@ -1,0 +1,470 @@
+{
+  "id": "bf3be074-5156-447a-b607-98fd3df0f080",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.22,
+        "at": [
+          0,
+          0.66,
+          0
+        ],
+        "size": [
+          1.99,
+          0.84,
+          4.55
+        ],
+        "color": "#fff6d8",
+        "name": "Cab",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.26,
+        "at": [
+          0,
+          1.14,
+          -0.27
+        ],
+        "size": [
+          1.8,
+          0.85,
+          2.96
+        ],
+        "color": "#1b5672",
+        "name": "Glazing",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.07,
+        "at": [
+          0,
+          1.54,
+          -0.27
+        ],
+        "size": [
+          1.71,
+          0.16,
+          2.48
+        ],
+        "color": "#fff6d8",
+        "name": "Roof",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.9,
+          1.27,
+          -0.32
+        ],
+        "size": [
+          0.04,
+          0.56,
+          0.11
+        ],
+        "color": "#fff6d8",
+        "name": "Pillar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 11,
+        "step": [
+          0,
+          0,
+          0.36
+        ],
+        "mirror": true,
+        "at": [
+          0.991,
+          0.85,
+          -1.8
+        ],
+        "size": [
+          0.04,
+          0.14,
+          0.18
+        ],
+        "color": "#132e48",
+        "name": "Checker band"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.73,
+          0
+        ],
+        "size": [
+          0.68,
+          0.22,
+          0.29
+        ],
+        "color": "#ffbe3b",
+        "name": "Roof sign",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.61,
+          0.71,
+          2.26
+        ],
+        "size": [
+          0.46,
+          0.21,
+          0.08
+        ],
+        "color": "#ffbe3b",
+        "name": "Lamp",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.65,
+          0.71,
+          -2.26
+        ],
+        "size": [
+          0.46,
+          0.24,
+          0.08
+        ],
+        "color": "#dd4a38",
+        "name": "Brake light",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.65,
+          2.28
+        ],
+        "size": [
+          0.72,
+          0.26,
+          0.05
+        ],
+        "color": "#132e48",
+        "name": "Grille",
+        "finish": "glass"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          0.92,
+          0.35,
+          -1.46
+        ],
+        "size": [
+          0.7,
+          0.3,
+          0.7
+        ],
+        "color": "#132e48",
+        "name": "Tyre",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.09,
+          0.35,
+          -1.46
+        ],
+        "size": [
+          0.39,
+          0.03,
+          0.39
+        ],
+        "color": "#abcbd3",
+        "name": "Hub",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          0.92,
+          0.35,
+          1.46
+        ],
+        "size": [
+          0.7,
+          0.3,
+          0.7
+        ],
+        "color": "#132e48",
+        "name": "Tyre",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.09,
+          0.35,
+          1.46
+        ],
+        "size": [
+          0.39,
+          0.03,
+          0.39
+        ],
+        "color": "#abcbd3",
+        "name": "Hub",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.92
+        ],
+        "mirror": true,
+        "pitch": 0,
+        "at": [
+          1.1,
+          0.35,
+          1.46
+        ],
+        "size": [
+          0.045,
+          0.33249999999999996,
+          0.04025
+        ],
+        "color": "#fff4d7",
+        "name": "Alloy spoke"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.92
+        ],
+        "mirror": true,
+        "pitch": 1.0471975511965976,
+        "at": [
+          1.1,
+          0.35,
+          1.46
+        ],
+        "size": [
+          0.045,
+          0.33249999999999996,
+          0.04025
+        ],
+        "color": "#fff4d7",
+        "name": "Alloy spoke"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.92
+        ],
+        "mirror": true,
+        "pitch": -1.0471975511965976,
+        "at": [
+          1.1,
+          0.35,
+          1.46
+        ],
+        "size": [
+          0.045,
+          0.33249999999999996,
+          0.04025
+        ],
+        "color": "#fff4d7",
+        "name": "Alloy spoke"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.92
+        ],
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.1260000000000001,
+          0.35,
+          1.46
+        ],
+        "size": [
+          0.1085,
+          0.054,
+          0.1085
+        ],
+        "color": "#ffba36",
+        "name": "Axle button",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.5184,
+          2.275
+        ],
+        "size": [
+          1.34325,
+          0.169,
+          0.145
+        ],
+        "color": "#182343",
+        "name": "Lower intake",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.459,
+          2.327
+        ],
+        "size": [
+          1.6815499999999999,
+          0.06,
+          0.139
+        ],
+        "color": "#adcae6",
+        "name": "Splitter",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.99102,
+          1.1600000000000001,
+          0.66885
+        ],
+        "size": [
+          0.301485,
+          0.194,
+          0.23
+        ],
+        "color": "#182343",
+        "name": "Side mirror",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.06465,
+          1.1600000000000001,
+          0.55685
+        ],
+        "size": [
+          0.148255,
+          0.114,
+          0.044
+        ],
+        "color": "#80e5ff",
+        "name": "Mirror insert",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.97908,
+          0.48924000000000006,
+          0
+        ],
+        "size": [
+          0.102,
+          0.116,
+          2.0732
+        ],
+        "color": "#adcae6",
+        "name": "Sill",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          1.103
+        ],
+        "mirror": true,
+        "at": [
+          0.988035,
+          0.9644400000000001,
+          -0.78
+        ],
+        "size": [
+          0.068,
+          0.064,
+          0.237
+        ],
+        "color": "#adcae6",
+        "name": "Door handle",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0.112,
+          0,
+          0
+        ],
+        "at": [
+          -0.28,
+          0.7419600000000001,
+          2.322
+        ],
+        "size": [
+          0.035,
+          0.152,
+          0.058
+        ],
+        "color": "#adcae6",
+        "name": "Radiator"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Taxi",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2761d976-cacf-4290-8d49-9d5ecd24a3ea",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fünf beleuchtete Felder mit mittlerem Akzent",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.382Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:06.432Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.380Z",
-  "updatedAt": "2026-12-18T20:40:05.389Z"
+  "updatedAt": "2026-12-18T21:47:06.439Z"
 }

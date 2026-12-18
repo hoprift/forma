@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e5007774-f6ff-41be-9153-8b242424c58a",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zugpferd des Heuwagens mit Geschirr, Kopf nach +X.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.393Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.134Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:04.715Z",
-  "updatedAt": "2026-12-18T20:40:11.398Z"
+  "updatedAt": "2026-12-18T21:47:11.141Z"
 }

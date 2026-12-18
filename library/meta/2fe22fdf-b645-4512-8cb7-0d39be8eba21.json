@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2fe22fdf-b645-4512-8cb7-0d39be8eba21",
-  "etag": 5,
+  "etag": 6,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fahrender Motorroller aus dem Streckenverkehr mit Fahrer, Maßstab 1,34, Front +Z.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:16.433Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:18.528Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:06.529Z",
-  "updatedAt": "2026-12-18T20:40:16.452Z"
+  "updatedAt": "2026-12-18T21:15:18.533Z"
 }

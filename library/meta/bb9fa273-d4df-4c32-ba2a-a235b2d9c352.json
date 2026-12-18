@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "bb9fa273-d4df-4c32-ba2a-a235b2d9c352",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Versetzte Türme mit zwei Brücken",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.327Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.844Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.554Z",
-  "updatedAt": "2026-12-18T20:40:15.333Z"
+  "updatedAt": "2026-12-18T21:47:13.850Z"
 }

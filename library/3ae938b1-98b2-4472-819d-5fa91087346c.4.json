@@ -1,0 +1,254 @@
+{
+  "id": "3ae938b1-98b2-4472-819d-5fa91087346c",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.45,
+          0.96,
+          0
+        ],
+        "size": [
+          0.34,
+          2.28,
+          0.34
+        ],
+        "color": 0,
+        "name": "Posts"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.75,
+          0
+        ],
+        "size": [
+          5.73,
+          0.29,
+          0.34
+        ],
+        "color": 2,
+        "name": "Cross beam",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.45,
+          1.76,
+          0
+        ],
+        "size": [
+          0.51,
+          0.4,
+          0.51
+        ],
+        "color": 1,
+        "name": "Lashing",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.45,
+          0.19164000000000003,
+          0
+        ],
+        "size": [
+          0.35428000000000004,
+          0.1292,
+          0.35428000000000004
+        ],
+        "color": "#56302a",
+        "name": "Joint",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.45,
+          0.19164000000000003,
+          0
+        ],
+        "size": [
+          0.35802,
+          0.052972,
+          0.35802
+        ],
+        "color": "#f59e43",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.45,
+          1.72836,
+          0
+        ],
+        "size": [
+          0.35428000000000004,
+          0.1292,
+          0.35428000000000004
+        ],
+        "color": "#56302a",
+        "name": "Joint",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          2.45,
+          1.72836,
+          0
+        ],
+        "size": [
+          0.35802,
+          0.052972,
+          0.35802
+        ],
+        "color": "#f59e43",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0.8022000000000001,
+          0,
+          0
+        ],
+        "at": [
+          -2.4066,
+          1.72564,
+          -0.17068000000000003
+        ],
+        "size": [
+          0.69333,
+          0.14326,
+          0.01632
+        ],
+        "color": "#9c4a26",
+        "name": "Panels",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0.8022000000000001,
+          0,
+          0
+        ],
+        "at": [
+          -2.4066,
+          1.76363,
+          -0.17986000000000002
+        ],
+        "size": [
+          0.65895,
+          0.022039999999999997,
+          0.00442
+        ],
+        "color": "#ffb633",
+        "name": "Reflective trim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.64763,
+          -0.17136
+        ],
+        "size": [
+          5.54091,
+          0.02349,
+          0.01088
+        ],
+        "color": "#fff0d6",
+        "name": "Toe plate"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0.8022000000000001,
+          0,
+          0
+        ],
+        "at": [
+          -2.4066,
+          1.72564,
+          0.17068000000000003
+        ],
+        "size": [
+          0.69333,
+          0.14326,
+          0.01632
+        ],
+        "color": "#9c4a26",
+        "name": "Panels",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0.8022000000000001,
+          0,
+          0
+        ],
+        "at": [
+          -2.4066,
+          1.76363,
+          0.17986000000000002
+        ],
+        "size": [
+          0.65895,
+          0.022039999999999997,
+          0.00442
+        ],
+        "color": "#ffb633",
+        "name": "Reflective trim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.64763,
+          0.17136
+        ],
+        "size": [
+          5.54091,
+          0.02349,
+          0.01088
+        ],
+        "color": "#fff0d6",
+        "name": "Toe plate"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Mesa Hitching Rail",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#79412a",
+      "#ffe09b",
+      "#542923"
+    ]
+  }
+}

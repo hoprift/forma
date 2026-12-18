@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b1cee556-ea8d-439b-8c08-25049574251c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Geflügeltes Mittelrelief für die Stirnwand, freigestellt.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.821Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.821Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:05.125Z",
-  "updatedAt": "2026-12-18T20:40:13.827Z"
+  "updatedAt": "2026-12-18T21:47:12.829Z"
 }

@@ -1,0 +1,758 @@
+{
+  "id": "2e6afc15-8004-4c69-b6c7-3e471eb0b2d9",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.095,
+          0
+        ],
+        "size": [
+          2.24,
+          0.19,
+          1.22
+        ],
+        "color": 1,
+        "id": "plinth",
+        "finish": "chamfer"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.126,
+        "at": [
+          0,
+          0.7,
+          0
+        ],
+        "size": [
+          2.12,
+          1.017,
+          1.13
+        ],
+        "color": "#ed592d",
+        "id": "block",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.985,
+          0.72,
+          0
+        ],
+        "size": [
+          0.138,
+          1.19,
+          1.214
+        ],
+        "color": 1,
+        "id": "guard",
+        "finish": "chamfer"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.068,
+        "at": [
+          0,
+          1.24,
+          0
+        ],
+        "size": [
+          2.26,
+          0.14,
+          1.23
+        ],
+        "color": 1,
+        "id": "lid",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.34,
+          0
+        ],
+        "size": [
+          2.19,
+          0.06,
+          1.2
+        ],
+        "color": 2,
+        "id": "snow"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.35,
+          0.69,
+          0
+        ],
+        "size": [
+          0.95,
+          0.8,
+          1.16
+        ],
+        "color": 1,
+        "id": "radiator",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0,
+          0.097,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          -0.35,
+          0.39,
+          0.598
+        ],
+        "size": [
+          0.82,
+          0.054,
+          0.05
+        ],
+        "color": "#425978",
+        "id": "ribs",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.535,
+          0.72,
+          0
+        ],
+        "size": [
+          0.59,
+          0.67,
+          1.18
+        ],
+        "color": 1,
+        "id": "console",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.535,
+          0.857,
+          0
+        ],
+        "size": [
+          0.41,
+          0.25,
+          1.194
+        ],
+        "color": "#69ffee",
+        "id": "lcd",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0.134,
+          0,
+          0
+        ],
+        "at": [
+          0.4,
+          0.56,
+          0
+        ],
+        "size": [
+          0.09,
+          0.09,
+          1.21
+        ],
+        "color": 0,
+        "id": "button"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.64,
+          1.42,
+          0
+        ],
+        "size": [
+          0.428,
+          0.23,
+          0.428
+        ],
+        "color": "#415873",
+        "id": "collar",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.64,
+          1.7,
+          0
+        ],
+        "size": [
+          0.272,
+          0.53,
+          0.272
+        ],
+        "color": 1,
+        "id": "stack",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.64,
+          1.948,
+          0
+        ],
+        "size": [
+          0.33,
+          0.09,
+          0.33
+        ],
+        "color": "#516077",
+        "id": "lip"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.64,
+          1.99,
+          0
+        ],
+        "size": [
+          0.24,
+          0.02,
+          0.24
+        ],
+        "color": "#131b2b",
+        "id": "bore"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.64,
+          1.403,
+          0
+        ],
+        "size": [
+          0.45,
+          0.14,
+          0.45
+        ],
+        "color": "#9db9ca",
+        "name": "Exhaust guard"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -1.064
+        ],
+        "mirror": true,
+        "at": [
+          0.986,
+          0.24,
+          0.532
+        ],
+        "size": [
+          0.276,
+          0.226,
+          0.223
+        ],
+        "color": "#485e82",
+        "name": "Guard shoe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -1.294
+        ],
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.986,
+          0.24,
+          0.647
+        ],
+        "size": [
+          0.097,
+          0.055,
+          0.097
+        ],
+        "color": "#7b97b8",
+        "name": "Bolt"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -1.064
+        ],
+        "mirror": true,
+        "at": [
+          0.986,
+          1.107,
+          0.532
+        ],
+        "size": [
+          0.276,
+          0.226,
+          0.223
+        ],
+        "color": "#485e82",
+        "name": "Guard shoe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -1.294
+        ],
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.986,
+          1.107,
+          0.647
+        ],
+        "size": [
+          0.097,
+          0.055,
+          0.097
+        ],
+        "color": "#7b97b8",
+        "name": "Bolt"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.35,
+          0.686,
+          0
+        ],
+        "size": [
+          0.071,
+          0.803,
+          1.266
+        ],
+        "color": "#7b97b8",
+        "name": "Radiator brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.526,
+          0.861,
+          0
+        ],
+        "size": [
+          0.351,
+          0.068,
+          1.21
+        ],
+        "color": "#192740",
+        "name": "Meter",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0.074,
+          0,
+          0
+        ],
+        "at": [
+          0.423,
+          0.862,
+          0
+        ],
+        "size": [
+          0.049,
+          0.057,
+          1.219
+        ],
+        "color": "#a4f5ff",
+        "name": "Charge bars"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.64,
+          1.706,
+          0
+        ],
+        "size": [
+          0.336,
+          0.229,
+          0.336
+        ],
+        "color": "#fb4d30",
+        "name": "Heat shield",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          0.055,
+          0
+        ],
+        "at": [
+          -0.64,
+          1.655,
+          0
+        ],
+        "size": [
+          0.35,
+          0.025,
+          0.35
+        ],
+        "color": "#192740",
+        "name": "Vent slits"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0.611,
+          0,
+          0
+        ],
+        "at": [
+          0.196,
+          1.468,
+          0
+        ],
+        "size": [
+          0.119,
+          0.303,
+          0.179
+        ],
+        "color": "#485e82",
+        "name": "Carry sockets",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.501,
+          1.623,
+          0
+        ],
+        "size": [
+          0.789,
+          0.124,
+          0.166
+        ],
+        "color": "#ffb135",
+        "name": "Carry rail",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0,
+          0.158,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          1.061,
+          0.446,
+          0
+        ],
+        "size": [
+          0.067,
+          0.084,
+          0.775
+        ],
+        "color": "#192740",
+        "name": "End vents",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk generator",
+    "width": 1,
+    "height": 1,
+    "depth": 0.926,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffac19",
+      "#1e2d4d",
+      "#e4f2fd"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.095,
+            0
+          ],
+          "size": [
+            2.24,
+            0.19,
+            1.22
+          ],
+          "color": 1,
+          "id": "plinth"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.7,
+            0
+          ],
+          "size": [
+            2.12,
+            1.017,
+            1.13
+          ],
+          "color": "#ed592d",
+          "id": "block"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0.985,
+            0.72,
+            0
+          ],
+          "size": [
+            0.138,
+            1.19,
+            1.214
+          ],
+          "color": 1,
+          "id": "guard"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.24,
+            0
+          ],
+          "size": [
+            2.26,
+            0.14,
+            1.23
+          ],
+          "color": 1,
+          "id": "lid"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.34,
+            0
+          ],
+          "size": [
+            2.19,
+            0.06,
+            1.2
+          ],
+          "color": 2,
+          "id": "snow"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.35,
+            0.69,
+            0
+          ],
+          "size": [
+            0.95,
+            0.8,
+            1.16
+          ],
+          "color": 1,
+          "id": "radiator"
+        },
+        {
+          "type": "box",
+          "repeat": 7,
+          "step": [
+            0,
+            0.097,
+            0
+          ],
+          "mirror": true,
+          "at": [
+            -0.35,
+            0.39,
+            0.598
+          ],
+          "size": [
+            0.82,
+            0.054,
+            0.05
+          ],
+          "color": "#425978",
+          "id": "ribs",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.535,
+            0.72,
+            0
+          ],
+          "size": [
+            0.59,
+            0.67,
+            1.18
+          ],
+          "color": 1,
+          "id": "console"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.535,
+            0.857,
+            0
+          ],
+          "size": [
+            0.41,
+            0.25,
+            1.194
+          ],
+          "color": "#69ffee",
+          "id": "lcd"
+        },
+        {
+          "type": "box",
+          "repeat": 3,
+          "step": [
+            0.134,
+            0,
+            0
+          ],
+          "at": [
+            0.4,
+            0.56,
+            0
+          ],
+          "size": [
+            0.09,
+            0.09,
+            1.21
+          ],
+          "color": 0,
+          "id": "button"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.64,
+            1.42,
+            0
+          ],
+          "size": [
+            0.428,
+            0.23,
+            0.428
+          ],
+          "color": "#415873",
+          "id": "collar"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.64,
+            1.7,
+            0
+          ],
+          "size": [
+            0.272,
+            0.53,
+            0.272
+          ],
+          "color": 1,
+          "id": "stack"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.64,
+            1.948,
+            0
+          ],
+          "size": [
+            0.33,
+            0.09,
+            0.33
+          ],
+          "color": "#516077",
+          "id": "lip"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.64,
+            1.99,
+            0
+          ],
+          "size": [
+            0.24,
+            0.02,
+            0.24
+          ],
+          "color": "#131b2b",
+          "id": "bore"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk generator",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#ffac19",
+        "#14253c",
+        "#e4f2fd"
+      ]
+    }
+  }
+}

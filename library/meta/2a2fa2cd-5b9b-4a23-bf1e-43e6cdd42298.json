@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Beispielhöhe 32 m bis zum Querträger, Kabel separat.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:19:34.689Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:18.209Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:50:00.113Z",
-  "updatedAt": "2026-12-18T20:19:36.476Z"
+  "updatedAt": "2026-12-18T21:15:18.214Z"
 }

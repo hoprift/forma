@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "de6f3c96-3972-4e3c-b91d-e3b0dafce81b",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Oberbau eines Brückenkopfs",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:04.507Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:05.829Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:40.726Z",
-  "updatedAt": "2026-12-18T20:40:04.514Z"
+  "updatedAt": "2026-12-18T21:47:05.837Z"
 }

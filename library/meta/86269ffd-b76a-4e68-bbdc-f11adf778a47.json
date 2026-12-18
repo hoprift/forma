@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "86269ffd-b76a-4e68-bbdc-f11adf778a47",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Dreiteilige Felsgruppe mit Geröll",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.999Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:05.812Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:24.686Z",
-  "updatedAt": "2026-12-18T20:40:03.006Z"
+  "updatedAt": "2026-12-18T21:15:05.818Z"
 }

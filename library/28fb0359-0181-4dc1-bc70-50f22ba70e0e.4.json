@@ -1,0 +1,236 @@
+{
+  "id": "28fb0359-0181-4dc1-bc70-50f22ba70e0e",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "extrude",
+        "profile": [
+          [
+            -3.07,
+            -1
+          ],
+          [
+            3.07,
+            -1
+          ],
+          [
+            3.5,
+            -0.57
+          ],
+          [
+            3.5,
+            0.57
+          ],
+          [
+            3.07,
+            1
+          ],
+          [
+            -3.07,
+            1
+          ],
+          [
+            -3.5,
+            0.57
+          ],
+          [
+            -3.5,
+            -0.57
+          ]
+        ],
+        "at": [
+          0,
+          1,
+          -10
+        ],
+        "size": [
+          1,
+          1,
+          20
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          7,
+          0,
+          0
+        ],
+        "at": [
+          -3.5,
+          1.09,
+          0
+        ],
+        "size": [
+          0.18,
+          0.31,
+          20
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.15,
+          0
+        ],
+        "size": [
+          2.12,
+          0.39,
+          20
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.4,
+          0
+        ],
+        "size": [
+          1.63,
+          0.19,
+          20
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "step": [
+          0,
+          0,
+          2
+        ],
+        "at": [
+          -2.64,
+          1.99,
+          -9
+        ],
+        "size": [
+          0.61,
+          0.09,
+          0.19
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "step": [
+          0,
+          0,
+          2
+        ],
+        "at": [
+          2.64,
+          1.99,
+          -9
+        ],
+        "size": [
+          0.61,
+          0.09,
+          0.19
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.55,
+          1.04,
+          0
+        ],
+        "size": [
+          0.115,
+          0.174,
+          19.92
+        ],
+        "color": "#ff4d83",
+        "name": "Side rail",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.1,
+          2.19,
+          0
+        ],
+        "size": [
+          0.187,
+          0.289,
+          19.97
+        ],
+        "color": "#ef3475",
+        "name": "Copper busbar"
+      },
+      {
+        "type": "box",
+        "repeat": 14,
+        "step": [
+          0,
+          0,
+          1.43
+        ],
+        "at": [
+          0,
+          1.991,
+          -9.31
+        ],
+        "size": [
+          5.98,
+          0.12,
+          0.513
+        ],
+        "color": "#536281",
+        "name": "Sleepers"
+      },
+      {
+        "type": "box",
+        "repeat": 14,
+        "step": [
+          0,
+          0,
+          1.43
+        ],
+        "mirror": true,
+        "at": [
+          2.27,
+          2.049,
+          -9.31
+        ],
+        "size": [
+          0.92,
+          0.075,
+          0.254
+        ],
+        "color": "#27e2ff",
+        "name": "Guide light"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Strip Monorail Deck",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#62567c",
+      "#161233",
+      "#6cfbff"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f39ceb6a-6197-41b7-bdf1-e56a0f1c347a",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Geschlossener Klappblock",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:39.183Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:14.110Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:39.436Z",
-  "updatedAt": "2026-12-18T20:58:39.192Z"
+  "updatedAt": "2026-12-18T21:47:14.117Z"
 }

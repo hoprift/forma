@@ -1,0 +1,205 @@
+{
+  "id": "0c027d9d-bbbc-4076-877d-46923b630c8c",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0.71,
+            0.43
+          ],
+          [
+            0.53,
+            0.48
+          ],
+          [
+            0.29,
+            0.78
+          ],
+          [
+            0.2,
+            0.8
+          ],
+          [
+            0.08,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": "#695887",
+        "id": "mountain",
+        "segments": 4
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0.8
+          ],
+          [
+            0.21,
+            0.8
+          ],
+          [
+            0.085,
+            1.01
+          ],
+          [
+            0,
+            1.01
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": "#ffe0eb",
+        "id": "snow",
+        "segments": 4
+      },
+      {
+        "type": "sphere",
+        "repeat": 3,
+        "radial": true,
+        "at": [
+          0.48,
+          0.228,
+          0
+        ],
+        "size": [
+          0.771,
+          0.481,
+          0.844
+        ],
+        "color": "#776397",
+        "name": "Ridgeline",
+        "finish": "rock"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji peak",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e53629",
+      "#322745",
+      "#ffbb36"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0.66,
+              0.43
+            ],
+            [
+              0.53,
+              0.48
+            ],
+            [
+              0.29,
+              0.78
+            ],
+            [
+              0.2,
+              0.8
+            ],
+            [
+              0.08,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "color": "#635070",
+          "id": "mountain",
+          "segments": 4
+        },
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              0,
+              0.8
+            ],
+            [
+              0.21,
+              0.8
+            ],
+            [
+              0.085,
+              1.01
+            ],
+            [
+              0,
+              1.01
+            ]
+          ],
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "color": "#ffd7bf",
+          "id": "snow",
+          "segments": 4
+        }
+      ],
+      "kind": "assembly",
+      "name": "Momiji peak",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#b72f25",
+        "#1c253a",
+        "#efa949"
+      ]
+    }
+  }
+}

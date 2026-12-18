@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "db0913b5-7a6b-466b-8e4b-fe4e544b2bc8",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Goldener Fußball auf einem Rundsockel",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.522Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:16.410Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:05.363Z",
-  "updatedAt": "2026-12-18T20:40:14.530Z"
+  "updatedAt": "2026-12-18T21:15:16.417Z"
 }

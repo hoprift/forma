@@ -1,0 +1,345 @@
+{
+  "id": "1274bb87-0944-4415-86f5-b99fb13c7754",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.1,
+          0
+        ],
+        "size": [
+          1.29,
+          0.2,
+          1.29
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.97,
+          0
+        ],
+        "size": [
+          0.724,
+          3.54,
+          0.724
+        ],
+        "color": 0,
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 12,
+        "radial": true,
+        "at": [
+          0,
+          1.98,
+          0.341
+        ],
+        "size": [
+          0.099,
+          2.96,
+          0.099
+        ],
+        "color": "#65bcb1"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.255,
+          0
+        ],
+        "size": [
+          1.21,
+          0.13,
+          1.21
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.375,
+          0
+        ],
+        "size": [
+          1.08,
+          0.12,
+          1.08
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.495,
+          0
+        ],
+        "size": [
+          0.943,
+          0.139,
+          0.943
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.595,
+          0
+        ],
+        "size": [
+          0.85,
+          0.069,
+          0.85
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": 0.785,
+        "at": [
+          0,
+          0.495,
+          0.472
+        ],
+        "size": [
+          0.086,
+          0.086,
+          0.035
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.695,
+          0
+        ],
+        "size": [
+          1.21,
+          0.13,
+          1.21
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.575,
+          0
+        ],
+        "size": [
+          1.08,
+          0.12,
+          1.08
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.455,
+          0
+        ],
+        "size": [
+          0.943,
+          0.139,
+          0.943
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.355,
+          0
+        ],
+        "size": [
+          0.85,
+          0.069,
+          0.85
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": 0.785,
+        "at": [
+          0,
+          3.455,
+          0.472
+        ],
+        "size": [
+          0.086,
+          0.086,
+          0.035
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.85,
+          0
+        ],
+        "size": [
+          1.34,
+          0.2,
+          1.34
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.5079800000000001,
+          0
+        ],
+        "size": [
+          0.8253599999999999,
+          0.39648,
+          0.8253599999999999
+        ],
+        "color": "#7db8ab",
+        "name": "Base casting"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.35,
+          0
+        ],
+        "size": [
+          0.829,
+          0.047252999999999996,
+          0.829
+        ],
+        "color": "#352840",
+        "name": "Banded rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.377357,
+          0
+        ],
+        "size": [
+          0.8447509999999999,
+          0.023212,
+          0.8447509999999999
+        ],
+        "color": "#ffc14e",
+        "name": "Banded rim"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          3.30855,
+          0.39460399999999995
+        ],
+        "size": [
+          0.063833,
+          0.081242,
+          0.055543
+        ],
+        "color": "#ffc14e",
+        "name": "Dentils"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.08,
+          0
+        ],
+        "size": [
+          0.754,
+          1.953,
+          0.754
+        ],
+        "color": "#32ebff",
+        "name": "Collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.003,
+          0
+        ],
+        "size": [
+          0.946,
+          0.162,
+          0.946
+        ],
+        "color": "#ffbc34",
+        "name": "Collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.146,
+          0
+        ],
+        "size": [
+          0.94,
+          0.18,
+          0.94
+        ],
+        "color": "#ffbc34",
+        "name": "Collar"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Atlantis Fluted Column",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#9ae1d1",
+      "#dda356",
+      "#fff2d6"
+    ]
+  }
+}

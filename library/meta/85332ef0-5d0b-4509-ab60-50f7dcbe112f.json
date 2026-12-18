@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "85332ef0-5d0b-4509-ab60-50f7dcbe112f",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Stationskörper auf festem Felssockel",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:39.126Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:13.950Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.394Z",
-  "updatedAt": "2026-12-18T20:58:39.137Z"
+  "updatedAt": "2026-12-18T21:47:13.957Z"
 }

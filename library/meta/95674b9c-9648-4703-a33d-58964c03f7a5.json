@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "95674b9c-9648-4703-a33d-58964c03f7a5",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Mast mit beleuchtetem Taxischild an der Haltespur.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.953Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:09.356Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:25.519Z",
-  "updatedAt": "2026-12-18T20:58:36.963Z"
+  "updatedAt": "2026-12-18T21:47:09.365Z"
 }

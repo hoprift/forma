@@ -1,0 +1,302 @@
+{
+  "id": "e1a955ab-77f5-451f-a1a0-260e3dad5277",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "size": [
+          2,
+          2,
+          2
+        ],
+        "color": 0,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "radial": true,
+        "at": [
+          0,
+          0.97,
+          0.94
+        ],
+        "size": [
+          0.85,
+          1.22,
+          0.84
+        ],
+        "color": 0
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "radial": true,
+        "at": [
+          0,
+          0.49,
+          0.91
+        ],
+        "size": [
+          0.68,
+          0.39,
+          0.61
+        ],
+        "color": 1
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.21,
+          1.86,
+          0.26
+        ],
+        "size": [
+          0.43,
+          0.22,
+          0.34
+        ],
+        "color": 2,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "radial": true,
+        "at": [
+          0,
+          1.38,
+          1.14
+        ],
+        "size": [
+          0.18,
+          0.17,
+          0.18
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          0.716,
+          0
+        ],
+        "size": [
+          2.044,
+          0.138,
+          2.044
+        ],
+        "color": "#442941",
+        "name": "Bright band"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          1.284,
+          0
+        ],
+        "size": [
+          2.044,
+          0.138,
+          2.044
+        ],
+        "color": "#ffc857",
+        "name": "Bright band"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0,
+          1.806,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#ffbe25",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.4737549133477334,
+          1.6520676974662076,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#fff0c8",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.7665515521338938,
+          1.2490676974662076,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#ffbe25",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.7665515521338939,
+          0.7509323025337924,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#fff0c8",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.47375491334773345,
+          0.34793230253379237,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#ffbe25",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          9.870653201127667e-17,
+          0.19399999999999995,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#fff0c8",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -0.4737549133477333,
+          0.34793230253379226,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#ffbe25",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -0.7665515521338938,
+          0.7509323025337923,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#fff0c8",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -0.7665515521338939,
+          1.2490676974662076,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#ffbe25",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -0.47375491334773356,
+          1.6520676974662076,
+          0.772
+        ],
+        "size": [
+          0.255502,
+          0.255502,
+          0.158782
+        ],
+        "color": "#fff0c8",
+        "name": "Bloom",
+        "mirrorAxis": "z"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Arcade Paint Splash",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff3199",
+      "#d3176e",
+      "#ffc9da"
+    ]
+  }
+}

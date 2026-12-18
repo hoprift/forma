@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "52447b6d-7974-4ede-ba14-c0e02ddbde20",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Treppenmodul mit Handläufen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.639Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.757Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.210Z",
-  "updatedAt": "2026-12-18T20:40:10.647Z"
+  "updatedAt": "2026-12-18T21:47:10.764Z"
 }

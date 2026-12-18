@@ -1,0 +1,361 @@
+{
+  "id": "5d847ff4-3e09-42b9-b1da-60728cde08d1",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3.44,
+            6
+          ],
+          [
+            3.04,
+            11
+          ],
+          [
+            2.48,
+            14
+          ],
+          [
+            1.6,
+            16
+          ],
+          [
+            0.73,
+            16.9
+          ],
+          [
+            0,
+            17
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": "#d47b43",
+        "name": "Earthen tower"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          5,
+          3.51
+        ],
+        "size": [
+          0.74,
+          0.32,
+          0.74
+        ],
+        "color": "#14334a",
+        "name": "Pigeon hole"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          4.51,
+          3.78
+        ],
+        "size": [
+          0.13,
+          1.43,
+          0.13
+        ],
+        "color": "#ffb633",
+        "name": "Perch"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          7.3,
+          3.35
+        ],
+        "size": [
+          0.74,
+          0.32,
+          0.74
+        ],
+        "color": "#14334a",
+        "name": "Pigeon hole"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          6.81,
+          3.62
+        ],
+        "size": [
+          0.13,
+          1.43,
+          0.13
+        ],
+        "color": "#ffb633",
+        "name": "Perch"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          9.6,
+          3.16
+        ],
+        "size": [
+          0.74,
+          0.32,
+          0.74
+        ],
+        "color": "#14334a",
+        "name": "Pigeon hole"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          9.11,
+          3.43
+        ],
+        "size": [
+          0.13,
+          1.43,
+          0.13
+        ],
+        "color": "#ffb633",
+        "name": "Perch"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          11.9,
+          2.87
+        ],
+        "size": [
+          0.74,
+          0.32,
+          0.74
+        ],
+        "color": "#14334a",
+        "name": "Pigeon hole"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          11.41,
+          3.14
+        ],
+        "size": [
+          0.13,
+          1.43,
+          0.13
+        ],
+        "color": "#ffb633",
+        "name": "Perch"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          14.2,
+          2.39
+        ],
+        "size": [
+          0.74,
+          0.32,
+          0.74
+        ],
+        "color": "#14334a",
+        "name": "Pigeon hole"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          13.709999999999999,
+          2.66
+        ],
+        "size": [
+          0.13,
+          1.43,
+          0.13
+        ],
+        "color": "#ffb633",
+        "name": "Perch"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.57,
+          0
+        ],
+        "size": [
+          7.54,
+          0.48,
+          7.54
+        ],
+        "color": "#fff5da",
+        "name": "Lime stripe",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          4.03,
+          0
+        ],
+        "size": [
+          7.44,
+          0.44,
+          7.44
+        ],
+        "color": "#0ea5a4",
+        "name": "Painted band",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.51,
+          3.84
+        ],
+        "size": [
+          1.75,
+          3.02,
+          0.32
+        ],
+        "color": "#794634",
+        "name": "Entry",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.2,
+          0
+        ],
+        "size": [
+          8.48,
+          0.46,
+          8.48
+        ],
+        "color": "#ffb231",
+        "name": "Collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.4,
+          0
+        ],
+        "size": [
+          7.99,
+          0.74,
+          7.99
+        ],
+        "color": "#07b4ae",
+        "name": "Band"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.86,
+          0
+        ],
+        "size": [
+          8.05,
+          0.23,
+          8.05
+        ],
+        "color": "#ffb633",
+        "name": "Band"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          15.14,
+          1.97
+        ],
+        "size": [
+          0.58,
+          0.91,
+          0.53
+        ],
+        "color": "#fff0d6",
+        "name": "Roof tooth"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Dovecote",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ]
+  }
+}

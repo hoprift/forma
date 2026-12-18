@@ -1,0 +1,312 @@
+{
+  "id": "55785a76-40dd-4ac0-9ceb-6b89792b0d06",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1.92,
+          0
+        ],
+        "size": [
+          4.55,
+          4.49,
+          4.47
+        ],
+        "color": "#6cbfea",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.28,
+          2.8,
+          0
+        ],
+        "size": [
+          4.11,
+          3.21,
+          4.1
+        ],
+        "color": "#fff0d6",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1.51,
+          1.47
+        ],
+        "size": [
+          1.64,
+          2.33,
+          1.69
+        ],
+        "color": "#fff0d6",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.52,
+          1.41
+        ],
+        "size": [
+          1.62,
+          1.52,
+          1.54
+        ],
+        "color": "#6cbfea",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.27291,
+          1.51,
+          0.73525
+        ],
+        "size": [
+          1.64,
+          2.33,
+          1.69
+        ],
+        "color": "#fff0d6",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.25559,
+          2.52,
+          0.70524
+        ],
+        "size": [
+          1.62,
+          1.52,
+          1.54
+        ],
+        "color": "#fff0d6",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.27335,
+          1.51,
+          -0.7345
+        ],
+        "size": [
+          1.64,
+          2.33,
+          1.69
+        ],
+        "color": "#6cbfea",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.25602,
+          2.52,
+          -0.70452
+        ],
+        "size": [
+          1.62,
+          1.52,
+          1.54
+        ],
+        "color": "#fff0d6",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.00087,
+          1.51,
+          -1.47
+        ],
+        "size": [
+          1.64,
+          2.33,
+          1.69
+        ],
+        "color": "#fff0d6",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.00086,
+          2.52,
+          -1.41
+        ],
+        "size": [
+          1.62,
+          1.52,
+          1.54
+        ],
+        "color": "#6cbfea",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.27248,
+          1.51,
+          -0.73601
+        ],
+        "size": [
+          1.64,
+          2.33,
+          1.69
+        ],
+        "color": "#fff0d6",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.25516,
+          2.52,
+          -0.70596
+        ],
+        "size": [
+          1.62,
+          1.52,
+          1.54
+        ],
+        "color": "#fff0d6",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.27378,
+          1.51,
+          0.73374
+        ],
+        "size": [
+          1.64,
+          2.33,
+          1.69
+        ],
+        "color": "#6cbfea",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.25645,
+          2.52,
+          0.70379
+        ],
+        "size": [
+          1.62,
+          1.52,
+          1.54
+        ],
+        "color": "#fff0d6",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.62493,
+          1.2694799999999997
+        ],
+        "size": [
+          1.5379,
+          1.6972200000000002,
+          1.52427
+        ],
+        "color": "#fff0d6",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.854393377079151,
+          2.62493,
+          -0.9361065740053001
+        ],
+        "size": [
+          1.5379,
+          1.6972200000000002,
+          1.52427
+        ],
+        "color": "#6cbfea",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.260048613716455,
+          2.62493,
+          0.1110782094967084
+        ],
+        "size": [
+          1.5379,
+          1.6972200000000002,
+          1.52427
+        ],
+        "color": "#fff0d6",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.0039104809827932,
+          2.62493,
+          0.7722898267724072
+        ],
+        "size": [
+          1.5379,
+          1.6972200000000002,
+          1.52427
+        ],
+        "color": "#fff0d6",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.22050594556894698,
+          2.62493,
+          -1.250041539173528
+        ],
+        "size": [
+          1.5379,
+          1.6972200000000002,
+          1.52427
+        ],
+        "color": "#6cbfea",
+        "name": "Cluster",
+        "finish": "crown"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Glacier Avalanche Ball",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#d3effd",
+      "#ebfcff",
+      "#89c5e3"
+    ]
+  }
+}

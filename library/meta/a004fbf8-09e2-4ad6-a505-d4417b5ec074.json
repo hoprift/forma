@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a004fbf8-09e2-4ad6-a505-d4417b5ec074",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fünf gerundete Felslagen neben dem Brückenkopf.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.564Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:05.394Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:27.626Z",
-  "updatedAt": "2026-12-18T20:40:02.571Z"
+  "updatedAt": "2026-12-18T21:15:05.401Z"
 }

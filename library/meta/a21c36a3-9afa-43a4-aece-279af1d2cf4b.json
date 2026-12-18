@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a21c36a3-9afa-43a4-aece-279af1d2cf4b",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Taverne mit vorgelagerter Holzpergola",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.585Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:08.242Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:54.153Z",
-  "updatedAt": "2026-12-18T20:40:07.591Z"
+  "updatedAt": "2026-12-18T21:47:08.250Z"
 }

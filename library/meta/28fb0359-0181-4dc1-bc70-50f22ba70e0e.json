@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "28fb0359-0181-4dc1-bc70-50f22ba70e0e",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "20 Meter Fahrweg mit zwei Leuchtkanten",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:08.634Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:09.045Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:55.163Z",
-  "updatedAt": "2026-12-18T20:40:08.642Z"
+  "updatedAt": "2026-12-18T21:47:09.058Z"
 }

@@ -1,0 +1,361 @@
+{
+  "id": "242084a8-1f16-46f3-9f9a-0c266eb52a39",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.638,
+          0
+        ],
+        "size": [
+          0.289,
+          5.199,
+          0.289
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.22,
+          0
+        ],
+        "size": [
+          3.3,
+          0.28,
+          3.3
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.074,
+          0
+        ],
+        "size": [
+          2.92,
+          0.148,
+          2.92
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          5.177,
+          0
+        ],
+        "size": [
+          0.762,
+          0.198,
+          0.762
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.589,
+          0
+        ],
+        "size": [
+          0.67,
+          0.491,
+          0.67
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.792,
+          1.397
+        ],
+        "size": [
+          0.34,
+          0.856,
+          0.34
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.412,
+          1.397
+        ],
+        "size": [
+          0.438,
+          0.206,
+          0.438
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          1.171,
+          1.397
+        ],
+        "size": [
+          0.36,
+          0.135,
+          0.36
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.49081300000000017,
+          0
+        ],
+        "size": [
+          0.32946,
+          0.20518999999999998,
+          0.32946
+        ],
+        "color": "#1c253a",
+        "name": "Base casting"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.39649999999999996,
+          0
+        ],
+        "size": [
+          0.35631,
+          0.0407,
+          0.35631
+        ],
+        "color": "#243253",
+        "name": "Turned collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.7294999999999999,
+          0
+        ],
+        "size": [
+          0.35631,
+          0.0407,
+          0.35631
+        ],
+        "color": "#ffb83c",
+        "name": "Turned collar"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "at": [
+          0,
+          0.563,
+          0.159537
+        ],
+        "size": [
+          0.021507000000000002,
+          0.333,
+          0.025359
+        ],
+        "color": "#a76436",
+        "name": "Fluting"
+      },
+      {
+        "type": "sphere",
+        "repeat": 12,
+        "radial": true,
+        "at": [
+          0,
+          0.271,
+          1.617
+        ],
+        "size": [
+          0.365,
+          0.365,
+          0.365
+        ],
+        "color": "#fff38a",
+        "name": "Raised bead"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Passage Chandelier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#243049",
+      "#ffc341",
+      "#fff5e0"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.638,
+            0
+          ],
+          "size": [
+            0.289,
+            5.199,
+            0.289
+          ],
+          "color": 0
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.22,
+            0
+          ],
+          "size": [
+            3.3,
+            0.28,
+            3.3
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.074,
+            0
+          ],
+          "size": [
+            2.92,
+            0.148,
+            2.92
+          ],
+          "color": 0
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            5.177,
+            0
+          ],
+          "size": [
+            0.762,
+            0.198,
+            0.762
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.589,
+            0
+          ],
+          "size": [
+            0.67,
+            0.491,
+            0.67
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "repeat": 8,
+          "radial": true,
+          "at": [
+            0,
+            0.792,
+            1.397
+          ],
+          "size": [
+            0.34,
+            0.856,
+            0.34
+          ],
+          "color": 2
+        },
+        {
+          "type": "cylinder",
+          "repeat": 8,
+          "radial": true,
+          "at": [
+            0,
+            0.412,
+            1.397
+          ],
+          "size": [
+            0.438,
+            0.206,
+            0.438
+          ],
+          "color": 0
+        },
+        {
+          "type": "cylinder",
+          "repeat": 8,
+          "radial": true,
+          "at": [
+            0,
+            1.171,
+            1.397
+          ],
+          "size": [
+            0.36,
+            0.135,
+            0.36
+          ],
+          "color": 1
+        }
+      ],
+      "kind": "assembly",
+      "name": "Passage Chandelier",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#243049",
+        "#ffc341",
+        "#fff5e0"
+      ]
+    }
+  }
+}

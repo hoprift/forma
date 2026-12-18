@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a5a41458-c4e7-47d5-916e-eb517ddfd92c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein Wagen des roten Regionalzugs",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.419Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.527Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:56.607Z",
-  "updatedAt": "2026-12-18T20:40:13.425Z"
+  "updatedAt": "2026-12-18T21:47:12.535Z"
 }

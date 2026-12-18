@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "490e7012-f0c0-4521-a8c4-7e4d9b34788a",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fünfarmige Fächerkoralle auf Blaustein",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:09.910Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.301Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:55.771Z",
-  "updatedAt": "2026-12-18T20:40:09.918Z"
+  "updatedAt": "2026-12-18T21:47:10.309Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "695bc216-5544-4c3b-a8dc-855231c31380",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "sh-momiji"
   ],
@@ -10,9 +10,9 @@
   "favorite": false,
   "status": "Approved",
   "alias": "sh-momiji-gate",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:39.761Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:18.963Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:19.924Z",
-  "updatedAt": "2026-12-18T20:58:39.770Z"
+  "updatedAt": "2026-12-18T21:15:18.969Z"
 }

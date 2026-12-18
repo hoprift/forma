@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8afaf13d-3a2e-449b-8fd9-6a109066e8de",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "18 Meter Schienenbett mit sechs Schwellen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.778Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:13.184Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:52.277Z",
-  "updatedAt": "2026-12-18T20:40:10.786Z"
+  "updatedAt": "2026-12-18T21:15:13.192Z"
 }

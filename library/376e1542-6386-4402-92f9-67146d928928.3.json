@@ -1,0 +1,244 @@
+{
+  "id": "376e1542-6386-4402-92f9-67146d928928",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          6,
+          0
+        ],
+        "size": [
+          4,
+          12,
+          5
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.783,
+          0
+        ],
+        "size": [
+          6,
+          1.566,
+          6.83
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          10,
+          0
+        ],
+        "size": [
+          6.43,
+          1.257,
+          6.64
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          13,
+          0
+        ],
+        "size": [
+          28,
+          4,
+          7
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          15,
+          0
+        ],
+        "size": [
+          28,
+          0.54,
+          7.55
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          14.34,
+          -3.55
+        ],
+        "size": [
+          28,
+          0.36,
+          0.25
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          3.215,
+          0,
+          0
+        ],
+        "at": [
+          -12.86,
+          12.479,
+          -3.5
+        ],
+        "size": [
+          0.42,
+          2.74,
+          0.286
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "roll": 0.739,
+        "at": [
+          -4.3,
+          9,
+          0
+        ],
+        "size": [
+          1.32,
+          7.392,
+          3.43
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          14.34,
+          3.55
+        ],
+        "size": [
+          28,
+          0.36,
+          0.25
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          3.215,
+          0,
+          0
+        ],
+        "at": [
+          -12.86,
+          12.479,
+          3.5
+        ],
+        "size": [
+          0.42,
+          2.74,
+          0.286
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "roll": -0.739,
+        "at": [
+          4.3,
+          9,
+          0
+        ],
+        "size": [
+          1.32,
+          7.392,
+          3.43
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.84,
+          0
+        ],
+        "size": [
+          4.4992,
+          1.4352,
+          5.4992
+        ],
+        "color": "#352840",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4.1832,
+          0
+        ],
+        "size": [
+          4.5928,
+          0.39,
+          5.5928
+        ],
+        "color": "#55f7ef",
+        "name": "Wrap"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          3.64344,
+          2.76208
+        ],
+        "size": [
+          0.5148,
+          0.5148,
+          0.2808
+        ],
+        "color": "#ffc14e",
+        "name": "Pin"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Lunar Transfer Span",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#243049",
+      "#f1f5f8",
+      "#53ecff"
+    ]
+  }
+}

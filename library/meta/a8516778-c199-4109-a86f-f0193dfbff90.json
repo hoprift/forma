@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a8516778-c199-4109-a86f-f0193dfbff90",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "sh-momiji"
   ],
@@ -10,9 +10,9 @@
   "favorite": false,
   "status": "Approved",
   "alias": "sh-momiji-petal",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:58:39.392Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:18.699Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:22.491Z",
-  "updatedAt": "2026-12-18T20:58:39.401Z"
+  "updatedAt": "2026-12-18T21:15:18.704Z"
 }

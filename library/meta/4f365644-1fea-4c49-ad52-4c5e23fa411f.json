@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4f365644-1fea-4c49-ad52-4c5e23fa411f",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Facettierte Gewandfalten auf rundem Sockel",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.360Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.200Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:16.494Z",
-  "updatedAt": "2026-12-18T20:40:14.366Z"
+  "updatedAt": "2026-12-18T21:47:13.207Z"
 }

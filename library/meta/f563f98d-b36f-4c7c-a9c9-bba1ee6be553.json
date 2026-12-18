@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f563f98d-b36f-4c7c-a9c9-bba1ee6be553",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Besucher mit Strohhut am See.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.654Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.419Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:04.131Z",
-  "updatedAt": "2026-12-18T20:40:06.660Z"
+  "updatedAt": "2026-12-18T21:47:07.426Z"
 }

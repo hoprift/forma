@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4bdabc33-4a0c-480e-b5c9-12472b4c251b",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "8,8-m-Furt mit seitlichem Röhricht, fünf Wellenkämmen und flachen Randlinien.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.961Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.639Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:09.627Z",
-  "updatedAt": "2026-12-18T20:40:06.969Z"
+  "updatedAt": "2026-12-18T21:47:07.646Z"
 }

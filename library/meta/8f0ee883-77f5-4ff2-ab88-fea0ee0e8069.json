@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8f0ee883-77f5-4ff2-ab88-fea0ee0e8069",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Geschlossene Übergabehalle mit acht Dachlüftern",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.723Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:10.887Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:53.139Z",
-  "updatedAt": "2026-12-18T20:58:37.732Z"
+  "updatedAt": "2026-12-18T21:47:10.893Z"
 }

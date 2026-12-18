@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "98725606-c744-4b00-be89-8c2c5929153f",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Glühende Pressplatte mit Kolben",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.630Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:06.625Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:21.225Z",
-  "updatedAt": "2026-12-18T20:40:05.637Z"
+  "updatedAt": "2026-12-18T21:47:06.634Z"
 }

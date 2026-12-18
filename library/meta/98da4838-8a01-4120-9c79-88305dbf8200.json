@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "98da4838-8a01-4120-9c79-88305dbf8200",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Dreigeschossiger Galerieflügel ohne Poolterrasse.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:00.912Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:03.836Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:24.371Z",
-  "updatedAt": "2026-12-18T20:40:00.918Z"
+  "updatedAt": "2026-12-18T21:15:03.842Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "44f46095-1ef5-4609-bd51-d7562c1cea1c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Steinkopf auf dem Sockel am Treppenansatz.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.875Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.860Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:05.363Z",
-  "updatedAt": "2026-12-18T20:40:13.883Z"
+  "updatedAt": "2026-12-18T21:47:12.867Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b52ffd09-b3cc-487e-b479-a99ca46bdf6e",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Stufenheiligtum ohne separate Maske",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:09.008Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:09.543Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:10.184Z",
-  "updatedAt": "2026-12-18T20:40:09.015Z"
+  "updatedAt": "2026-12-18T21:47:09.553Z"
 }

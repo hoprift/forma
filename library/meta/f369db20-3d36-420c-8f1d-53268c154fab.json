@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f369db20-3d36-420c-8f1d-53268c154fab",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sechseckiger Grundriss mit geraden Fassaden und gestuftem Buchrücken",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.073Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.308Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:07.938Z",
-  "updatedAt": "2026-12-18T20:40:13.079Z"
+  "updatedAt": "2026-12-18T21:47:12.314Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3c135898-5f85-48fc-94d9-1941f5d4ab79",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "sh-momiji"
   ],
@@ -10,9 +10,9 @@
   "favorite": false,
   "status": "Approved",
   "alias": "sh-momiji-tile",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:58:39.416Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:18.716Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:24.769Z",
-  "updatedAt": "2026-12-18T20:58:39.424Z"
+  "updatedAt": "2026-12-18T21:15:18.721Z"
 }

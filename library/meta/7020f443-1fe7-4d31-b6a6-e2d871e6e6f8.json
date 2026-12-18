@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7020f443-1fe7-4d31-b6a6-e2d871e6e6f8",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sieben Fächer mit Obst und wechselnden Stoffbahnen.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:18:34.177Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.506Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:23.451Z",
-  "updatedAt": "2026-12-18T20:18:35.973Z"
+  "updatedAt": "2026-12-18T21:47:14.514Z"
 }

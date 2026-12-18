@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2e2336ba-370f-48bd-8606-6be038b99bc5",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sieben Meter langes Beet entlang X.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:12.426Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.885Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:03.468Z",
-  "updatedAt": "2026-12-18T20:40:12.433Z"
+  "updatedAt": "2026-12-18T21:47:11.892Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "054ffc40-4dd8-4b1f-9a54-9217a76c05e6",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier Pfosten für freistehenden Einsatz.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.941Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.618Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:57.852Z",
-  "updatedAt": "2026-12-18T20:40:06.948Z"
+  "updatedAt": "2026-12-18T21:47:07.626Z"
 }

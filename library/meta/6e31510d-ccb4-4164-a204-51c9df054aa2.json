@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6e31510d-ccb4-4164-a204-51c9df054aa2",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Freistehende Blütenstütze am Markt.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.833Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:10.319Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:09.925Z",
-  "updatedAt": "2026-12-18T20:40:07.840Z"
+  "updatedAt": "2026-12-18T21:15:10.325Z"
 }

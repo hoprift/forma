@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b86cf764-14ef-4134-a035-779e50e4eb88",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gerader Stamm mit sechs flachen, geknickten Wedeln.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.501Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:16.395Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:04.621Z",
-  "updatedAt": "2026-12-18T20:40:14.508Z"
+  "updatedAt": "2026-12-18T21:15:16.401Z"
 }

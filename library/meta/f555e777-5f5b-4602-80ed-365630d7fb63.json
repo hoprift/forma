@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f555e777-5f5b-4602-80ed-365630d7fb63",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Platz 1 in Endhöhe ohne Fahrzeug",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:16.006Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.235Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:03.484Z",
-  "updatedAt": "2026-12-18T20:40:16.012Z"
+  "updatedAt": "2026-12-18T21:47:14.242Z"
 }

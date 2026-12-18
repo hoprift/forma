@@ -1,0 +1,121 @@
+{
+  "id": "4d311269-2b9f-4f28-b692-62cef753f774",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.89,
+          0
+        ],
+        "size": [
+          19.5,
+          7.78,
+          11
+        ],
+        "color": "#35334b",
+        "name": "Skirt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.86,
+          0
+        ],
+        "size": [
+          19.51,
+          0.28,
+          11.14
+        ],
+        "color": 0,
+        "name": "LED strip",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "size": [
+          19.65,
+          5.87,
+          11.06
+        ],
+        "color": "#253954",
+        "name": "Glass"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          3.04,
+          0,
+          0
+        ],
+        "at": [
+          -9.12,
+          4,
+          0
+        ],
+        "size": [
+          0.48,
+          6.71,
+          11.14
+        ],
+        "color": "#fff4cb",
+        "name": "Posts"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7,
+          0
+        ],
+        "size": [
+          19.78,
+          0.44,
+          11.25
+        ],
+        "color": "#ff337c",
+        "name": "Rose light"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.27,
+          0
+        ],
+        "size": [
+          19.74,
+          0.35,
+          11.21
+        ],
+        "color": "#43ebee",
+        "name": "Lower rail"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Festival Deck",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fff7eb",
+      "#fff7eb",
+      "#1f2149"
+    ]
+  }
+}

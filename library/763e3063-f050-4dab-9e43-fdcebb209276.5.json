@@ -1,0 +1,381 @@
+{
+  "id": "763e3063-f050-4dab-9e43-fdcebb209276",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.234,
+          0
+        ],
+        "size": [
+          1.541,
+          0.468,
+          1.541
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.661,
+          0
+        ],
+        "size": [
+          0.831,
+          5.322,
+          0.831
+        ],
+        "color": 0,
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.832,
+          0
+        ],
+        "size": [
+          0.931,
+          0.419,
+          0.931
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.27,
+          0
+        ],
+        "size": [
+          1.65,
+          0.32,
+          1.3
+        ],
+        "color": "#ffb63d"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0,
+          5.831,
+          0
+        ],
+        "size": [
+          0.94,
+          8,
+          0.94
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          7.62
+        ],
+        "pitch": 1.5708,
+        "at": [
+          0,
+          5.831,
+          -3.81
+        ],
+        "size": [
+          1.214,
+          0.38,
+          1.214
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0,
+          5.831,
+          0
+        ],
+        "size": [
+          1.139,
+          0.517,
+          1.139
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.46301400000000026,
+          0
+        ],
+        "size": [
+          0.9473399999999998,
+          0.5900099999999999,
+          0.9473399999999998
+        ],
+        "color": "#1c253a",
+        "name": "Base casting"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.84,
+          0
+        ],
+        "size": [
+          0.99,
+          0.05643,
+          0.99
+        ],
+        "color": "#352840",
+        "name": "Banded rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.87267,
+          0
+        ],
+        "size": [
+          1.00881,
+          0.02772,
+          1.00881
+        ],
+        "color": "#ff8b24",
+        "name": "Banded rim"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          3.7904999999999998,
+          0.47124
+        ],
+        "size": [
+          0.07622999999999999,
+          0.09702000000000001,
+          0.06633
+        ],
+        "color": "#ff8b24",
+        "name": "Dentils"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "radial": true,
+        "at": [
+          0,
+          2.88,
+          0.44268
+        ],
+        "size": [
+          0.20563199999999998,
+          3.36,
+          0.15231999999999998
+        ],
+        "color": "#31273e",
+        "name": "Binding"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "radial": true,
+        "at": [
+          0,
+          2.88,
+          0.51884
+        ],
+        "size": [
+          0.10053119999999999,
+          2.8223999999999996,
+          0.028940799999999996
+        ],
+        "color": "#ff8a17",
+        "name": "Binding"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.3008,
+          0
+        ],
+        "size": [
+          1.073856,
+          0.11576319999999998,
+          1.073856
+        ],
+        "color": "#31273e",
+        "name": "Collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          4.4592,
+          0
+        ],
+        "size": [
+          1.073856,
+          0.083776,
+          1.073856
+        ],
+        "color": "#ff8a17",
+        "name": "Collar"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Smelter Return Pipe",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#243049",
+      "#ff5a1a",
+      "#a0b2ba"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.234,
+            0
+          ],
+          "size": [
+            1.541,
+            0.468,
+            1.541
+          ],
+          "color": 2
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.661,
+            0
+          ],
+          "size": [
+            0.831,
+            5.322,
+            0.831
+          ],
+          "color": 0
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.832,
+            0
+          ],
+          "size": [
+            0.931,
+            0.419,
+            0.931
+          ],
+          "color": 1
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            5.27,
+            0
+          ],
+          "size": [
+            1.65,
+            0.32,
+            1.3
+          ],
+          "color": "#ffb63d"
+        },
+        {
+          "type": "cylinder",
+          "pitch": 1.5708,
+          "at": [
+            0,
+            5.831,
+            0
+          ],
+          "size": [
+            0.94,
+            8,
+            0.94
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            7.62
+          ],
+          "pitch": 1.5708,
+          "at": [
+            0,
+            5.831,
+            -3.81
+          ],
+          "size": [
+            1.214,
+            0.38,
+            1.214
+          ],
+          "color": 2
+        },
+        {
+          "type": "cylinder",
+          "pitch": 1.5708,
+          "at": [
+            0,
+            5.831,
+            0
+          ],
+          "size": [
+            1.139,
+            0.517,
+            1.139
+          ],
+          "color": 0
+        }
+      ],
+      "kind": "assembly",
+      "name": "Smelter Return Pipe",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#243049",
+        "#ff5a1a",
+        "#a0b2ba"
+      ]
+    }
+  }
+}

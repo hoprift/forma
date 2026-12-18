@@ -1,0 +1,334 @@
+{
+  "id": "29c3c593-cf5a-42d4-9c0d-3138e4c4211c",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.45,
+            0
+          ],
+          [
+            0.51,
+            0.4
+          ],
+          [
+            0.45,
+            0.91
+          ],
+          [
+            0,
+            0.91
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": "#edd2a1",
+        "id": "drum",
+        "segments": 6
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0.7,
+          0
+        ],
+        "at": [
+          0,
+          0.105,
+          0
+        ],
+        "size": [
+          0.98,
+          0.08,
+          0.98
+        ],
+        "color": "#432937",
+        "id": "band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.785398,
+        "at": [
+          0,
+          0.45,
+          0.51
+        ],
+        "size": [
+          0.26,
+          0.26,
+          0.045
+        ],
+        "color": "#c94026",
+        "id": "badge",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.933,
+          0
+        ],
+        "size": [
+          0.94,
+          0.055,
+          0.94
+        ],
+        "color": "#a98f6c",
+        "id": "cap"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.955,
+          0
+        ],
+        "size": [
+          0.655,
+          0.053,
+          0.655
+        ],
+        "color": "#955333",
+        "name": "Lid inset"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.984,
+          0
+        ],
+        "size": [
+          0.21,
+          0.023,
+          0.21
+        ],
+        "color": "#e6ac50",
+        "name": "Cask seal"
+      },
+      {
+        "type": "box",
+        "repeat": 14,
+        "radial": true,
+        "at": [
+          0,
+          0.45,
+          0.491
+        ],
+        "size": [
+          0.026,
+          0.689,
+          0.022
+        ],
+        "color": "#c78e52",
+        "name": "Bamboo bindings"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.7854,
+        "at": [
+          0,
+          0.45,
+          0.509
+        ],
+        "size": [
+          0.322,
+          0.322,
+          0.036
+        ],
+        "color": "#ffbb36",
+        "name": "Label frame",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.7854,
+        "at": [
+          0,
+          0.45,
+          0.54
+        ],
+        "size": [
+          0.134,
+          0.134,
+          0.023
+        ],
+        "color": "#fff3b1",
+        "name": "Crest",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0.597,
+          0
+        ],
+        "at": [
+          0,
+          0.157,
+          0
+        ],
+        "size": [
+          0.991,
+          0.033,
+          0.991
+        ],
+        "color": "#ffbb36",
+        "name": "Gilt band"
+      },
+      {
+        "type": "sphere",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.109,
+          0.484
+        ],
+        "size": [
+          0.057,
+          0.057,
+          0.043
+        ],
+        "color": "#ffbb36",
+        "name": "Rivet"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji barrel",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e53629",
+      "#322745",
+      "#ffbb36"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              0,
+              0
+            ],
+            [
+              0.45,
+              0
+            ],
+            [
+              0.51,
+              0.4
+            ],
+            [
+              0.45,
+              0.91
+            ],
+            [
+              0,
+              0.91
+            ]
+          ],
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "color": "#edd2a1",
+          "id": "drum",
+          "segments": 6
+        },
+        {
+          "type": "cylinder",
+          "repeat": 2,
+          "step": [
+            0,
+            0.7,
+            0
+          ],
+          "at": [
+            0,
+            0.105,
+            0
+          ],
+          "size": [
+            0.98,
+            0.08,
+            0.98
+          ],
+          "color": "#432937",
+          "id": "band"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "roll": 0.785398,
+          "at": [
+            0,
+            0.45,
+            0.51
+          ],
+          "size": [
+            0.26,
+            0.26,
+            0.045
+          ],
+          "color": "#c94026",
+          "id": "badge",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.933,
+            0
+          ],
+          "size": [
+            0.94,
+            0.055,
+            0.94
+          ],
+          "color": "#a98f6c",
+          "id": "cap"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Momiji barrel",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#b72f25",
+        "#1c253a",
+        "#efa949"
+      ]
+    }
+  }
+}

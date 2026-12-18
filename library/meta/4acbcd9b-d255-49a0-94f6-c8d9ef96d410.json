@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4acbcd9b-d255-49a0-94f6-c8d9ef96d410",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Früchte in drei Auslagen",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.058Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:07.399Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.299Z",
-  "updatedAt": "2026-12-18T20:58:36.069Z"
+  "updatedAt": "2026-12-18T21:47:07.407Z"
 }

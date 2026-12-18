@@ -1,0 +1,486 @@
+{
+  "id": "b3ed3f73-9570-4a38-926e-848aae6e4f1d",
+  "revision": 6,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.071,
+          0
+        ],
+        "size": [
+          0.635,
+          0.142,
+          0.635
+        ],
+        "color": "#243049",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.164,
+          0
+        ],
+        "size": [
+          0.384,
+          0.08,
+          0.384
+        ],
+        "color": "#ffb63d",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.527,
+          0
+        ],
+        "size": [
+          0.22,
+          0.774,
+          0.22
+        ],
+        "color": 0,
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.9,
+          0
+        ],
+        "size": [
+          1.715,
+          0.114,
+          1.715
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.976,
+          0
+        ],
+        "size": [
+          1.79,
+          0.084,
+          1.79
+        ],
+        "color": "#fff2d6",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.03,
+          0
+        ],
+        "size": [
+          1.66,
+          0.033,
+          1.66
+        ],
+        "color": "#ffb63d",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.9725,
+          0
+        ],
+        "size": [
+          0.083,
+          1.945,
+          0.083
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "umbrella",
+        "palette": [
+          "#fa5036",
+          "#ffdb62",
+          "#ffad25"
+        ],
+        "count": 10,
+        "at": [
+          0,
+          0.205,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "yaw": 0.55,
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.945,
+          0
+        ],
+        "size": [
+          0.181,
+          0.154,
+          0.181
+        ],
+        "color": "#ffb63d",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.48,
+          1.152,
+          0
+        ],
+        "size": [
+          0.2,
+          0.238,
+          0.2
+        ],
+        "color": "#fff2d6",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.48,
+          1.274,
+          0
+        ],
+        "size": [
+          0.165,
+          0.013,
+          0.165
+        ],
+        "color": "#743b26"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.48,
+          1.064,
+          0
+        ],
+        "size": [
+          0.322,
+          0.042,
+          0.322
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.48,
+          1.152,
+          0
+        ],
+        "size": [
+          0.2,
+          0.238,
+          0.2
+        ],
+        "color": "#fff2d6",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.48,
+          1.274,
+          0
+        ],
+        "size": [
+          0.165,
+          0.013,
+          0.165
+        ],
+        "color": "#743b26"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.48,
+          1.064,
+          0
+        ],
+        "size": [
+          0.322,
+          0.042,
+          0.322
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.11,
+          0.434
+        ],
+        "size": [
+          0.233,
+          0.223,
+          0.233
+        ],
+        "color": "#9a4f30",
+        "name": "Napkin pot",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1.267,
+          0.434
+        ],
+        "size": [
+          0.402,
+          0.36,
+          0.404
+        ],
+        "color": "#38a64a",
+        "name": "Leaves",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.083,
+          1.393,
+          0.441
+        ],
+        "size": [
+          0.204,
+          0.172,
+          0.192
+        ],
+        "color": "#ee2861",
+        "name": "Blossom",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.205,
+          1.731
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 0,
+        "color": "#fa5036",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.0174562717182711,
+          2.205,
+          1.4004084172630342
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 0.6283185307179586,
+        "color": "#fff4c9",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.6462788297069109,
+          2.205,
+          0.5349084172630341
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 1.2566370614359172,
+        "color": "#fa5036",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.646278829706911,
+          2.205,
+          -0.5349084172630338
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 1.8849555921538759,
+        "color": "#fff4c9",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.0174562717182714,
+          2.205,
+          -1.400408417263034
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 2.5132741228718345,
+        "color": "#fa5036",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          2.1198636093240685e-16,
+          2.205,
+          -1.731
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 3.141592653589793,
+        "color": "#fff4c9",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.017456271718271,
+          2.205,
+          -1.4004084172630342
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 3.7699111843077517,
+        "color": "#fa5036",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.6462788297069109,
+          2.205,
+          -0.5349084172630343
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 4.39822971502571,
+        "color": "#fff4c9",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.646278829706911,
+          2.205,
+          0.5349084172630337
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 5.026548245743669,
+        "color": "#fa5036",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.0174562717182714,
+          2.205,
+          1.400408417263034
+        ],
+        "size": [
+          1.344,
+          0.549,
+          0.265
+        ],
+        "yaw": 5.654866776461628,
+        "color": "#fff4c9",
+        "name": "Awning",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.937,
+          0
+        ],
+        "size": [
+          0.468,
+          0.206,
+          0.468
+        ],
+        "color": "#ffbf2c",
+        "name": "Crown",
+        "finish": "rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Rio Beach Table",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffb42e",
+      "#284656",
+      "#18aba6"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "5cd8e3ab-6c65-47f4-9e16-eddd1ca9f4e9",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Freistehender Kronenbaum mit Lianen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.483Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:17.302Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:16.784Z",
-  "updatedAt": "2026-12-18T20:40:15.489Z"
+  "updatedAt": "2026-12-18T21:15:17.309Z"
 }

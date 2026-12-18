@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c78fb473-fe65-4b11-94fb-246dce0f873b",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Wasserfall und Schaum ohne Partikel",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:09.541Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:11.971Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:10.367Z",
-  "updatedAt": "2026-12-18T20:40:09.549Z"
+  "updatedAt": "2026-12-18T21:15:11.979Z"
 }

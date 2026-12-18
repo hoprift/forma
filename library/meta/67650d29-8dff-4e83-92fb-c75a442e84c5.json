@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "67650d29-8dff-4e83-92fb-c75a442e84c5",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sockel am Kraterrand gekürzt",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.105Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.780Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:18.025Z",
-  "updatedAt": "2026-12-18T20:40:07.112Z"
+  "updatedAt": "2026-12-18T21:47:07.788Z"
 }

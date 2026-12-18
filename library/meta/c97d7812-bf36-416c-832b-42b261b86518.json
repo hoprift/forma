@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c97d7812-bf36-416c-832b-42b261b86518",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Weiße Fracht inklusive Unterzügen und zwei Einfahröffnungen.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.810Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:10.995Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:07.635Z",
-  "updatedAt": "2026-12-18T20:58:37.820Z"
+  "updatedAt": "2026-12-18T21:47:11.002Z"
 }

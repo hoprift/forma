@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4ce7cb41-9c0b-45e2-9227-af8cc43224b6",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein Pförtnerhaus mit abgestuftem Zeltdach",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:38.229Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:11.905Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:06.155Z",
-  "updatedAt": "2026-12-18T20:58:38.239Z"
+  "updatedAt": "2026-12-18T21:47:11.912Z"
 }

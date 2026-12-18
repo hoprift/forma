@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "454ce48a-c856-4df1-9fb6-a9a7a14f89df",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Abgesenktes Fallgitter",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.685Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.370Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:41.536Z",
-  "updatedAt": "2026-12-18T20:40:11.693Z"
+  "updatedAt": "2026-12-18T21:47:11.379Z"
 }

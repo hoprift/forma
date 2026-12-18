@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b6025ce6-49b3-4132-ba99-007dd81d0d7c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Stern mit abgesetzter Kontur",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.538Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.968Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:04.073Z",
-  "updatedAt": "2026-12-18T20:40:15.545Z"
+  "updatedAt": "2026-12-18T21:47:13.974Z"
 }

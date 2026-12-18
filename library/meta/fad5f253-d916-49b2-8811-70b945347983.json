@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "fad5f253-d916-49b2-8811-70b945347983",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fünf ungleich hohe Gesteinsschichten",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.056Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.476Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:24.618Z",
-  "updatedAt": "2026-12-18T20:40:03.063Z"
+  "updatedAt": "2026-12-18T21:47:04.482Z"
 }

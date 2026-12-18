@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1ca4e47d-915b-4c3f-a708-2ff640366829",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Eigenständiges Kranfundament mit 25,9 m langer Anlegekante und exemplarischer Höhe.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.407Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.819Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:06.388Z",
-  "updatedAt": "2026-12-18T20:40:03.414Z"
+  "updatedAt": "2026-12-18T21:47:04.827Z"
 }

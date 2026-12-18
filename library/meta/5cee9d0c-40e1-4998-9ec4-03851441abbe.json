@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "5cee9d0c-40e1-4998-9ec4-03851441abbe",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vordach und Eingang der Strandhütte",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.984Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:06.923Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:31.279Z",
-  "updatedAt": "2026-12-18T20:40:05.990Z"
+  "updatedAt": "2026-12-18T21:47:06.931Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7599528d-ee5c-49d4-a5e9-75aae4183e93",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Verkleinertes Landschaftsmodul",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.063Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.739Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.404Z",
-  "updatedAt": "2026-12-18T20:40:07.071Z"
+  "updatedAt": "2026-12-18T21:47:07.746Z"
 }

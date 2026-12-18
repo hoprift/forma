@@ -1,0 +1,423 @@
+{
+  "id": "a712b12a-f9e9-4e82-b60b-f5824e96f6ab",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0.04
+          ],
+          [
+            1.26,
+            0.2
+          ],
+          [
+            1.9,
+            0.45
+          ],
+          [
+            2.5,
+            0.87
+          ],
+          [
+            2.5,
+            0.96
+          ],
+          [
+            1.9,
+            0.54
+          ],
+          [
+            1.26,
+            0.29
+          ],
+          [
+            0.6,
+            0.13
+          ],
+          [
+            0,
+            0.09
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": 2,
+        "id": "dish",
+        "segments": 6
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            2.46,
+            0.84
+          ],
+          [
+            2.57,
+            0.84
+          ],
+          [
+            2.57,
+            1.01
+          ],
+          [
+            2.46,
+            1.01
+          ],
+          [
+            2.46,
+            0.84
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": 0,
+        "id": "rim",
+        "segments": 6
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.029744,
+        "at": [
+          1.22,
+          1.67,
+          0
+        ],
+        "size": [
+          0.092,
+          2.9,
+          0.092
+        ],
+        "color": 1,
+        "id": "support"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.4,
+          0
+        ],
+        "size": [
+          0.48,
+          0.64,
+          0.48
+        ],
+        "color": 0,
+        "id": "feed",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.76,
+          0
+        ],
+        "size": [
+          0.3,
+          0.2,
+          0.3
+        ],
+        "color": 1,
+        "id": "receiver",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.64,
+          0
+        ],
+        "size": [
+          0.52,
+          0.094,
+          0.52
+        ],
+        "color": "#e6ac50",
+        "name": "Feed collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.221,
+          0
+        ],
+        "size": [
+          1.111,
+          0.293,
+          1.111
+        ],
+        "color": "#485e82",
+        "name": "Receiver socket",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.449,
+          0
+        ],
+        "size": [
+          0.638,
+          0.228,
+          0.638
+        ],
+        "color": "#ffb135",
+        "name": "Polar hub",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "pitch": -0.379,
+        "at": [
+          0,
+          0.448,
+          1.522
+        ],
+        "size": [
+          0.14,
+          0.155,
+          1.934
+        ],
+        "color": "#485e82",
+        "name": "Underside rib",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.158,
+          0
+        ],
+        "size": [
+          0.603,
+          0.147,
+          0.603
+        ],
+        "color": 1,
+        "name": "Receiver foot",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.796,
+          0
+        ],
+        "size": [
+          0.324,
+          0.077,
+          0.324
+        ],
+        "color": "#a4f5ff",
+        "name": "Receiver lens",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "radial": true,
+        "at": [
+          0,
+          0.888,
+          2.487
+        ],
+        "size": [
+          0.31,
+          0.27,
+          0.25
+        ],
+        "color": "#485e82",
+        "name": "Rim latch",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk Dish",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#f45221",
+      "#1e2d4d",
+      "#e6f7ff"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              0,
+              0
+            ],
+            [
+              0.6,
+              0.04
+            ],
+            [
+              1.26,
+              0.2
+            ],
+            [
+              1.9,
+              0.45
+            ],
+            [
+              2.5,
+              0.87
+            ],
+            [
+              2.5,
+              0.96
+            ],
+            [
+              1.9,
+              0.54
+            ],
+            [
+              1.26,
+              0.29
+            ],
+            [
+              0.6,
+              0.13
+            ],
+            [
+              0,
+              0.09
+            ]
+          ],
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "color": 2,
+          "id": "dish",
+          "segments": 6
+        },
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              2.46,
+              0.84
+            ],
+            [
+              2.57,
+              0.84
+            ],
+            [
+              2.57,
+              1.01
+            ],
+            [
+              2.46,
+              1.01
+            ],
+            [
+              2.46,
+              0.84
+            ]
+          ],
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "color": 0,
+          "id": "rim",
+          "segments": 6
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "roll": 1.029744,
+          "at": [
+            1.22,
+            1.67,
+            0
+          ],
+          "size": [
+            0.092,
+            2.9,
+            0.092
+          ],
+          "color": 1,
+          "id": "support"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.4,
+            0
+          ],
+          "size": [
+            0.48,
+            0.64,
+            0.48
+          ],
+          "color": 0,
+          "id": "feed"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.76,
+            0
+          ],
+          "size": [
+            0.3,
+            0.2,
+            0.3
+          ],
+          "color": 1,
+          "id": "receiver"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk Dish",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#f45221",
+        "#122239",
+        "#e6f7ff"
+      ]
+    }
+  }
+}

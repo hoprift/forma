@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "bccf5fd5-405f-4f88-98a2-8234d4ef06ab",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Seitliches Spielsaalmodul mit rotem Teppich",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.811Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:08.975Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:54.584Z",
-  "updatedAt": "2026-12-18T20:58:36.818Z"
+  "updatedAt": "2026-12-18T21:47:08.984Z"
 }

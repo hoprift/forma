@@ -1,0 +1,887 @@
+{
+  "id": "48b2802b-e17c-4a8d-9b08-5ef851a6e0ba",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          -4.36,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#1f576a",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4.36,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#1f576a",
+        "name": "Valance",
+        "finish": "glass"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.75,
+          -3.93
+        ],
+        "size": [
+          10.9,
+          0.09,
+          0.16
+        ],
+        "color": "#ffbe3b",
+        "name": "Gold hem"
+      },
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          -2.18,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#fff6d8",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.18,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#fff6d8",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          0,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#b02d37",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#b02d37",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          2.18,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#fff6d8",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.18,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#fff6d8",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          4.36,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#1f576a",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          4.36,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#1f576a",
+        "name": "Valance",
+        "finish": "glass"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          5,
+          1.66,
+          -3.63
+        ],
+        "size": [
+          0.18,
+          3.32,
+          0.18
+        ],
+        "color": "#794634",
+        "name": "Post"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.27,
+          0.41,
+          -1.37
+        ],
+        "size": [
+          1.11,
+          0.47,
+          2.64
+        ],
+        "color": "#b02d37",
+        "name": "Low seat"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.54,
+          0.87,
+          -1.37
+        ],
+        "size": [
+          0.51,
+          0.59,
+          1.1
+        ],
+        "color": "#0ea5a4",
+        "name": "Cushion"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          -4.36,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#1f576a",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4.36,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#1f576a",
+        "name": "Valance",
+        "finish": "glass"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.75,
+          3.93
+        ],
+        "size": [
+          10.9,
+          0.09,
+          0.16
+        ],
+        "color": "#ffbe3b",
+        "name": "Gold hem"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          -2.18,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#fff6d8",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.18,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#fff6d8",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          0,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#b02d37",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#b02d37",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          2.18,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#fff6d8",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.18,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#fff6d8",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          4.36,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#1f576a",
+        "name": "Striped canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          4.36,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#1f576a",
+        "name": "Valance"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          5,
+          1.66,
+          3.63
+        ],
+        "size": [
+          0.18,
+          3.32,
+          0.18
+        ],
+        "color": "#794634",
+        "name": "Post"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.27,
+          0.41,
+          1.37
+        ],
+        "size": [
+          1.11,
+          0.47,
+          2.64
+        ],
+        "color": "#b02d37",
+        "name": "Low seat"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.54,
+          0.87,
+          1.37
+        ],
+        "size": [
+          0.51,
+          0.59,
+          1.1
+        ],
+        "color": "#0ea5a4",
+        "name": "Cushion"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          10,
+          0.18,
+          7.65
+        ],
+        "color": "#b02d37",
+        "name": "Ground cloth",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.65,
+          -3.69
+        ],
+        "size": [
+          10,
+          3.22,
+          0.14
+        ],
+        "color": "#1f576a",
+        "name": "Back drape",
+        "finish": "glass"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "step": [
+          0.85,
+          0,
+          0
+        ],
+        "at": [
+          -4.7,
+          1.6,
+          -3.59
+        ],
+        "size": [
+          0.19,
+          2.97,
+          0.1
+        ],
+        "color": "#ffbe3b",
+        "name": "Woven bands"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          5,
+          2.25,
+          0
+        ],
+        "size": [
+          0.22,
+          4.5,
+          0.22
+        ],
+        "color": "#794634",
+        "name": "Ridge pole"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.55,
+          0
+        ],
+        "size": [
+          2.12,
+          0.13,
+          2.12
+        ],
+        "color": "#ffbe3b",
+        "name": "Tea tray",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.34,
+          0
+        ],
+        "size": [
+          1,
+          0.47,
+          1
+        ],
+        "color": "#794634",
+        "name": "Stand"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          -4.36,
+          3.3814837088883296,
+          -3.493333173774908
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#1b4c5d",
+        "name": "Roof course"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          -4.36,
+          3.554073683042572,
+          -2.954540933276367
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#25677d",
+        "name": "Roof course"
+      },
+      {
+        "type": "box",
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          -3.2737600000000002,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          0.061180000000000005,
+          0.18074,
+          4.16
+        ],
+        "color": "#fff0c1",
+        "name": "Bargeboard",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          -2.18,
+          3.3814837088883296,
+          -3.493333173774908
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#dfd7bd",
+        "name": "Roof course"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          -2.18,
+          3.554073683042572,
+          -2.954540933276367
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#ffffff",
+        "name": "Roof course"
+      },
+      {
+        "type": "box",
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          -1.0937600000000003,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          0.061180000000000005,
+          0.18074,
+          4.16
+        ],
+        "color": "#fff0c1",
+        "name": "Bargeboard",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          0,
+          3.3814837088883296,
+          -3.493333173774908
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#9a2730",
+        "name": "Roof course"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          0,
+          3.554073683042572,
+          -2.954540933276367
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#d03541",
+        "name": "Roof course"
+      },
+      {
+        "type": "box",
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          1.0862399999999999,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          0.061180000000000005,
+          0.18074,
+          4.16
+        ],
+        "color": "#fff0c1",
+        "name": "Bargeboard",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          2.18,
+          3.3814837088883296,
+          -3.493333173774908
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#dfd7bd",
+        "name": "Roof course"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          2.18,
+          3.554073683042572,
+          -2.954540933276367
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#ffffff",
+        "name": "Roof course"
+      },
+      {
+        "type": "box",
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          3.26624,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          0.061180000000000005,
+          0.18074,
+          4.16
+        ],
+        "color": "#fff0c1",
+        "name": "Bargeboard",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          4.36,
+          3.3814837088883296,
+          -3.493333173774908
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#1b4c5d",
+        "name": "Roof course"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.3451799483084852,
+          1.0775844809970825
+        ],
+        "mirror": false,
+        "pitch": -0.31,
+        "roll": 0,
+        "at": [
+          4.36,
+          3.554073683042572,
+          -2.954540933276367
+        ],
+        "size": [
+          2.2053299999999996,
+          0.0413,
+          0.59072
+        ],
+        "color": "#25677d",
+        "name": "Roof course"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Desert Pavilion",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ]
+  }
+}

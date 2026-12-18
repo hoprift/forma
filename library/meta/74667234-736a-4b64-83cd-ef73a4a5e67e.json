@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "74667234-736a-4b64-83cd-ef73a4a5e67e",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zweiergruppe mit mittigem Schirm",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:38.478Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:12.264Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:56.154Z",
-  "updatedAt": "2026-12-18T20:58:38.487Z"
+  "updatedAt": "2026-12-18T21:47:12.271Z"
 }

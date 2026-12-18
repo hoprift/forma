@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "fddf0bdd-ddd0-4950-90d9-de7cb18d4fcc",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelsilo mit Auslauf",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.854Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:05.666Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:15.856Z",
-  "updatedAt": "2026-12-18T20:40:02.861Z"
+  "updatedAt": "2026-12-18T21:15:05.673Z"
 }

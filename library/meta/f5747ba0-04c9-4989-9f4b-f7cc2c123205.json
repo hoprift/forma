@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f5747ba0-04c9-4989-9f4b-f7cc2c123205",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vierpassbecken mit Sockel für den vorhandenen Obelisken",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.613Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.678Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:57.157Z",
-  "updatedAt": "2026-12-18T20:40:13.628Z"
+  "updatedAt": "2026-12-18T21:47:12.685Z"
 }

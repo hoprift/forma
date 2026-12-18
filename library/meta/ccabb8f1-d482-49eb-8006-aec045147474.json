@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ccabb8f1-d482-49eb-8006-aec045147474",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fünf Felder mit Dichtungen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:16.381Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.467Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:02.734Z",
-  "updatedAt": "2026-12-18T20:40:16.387Z"
+  "updatedAt": "2026-12-18T21:47:14.473Z"
 }

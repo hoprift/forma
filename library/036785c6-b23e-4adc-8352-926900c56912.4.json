@@ -1,0 +1,916 @@
+{
+  "id": "036785c6-b23e-4adc-8352-926900c56912",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -28,
+          -1.47,
+          0
+        ],
+        "size": [
+          26,
+          3,
+          22.94
+        ],
+        "color": "#e2b5a3",
+        "name": "Promenade",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -15.2,
+          0.09,
+          0
+        ],
+        "size": [
+          0.4,
+          0.19,
+          22.9
+        ],
+        "color": 2,
+        "name": "Curb"
+      },
+      {
+        "type": "box",
+        "at": [
+          -33,
+          7.15,
+          0
+        ],
+        "size": [
+          14,
+          14.3,
+          21.8
+        ],
+        "color": 0,
+        "name": "Stucco",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -25.88,
+          2,
+          0
+        ],
+        "size": [
+          0.3,
+          4,
+          21.4
+        ],
+        "color": "#1e6992",
+        "name": "Storefront",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          0,
+          -4.85
+        ],
+        "at": [
+          -25.55,
+          2,
+          9.7
+        ],
+        "size": [
+          0.56,
+          4.1,
+          0.38
+        ],
+        "color": 2,
+        "name": "Mullion"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          0,
+          0,
+          -2.44
+        ],
+        "roll": -0.19,
+        "at": [
+          -24.4,
+          4,
+          9.76
+        ],
+        "size": [
+          3.85,
+          0.45,
+          1.22
+        ],
+        "color": 1,
+        "name": "Canvas stripe"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          0,
+          0,
+          -2.44
+        ],
+        "roll": -0.19,
+        "at": [
+          -24.4,
+          4,
+          8.54
+        ],
+        "size": [
+          3.85,
+          0.45,
+          1.22
+        ],
+        "color": 2,
+        "name": "Canvas stripe"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.86,
+          6.4,
+          7
+        ],
+        "size": [
+          0.32,
+          1.84,
+          5.55
+        ],
+        "color": "#1e6992",
+        "name": "Tinted glazing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.86,
+          6.4,
+          0
+        ],
+        "size": [
+          0.32,
+          1.84,
+          5.55
+        ],
+        "color": "#1e6992",
+        "name": "Tinted glazing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.86,
+          6.4,
+          -7
+        ],
+        "size": [
+          0.32,
+          1.84,
+          5.55
+        ],
+        "color": "#1e6992",
+        "name": "Tinted glazing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.64,
+          5.29,
+          0
+        ],
+        "size": [
+          1.46,
+          0.24,
+          22.1
+        ],
+        "color": 2,
+        "name": "Balcony",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -33,
+          14.3,
+          0
+        ],
+        "size": [
+          14.7,
+          0.58,
+          22.6
+        ],
+        "color": 2,
+        "name": "Parapet",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -33,
+          14.700000000000001,
+          0
+        ],
+        "size": [
+          14.55,
+          0.29,
+          22.5
+        ],
+        "color": 1,
+        "name": "Crown",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -26.4,
+          8.15,
+          -7
+        ],
+        "size": [
+          5.2,
+          16.3,
+          5.2
+        ],
+        "color": 0,
+        "name": "Corner tower",
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -26.4,
+          6.4,
+          -7
+        ],
+        "size": [
+          5.32,
+          1.35,
+          5.32
+        ],
+        "color": "#1e6992",
+        "name": "Curved glazing",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -26.4,
+          16.3,
+          -7
+        ],
+        "size": [
+          5.84,
+          0.44,
+          5.84
+        ],
+        "color": 1,
+        "name": "Tower cap",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -30,
+          6.4,
+          10.92
+        ],
+        "size": [
+          3.8,
+          1.78,
+          0.16
+        ],
+        "color": "#1e6992",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -36,
+          6.4,
+          10.92
+        ],
+        "size": [
+          3.8,
+          1.78,
+          0.16
+        ],
+        "color": "#1e6992",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -33,
+          5.29,
+          11
+        ],
+        "size": [
+          14.1,
+          0.2,
+          0.44
+        ],
+        "color": 2,
+        "name": "Cornice"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -30,
+          6.4,
+          -10.92
+        ],
+        "size": [
+          3.8,
+          1.78,
+          0.16
+        ],
+        "color": "#1e6992",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -36,
+          6.4,
+          -10.92
+        ],
+        "size": [
+          3.8,
+          1.78,
+          0.16
+        ],
+        "color": "#1e6992",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -33,
+          5.29,
+          -11
+        ],
+        "size": [
+          14.1,
+          0.2,
+          0.44
+        ],
+        "color": 2,
+        "name": "Cornice"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -24.98,
+          5.91,
+          0
+        ],
+        "size": [
+          0.12,
+          1,
+          21.3
+        ],
+        "color": "#253954",
+        "name": "Shadow rail"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -24.9,
+          5.91,
+          0
+        ],
+        "size": [
+          0.071,
+          0.79,
+          21.14
+        ],
+        "color": "#3ebcca",
+        "name": "Seaglass"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -24.965,
+          6.43,
+          0
+        ],
+        "size": [
+          0.196,
+          0.13,
+          21.45
+        ],
+        "color": "#fff4cb",
+        "name": "Handrail"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.69,
+          6.4,
+          -7
+        ],
+        "size": [
+          0.1,
+          1.88,
+          0.18
+        ],
+        "color": "#fff4cb",
+        "name": "French doors"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -24.86,
+          5.9,
+          -7
+        ],
+        "size": [
+          0.16,
+          1.1,
+          0.2
+        ],
+        "color": 2,
+        "name": "Balcony post"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.69,
+          6.4,
+          0
+        ],
+        "size": [
+          0.1,
+          1.88,
+          0.18
+        ],
+        "color": "#fff4cb",
+        "name": "French doors"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -24.86,
+          5.9,
+          0
+        ],
+        "size": [
+          0.16,
+          1.1,
+          0.2
+        ],
+        "color": 2,
+        "name": "Balcony post"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -25.69,
+          6.4,
+          7
+        ],
+        "size": [
+          0.1,
+          1.88,
+          0.18
+        ],
+        "color": "#fff4cb",
+        "name": "French doors"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -24.86,
+          5.9,
+          7
+        ],
+        "size": [
+          0.16,
+          1.1,
+          0.2
+        ],
+        "color": 2,
+        "name": "Balcony post"
+      },
+      {
+        "type": "box",
+        "at": [
+          -23.2,
+          0.53,
+          -8
+        ],
+        "size": [
+          1.68,
+          1.05,
+          3.95
+        ],
+        "color": "#fff4cb",
+        "name": "Stucco planter",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          1.29
+        ],
+        "at": [
+          -23.2,
+          1.19,
+          -9.29
+        ],
+        "size": [
+          1.91,
+          1.58,
+          1.91
+        ],
+        "color": "#479f38",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "repeat": 5,
+        "step": [
+          0,
+          0,
+          0.7
+        ],
+        "at": [
+          -22.83,
+          1.61,
+          -9.4
+        ],
+        "size": [
+          1.03,
+          0.86,
+          0.92
+        ],
+        "color": "#ff337c",
+        "name": "Cluster"
+      },
+      {
+        "type": "box",
+        "at": [
+          -39.7,
+          7.15,
+          -10.83
+        ],
+        "size": [
+          0.58,
+          14.3,
+          0.46
+        ],
+        "color": 2,
+        "name": "Pilaster",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -30,
+          6.4,
+          -11.01
+        ],
+        "size": [
+          0.15,
+          1.85,
+          0.13
+        ],
+        "color": 2,
+        "name": "Side muntin"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -36,
+          6.4,
+          -11.01
+        ],
+        "size": [
+          0.15,
+          1.85,
+          0.13
+        ],
+        "color": 2,
+        "name": "Side muntin"
+      },
+      {
+        "type": "box",
+        "at": [
+          -23.2,
+          0.53,
+          8
+        ],
+        "size": [
+          1.68,
+          1.05,
+          3.95
+        ],
+        "color": "#fff4cb",
+        "name": "Stucco planter",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          1.29
+        ],
+        "at": [
+          -23.2,
+          1.19,
+          6.71
+        ],
+        "size": [
+          1.91,
+          1.58,
+          1.91
+        ],
+        "color": "#479f38",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "repeat": 5,
+        "step": [
+          0,
+          0,
+          0.7
+        ],
+        "at": [
+          -22.83,
+          1.61,
+          6.6
+        ],
+        "size": [
+          1.03,
+          0.86,
+          0.92
+        ],
+        "color": "#ff337c",
+        "name": "Cluster"
+      },
+      {
+        "type": "box",
+        "at": [
+          -39.7,
+          7.15,
+          10.83
+        ],
+        "size": [
+          0.58,
+          14.3,
+          0.46
+        ],
+        "color": 2,
+        "name": "Pilaster",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -30,
+          6.4,
+          11.01
+        ],
+        "size": [
+          0.15,
+          1.85,
+          0.13
+        ],
+        "color": 2,
+        "name": "Side muntin"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          -36,
+          6.4,
+          11.01
+        ],
+        "size": [
+          0.15,
+          1.85,
+          0.13
+        ],
+        "color": 2,
+        "name": "Side muntin"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          0,
+          0,
+          -2.44
+        ],
+        "at": [
+          -22.55,
+          3.69,
+          9.76
+        ],
+        "size": [
+          0.17,
+          0.54,
+          1.218
+        ],
+        "color": 1,
+        "name": "Scallop"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          0,
+          0,
+          -2.44
+        ],
+        "at": [
+          -22.55,
+          3.69,
+          8.54
+        ],
+        "size": [
+          0.17,
+          0.54,
+          1.218
+        ],
+        "color": 2,
+        "name": "Scallop"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Ocean Sun",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffe3a5",
+      "#2ee1ff",
+      "#fff7eb"
+    ]
+  }
+}

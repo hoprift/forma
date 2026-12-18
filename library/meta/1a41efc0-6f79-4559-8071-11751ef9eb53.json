@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1a41efc0-6f79-4559-8071-11751ef9eb53",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zwei gestapelte Container unter dem Fahrbahnbelag der Hafenumfahrung.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.322Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.734Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:19.115Z",
-  "updatedAt": "2026-12-18T20:40:03.330Z"
+  "updatedAt": "2026-12-18T21:47:04.741Z"
 }

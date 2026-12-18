@@ -1,0 +1,286 @@
+{
+  "id": "48733409-69e3-41ae-9593-e8e27964b375",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "lodError": 0.012,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -9,
+          4,
+          0
+        ],
+        "size": [
+          0.5,
+          8,
+          0.51
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -9,
+          8.16,
+          0
+        ],
+        "size": [
+          0.69,
+          0.97,
+          7.57
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -9,
+          0.53,
+          0
+        ],
+        "size": [
+          0.92,
+          1.06,
+          1.05
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "roll": -0.81134,
+        "at": [
+          -7.715,
+          6.78,
+          0
+        ],
+        "size": [
+          0.32,
+          3.5438,
+          0.34
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -9,
+          1.21,
+          0
+        ],
+        "size": [
+          0.55,
+          0.41,
+          0.58
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          9,
+          4,
+          0
+        ],
+        "size": [
+          0.5,
+          8,
+          0.51
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          9,
+          8.16,
+          0
+        ],
+        "size": [
+          0.69,
+          0.97,
+          7.57
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          9,
+          0.53,
+          0
+        ],
+        "size": [
+          0.92,
+          1.06,
+          1.05
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "roll": 0.81134,
+        "at": [
+          7.715,
+          6.78,
+          0
+        ],
+        "size": [
+          0.32,
+          3.5438,
+          0.34
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          9,
+          1.21,
+          0
+        ],
+        "size": [
+          0.55,
+          0.41,
+          0.58
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          8.4,
+          0
+        ],
+        "size": [
+          19,
+          0.78,
+          7.4
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          8.15,
+          3.71
+        ],
+        "size": [
+          17.35,
+          0.17,
+          0.13
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          2,
+          0,
+          0
+        ],
+        "at": [
+          -7,
+          8.81,
+          0
+        ],
+        "size": [
+          0.13,
+          0.12,
+          7.35
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          9,
+          1.56,
+          0
+        ],
+        "size": [
+          0.741,
+          1.54,
+          0.741
+        ],
+        "color": "#243253",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          9,
+          1.0056,
+          0
+        ],
+        "size": [
+          0.77064,
+          0.20020000000000002,
+          0.77064
+        ],
+        "color": "#ffb83c",
+        "name": "Band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          9,
+          2.1144,
+          0
+        ],
+        "size": [
+          0.77064,
+          0.20020000000000002,
+          0.77064
+        ],
+        "color": "#ffb83c",
+        "name": "Band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.7854,
+        "at": [
+          9,
+          1.56,
+          0.38532
+        ],
+        "size": [
+          0.20007,
+          0.20007,
+          0.11856
+        ],
+        "color": "#8eaecd",
+        "name": "Bolt"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Rio Arena Shade Canopy",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#14344d",
+      "#fff2d6",
+      "#f2bd4f"
+    ]
+  }
+}

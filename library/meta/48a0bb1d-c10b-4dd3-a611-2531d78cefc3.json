@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "48a0bb1d-c10b-4dd3-a611-2531d78cefc3",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Asymmetrischer Giebel und integrierte Fensterrose",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.399Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.507Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:07.534Z",
-  "updatedAt": "2026-12-18T20:40:13.405Z"
+  "updatedAt": "2026-12-18T21:47:12.514Z"
 }

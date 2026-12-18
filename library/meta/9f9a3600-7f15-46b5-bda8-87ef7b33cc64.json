@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9f9a3600-7f15-46b5-bda8-87ef7b33cc64",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Luftwurzelbrücke mit zwei Stammansätzen, ohne die breiten Baumkronen.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:09.072Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:09.598Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:08.323Z",
-  "updatedAt": "2026-12-18T20:40:09.078Z"
+  "updatedAt": "2026-12-18T21:47:09.610Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6849f418-309c-42ed-bc5b-d4e6d8f5942a",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Empfangsgebäude der Transferbrücke",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.878Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:13.271Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:52.639Z",
-  "updatedAt": "2026-12-18T20:40:10.884Z"
+  "updatedAt": "2026-12-18T21:15:13.277Z"
 }

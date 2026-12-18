@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "39bc4a39-bfb9-450e-b19e-0aa7fe6aacc6",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "Racing",
     "Cairo",
@@ -13,9 +13,9 @@
   "track": "Cairo",
   "favorite": false,
   "status": "Approved",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:00.335Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:02.367Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-18T17:43:10.586Z",
-  "updatedAt": "2026-12-18T20:40:00.341Z"
+  "updatedAt": "2026-12-18T21:47:02.374Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3c9c5284-fab8-491c-8b9c-86f1ec40bf13",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Verkaufsfront entlang X, ohne Kaimauer.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.478Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.629Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:58.713Z",
-  "updatedAt": "2026-12-18T20:40:10.486Z"
+  "updatedAt": "2026-12-18T21:47:10.635Z"
 }

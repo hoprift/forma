@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "129d4549-50a1-4c28-96b5-3df0dc951025",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "19 Wimpel an einer Leine",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:21:45.310Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:18.582Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.665Z",
-  "updatedAt": "2026-12-18T20:21:46.364Z"
+  "updatedAt": "2026-12-18T21:15:18.588Z"
 }

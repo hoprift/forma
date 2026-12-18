@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "217abc50-e98c-45d9-a30c-c3b3053483be",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Modul über beiden Fahrspuren",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.437Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:08.084Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:20.933Z",
-  "updatedAt": "2026-12-18T20:40:07.444Z"
+  "updatedAt": "2026-12-18T21:47:08.091Z"
 }

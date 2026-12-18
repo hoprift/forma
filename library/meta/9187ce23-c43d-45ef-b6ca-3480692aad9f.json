@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9187ce23-c43d-45ef-b6ca-3480692aad9f",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Innenhof mit Wasserbecken und Windturm",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:35.167Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:05.528Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:24.823Z",
-  "updatedAt": "2026-12-18T20:58:35.178Z"
+  "updatedAt": "2026-12-18T21:47:05.537Z"
 }

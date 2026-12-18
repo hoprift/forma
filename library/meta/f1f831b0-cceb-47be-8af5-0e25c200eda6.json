@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f1f831b0-cceb-47be-8af5-0e25c200eda6",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gartenpfeiler mit Kugelabschluss",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:12.216Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.771Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:17.766Z",
-  "updatedAt": "2026-12-18T20:40:12.222Z"
+  "updatedAt": "2026-12-18T21:47:11.778Z"
 }

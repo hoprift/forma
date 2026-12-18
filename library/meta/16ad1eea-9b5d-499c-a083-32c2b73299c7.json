@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "16ad1eea-9b5d-499c-a083-32c2b73299c7",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gedrehte Sonnenschutzlamellen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.838Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.511Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.649Z",
-  "updatedAt": "2026-12-18T20:40:14.845Z"
+  "updatedAt": "2026-12-18T21:47:13.518Z"
 }

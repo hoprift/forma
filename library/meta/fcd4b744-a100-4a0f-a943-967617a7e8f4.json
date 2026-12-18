@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "fcd4b744-a100-4a0f-a943-967617a7e8f4",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Querträger mit Relief und Ranken",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.069Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:11.405Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:10.305Z",
-  "updatedAt": "2026-12-18T20:58:37.078Z"
+  "updatedAt": "2026-12-18T21:15:11.412Z"
 }

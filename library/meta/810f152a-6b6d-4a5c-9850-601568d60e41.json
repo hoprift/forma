@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "810f152a-6b6d-4a5c-9850-601568d60e41",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Verstellbare Rückenlehne in Ruheposition",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:01.671Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:04.528Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:15.040Z",
-  "updatedAt": "2026-12-18T20:40:01.678Z"
+  "updatedAt": "2026-12-18T21:15:04.534Z"
 }

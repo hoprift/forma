@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "bcd1a913-47ee-4f3f-b26e-39dacbb5ff53",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Portal mit Leitstand",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.956Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.400Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:16.001Z",
-  "updatedAt": "2026-12-18T20:40:02.964Z"
+  "updatedAt": "2026-12-18T21:47:04.407Z"
 }

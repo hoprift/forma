@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "fea48e95-1715-4c04-b27c-45fe08b4cf68",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Verbindungsbogen zwischen den beiden Pförtnerhäusern, stilisiertes Blattmotiv",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:12.462Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.926Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:06.316Z",
-  "updatedAt": "2026-12-18T20:40:12.468Z"
+  "updatedAt": "2026-12-18T21:47:11.934Z"
 }

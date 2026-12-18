@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "95b345d5-d75c-413b-b289-39fa79e532dd",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier Bohlen mit sichtbaren Querträgern",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.188Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.054Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:21.596Z",
-  "updatedAt": "2026-12-18T20:40:06.194Z"
+  "updatedAt": "2026-12-18T21:47:07.062Z"
 }

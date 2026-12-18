@@ -1,0 +1,104 @@
+{
+  "id": "8beacb43-b5dd-4208-9f4a-2921b51bd064",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.48,
+    "bakedLight": 0.21,
+    "lodError": 0.012,
+    "parts": [
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          1.07,
+          0,
+          0
+        ],
+        "at": [
+          -2.14,
+          0.011,
+          0
+        ],
+        "size": [
+          0.535,
+          0.022,
+          3.783
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          1.07,
+          0,
+          0
+        ],
+        "at": [
+          -2.14,
+          0.012,
+          -1.873
+        ],
+        "size": [
+          0.545,
+          0.024,
+          0.077
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          1.07,
+          0,
+          0
+        ],
+        "at": [
+          -2.14,
+          0.012,
+          1.873
+        ],
+        "size": [
+          0.545,
+          0.024,
+          0.077
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          1.07,
+          0,
+          0
+        ],
+        "at": [
+          -2.376,
+          0.019,
+          0
+        ],
+        "size": [
+          0.037,
+          0.007,
+          3.646
+        ],
+        "color": 2,
+        "name": "Paint return"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Leipzig Zebra Crossing",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#d5dad2",
+      "#bac2be",
+      "#f1f5f8"
+    ]
+  }
+}

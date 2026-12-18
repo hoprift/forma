@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a36a585c-9008-4c89-a7a2-6035ebd2cabe",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Veranda zur Straße",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.653Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:04.305Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:15.714Z",
-  "updatedAt": "2026-12-18T20:58:34.663Z"
+  "updatedAt": "2026-12-18T21:47:04.312Z"
 }

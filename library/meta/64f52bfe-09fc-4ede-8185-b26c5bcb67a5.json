@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "64f52bfe-09fc-4ede-8185-b26c5bcb67a5",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Abgestellter Kompaktwagen mit steiler Heckscheibe",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:35.330Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:07.377Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:57.334Z",
-  "updatedAt": "2026-12-18T20:58:35.342Z"
+  "updatedAt": "2026-12-18T21:15:07.383Z"
 }

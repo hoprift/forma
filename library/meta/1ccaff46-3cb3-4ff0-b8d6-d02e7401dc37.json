@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Beleuchtetes Dachschild",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:35.419Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:07.667Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:09.403Z",
-  "updatedAt": "2026-12-18T20:58:35.430Z"
+  "updatedAt": "2026-12-18T21:15:07.674Z"
 }

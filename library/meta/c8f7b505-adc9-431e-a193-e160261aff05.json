@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c8f7b505-adc9-431e-a193-e160261aff05",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sockel am Gelände, umlaufende Galerie.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.343Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:03.653Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:59.328Z",
-  "updatedAt": "2026-12-18T20:58:34.352Z"
+  "updatedAt": "2026-12-18T21:47:03.660Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "69556560-0e89-493e-9cbc-81fe7c029b5d",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Drei Schlote mit glühendem Kern",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.591Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:06.580Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:23.190Z",
-  "updatedAt": "2026-12-18T20:40:05.598Z"
+  "updatedAt": "2026-12-18T21:47:06.588Z"
 }

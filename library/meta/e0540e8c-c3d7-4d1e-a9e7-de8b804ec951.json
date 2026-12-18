@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e0540e8c-c3d7-4d1e-a9e7-de8b804ec951",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Front mit Fahnen und Säulengang",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:38.579Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:12.466Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:42.988Z",
-  "updatedAt": "2026-12-18T20:58:38.588Z"
+  "updatedAt": "2026-12-18T21:47:12.474Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1582e377-0810-4b41-b278-9c161b66639c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Statische Sonne und Neonringe anstelle des animierten Shaders",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:08.829Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:09.331Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:53.970Z",
-  "updatedAt": "2026-12-18T20:40:08.835Z"
+  "updatedAt": "2026-12-18T21:47:09.340Z"
 }

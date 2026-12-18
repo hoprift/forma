@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9a86122f-01a2-44f9-b724-c11fd8b87e95",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Hubbrückenstütze mit Ausleger",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.908Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:05.000Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:40.435Z",
-  "updatedAt": "2026-12-18T20:58:34.918Z"
+  "updatedAt": "2026-12-18T21:47:05.008Z"
 }

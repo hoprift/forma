@@ -1,0 +1,412 @@
+{
+  "id": "357d7cdc-830a-43db-96a0-eaffedb26b08",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.9,
+          0
+        ],
+        "size": [
+          14,
+          3.8,
+          14
+        ],
+        "color": 0,
+        "name": "Podium",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          33,
+          0
+        ],
+        "size": [
+          7.5,
+          64,
+          7.5
+        ],
+        "color": 2,
+        "name": "Core",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": -0.32,
+        "at": [
+          0,
+          10,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": 0.32,
+        "at": [
+          0,
+          10,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": -0.32,
+        "at": [
+          0,
+          22,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": 0.32,
+        "at": [
+          0,
+          22,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": -0.32,
+        "at": [
+          0,
+          34,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": 0.32,
+        "at": [
+          0,
+          34,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": -0.32,
+        "at": [
+          0,
+          46,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": 0.32,
+        "at": [
+          0,
+          46,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": -0.32,
+        "at": [
+          0,
+          58,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "radial": true,
+        "roll": 0.32,
+        "at": [
+          0,
+          58,
+          3.88
+        ],
+        "size": [
+          0.38,
+          12.88,
+          0.5
+        ],
+        "color": 1,
+        "name": "Lotus lattice"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 6,
+        "step": [
+          0,
+          12,
+          0
+        ],
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "size": [
+          8.95,
+          0.51,
+          8.95
+        ],
+        "color": 0,
+        "name": "Floor rings",
+        "finish": "rim"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6.88,
+            2
+          ],
+          [
+            6.88,
+            3
+          ],
+          [
+            5.9,
+            3
+          ],
+          [
+            5.9,
+            5
+          ],
+          [
+            6.9,
+            5
+          ],
+          [
+            6.9,
+            5.6
+          ],
+          [
+            5,
+            6.8
+          ],
+          [
+            0,
+            6.8
+          ]
+        ],
+        "at": [
+          0,
+          64,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 1,
+        "name": "Crown"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          68,
+          0
+        ],
+        "size": [
+          12.15,
+          2,
+          12.15
+        ],
+        "color": 2,
+        "name": "Observation deck",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          75,
+          0
+        ],
+        "size": [
+          0.44,
+          10,
+          0.44
+        ],
+        "color": "#dd4a38",
+        "name": "Antenna",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          7.143999999999998,
+          0
+        ],
+        "size": [
+          8.34,
+          0.92,
+          8.34
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          58.856,
+          0
+        ],
+        "size": [
+          8.34,
+          0.92,
+          8.34
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          70.96,
+          0
+        ],
+        "size": [
+          0.5984,
+          0.27456,
+          0.5984
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          79.04,
+          0
+        ],
+        "size": [
+          0.5984,
+          0.27456,
+          0.5984
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Tower",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fff6d8",
+      "#1f576a"
+    ]
+  }
+}

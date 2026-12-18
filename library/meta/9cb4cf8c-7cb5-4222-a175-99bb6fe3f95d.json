@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9cb4cf8c-7cb5-4222-a175-99bb6fe3f95d",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Deckende Blase mit eingefasstem Zifferblatt",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.644Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.022Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:03.978Z",
-  "updatedAt": "2026-12-18T20:40:15.650Z"
+  "updatedAt": "2026-12-18T21:47:14.028Z"
 }

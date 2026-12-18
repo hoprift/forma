@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "94f7504e-e966-43a4-886e-0782827bce9c",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Offener Arkadengang",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.869Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:13.801Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:06.827Z",
-  "updatedAt": "2026-12-18T20:58:37.878Z"
+  "updatedAt": "2026-12-18T21:15:13.808Z"
 }

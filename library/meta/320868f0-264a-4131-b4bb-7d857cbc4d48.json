@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "320868f0-264a-4131-b4bb-7d857cbc4d48",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kugelförmiger Festschmuck zwischen zwei Masten.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.366Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.861Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:04.592Z",
-  "updatedAt": "2026-12-18T20:40:15.374Z"
+  "updatedAt": "2026-12-18T21:47:13.868Z"
 }

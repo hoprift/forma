@@ -1,0 +1,165 @@
+{
+  "id": "affd3410-4151-4950-8cd6-f00b14c9f818",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          9,
+          0
+        ],
+        "size": [
+          1.68,
+          18,
+          1.72
+        ],
+        "color": "#e9b36c",
+        "name": "Column",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.84,
+          9,
+          0
+        ],
+        "size": [
+          0.1,
+          16,
+          0.91
+        ],
+        "color": "#c5793f",
+        "name": "Recess"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.65,
+        "at": [
+          1.01,
+          17.35,
+          0
+        ],
+        "size": [
+          0.68,
+          3.15,
+          1.75
+        ],
+        "color": "#fbd593",
+        "name": "Brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          19,
+          0
+        ],
+        "size": [
+          4.4,
+          2,
+          2.12
+        ],
+        "color": "#0ea5a4",
+        "name": "Capital",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.9339999999999993,
+          0
+        ],
+        "size": [
+          1.75056,
+          0.6384,
+          1.79224
+        ],
+        "color": "#253954",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.9339999999999993,
+          0
+        ],
+        "size": [
+          1.7690399999999997,
+          0.261744,
+          1.8111599999999999
+        ],
+        "color": "#ffb231",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          15.066,
+          0
+        ],
+        "size": [
+          1.75056,
+          0.6384,
+          1.79224
+        ],
+        "color": "#253954",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          15.066,
+          0
+        ],
+        "size": [
+          1.7690399999999997,
+          0.261744,
+          1.8111599999999999
+        ],
+        "color": "#ffb231",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9,
+          0.86
+        ],
+        "size": [
+          0.35279999999999995,
+          12.419999999999998,
+          0.19608
+        ],
+        "color": "#a3bfce",
+        "name": "Spine"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Metro Pier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ]
+  }
+}

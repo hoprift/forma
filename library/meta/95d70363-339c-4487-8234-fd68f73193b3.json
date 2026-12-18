@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "95d70363-339c-4487-8234-fd68f73193b3",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Eingeschossige Hütte mit verschneitem Giebel",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.500Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:03.878Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:04.597Z",
-  "updatedAt": "2026-12-18T20:58:34.509Z"
+  "updatedAt": "2026-12-18T21:47:03.886Z"
 }

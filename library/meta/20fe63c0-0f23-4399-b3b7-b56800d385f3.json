@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "20fe63c0-0f23-4399-b3b7-b56800d385f3",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Leuchtende Bürobänder ohne Erdgeschossversatz",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.939Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:05.022Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:04.789Z",
-  "updatedAt": "2026-12-18T20:58:34.949Z"
+  "updatedAt": "2026-12-18T21:47:05.030Z"
 }

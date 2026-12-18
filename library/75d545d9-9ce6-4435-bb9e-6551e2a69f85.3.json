@@ -1,0 +1,232 @@
+{
+  "id": "75d545d9-9ce6-4435-bb9e-6551e2a69f85",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.91,
+          0
+        ],
+        "size": [
+          31,
+          1,
+          1.46
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.39,
+          0
+        ],
+        "size": [
+          31.2,
+          0.18,
+          1.64
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.44,
+          0
+        ],
+        "size": [
+          5.44,
+          0.39,
+          1.13
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          5,
+          0.36,
+          0.78
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -14,
+          0.88,
+          0
+        ],
+        "size": [
+          0.31,
+          1.16,
+          1.53
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "repeat": 8,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -14,
+          0.94,
+          0.79
+        ],
+        "size": [
+          0.19,
+          0.0722,
+          0.19
+        ],
+        "color": "#cfdbd8",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.153,
+          -0.7227
+        ],
+        "size": [
+          30.224999999999998,
+          0.104,
+          0.13286
+        ],
+        "color": "#ffba36",
+        "name": "Edge flashing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.051,
+          -0.7168599999999999
+        ],
+        "size": [
+          30.163,
+          0.088,
+          0.1606
+        ],
+        "color": "#182343",
+        "name": "Shadow line",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.153,
+          0.7227
+        ],
+        "size": [
+          30.224999999999998,
+          0.104,
+          0.13286
+        ],
+        "color": "#ffba36",
+        "name": "Edge flashing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.051,
+          0.7168599999999999
+        ],
+        "size": [
+          30.163,
+          0.088,
+          0.1606
+        ],
+        "color": "#182343",
+        "name": "Shadow line",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          25.543999999999997,
+          0,
+          0
+        ],
+        "at": [
+          -12.771999999999998,
+          0.91,
+          0.71248
+        ],
+        "size": [
+          1.1159999999999999,
+          0.81,
+          0.09197999999999999
+        ],
+        "color": "#adcae6",
+        "name": "Clamp",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          25.543999999999997,
+          0,
+          0
+        ],
+        "at": [
+          -12.771999999999998,
+          0.91,
+          0.75628
+        ],
+        "size": [
+          0.5579999999999999,
+          0.112,
+          0.04526
+        ],
+        "color": "#182343",
+        "name": "Bolt",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Atlantis Liner Light Beam",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#8a4836",
+      "#ffeab2",
+      "#143b56"
+    ]
+  }
+}

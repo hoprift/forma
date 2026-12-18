@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "085e3acd-cf61-4eb1-b374-087f477ee6e1",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Aufsatz der Autokinoleinwand auf drei verschraubten Konsolen.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.617Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:08.805Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:25.915Z",
-  "updatedAt": "2026-12-18T20:58:36.626Z"
+  "updatedAt": "2026-12-18T21:47:08.812Z"
 }

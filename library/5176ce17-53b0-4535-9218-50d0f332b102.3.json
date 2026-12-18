@@ -1,0 +1,165 @@
+{
+  "id": "5176ce17-53b0-4535-9218-50d0f332b102",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.106,
+          0
+        ],
+        "size": [
+          0.84,
+          0.21,
+          0.84
+        ],
+        "color": "#86482a",
+        "name": "Root skirt",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "repeat": 5,
+        "radial": true,
+        "at": [
+          0.610166,
+          6.018654,
+          0.43
+        ],
+        "size": [
+          0.547,
+          0.637,
+          0.526
+        ],
+        "color": "#916323",
+        "name": "Coconuts",
+        "finish": "round",
+        "radialCenter": [
+          0.610166,
+          6.489654,
+          0
+        ]
+      },
+      {
+        "type": "sphere",
+        "repeat": 5,
+        "radial": true,
+        "at": [
+          0.610166,
+          6.367654,
+          0.43
+        ],
+        "size": [
+          0.547,
+          0.637,
+          0.526
+        ],
+        "color": "#dd9b27",
+        "name": "Coconuts",
+        "finish": "round",
+        "radialCenter": [
+          0.610166,
+          6.489654,
+          0
+        ]
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "radial": true,
+        "pitch": -0.326,
+        "at": [
+          0.610166,
+          6.913654,
+          1.061
+        ],
+        "size": [
+          0.934,
+          0.405,
+          2.54
+        ],
+        "color": "#4ab036",
+        "name": "Fronds",
+        "finish": "leaf",
+        "radialCenter": [
+          0.610166,
+          6.489654,
+          0
+        ]
+      },
+      {
+        "type": "sphere",
+        "repeat": 5,
+        "radial": true,
+        "pitch": -0.506,
+        "at": [
+          0.610166,
+          7.2256540000000005,
+          1.061
+        ],
+        "size": [
+          0.934,
+          0.405,
+          2.54
+        ],
+        "color": "#a1d730",
+        "name": "Fronds",
+        "finish": "leaf",
+        "radialCenter": [
+          0.610166,
+          6.489654,
+          0
+        ]
+      },
+      {
+        "type": "sphere",
+        "repeat": 6,
+        "radial": true,
+        "at": [
+          0,
+          0.288,
+          0.318
+        ],
+        "size": [
+          0.457,
+          0.739,
+          0.479
+        ],
+        "color": "#b5753a",
+        "name": "Root folds",
+        "finish": "round"
+      }
+    ],
+    "kind": "palm",
+    "name": "Sirocco palm",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 11,
+    "seed": 42,
+    "colors": [
+      "#49a861",
+      "#92ce51",
+      "#a86537"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "kind": "palm",
+      "name": "Sirocco palm",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 11,
+      "seed": 42,
+      "colors": [
+        "#49a861",
+        "#92ce51",
+        "#a86537"
+      ]
+    }
+  }
+}

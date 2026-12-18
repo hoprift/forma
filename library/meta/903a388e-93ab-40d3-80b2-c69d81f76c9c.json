@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "903a388e-93ab-40d3-80b2-c69d81f76c9c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Elf Meter der Sprungbrücke mit goldener Kante",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:12.749Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.101Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:59.023Z",
-  "updatedAt": "2026-12-18T20:40:12.757Z"
+  "updatedAt": "2026-12-18T21:47:12.109Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "88890bf0-19ae-4394-b720-1594f0be3d5e",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein 36-m-Feld mit Y-Stütze, verkürztes Fundament.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.447Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.860Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:59.488Z",
-  "updatedAt": "2026-12-18T20:40:03.453Z"
+  "updatedAt": "2026-12-18T21:47:04.866Z"
 }

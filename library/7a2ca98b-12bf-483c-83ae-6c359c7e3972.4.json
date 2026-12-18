@@ -1,0 +1,320 @@
+{
+  "id": "7a2ca98b-12bf-483c-83ae-6c359c7e3972",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "size": [
+          6,
+          8,
+          0.2
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.65,
+          0.115
+        ],
+        "size": [
+          6,
+          0.22,
+          0.06
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          5.62,
+          0,
+          0
+        ],
+        "at": [
+          -2.81,
+          4,
+          0.28
+        ],
+        "size": [
+          0.35,
+          8,
+          0.4
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          5.62,
+          0,
+          0
+        ],
+        "at": [
+          -2.81,
+          2.6,
+          0.495
+        ],
+        "size": [
+          0.12,
+          3,
+          0.07
+        ],
+        "color": "#ebfdff"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.3,
+          0.121
+        ],
+        "size": [
+          5.61,
+          0.6,
+          0.095
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          1.73,
+          0,
+          0
+        ],
+        "at": [
+          -1.73,
+          4,
+          0.101
+        ],
+        "size": [
+          0.041,
+          7.99,
+          0.036
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.64,
+          0.18
+        ],
+        "size": [
+          5.66,
+          0.27,
+          0.25
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          1.6,
+          0,
+          0
+        ],
+        "roll": -0.3063868465719694,
+        "at": [
+          -1.6,
+          4,
+          0.094
+        ],
+        "size": [
+          0.14155,
+          4.940060728371666,
+          0.13559
+        ],
+        "color": "#8eaecd",
+        "name": "Diagonal"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          1.6,
+          0,
+          0
+        ],
+        "roll": 0.3063868465719694,
+        "at": [
+          -1.6,
+          4,
+          0.094
+        ],
+        "size": [
+          0.14155,
+          4.940060728371666,
+          0.13559
+        ],
+        "color": "#8eaecd",
+        "name": "Diagonal"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          1.6,
+          0,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          -1.6,
+          4,
+          0.17595
+        ],
+        "size": [
+          0.4321,
+          0.4321,
+          0.0745
+        ],
+        "color": "#243253",
+        "name": "Gusset"
+      },
+      {
+        "type": "sphere",
+        "repeat": 3,
+        "step": [
+          1.6,
+          0,
+          0
+        ],
+        "at": [
+          -1.6,
+          4,
+          0.2281
+        ],
+        "size": [
+          0.22797,
+          0.22797,
+          0.22797
+        ],
+        "color": "#ffb83c",
+        "name": "Raised bead"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.17,
+          0.214
+        ],
+        "size": [
+          5.387,
+          4.601,
+          0.228
+        ],
+        "color": 1,
+        "name": "Carved trim",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          6.81,
+          0.364
+        ],
+        "size": [
+          4.442,
+          0.651,
+          0.233
+        ],
+        "color": "#192643",
+        "name": "Carved trim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          6.81,
+          0.48516
+        ],
+        "size": [
+          4.17548,
+          0.40362000000000003,
+          0.04893
+        ],
+        "color": "#f43828",
+        "name": "Carved trim"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          0.46641,
+          0,
+          0
+        ],
+        "at": [
+          -1.86564,
+          6.81,
+          0.51778
+        ],
+        "size": [
+          0.23690666666666665,
+          0.27342,
+          0.03495
+        ],
+        "color": "#fffbda",
+        "name": "Carved trim"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          1.224,
+          0,
+          0
+        ],
+        "at": [
+          -1.87,
+          4.59,
+          0.337
+        ],
+        "size": [
+          0.831,
+          1.731,
+          0.213
+        ],
+        "color": "#8eabcb",
+        "name": "Carved trim",
+        "finish": "glass"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Pit Sidewall Bay",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#495970",
+      "#151528",
+      "#d40532"
+    ]
+  }
+}

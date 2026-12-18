@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "0b9f421e-6ec9-42c9-93ea-4ef8236a0df6",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Seilbrückenpfosten mit kurzer sichtbarer Gründung und gelbem Kopflicht.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.019Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.437Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:27.386Z",
-  "updatedAt": "2026-12-18T20:40:03.025Z"
+  "updatedAt": "2026-12-18T21:47:04.445Z"
 }

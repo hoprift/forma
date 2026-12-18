@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "5e41186c-265e-4988-80fd-54f16bcfdb44",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gestaffelte Schneekappen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.354Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:03.898Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.008Z",
-  "updatedAt": "2026-12-18T20:40:02.360Z"
+  "updatedAt": "2026-12-18T21:47:03.904Z"
 }

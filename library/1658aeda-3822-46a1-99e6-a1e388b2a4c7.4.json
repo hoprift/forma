@@ -1,0 +1,280 @@
+{
+  "id": "1658aeda-3822-46a1-99e6-a1e388b2a4c7",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          0.94,
+          0.18,
+          0.94
+        ],
+        "color": 2,
+        "name": "Base",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.55,
+          0
+        ],
+        "size": [
+          0.15,
+          3.1,
+          0.15
+        ],
+        "color": 2,
+        "name": "Mast",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "size": [
+          1.95,
+          0.16,
+          1.95
+        ],
+        "color": 1,
+        "name": "Table",
+        "finish": "rim"
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          3.2,
+          0
+        ],
+        "size": [
+          4.6,
+          1.24,
+          4.6
+        ],
+        "color": 0,
+        "name": "Parasol"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.6,
+          0
+        ],
+        "size": [
+          4.6,
+          0.12,
+          4.6
+        ],
+        "color": 1,
+        "name": "Valance",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.8,
+          0
+        ],
+        "size": [
+          0.19,
+          0.18,
+          0.19
+        ],
+        "color": 2,
+        "name": "Cap",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.35,
+          -1.4
+        ],
+        "size": [
+          0.28,
+          0.7,
+          0.28
+        ],
+        "color": 2,
+        "name": "Seat post",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.06,
+          -1.4
+        ],
+        "size": [
+          0.65,
+          0.12,
+          0.65
+        ],
+        "color": 2,
+        "name": "Seat base",
+        "finish": "rim"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          0.72,
+          -1.4
+        ],
+        "size": [
+          0.9,
+          0.16,
+          0.9
+        ],
+        "color": 1,
+        "name": "Stool",
+        "segments": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -0.42,
+          1.23,
+          -0.28
+        ],
+        "size": [
+          0.24,
+          0.31,
+          0.24
+        ],
+        "color": 0,
+        "name": "Cup",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.35,
+          1.4
+        ],
+        "size": [
+          0.28,
+          0.7,
+          0.28
+        ],
+        "color": 2,
+        "name": "Seat post",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.06,
+          1.4
+        ],
+        "size": [
+          0.65,
+          0.12,
+          0.65
+        ],
+        "color": 2,
+        "name": "Seat base",
+        "finish": "rim"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          0.72,
+          1.4
+        ],
+        "size": [
+          0.9,
+          0.16,
+          0.9
+        ],
+        "color": 1,
+        "name": "Stool",
+        "segments": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.42,
+          1.23,
+          0.28
+        ],
+        "size": [
+          0.24,
+          0.31,
+          0.24
+        ],
+        "color": 0,
+        "name": "Cup",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          0.29759999999999986,
+          0
+        ],
+        "size": [
+          0.20400000000000001,
+          0.0936,
+          0.20400000000000001
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          2.8024000000000004,
+          0
+        ],
+        "size": [
+          0.20400000000000001,
+          0.0936,
+          0.20400000000000001
+        ],
+        "color": 2,
+        "name": "Capital"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Cafe Set",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff336e",
+      "#fff7eb",
+      "#1f2149"
+    ]
+  }
+}

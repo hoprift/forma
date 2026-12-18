@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "575415e1-feda-4848-a38e-f7adea78440b",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gittermast der Raumfahrtkulisse mit Wartungspodest.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.457Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:08.104Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:18.382Z",
-  "updatedAt": "2026-12-18T20:40:07.463Z"
+  "updatedAt": "2026-12-18T21:47:08.111Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4fe0bf01-1e54-4c06-a9e9-32020cafc1ec",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier Ränge des Zuschauerblocks mit 24 Personen.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.388Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.879Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:04.478Z",
-  "updatedAt": "2026-12-18T20:40:15.394Z"
+  "updatedAt": "2026-12-18T21:47:13.886Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "92ee173e-35e8-4349-bd4e-f15f656c69d9",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Namensschild des Paulinums mit vergoldeten Haltern.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.176Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.052Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:04.923Z",
-  "updatedAt": "2026-12-18T20:40:14.182Z"
+  "updatedAt": "2026-12-18T21:47:13.059Z"
 }

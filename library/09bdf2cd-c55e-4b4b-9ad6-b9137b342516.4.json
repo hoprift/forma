@@ -1,0 +1,250 @@
+{
+  "id": "09bdf2cd-c55e-4b4b-9ad6-b9137b342516",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          1.71,
+          10,
+          1.71
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          10,
+          0
+        ],
+        "size": [
+          4,
+          0.44,
+          4
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.64,
+          0
+        ],
+        "size": [
+          3.07,
+          1.28,
+          3.07
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.513,
+          0
+        ],
+        "size": [
+          1.86,
+          0.497,
+          1.86
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          2.76
+        ],
+        "at": [
+          0,
+          10.297,
+          -1.38
+        ],
+        "size": [
+          3.711,
+          0.611,
+          0.479
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.653,
+        "at": [
+          -1.193,
+          9,
+          0
+        ],
+        "size": [
+          0.431,
+          2.34,
+          0.604
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.653,
+        "at": [
+          1.193,
+          9,
+          0
+        ],
+        "size": [
+          0.431,
+          2.34,
+          0.604
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.2,
+          0
+        ],
+        "size": [
+          1.9836,
+          0.7866,
+          1.9836
+        ],
+        "color": "#352840",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.3881,
+          0
+        ],
+        "size": [
+          2.0349,
+          0.21375,
+          2.0349
+        ],
+        "color": "#ff8b24",
+        "name": "Wrap"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          3.09227,
+          0.99864
+        ],
+        "size": [
+          0.28215,
+          0.28215,
+          0.15389999999999998
+        ],
+        "color": "#ffc14e",
+        "name": "Pin"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          2.0862,
+          8.25,
+          1.87245
+        ],
+        "color": "#31273e",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.8208,
+          5,
+          0
+        ],
+        "size": [
+          0.30095999999999995,
+          7.49,
+          1.9545299999999999
+        ],
+        "color": "#ff8a17",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.8208,
+          5,
+          0
+        ],
+        "size": [
+          0.30095999999999995,
+          7.49,
+          1.9545299999999999
+        ],
+        "color": "#ff8a17",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          1.1,
+          0
+        ],
+        "at": [
+          0,
+          2.78,
+          0.9473400000000001
+        ],
+        "size": [
+          1.1628,
+          0.4,
+          0.14364000000000002
+        ],
+        "color": "#ffbc34",
+        "name": "Binding"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Caldera Pipe Saddle",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#243049",
+      "#ffb63d",
+      "#869ba5"
+    ]
+  }
+}

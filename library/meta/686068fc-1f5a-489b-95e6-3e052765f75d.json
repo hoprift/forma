@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "686068fc-1f5a-489b-95e6-3e052765f75d",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ruhepose mit aufrechtem Mähnenkamm",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.044Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.718Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.935Z",
-  "updatedAt": "2026-12-18T20:40:07.050Z"
+  "updatedAt": "2026-12-18T21:47:07.726Z"
 }

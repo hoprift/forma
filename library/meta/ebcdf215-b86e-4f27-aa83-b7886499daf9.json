@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ebcdf215-b86e-4f27-aa83-b7886499daf9",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Acht Geschosse mit seitlichen Balkonen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.707Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.408Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.706Z",
-  "updatedAt": "2026-12-18T20:40:14.715Z"
+  "updatedAt": "2026-12-18T21:47:13.415Z"
 }

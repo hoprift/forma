@@ -1,0 +1,240 @@
+{
+  "id": "2502b134-7d17-450f-8026-e15a60a936a0",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          0.224
+        ],
+        "at": [
+          0,
+          0.423,
+          -0.224
+        ],
+        "size": [
+          1.984,
+          0.088,
+          0.211
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.693,
+          0.211,
+          0
+        ],
+        "size": [
+          0.149,
+          0.421,
+          0.514
+        ],
+        "color": 1,
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.693,
+          0.059,
+          0
+        ],
+        "size": [
+          0.24,
+          0.118,
+          0.637
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.693,
+          0.363,
+          0
+        ],
+        "size": [
+          0.304,
+          0.065,
+          0.663
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          -0.696,
+          0.364,
+          0.332
+        ],
+        "size": [
+          0.053,
+          0.022,
+          0.053
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0.693,
+          0.211,
+          0
+        ],
+        "size": [
+          0.149,
+          0.421,
+          0.514
+        ],
+        "color": 1,
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.693,
+          0.059,
+          0
+        ],
+        "size": [
+          0.24,
+          0.118,
+          0.637
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0.693,
+          0.363,
+          0
+        ],
+        "size": [
+          0.304,
+          0.065,
+          0.663
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0.696,
+          0.364,
+          0.332
+        ],
+        "size": [
+          0.053,
+          0.022,
+          0.053
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.211,
+          0
+        ],
+        "size": [
+          1.639,
+          0.083,
+          0.132
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.203,
+          0
+        ],
+        "size": [
+          1.739,
+          0.124,
+          0.155
+        ],
+        "color": "#9a4f30",
+        "name": "Tie beam",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.695,
+          0.128,
+          0
+        ],
+        "size": [
+          0.186,
+          0.071,
+          0.549
+        ],
+        "color": "#ffbc43",
+        "name": "Gilt wrap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.463,
+          0
+        ],
+        "size": [
+          1.142,
+          0.069,
+          0.614
+        ],
+        "color": "#e73742",
+        "name": "Seat cushion",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.484,
+          0.495,
+          0
+        ],
+        "size": [
+          0.035,
+          0.015,
+          0.595
+        ],
+        "color": "#ffbc43",
+        "name": "Piping",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sakura Tea Bench",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#c96a36",
+      "#743b26",
+      "#ffb63d"
+    ]
+  }
+}

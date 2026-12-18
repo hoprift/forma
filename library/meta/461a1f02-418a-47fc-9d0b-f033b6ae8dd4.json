@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "461a1f02-418a-47fc-9d0b-f033b6ae8dd4",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Markierung mit flacher Epoxidplatte",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:16.268Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.379Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:02.619Z",
-  "updatedAt": "2026-12-18T20:40:16.274Z"
+  "updatedAt": "2026-12-18T21:47:14.385Z"
 }

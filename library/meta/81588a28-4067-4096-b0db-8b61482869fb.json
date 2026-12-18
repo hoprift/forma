@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "81588a28-4067-4096-b0db-8b61482869fb",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Breitkabine mit mittiger Aufhängung",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:19:25.693Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.569Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:23.056Z",
-  "updatedAt": "2026-12-18T20:19:27.566Z"
+  "updatedAt": "2026-12-18T21:47:14.577Z"
 }

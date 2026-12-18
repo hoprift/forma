@@ -1,0 +1,653 @@
+{
+  "id": "82bb565b-fc05-4b08-ad6b-77c124d20acd",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          1.27,
+          0
+        ],
+        "size": [
+          0.65,
+          0.82,
+          0.39
+        ],
+        "color": "#917024",
+        "name": "Shirt",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.69,
+          0
+        ],
+        "size": [
+          0.38,
+          0.09,
+          0.31
+        ],
+        "color": "#fff7eb",
+        "name": "Collar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.16,
+          0.19
+        ],
+        "size": [
+          0.63,
+          0.1,
+          0.03
+        ],
+        "color": "#fff7eb",
+        "name": "Stripe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          1.94,
+          0
+        ],
+        "size": [
+          0.45,
+          0.48,
+          0.44
+        ],
+        "color": 1,
+        "name": "Face",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.18,
+          0
+        ],
+        "size": [
+          0.52,
+          0.19,
+          0.5
+        ],
+        "color": "#ffc540",
+        "name": "Cap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.12,
+          0.28
+        ],
+        "size": [
+          0.5,
+          0.06,
+          0.23
+        ],
+        "color": 0,
+        "name": "Visor",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.98,
+          0.22
+        ],
+        "size": [
+          0.484,
+          0.117,
+          0.075
+        ],
+        "color": 2,
+        "name": "Shades",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.19,
+        "at": [
+          0.21,
+          0.46,
+          0
+        ],
+        "size": [
+          0.24,
+          1,
+          0.28
+        ],
+        "color": 2,
+        "name": "Leg",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.29,
+          0.09,
+          0.07
+        ],
+        "size": [
+          0.28,
+          0.18,
+          0.42
+        ],
+        "color": "#fff7eb",
+        "name": "Sneaker",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.43,
+          1.48,
+          0
+        ],
+        "size": [
+          0.32,
+          0.24,
+          0.31
+        ],
+        "color": 0,
+        "name": "Sleeve",
+        "group": "left",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.69,
+          1.48,
+          0
+        ],
+        "size": [
+          0.36,
+          0.18,
+          0.2
+        ],
+        "color": 1,
+        "name": "Arm",
+        "group": "left",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.39,
+        "at": [
+          -0.92,
+          1.67,
+          0.04
+        ],
+        "size": [
+          0.18,
+          0.51,
+          0.21
+        ],
+        "color": 1,
+        "name": "Forearm",
+        "group": "left",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.03,
+          1.91,
+          0.04
+        ],
+        "size": [
+          0.27,
+          0.29,
+          0.25
+        ],
+        "color": 1,
+        "name": "Hand",
+        "group": "left",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.43,
+          1.48,
+          0
+        ],
+        "size": [
+          0.32,
+          0.24,
+          0.31
+        ],
+        "color": 0,
+        "name": "Sleeve",
+        "group": "right",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.69,
+          1.48,
+          0
+        ],
+        "size": [
+          0.36,
+          0.18,
+          0.2
+        ],
+        "color": 1,
+        "name": "Arm",
+        "group": "right",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.39,
+        "at": [
+          0.92,
+          1.67,
+          0.04
+        ],
+        "size": [
+          0.18,
+          0.51,
+          0.21
+        ],
+        "color": 1,
+        "name": "Forearm",
+        "group": "right",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.03,
+          1.91,
+          0.04
+        ],
+        "size": [
+          0.27,
+          0.29,
+          0.25
+        ],
+        "color": 1,
+        "name": "Hand",
+        "group": "right",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.121,
+          1.974,
+          0.24
+        ],
+        "size": [
+          0.263,
+          0.204,
+          0.062
+        ],
+        "color": "#ffbb32",
+        "name": "Neon glasses",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.121,
+          1.974,
+          0.256
+        ],
+        "size": [
+          0.218,
+          0.153,
+          0.064
+        ],
+        "color": "#1b1835",
+        "name": "Mirror lens",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "roll": -0.5,
+        "at": [
+          0.103,
+          1.993,
+          0.279
+        ],
+        "size": [
+          0.051,
+          0.108,
+          0.028
+        ],
+        "color": "#63ebff",
+        "name": "Lens reflection",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1.841,
+          0.218
+        ],
+        "size": [
+          0.172,
+          0.07,
+          0.041
+        ],
+        "color": "#ffffff",
+        "name": "Smile",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.205,
+          0.232
+        ],
+        "size": [
+          0.124,
+          0.111,
+          0.065
+        ],
+        "color": "#ffffff",
+        "name": "Badge",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.17355,
+          1.2862500000000001,
+          0.18954000000000001
+        ],
+        "size": [
+          0.29900000000000004,
+          0.6437,
+          0.09945000000000001
+        ],
+        "color": 0,
+        "name": "Jacket front",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.513,
+        "at": [
+          -0.10855000000000001,
+          1.59636,
+          0.24063
+        ],
+        "size": [
+          0.24375000000000002,
+          0.09425,
+          0.04524
+        ],
+        "color": "#fff4d7",
+        "name": "Collar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.466,
+        "at": [
+          -0.1924,
+          1.17705,
+          0.24141
+        ],
+        "size": [
+          0.1482,
+          0.0429,
+          0.02301
+        ],
+        "color": "#917024",
+        "name": "Pocket welt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.32630000000000003,
+          1.49386,
+          0.007019999999999999
+        ],
+        "size": [
+          0.1625,
+          0.20800000000000002,
+          0.3666
+        ],
+        "color": 0,
+        "name": "Padded shoulder",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.17355,
+          1.2862500000000001,
+          0.18954000000000001
+        ],
+        "size": [
+          0.29900000000000004,
+          0.6437,
+          0.09945000000000001
+        ],
+        "color": 0,
+        "name": "Jacket front",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.513,
+        "at": [
+          0.10855000000000001,
+          1.59636,
+          0.24063
+        ],
+        "size": [
+          0.24375000000000002,
+          0.09425,
+          0.04524
+        ],
+        "color": "#fff4d7",
+        "name": "Collar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.466,
+        "at": [
+          0.1924,
+          1.17705,
+          0.24141
+        ],
+        "size": [
+          0.1482,
+          0.0429,
+          0.02301
+        ],
+        "color": "#917024",
+        "name": "Pocket welt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.32630000000000003,
+          1.49386,
+          0.007019999999999999
+        ],
+        "size": [
+          0.1625,
+          0.20800000000000002,
+          0.3666
+        ],
+        "color": 0,
+        "name": "Padded shoulder",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.27,
+          0.2379
+        ],
+        "size": [
+          0.02535,
+          0.59778,
+          0.02028
+        ],
+        "color": "#fff4d7",
+        "name": "Zip",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.3668500000000001,
+          0.2535
+        ],
+        "size": [
+          0.05785,
+          0.09555,
+          0.03081
+        ],
+        "color": "#ffbb2a",
+        "name": "Pull tab",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.9657800000000001,
+          0
+        ],
+        "size": [
+          0.68575,
+          0.07215,
+          0.46566
+        ],
+        "color": "#fff4d7",
+        "name": "Contrast hem",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.53732,
+          -0.16965
+        ],
+        "size": [
+          0.65715,
+          0.29965,
+          0.22502999999999998
+        ],
+        "color": 0,
+        "name": "Hood",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5708,
+        "at": [
+          0.22365000000000002,
+          1.94,
+          0
+        ],
+        "size": [
+          0.22995000000000002,
+          0.06885,
+          0.22995000000000002
+        ],
+        "color": "#1b1941",
+        "name": "Headphone",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5708,
+        "at": [
+          0.25605,
+          1.94,
+          0
+        ],
+        "size": [
+          0.17955000000000002,
+          0.06885,
+          0.17955000000000002
+        ],
+        "color": "#ffbb2a",
+        "name": "Headphone",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5708,
+        "at": [
+          0.2718,
+          1.94,
+          0
+        ],
+        "size": [
+          0.12555000000000002,
+          0.06885,
+          0.12555000000000002
+        ],
+        "color": 0,
+        "name": "Headphone",
+        "finish": "rim"
+      }
+    ],
+    "groups": [
+      {
+        "id": "left",
+        "name": "left"
+      },
+      {
+        "id": "right",
+        "name": "right"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Coast Dancer Mango",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffc540",
+      "#ffbe8b",
+      "#1f2149"
+    ]
+  }
+}

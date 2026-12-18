@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9581dde3-5076-4c33-8d10-21686e371a4c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Acht gestaffelte Stockwerksgruppen, reduzierte Fensterbänder",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:04.528Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:05.850Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:22.579Z",
-  "updatedAt": "2026-12-18T20:40:04.534Z"
+  "updatedAt": "2026-12-18T21:47:05.857Z"
 }

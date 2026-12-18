@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9ba5a161-830d-41d4-9037-b9388746a88e",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Überdachter Einlass mit vier Durchgängen",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:39.101Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:13.827Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:05.023Z",
-  "updatedAt": "2026-12-18T20:58:39.111Z"
+  "updatedAt": "2026-12-18T21:47:13.833Z"
 }

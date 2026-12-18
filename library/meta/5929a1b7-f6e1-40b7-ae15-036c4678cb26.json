@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "5929a1b7-f6e1-40b7-ae15-036c4678cb26",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Pfeiler für das erhöhte Gleisbett vor dem Werkstor.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.708Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.794Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:08.196Z",
-  "updatedAt": "2026-12-18T20:40:10.715Z"
+  "updatedAt": "2026-12-18T21:47:10.801Z"
 }

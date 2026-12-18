@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ce9a1651-42e7-4087-b3f5-f73b3a729cfc",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Pfahlrost und Terrassendielen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.224Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.096Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:31.425Z",
-  "updatedAt": "2026-12-18T20:40:06.230Z"
+  "updatedAt": "2026-12-18T21:47:07.104Z"
 }

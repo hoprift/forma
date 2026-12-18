@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e61a8e94-f313-46ba-9790-a0d98e0d7237",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-22",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Freistehender Schuppen neben der Verladung. Sockel auf Bodenniveau gekürzt.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.911Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:14.184Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:09:38.109Z",
-  "updatedAt": "2026-12-18T20:40:11.918Z"
+  "updatedAt": "2026-12-18T21:15:14.191Z"
 }

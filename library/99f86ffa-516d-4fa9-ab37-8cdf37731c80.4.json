@@ -1,0 +1,260 @@
+{
+  "id": "99f86ffa-516d-4fa9-ab37-8cdf37731c80",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          1.11,
+          10,
+          1.4
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          1.65,
+          1,
+          1.8
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5,
+          0.73
+        ],
+        "size": [
+          0.31,
+          5,
+          0.13
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          7.6,
+          0
+        ],
+        "at": [
+          0,
+          1.47,
+          0
+        ],
+        "size": [
+          1.31,
+          0.48,
+          1.58
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.84,
+          0
+        ],
+        "size": [
+          1.3,
+          0.3,
+          1.63
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0.8,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -0.4,
+          0.51,
+          0.91
+        ],
+        "size": [
+          0.16,
+          0.0608,
+          0.16
+        ],
+        "color": "#cfdbd8"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.36,
+          0
+        ],
+        "at": [
+          0,
+          2.78,
+          0.81
+        ],
+        "size": [
+          0.21,
+          0.23,
+          0.05
+        ],
+        "color": "#ffb63d"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.2,
+          0
+        ],
+        "size": [
+          1.2876,
+          0.5106,
+          1.5776
+        ],
+        "color": "#352840",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.3221000000000003,
+          0
+        ],
+        "size": [
+          1.3209000000000002,
+          0.13875,
+          1.6109
+        ],
+        "color": "#ff8b24",
+        "name": "Wrap"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          3.1300700000000004,
+          0.79324
+        ],
+        "size": [
+          0.18315000000000003,
+          0.18315000000000003,
+          0.0999
+        ],
+        "color": "#ffc14e",
+        "name": "Pin"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          1.3542,
+          8.25,
+          1.533
+        ],
+        "color": "#31273e",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.5328,
+          5,
+          0
+        ],
+        "size": [
+          0.19536,
+          7.49,
+          1.6001999999999998
+        ],
+        "color": "#ff8a17",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.5328,
+          5,
+          0
+        ],
+        "size": [
+          0.19536,
+          7.49,
+          1.6001999999999998
+        ],
+        "color": "#ff8a17",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          1.1,
+          0
+        ],
+        "at": [
+          0,
+          2.78,
+          0.7756000000000001
+        ],
+        "size": [
+          0.7548000000000001,
+          0.4,
+          0.1176
+        ],
+        "color": "#ffbc34",
+        "name": "Binding"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Smelter Thermal Stanchion",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#243049",
+      "#ff5a1a",
+      "#8d4434"
+    ]
+  }
+}

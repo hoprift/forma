@@ -1,0 +1,610 @@
+{
+  "id": "2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "extrude",
+        "profile": [
+          [
+            -1.087,
+            -1.13
+          ],
+          [
+            1.087,
+            -1.13
+          ],
+          [
+            1.17,
+            -1.047
+          ],
+          [
+            1.17,
+            1.047
+          ],
+          [
+            1.087,
+            1.13
+          ],
+          [
+            -1.087,
+            1.13
+          ],
+          [
+            -1.17,
+            1.047
+          ],
+          [
+            -1.17,
+            -1.047
+          ]
+        ],
+        "at": [
+          0,
+          1.13,
+          -1.17
+        ],
+        "size": [
+          1,
+          1,
+          2.34
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          1.48
+        ],
+        "at": [
+          0,
+          1.15,
+          -0.74
+        ],
+        "size": [
+          2.39,
+          2.33,
+          0.16
+        ],
+        "color": "#96361c",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          1.956,
+          0,
+          0
+        ],
+        "at": [
+          -0.978,
+          1.146,
+          -1.17
+        ],
+        "size": [
+          0.179,
+          2.15,
+          0.126
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          1.962,
+          0
+        ],
+        "at": [
+          0,
+          0.153,
+          -1.183
+        ],
+        "size": [
+          2.25,
+          0.148,
+          0.156
+        ],
+        "color": "#96361c"
+      },
+      {
+        "type": "box",
+        "roll": -0.80912,
+        "at": [
+          0.009,
+          1.15,
+          -1.175
+        ],
+        "size": [
+          0.161,
+          2.68352,
+          0.14
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0,
+          0.289,
+          0
+        ],
+        "at": [
+          0,
+          0.406,
+          -1.17
+        ],
+        "size": [
+          2.08,
+          0.027,
+          0.049
+        ],
+        "color": "#743b26"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          1.956,
+          0,
+          0
+        ],
+        "at": [
+          -0.978,
+          1.146,
+          1.17
+        ],
+        "size": [
+          0.179,
+          2.15,
+          0.126
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          1.962,
+          0
+        ],
+        "at": [
+          0,
+          0.153,
+          1.183
+        ],
+        "size": [
+          2.25,
+          0.148,
+          0.156
+        ],
+        "color": "#96361c"
+      },
+      {
+        "type": "box",
+        "roll": -0.80912,
+        "at": [
+          0.009,
+          1.15,
+          1.175
+        ],
+        "size": [
+          0.161,
+          2.68352,
+          0.14
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0,
+          0.289,
+          0
+        ],
+        "at": [
+          0,
+          0.406,
+          1.17
+        ],
+        "size": [
+          2.08,
+          0.027,
+          0.049
+        ],
+        "color": "#743b26"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.51,
+          1.51,
+          1.226
+        ],
+        "size": [
+          0.62,
+          0.52,
+          0.082
+        ],
+        "color": "#fff2d4",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0.089,
+          0,
+          0
+        ],
+        "at": [
+          -0.697,
+          1.51,
+          1.27
+        ],
+        "size": [
+          0.047,
+          0.29,
+          0.038
+        ],
+        "color": "#243049"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.27
+        ],
+        "mirror": true,
+        "at": [
+          1.007,
+          0.195,
+          1.135
+        ],
+        "size": [
+          0.324,
+          0.321,
+          0.254
+        ],
+        "color": "#30334e",
+        "name": "Corner guard",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.27
+        ],
+        "mirror": true,
+        "at": [
+          1.007,
+          2.088,
+          1.135
+        ],
+        "size": [
+          0.324,
+          0.321,
+          0.254
+        ],
+        "color": "#30334e",
+        "name": "Corner guard",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.715,
+        "at": [
+          0,
+          1.15,
+          1.176
+        ],
+        "size": [
+          0.17,
+          2.68,
+          0.145
+        ],
+        "color": 1,
+        "name": "Cross strap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          1.15,
+          1.251
+        ],
+        "size": [
+          0.497,
+          0.497,
+          0.09443
+        ],
+        "color": "#ffbc43",
+        "name": "Badge",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          1.15,
+          1.298
+        ],
+        "size": [
+          0.32,
+          0.32,
+          0.0608
+        ],
+        "color": "#30334e",
+        "name": "Badge",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.171,
+          0.22,
+          0
+        ],
+        "size": [
+          0.133,
+          0.203,
+          2.309
+        ],
+        "color": "#45456c",
+        "name": "Steel rail",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.54
+        ],
+        "mirror": true,
+        "at": [
+          1.01,
+          0.22,
+          1.27
+        ],
+        "size": [
+          0.133,
+          0.127,
+          0.064
+        ],
+        "color": "#ffb531",
+        "name": "Corner bolt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.171,
+          2.056,
+          0
+        ],
+        "size": [
+          0.133,
+          0.203,
+          2.309
+        ],
+        "color": "#45456c",
+        "name": "Steel rail",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.54
+        ],
+        "mirror": true,
+        "at": [
+          1.01,
+          2.056,
+          1.27
+        ],
+        "size": [
+          0.133,
+          0.127,
+          0.064
+        ],
+        "color": "#ffb531",
+        "name": "Corner bolt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.154,
+          1.147,
+          0
+        ],
+        "size": [
+          0.131,
+          1.554,
+          1.382
+        ],
+        "color": "#e58b32",
+        "name": "Timber panel",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": -0.693,
+        "at": [
+          1.221,
+          1.15,
+          0
+        ],
+        "size": [
+          0.13,
+          1.996,
+          0.192
+        ],
+        "color": "#ffcb51",
+        "name": "Cross bracing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.693,
+        "at": [
+          1.221,
+          1.15,
+          0
+        ],
+        "size": [
+          0.13,
+          1.996,
+          0.192
+        ],
+        "color": "#ffcb51",
+        "name": "Cross bracing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.785,
+        "at": [
+          1.289,
+          1.149,
+          0
+        ],
+        "size": [
+          0.061,
+          0.403,
+          0.403
+        ],
+        "color": "#45456c",
+        "name": "Lock plate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.785,
+        "at": [
+          1.324,
+          1.148,
+          0
+        ],
+        "size": [
+          0.051,
+          0.174,
+          0.174
+        ],
+        "color": "#ffb531",
+        "name": "Latch",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          2.282,
+          0.748
+        ],
+        "size": [
+          2.378,
+          0.118,
+          0.24
+        ],
+        "color": "#45456c",
+        "name": "Skid",
+        "finish": "chamfer",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -1.496
+        ],
+        "mirror": true,
+        "at": [
+          1.18,
+          1.143,
+          0.748
+        ],
+        "size": [
+          0.124,
+          2.21,
+          0.244
+        ],
+        "color": "#45456c",
+        "name": "Steel strap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -1.496
+        ],
+        "mirror": true,
+        "at": [
+          1.236,
+          1.144,
+          0.748
+        ],
+        "size": [
+          0.115,
+          0.444,
+          0.316
+        ],
+        "color": "#ffb531",
+        "name": "Buckle",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Dock Banded Freight",
+    "width": 0.91,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#bf5021",
+      "#151528",
+      "#ffaf42"
+    ]
+  }
+}

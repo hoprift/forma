@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "dd1f3d72-640a-43f2-9f78-f5ac434a71a4",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Durchhängendes Seil mit freier Mitte",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.256Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.111Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:41.302Z",
-  "updatedAt": "2026-12-18T20:40:14.263Z"
+  "updatedAt": "2026-12-18T21:47:13.118Z"
 }

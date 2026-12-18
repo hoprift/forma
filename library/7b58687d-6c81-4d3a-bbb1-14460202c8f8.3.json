@@ -1,0 +1,131 @@
+{
+  "id": "7b58687d-6c81-4d3a-bbb1-14460202c8f8",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.48,
+    "bakedLight": 0.21,
+    "lodError": 0.012,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.018,
+          0
+        ],
+        "size": [
+          2.85,
+          0.036,
+          4.8
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.037,
+          0
+        ],
+        "size": [
+          2.629,
+          0.009,
+          4.54
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          1.301
+        ],
+        "at": [
+          -0.43,
+          0.043,
+          -1.244
+        ],
+        "size": [
+          0.995,
+          0.008,
+          0.319
+        ],
+        "yaw": -0.399,
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          1.301
+        ],
+        "at": [
+          0.43,
+          0.043,
+          -1.244
+        ],
+        "size": [
+          0.995,
+          0.008,
+          0.319
+        ],
+        "yaw": 0.399,
+        "color": 2
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.351,
+          0.036,
+          0
+        ],
+        "size": [
+          0.139,
+          0.009,
+          4.582
+        ],
+        "color": "#30334e",
+        "name": "Side channel"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0,
+          0,
+          0.662
+        ],
+        "mirror": true,
+        "at": [
+          1.353,
+          0.04,
+          -1.986
+        ],
+        "size": [
+          0.072,
+          0.005,
+          0.432
+        ],
+        "color": "#fff1cd",
+        "name": "Reflectors"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Circuit Slow Pad",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff4a26",
+      "#a40637",
+      "#fffaee"
+    ]
+  }
+}

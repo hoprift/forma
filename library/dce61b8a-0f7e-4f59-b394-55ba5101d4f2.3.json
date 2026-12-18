@@ -1,0 +1,394 @@
+{
+  "id": "dce61b8a-0f7e-4f59-b394-55ba5101d4f2",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.158,
+          0
+        ],
+        "size": [
+          7.8,
+          4,
+          0.34
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.2,
+          1.018
+        ],
+        "size": [
+          7.81,
+          0.4,
+          2.4
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.893,
+          2.062
+        ],
+        "size": [
+          7.7,
+          1.014,
+          0.23
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.466,
+          2.062
+        ],
+        "size": [
+          7.801,
+          0.163,
+          0.281
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          1.91,
+          0,
+          0
+        ],
+        "at": [
+          -3.821,
+          2.177,
+          0.179
+        ],
+        "size": [
+          0.172,
+          4.184,
+          0.224
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.287,
+          0.186
+        ],
+        "size": [
+          7.8,
+          0.136,
+          0.152
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4.22,
+          0.056
+        ],
+        "size": [
+          8.2,
+          0.31,
+          0.771
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -3.745,
+          0.886,
+          1.053
+        ],
+        "size": [
+          0.218,
+          1.017,
+          1.962
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -3.745,
+          1.463,
+          1.053
+        ],
+        "size": [
+          0.277,
+          0.161,
+          1.964
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          -1.909,
+          0.913,
+          2.179
+        ],
+        "size": [
+          0.116,
+          1.072,
+          0.09
+        ],
+        "color": "#14344d"
+      },
+      {
+        "type": "box",
+        "at": [
+          3.745,
+          0.886,
+          1.053
+        ],
+        "size": [
+          0.218,
+          1.017,
+          1.962
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          3.745,
+          1.463,
+          1.053
+        ],
+        "size": [
+          0.277,
+          0.161,
+          1.964
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          1.909,
+          0.913,
+          2.179
+        ],
+        "size": [
+          0.116,
+          1.072,
+          0.09
+        ],
+        "color": "#14344d"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.96,
+          1.325,
+          2.01
+        ],
+        "size": [
+          2,
+          0.4,
+          0.5
+        ],
+        "color": "#a76436",
+        "name": "Window box",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.96,
+          1.48,
+          2.01
+        ],
+        "size": [
+          2.04,
+          0.09,
+          0.54
+        ],
+        "color": "#ffb83c",
+        "name": "Lip"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          1.305,
+          1.595,
+          2.01
+        ],
+        "size": [
+          1,
+          0.625,
+          0.745
+        ],
+        "color": "#509237",
+        "name": "Bush"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          1.305,
+          1.765,
+          2.19
+        ],
+        "size": [
+          0.685,
+          0.595,
+          0.635
+        ],
+        "color": "#ed206b",
+        "name": "Bougainvillea"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          1.42,
+          1.615,
+          2.335
+        ],
+        "size": [
+          0.38,
+          0.38,
+          0.38
+        ],
+        "color": "#ff4979",
+        "name": "Raised bead"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          1.96,
+          1.595,
+          2.01
+        ],
+        "size": [
+          1,
+          0.625,
+          0.745
+        ],
+        "color": "#83c62d",
+        "name": "Bush"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          1.96,
+          1.765,
+          2.19
+        ],
+        "size": [
+          0.685,
+          0.595,
+          0.635
+        ],
+        "color": "#ff699f",
+        "name": "Bougainvillea"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          2.075,
+          1.615,
+          2.335
+        ],
+        "size": [
+          0.38,
+          0.38,
+          0.38
+        ],
+        "color": "#ff4979",
+        "name": "Raised bead"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          2.615,
+          1.595,
+          2.01
+        ],
+        "size": [
+          1,
+          0.625,
+          0.745
+        ],
+        "color": "#509237",
+        "name": "Bush"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          2.615,
+          1.765,
+          2.19
+        ],
+        "size": [
+          0.685,
+          0.595,
+          0.635
+        ],
+        "color": "#ed206b",
+        "name": "Bougainvillea"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          2.7300000000000004,
+          1.615,
+          2.335
+        ],
+        "size": [
+          0.38,
+          0.38,
+          0.38
+        ],
+        "color": "#ff4979",
+        "name": "Raised bead"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Rio Varanda Bay",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#2381a4",
+      "#fff9ec",
+      "#4ac0ba"
+    ]
+  }
+}

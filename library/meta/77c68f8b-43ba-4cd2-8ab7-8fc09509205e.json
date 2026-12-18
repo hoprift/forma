@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "77c68f8b-43ba-4cd2-8ab7-8fc09509205e",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier Schiebefelder mit dunkler Abschlussleiste.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.049Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:06.233Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:19.550Z",
-  "updatedAt": "2026-12-18T20:40:05.055Z"
+  "updatedAt": "2026-12-18T21:47:06.241Z"
 }

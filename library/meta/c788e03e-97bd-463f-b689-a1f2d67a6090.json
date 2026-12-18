@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c788e03e-97bd-463f-b689-a1f2d67a6090",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Überdachter Abschnitt ohne Fahrgäste",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:38.631Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:12.550Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.980Z",
-  "updatedAt": "2026-12-18T20:58:38.641Z"
+  "updatedAt": "2026-12-18T21:47:12.558Z"
 }

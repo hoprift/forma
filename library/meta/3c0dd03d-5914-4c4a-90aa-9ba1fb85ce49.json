@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3c0dd03d-5914-4c4a-90aa-9ba1fb85ce49",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "sh-momiji"
   ],
@@ -10,9 +10,9 @@
   "favorite": false,
   "status": "Approved",
   "alias": "sh-momiji-roof",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:58:39.684Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:18.915Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:22.769Z",
-  "updatedAt": "2026-12-18T20:58:39.693Z"
+  "updatedAt": "2026-12-18T21:15:18.920Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "486311be-f93e-4529-afd9-1e01e242979e",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Pfähle auf einheitliche Länge gebracht",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.141Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:11.642Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:10.429Z",
-  "updatedAt": "2026-12-18T20:58:37.149Z"
+  "updatedAt": "2026-12-18T21:15:11.650Z"
 }

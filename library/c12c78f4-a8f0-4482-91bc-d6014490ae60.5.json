@@ -1,0 +1,486 @@
+{
+  "id": "c12c78f4-a8f0-4482-91bc-d6014490ae60",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.7,
+          5,
+          -2.7
+        ],
+        "size": [
+          0.59,
+          12,
+          0.59
+        ],
+        "color": 1,
+        "name": "Oak posts",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.46,
+        "at": [
+          0,
+          5.5,
+          -2.9800000000000004
+        ],
+        "size": [
+          0.44,
+          11.92,
+          0.28
+        ],
+        "color": 0,
+        "name": "Truss",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.46,
+        "at": [
+          0,
+          5.5,
+          -2.42
+        ],
+        "size": [
+          0.44,
+          11.92,
+          0.28
+        ],
+        "color": 0,
+        "name": "Truss",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.7,
+          5,
+          2.7
+        ],
+        "size": [
+          0.59,
+          12,
+          0.59
+        ],
+        "color": 1,
+        "name": "Oak posts",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.46,
+        "at": [
+          0,
+          5.5,
+          2.42
+        ],
+        "size": [
+          0.44,
+          11.92,
+          0.28
+        ],
+        "color": 0,
+        "name": "Truss",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.46,
+        "at": [
+          0,
+          5.5,
+          2.9800000000000004
+        ],
+        "size": [
+          0.44,
+          11.92,
+          0.28
+        ],
+        "color": 0,
+        "name": "Truss",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          11,
+          0
+        ],
+        "size": [
+          8.85,
+          0.54,
+          8.85
+        ],
+        "color": 1,
+        "name": "Floor",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          14.6,
+          0
+        ],
+        "size": [
+          8.56,
+          6.88,
+          8.56
+        ],
+        "color": 0,
+        "name": "Tank",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          0,
+          1.93,
+          0
+        ],
+        "at": [
+          0,
+          11.74,
+          0
+        ],
+        "size": [
+          8.73,
+          0.25,
+          8.73
+        ],
+        "color": "#37222b",
+        "name": "Hoops",
+        "finish": "rim"
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          19.65,
+          0
+        ],
+        "size": [
+          10.2,
+          3.65,
+          10.2
+        ],
+        "color": 2,
+        "name": "Roof"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          21.44,
+          0
+        ],
+        "size": [
+          0.38,
+          1.12,
+          0.38
+        ],
+        "color": 1,
+        "name": "Finial"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.67,
+          5.55,
+          3.79
+        ],
+        "size": [
+          0.17,
+          11.4,
+          0.18
+        ],
+        "color": 1,
+        "name": "Ladder"
+      },
+      {
+        "type": "box",
+        "repeat": 14,
+        "step": [
+          0,
+          0.77,
+          0
+        ],
+        "at": [
+          0,
+          0.54,
+          3.8
+        ],
+        "size": [
+          1.5,
+          0.15,
+          0.18
+        ],
+        "color": 0,
+        "name": "Rungs"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.7,
+          0.15199999999999925,
+          -2.7
+        ],
+        "size": [
+          0.8024,
+          0.36816,
+          0.8024
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.7,
+          9.848,
+          -2.7
+        ],
+        "size": [
+          0.8024,
+          0.36816,
+          0.8024
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.7,
+          0.15199999999999925,
+          2.7
+        ],
+        "size": [
+          0.8024,
+          0.36816,
+          0.8024
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.7,
+          9.848,
+          2.7
+        ],
+        "size": [
+          0.8024,
+          0.36816,
+          0.8024
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          20.98752,
+          0
+        ],
+        "size": [
+          0.5168,
+          0.13552,
+          0.5168
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "cylinder",
+        "mirror": false,
+        "at": [
+          0,
+          21.892480000000003,
+          0
+        ],
+        "size": [
+          0.5168,
+          0.13552,
+          0.5168
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.67,
+          0.944399999999999,
+          3.79
+        ],
+        "size": [
+          0.23120000000000004,
+          0.10608000000000001,
+          0.24480000000000002
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.67,
+          10.1556,
+          3.79
+        ],
+        "size": [
+          0.23120000000000004,
+          0.10608000000000001,
+          0.24480000000000002
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          13.416533333333334,
+          0
+        ],
+        "size": [
+          8.41232,
+          0.9058666666666667,
+          8.41232
+        ],
+        "color": "#2c2240",
+        "name": "Rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          12.953066666666667,
+          0
+        ],
+        "size": [
+          9.00508,
+          0.19170666666666666,
+          9.00508
+        ],
+        "color": "#ffbe25",
+        "name": "Rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          15.523200000000001,
+          0
+        ],
+        "size": [
+          8.41232,
+          0.9058666666666667,
+          8.41232
+        ],
+        "color": "#2c2240",
+        "name": "Rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          15.059733333333334,
+          0
+        ],
+        "size": [
+          9.00508,
+          0.19170666666666666,
+          9.00508
+        ],
+        "color": "#ffbe25",
+        "name": "Rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          17.62986666666667,
+          0
+        ],
+        "size": [
+          8.41232,
+          0.9058666666666667,
+          8.41232
+        ],
+        "color": "#2c2240",
+        "name": "Rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          17.166400000000003,
+          0
+        ],
+        "size": [
+          9.00508,
+          0.19170666666666666,
+          9.00508
+        ],
+        "color": "#ffbe25",
+        "name": "Rim"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          15.46,
+          4.03564
+        ],
+        "size": [
+          0.50344,
+          6.32,
+          0.5765199999999999
+        ],
+        "color": "#fff0c8",
+        "name": "Pilaster",
+        "radialCenter": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Mesa Prairie Water Tower",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b95722",
+      "#5b2e26",
+      "#55827c"
+    ]
+  }
+}

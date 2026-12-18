@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
-  "etag": 3,
+  "etag": 6,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Verzurrte Holzkiste für die Plattform des Hafenstaplers.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.276Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:49:09.288Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:07.052Z",
-  "updatedAt": "2026-12-18T20:40:03.284Z"
+  "updatedAt": "2026-12-18T21:49:09.300Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7d867380-6c43-4f0b-8051-1db05666dfb1",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Giebeljoch mit vorderem und hinterem Säulenpaar.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.357Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:10.148Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:58.575Z",
-  "updatedAt": "2026-12-18T20:58:37.365Z"
+  "updatedAt": "2026-12-18T21:47:10.160Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ad59ca09-2e82-47a4-981e-2ca098499820",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "sh-frostwerk"
   ],
@@ -10,9 +10,9 @@
   "favorite": false,
   "status": "Approved",
   "alias": "sh-frost-lab",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:58:40.039Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:19.151Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T22:12:12.674Z",
-  "updatedAt": "2026-12-18T20:58:40.048Z"
+  "updatedAt": "2026-12-18T21:15:19.157Z"
 }

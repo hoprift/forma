@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "03cd64ec-548e-4368-ab49-b191581ebbd2",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Niedriges Dorngebüsch zwischen den Schirmakazien.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.920Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.599Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:07.212Z",
-  "updatedAt": "2026-12-18T20:40:06.926Z"
+  "updatedAt": "2026-12-18T21:47:07.606Z"
 }

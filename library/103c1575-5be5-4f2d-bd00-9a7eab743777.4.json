@@ -1,0 +1,350 @@
+{
+  "id": "103c1575-5be5-4f2d-bd00-9a7eab743777",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          13,
+          0
+        ],
+        "size": [
+          17,
+          26,
+          17
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.55,
+          0
+        ],
+        "size": [
+          19,
+          1.1,
+          19
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          26,
+          0
+        ],
+        "size": [
+          18,
+          0.65,
+          18
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          26.421,
+          0
+        ],
+        "size": [
+          14,
+          0.264,
+          14
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          26.56,
+          0
+        ],
+        "size": [
+          12,
+          0.132,
+          12
+        ],
+        "color": "#17dde5",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 7,
+        "step": [
+          0,
+          3.25,
+          0
+        ],
+        "at": [
+          0,
+          3.25,
+          0
+        ],
+        "size": [
+          17.76,
+          0.43,
+          17.76
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          9.75,
+          0
+        ],
+        "at": [
+          0,
+          9.75,
+          0
+        ],
+        "size": [
+          17.93,
+          0.487,
+          17.93
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          13,
+          8.42
+        ],
+        "size": [
+          0.51,
+          25.9,
+          0.26
+        ],
+        "color": "#243049"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.11,
+          8.337
+        ],
+        "size": [
+          5.53,
+          0.252,
+          2.979
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.94,
+          8.541
+        ],
+        "size": [
+          3.774,
+          2.04,
+          0.21
+        ],
+        "color": "#243049",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.94,
+          8.652
+        ],
+        "size": [
+          3.544,
+          1.81,
+          0.048
+        ],
+        "color": "#2f7ba3",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.94,
+          8.683
+        ],
+        "size": [
+          0.12,
+          2.04,
+          0.06
+        ],
+        "color": "#fffaee"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.92,
+          8.571
+        ],
+        "size": [
+          3.984,
+          0.16,
+          0.34
+        ],
+        "color": "#fffaee"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          4.2379999999999995,
+          0
+        ],
+        "size": [
+          17.714000000000002,
+          2.158,
+          17.714000000000002
+        ],
+        "color": "#253954",
+        "name": "Joint",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          4.2379999999999995,
+          0
+        ],
+        "size": [
+          17.901,
+          0.8847799999999999,
+          17.901
+        ],
+        "color": "#ff4868",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          21.762,
+          0
+        ],
+        "size": [
+          17.714000000000002,
+          2.158,
+          17.714000000000002
+        ],
+        "color": "#253954",
+        "name": "Joint",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          21.762,
+          0
+        ],
+        "size": [
+          17.901,
+          0.8847799999999999,
+          17.901
+        ],
+        "color": "#ff4868",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.016,
+          0
+        ],
+        "size": [
+          17.918,
+          5.694,
+          17.918
+        ],
+        "color": "#07b4ae",
+        "name": "Boot"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          5.226,
+          0
+        ],
+        "size": [
+          18.122,
+          1.066,
+          18.122
+        ],
+        "color": "#ffb633",
+        "name": "Trim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          22.984,
+          0
+        ],
+        "size": [
+          17.918,
+          5.694,
+          17.918
+        ],
+        "color": "#07b4ae",
+        "name": "Boot"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          20.774,
+          0
+        ],
+        "size": [
+          18.122,
+          1.066,
+          18.122
+        ],
+        "color": "#ffb633",
+        "name": "Trim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Coast Pearl Rotunda",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#4d4187",
+      "#42fdd7",
+      "#ffedd6"
+    ]
+  }
+}

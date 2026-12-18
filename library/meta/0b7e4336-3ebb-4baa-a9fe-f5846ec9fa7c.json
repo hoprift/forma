@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "0b7e4336-3ebb-4baa-a9fe-f5846ec9fa7c",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gerippter Güterwagen der Hochbahn.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.623Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:04.232Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:06.085Z",
-  "updatedAt": "2026-12-18T20:58:34.632Z"
+  "updatedAt": "2026-12-18T21:47:04.240Z"
 }

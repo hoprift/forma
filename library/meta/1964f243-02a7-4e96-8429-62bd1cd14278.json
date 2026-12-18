@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1964f243-02a7-4e96-8429-62bd1cd14278",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "sh-momiji"
   ],
@@ -10,9 +10,9 @@
   "favorite": false,
   "status": "Approved",
   "alias": "sh-momiji-hall",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:39.787Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:18.979Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:20.413Z",
-  "updatedAt": "2026-12-18T20:58:39.796Z"
+  "updatedAt": "2026-12-18T21:15:18.985Z"
 }

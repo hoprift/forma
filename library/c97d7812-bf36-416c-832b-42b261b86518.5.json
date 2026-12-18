@@ -1,0 +1,389 @@
+{
+  "id": "c97d7812-bf36-416c-832b-42b261b86518",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "extrude",
+        "profile": [
+          [
+            -1.76,
+            -0.8
+          ],
+          [
+            1.76,
+            -0.8
+          ],
+          [
+            1.9,
+            -0.66
+          ],
+          [
+            1.9,
+            0.66
+          ],
+          [
+            1.76,
+            0.8
+          ],
+          [
+            -1.76,
+            0.8
+          ],
+          [
+            -1.9,
+            0.66
+          ],
+          [
+            -1.9,
+            -0.66
+          ]
+        ],
+        "at": [
+          0,
+          1.21,
+          -1.5
+        ],
+        "size": [
+          1,
+          1,
+          3
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          3.91,
+          0.197,
+          3.13
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          1.69,
+          0,
+          0
+        ],
+        "at": [
+          -1.69,
+          0.154,
+          0
+        ],
+        "size": [
+          0.395,
+          0.308,
+          3.12
+        ],
+        "color": "#14344d"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          2.2,
+          0,
+          0
+        ],
+        "at": [
+          -1.1,
+          1.22,
+          0
+        ],
+        "size": [
+          0.17,
+          1.69,
+          3.11
+        ],
+        "color": 2,
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.21,
+          1.508
+        ],
+        "size": [
+          1.21,
+          0.66,
+          0.085
+        ],
+        "color": "#243049",
+        "finish": "glass"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0.17,
+          0,
+          0
+        ],
+        "at": [
+          -0.436,
+          1.21,
+          1.56
+        ],
+        "size": [
+          0.082,
+          0.39,
+          0.042
+        ],
+        "color": "#fffaee"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.012
+        ],
+        "roll": -0.689,
+        "at": [
+          0,
+          1.205,
+          1.506
+        ],
+        "size": [
+          0.218,
+          1.742,
+          0.118
+        ],
+        "color": "#ffba36",
+        "name": "Cross strap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.012
+        ],
+        "roll": 0.689,
+        "at": [
+          0,
+          1.205,
+          1.506
+        ],
+        "size": [
+          0.218,
+          1.742,
+          0.118
+        ],
+        "color": "#ffba36",
+        "name": "Cross strap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.012
+        ],
+        "at": [
+          0,
+          1.205,
+          1.506
+        ],
+        "size": [
+          0.39,
+          0.368,
+          0.188
+        ],
+        "color": "#182343",
+        "name": "Keeper",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.205,
+          1.598
+        ],
+        "size": [
+          0.222,
+          0.218,
+          0.088
+        ],
+        "color": "#ffba36",
+        "name": "Brass clasp",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.012
+        ],
+        "mirror": true,
+        "at": [
+          1.482,
+          0.7250000000000001,
+          1.506
+        ],
+        "size": [
+          0.314,
+          0.312,
+          0.262
+        ],
+        "color": 1,
+        "name": "Corner plate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.988
+        ],
+        "at": [
+          -1.673,
+          1.177,
+          1.494
+        ],
+        "size": [
+          0.282737,
+          1.423828,
+          0.212688
+        ],
+        "color": "#132049",
+        "name": "Corner plate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.988
+        ],
+        "at": [
+          -1.673,
+          1.460584,
+          1.494
+        ],
+        "size": [
+          0.302813,
+          0.397313,
+          0.24075100000000002
+        ],
+        "color": "#ffaf29",
+        "name": "Striped sleeve",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.988
+        ],
+        "at": [
+          1.673,
+          1.177,
+          1.494
+        ],
+        "size": [
+          0.282737,
+          1.423828,
+          0.212688
+        ],
+        "color": "#132049",
+        "name": "Corner plate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.988
+        ],
+        "at": [
+          1.673,
+          1.460584,
+          1.494
+        ],
+        "size": [
+          0.302813,
+          0.397313,
+          0.24075100000000002
+        ],
+        "color": "#ffaf29",
+        "name": "Striped sleeve",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.177,
+          1.601821
+        ],
+        "size": [
+          1.077412,
+          0.60557,
+          0.085
+        ],
+        "color": "#ffaf29",
+        "name": "Badge",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          1.177,
+          1.645821
+        ],
+        "size": [
+          0.26290600000000003,
+          0.26290600000000003,
+          0.034
+        ],
+        "color": "#132049",
+        "name": "Emblem",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Lift Truck Pallet Load",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#f1f5f8",
+      "#869ba5",
+      "#ffb02a"
+    ]
+  }
+}

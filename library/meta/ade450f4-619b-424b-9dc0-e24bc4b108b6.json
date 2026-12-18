@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ade450f4-619b-424b-9dc0-e24bc4b108b6",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Halle mit zwei Dachlüftern",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:35.763Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:06.794Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.506Z",
-  "updatedAt": "2026-12-18T20:58:35.775Z"
+  "updatedAt": "2026-12-18T21:47:06.802Z"
 }

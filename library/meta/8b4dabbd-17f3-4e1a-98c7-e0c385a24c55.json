@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8b4dabbd-17f3-4e1a-98c7-e0c385a24c55",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Intakter Holzzaun mit Querriegeln",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.528Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.051Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:24.117Z",
-  "updatedAt": "2026-12-18T20:40:02.534Z"
+  "updatedAt": "2026-12-18T21:47:04.058Z"
 }

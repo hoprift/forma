@@ -1,0 +1,605 @@
+{
+  "id": "8e6d6e06-0cfb-4bb9-843c-d2b278f83fd1",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.065,
+          0
+        ],
+        "size": [
+          1.31,
+          0.13,
+          0.86
+        ],
+        "color": 1,
+        "id": "tray",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -0.78
+        ],
+        "mirror": true,
+        "at": [
+          0.61,
+          0.73,
+          0.39
+        ],
+        "size": [
+          0.064,
+          1.33,
+          0.064
+        ],
+        "color": "#526580",
+        "id": "corner"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.255,
+            0
+          ],
+          [
+            0.283,
+            0.05
+          ],
+          [
+            0.283,
+            1.08
+          ],
+          [
+            0.25,
+            1.16
+          ],
+          [
+            0.16,
+            1.25
+          ],
+          [
+            0.092,
+            1.27
+          ],
+          [
+            0,
+            1.27
+          ]
+        ],
+        "mirror": true,
+        "at": [
+          0.295,
+          0.124,
+          0
+        ],
+        "color": "#118797",
+        "id": "can",
+        "segments": 6
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          0.295,
+          0.98,
+          0
+        ],
+        "size": [
+          0.578,
+          0.105,
+          0.578
+        ],
+        "color": 2,
+        "id": "band"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          0.295,
+          1.44,
+          0
+        ],
+        "size": [
+          0.184,
+          0.17,
+          0.184
+        ],
+        "color": 1,
+        "id": "neck",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          0.295,
+          1.53,
+          0
+        ],
+        "size": [
+          0.264,
+          0.065,
+          0.264
+        ],
+        "color": "#ff5726",
+        "id": "valve"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0.74,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          0,
+          0.48,
+          0.39
+        ],
+        "size": [
+          1.312,
+          0.09,
+          0.086
+        ],
+        "color": 1,
+        "id": "rail",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.61,
+          1.34,
+          0
+        ],
+        "size": [
+          0.087,
+          0.12,
+          0.854
+        ],
+        "color": 0,
+        "id": "end"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          0.49,
+          0.429
+        ],
+        "size": [
+          0.42,
+          0.22,
+          0.051
+        ],
+        "color": 0,
+        "id": "plate",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          0.49,
+          0.46
+        ],
+        "size": [
+          0.31,
+          0.047,
+          0.03
+        ],
+        "color": 1,
+        "id": "plateInset",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          0.295,
+          0.26,
+          0
+        ],
+        "size": [
+          0.58,
+          0.135,
+          0.58
+        ],
+        "color": "#344865",
+        "name": "Tank boot"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          0.295,
+          1.059,
+          0
+        ],
+        "size": [
+          0.579,
+          0.052,
+          0.579
+        ],
+        "color": "#ffb135",
+        "name": "Shoulder hoop",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.634,
+        "at": [
+          0.615,
+          0.73,
+          0
+        ],
+        "size": [
+          0.086,
+          1.217,
+          0.1
+        ],
+        "color": "#485e82",
+        "name": "End brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0,
+          0.727,
+          0.39
+        ],
+        "size": [
+          0.103,
+          1.209,
+          0.091
+        ],
+        "color": "#485e82",
+        "name": "Tank support",
+        "finish": "chamfer",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.295,
+          1.38,
+          0.157
+        ],
+        "size": [
+          0.214,
+          0.258,
+          0.214
+        ],
+        "color": 1,
+        "name": "Gauge case",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.295,
+          1.38,
+          0.29
+        ],
+        "size": [
+          0.17,
+          0.029,
+          0.17
+        ],
+        "color": "#fff0bb",
+        "name": "Gauge dial"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.63,
+        "at": [
+          0.295,
+          1.398,
+          0.308
+        ],
+        "size": [
+          0.017,
+          0.09,
+          0.015
+        ],
+        "color": "#fb4d30",
+        "name": "Needle"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.295,
+          1.525,
+          0
+        ],
+        "size": [
+          0.33,
+          0.06,
+          0.085
+        ],
+        "color": "#fb4d30",
+        "name": "Wheel tab",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.785,
+        "at": [
+          0.302,
+          0.749,
+          0.269
+        ],
+        "size": [
+          0.195,
+          0.191,
+          0.047
+        ],
+        "color": "#fff0bb",
+        "name": "Gas ID",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk cylinders",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffac19",
+      "#1e2d4d",
+      "#e4f2fd"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.065,
+            0
+          ],
+          "size": [
+            1.31,
+            0.13,
+            0.86
+          ],
+          "color": 1,
+          "id": "tray"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -0.78
+          ],
+          "mirror": true,
+          "at": [
+            0.61,
+            0.73,
+            0.39
+          ],
+          "size": [
+            0.064,
+            1.33,
+            0.064
+          ],
+          "color": "#526580",
+          "id": "corner"
+        },
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              0,
+              0
+            ],
+            [
+              0.255,
+              0
+            ],
+            [
+              0.283,
+              0.05
+            ],
+            [
+              0.283,
+              1.08
+            ],
+            [
+              0.25,
+              1.16
+            ],
+            [
+              0.16,
+              1.25
+            ],
+            [
+              0.092,
+              1.27
+            ],
+            [
+              0,
+              1.27
+            ]
+          ],
+          "mirror": true,
+          "at": [
+            0.295,
+            0.124,
+            0
+          ],
+          "color": "#118797",
+          "id": "can",
+          "segments": 6
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "at": [
+            0.295,
+            0.98,
+            0
+          ],
+          "size": [
+            0.578,
+            0.105,
+            0.578
+          ],
+          "color": 2,
+          "id": "band"
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "at": [
+            0.295,
+            1.44,
+            0
+          ],
+          "size": [
+            0.184,
+            0.17,
+            0.184
+          ],
+          "color": 1,
+          "id": "neck"
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "at": [
+            0.295,
+            1.53,
+            0
+          ],
+          "size": [
+            0.264,
+            0.065,
+            0.264
+          ],
+          "color": "#ff5726",
+          "id": "valve"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0.74,
+            0
+          ],
+          "mirror": true,
+          "at": [
+            0,
+            0.48,
+            0.39
+          ],
+          "size": [
+            1.312,
+            0.09,
+            0.086
+          ],
+          "color": 1,
+          "id": "rail",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0.61,
+            1.34,
+            0
+          ],
+          "size": [
+            0.087,
+            0.12,
+            0.854
+          ],
+          "color": 0,
+          "id": "end"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0,
+            0.49,
+            0.429
+          ],
+          "size": [
+            0.42,
+            0.22,
+            0.051
+          ],
+          "color": 0,
+          "id": "plate",
+          "mirrorAxis": "z"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0,
+            0.49,
+            0.46
+          ],
+          "size": [
+            0.31,
+            0.047,
+            0.03
+          ],
+          "color": 1,
+          "id": "plateInset",
+          "mirrorAxis": "z"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk cylinders",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#ffac19",
+        "#14253c",
+        "#e4f2fd"
+      ]
+    }
+  }
+}

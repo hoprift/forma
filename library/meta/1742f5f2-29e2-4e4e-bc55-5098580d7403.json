@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1742f5f2-29e2-4e4e-bc55-5098580d7403",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Haltestellenschild mit geometrischem H",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.493Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.571Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.911Z",
-  "updatedAt": "2026-12-18T20:40:13.500Z"
+  "updatedAt": "2026-12-18T21:47:12.579Z"
 }

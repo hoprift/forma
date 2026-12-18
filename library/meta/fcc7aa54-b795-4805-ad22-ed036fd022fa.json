@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "fcc7aa54-b795-4805-ad22-ed036fd022fa",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gebogener Stamm mit zwei Wedelkränzen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.816Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.491Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.135Z",
-  "updatedAt": "2026-12-18T20:40:14.824Z"
+  "updatedAt": "2026-12-18T21:47:13.498Z"
 }

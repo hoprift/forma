@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3e33d42d-f3ef-40de-8f5c-3451fb800ff7",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Portal mit Laufrolle ohne Last",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.540Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.666Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.113Z",
-  "updatedAt": "2026-12-18T20:40:10.547Z"
+  "updatedAt": "2026-12-18T21:47:10.673Z"
 }

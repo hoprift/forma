@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "056a0a48-5f76-4401-9c37-e18d348d1cc0",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Regenfass mit Spannringen und Zapfhahn",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.978Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.419Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:29.349Z",
-  "updatedAt": "2026-12-18T20:40:02.986Z"
+  "updatedAt": "2026-12-18T21:47:04.425Z"
 }

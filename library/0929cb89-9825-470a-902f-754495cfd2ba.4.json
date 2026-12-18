@@ -1,0 +1,119 @@
+{
+  "id": "0929cb89-9825-470a-902f-754495cfd2ba",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": "#6cbfea",
+        "name": "Foam",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          0.157,
+          0.284
+        ],
+        "size": [
+          0.338,
+          0.378,
+          0.341
+        ],
+        "color": "#fff0d6",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.18777876419321998,
+          0.157,
+          -0.2094198152137137
+        ],
+        "size": [
+          0.338,
+          0.378,
+          0.341
+        ],
+        "color": "#fff0d6",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.2769337612563637,
+          0.157,
+          0.024849711296802773
+        ],
+        "size": [
+          0.338,
+          0.378,
+          0.341
+        ],
+        "color": "#6cbfea",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.22063966615006447,
+          0.157,
+          0.17277177332716045
+        ],
+        "size": [
+          0.338,
+          0.378,
+          0.341
+        ],
+        "color": "#fff0d6",
+        "name": "Cluster",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.04846284517998835,
+          0.157,
+          -0.279651351045532
+        ],
+        "size": [
+          0.338,
+          0.378,
+          0.341
+        ],
+        "color": "#fff0d6",
+        "name": "Cluster",
+        "finish": "crown"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Sea Spray",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#d9fcff",
+      "#fff7eb",
+      "#1f2149"
+    ]
+  }
+}

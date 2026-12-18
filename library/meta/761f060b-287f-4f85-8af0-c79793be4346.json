@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "761f060b-287f-4f85-8af0-c79793be4346",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zwölf Meter hohe, freistehende Säule der Spielhalle mit Goldkapitell.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.732Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:08.906Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:28.710Z",
-  "updatedAt": "2026-12-18T20:58:36.743Z"
+  "updatedAt": "2026-12-18T21:47:08.914Z"
 }

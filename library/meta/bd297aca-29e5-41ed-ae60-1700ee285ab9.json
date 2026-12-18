@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "bd297aca-29e5-41ed-ae60-1700ee285ab9",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Seitliche Stützwand am tiefsten Punkt des Einschnitts.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:35.081Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:05.314Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:03.966Z",
-  "updatedAt": "2026-12-18T20:58:35.092Z"
+  "updatedAt": "2026-12-18T21:47:05.321Z"
 }

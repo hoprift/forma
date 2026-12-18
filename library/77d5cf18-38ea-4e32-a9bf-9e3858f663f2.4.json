@@ -1,0 +1,302 @@
+{
+  "id": "77d5cf18-38ea-4e32-a9bf-9e3858f663f2",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.057,
+          0
+        ],
+        "size": [
+          0.521,
+          0.114,
+          0.521
+        ],
+        "color": "#243049",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.133,
+          0
+        ],
+        "size": [
+          0.244,
+          0.065,
+          0.244
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.019,
+          0
+        ],
+        "size": [
+          2.964,
+          0.083,
+          2.964
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.304,
+          0
+        ],
+        "size": [
+          0.099,
+          2.513,
+          0.099
+        ],
+        "color": "#c96a36",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          2.362,
+          0
+        ],
+        "size": [
+          2.973,
+          0.69,
+          2.973
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "pitch": 0.439,
+        "at": [
+          0,
+          2.341,
+          0.703
+        ],
+        "size": [
+          0.023,
+          0.022,
+          1.579
+        ],
+        "color": 1
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.73,
+          0
+        ],
+        "size": [
+          0.133,
+          0.161,
+          0.13
+        ],
+        "color": 2,
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          1.963,
+          1.387
+        ],
+        "size": [
+          0.877,
+          0.114,
+          0.044
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "mirror": false,
+        "at": [
+          0,
+          0.288748,
+          0
+        ],
+        "size": [
+          0.13464,
+          0.061776000000000005,
+          0.13464
+        ],
+        "color": "#442941",
+        "name": "Shoe"
+      },
+      {
+        "type": "box",
+        "mirror": false,
+        "at": [
+          0,
+          2.319252,
+          0
+        ],
+        "size": [
+          0.13464,
+          0.061776000000000005,
+          0.13464
+        ],
+        "color": "#ffc857",
+        "name": "Capital"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "radial": true,
+        "pitch": 0.4345812682804091,
+        "at": [
+          0,
+          2.19157,
+          1.114875
+        ],
+        "size": [
+          0.573789,
+          0.05933999999999999,
+          0.8363447257345501
+        ],
+        "yaw": 0,
+        "color": 0,
+        "name": "Parasol stripe",
+        "radialCenter": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "radial": true,
+        "at": [
+          0,
+          1.8772690000000003,
+          1.373526
+        ],
+        "size": [
+          0.945414,
+          0.31216499999999997,
+          0.101082
+        ],
+        "yaw": 0,
+        "color": 0,
+        "name": "Valance",
+        "finish": "chamfer",
+        "radialCenter": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "radial": true,
+        "pitch": 0.4345812682804091,
+        "at": [
+          0.6553075064197602,
+          2.19157,
+          0.9019525140798246
+        ],
+        "size": [
+          0.573789,
+          0.05933999999999999,
+          0.8363447257345501
+        ],
+        "yaw": 0.628319,
+        "color": "#fff0c8",
+        "name": "Parasol stripe",
+        "radialCenter": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "radial": true,
+        "at": [
+          0.8073388479091446,
+          1.8772690000000003,
+          1.1112054973463439
+        ],
+        "size": [
+          0.945414,
+          0.31216499999999997,
+          0.101082
+        ],
+        "yaw": 0.628319,
+        "color": "#fff0c8",
+        "name": "Valance",
+        "finish": "chamfer",
+        "radialCenter": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.67526,
+          0
+        ],
+        "size": [
+          0.50541,
+          0.160542,
+          0.50541
+        ],
+        "color": "#ffbe25",
+        "name": "Rim"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.75599,
+          0
+        ],
+        "size": [
+          0.276489,
+          0.25865099999999996,
+          0.276489
+        ],
+        "color": "#fff0c8",
+        "name": "Bloom"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Opera Terrace Parasol",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#0c8781",
+      "#fff9ec",
+      "#ecb249"
+    ]
+  }
+}

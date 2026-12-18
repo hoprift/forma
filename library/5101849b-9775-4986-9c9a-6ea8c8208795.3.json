@@ -1,0 +1,856 @@
+{
+  "id": "5101849b-9775-4986-9c9a-6ea8c8208795",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.219,
+        "at": [
+          0,
+          1.235,
+          0
+        ],
+        "size": [
+          2.74,
+          2.17,
+          1.94
+        ],
+        "color": "#ec4b28",
+        "id": "cabin",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.11,
+          0
+        ],
+        "size": [
+          2.58,
+          0.22,
+          1.8
+        ],
+        "color": 1,
+        "id": "floor",
+        "finish": "chamfer"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.144,
+        "at": [
+          0,
+          1.517,
+          0
+        ],
+        "size": [
+          2.8,
+          1.12,
+          2
+        ],
+        "color": "#245078",
+        "id": "glass",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -1.924
+        ],
+        "mirror": true,
+        "at": [
+          1.354,
+          1.54,
+          0.962
+        ],
+        "size": [
+          0.12,
+          1.22,
+          0.13
+        ],
+        "color": "#eb4f22",
+        "id": "corner",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.424,
+          1.53,
+          0
+        ],
+        "size": [
+          0.084,
+          1.21,
+          2.035
+        ],
+        "color": "#ed562a",
+        "id": "frame"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.064,
+        "at": [
+          0,
+          2.293,
+          0
+        ],
+        "size": [
+          2.98,
+          0.14,
+          2.18
+        ],
+        "color": 1,
+        "id": "roof",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.41,
+          0
+        ],
+        "size": [
+          2.876,
+          0.136,
+          2.071
+        ],
+        "color": 2,
+        "id": "layer",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.809,
+          0
+        ],
+        "size": [
+          2.79,
+          0.11,
+          1.995
+        ],
+        "color": 2,
+        "id": "band",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.49,
+          0
+        ],
+        "size": [
+          0.41,
+          0.34,
+          2
+        ],
+        "color": 1,
+        "id": "badge",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          -0.099,
+          0
+        ],
+        "at": [
+          0,
+          0.536,
+          0
+        ],
+        "size": [
+          0.22,
+          0.066,
+          2.04
+        ],
+        "color": 0,
+        "id": "sign"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.471239,
+        "at": [
+          0.41,
+          3.083,
+          0
+        ],
+        "size": [
+          0.136,
+          1.54,
+          0.14
+        ],
+        "color": 1,
+        "id": "sling",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.73,
+          0
+        ],
+        "size": [
+          1.58,
+          0.164,
+          0.25
+        ],
+        "color": 1,
+        "id": "beam",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.570796,
+        "at": [
+          0.565,
+          3.844,
+          0
+        ],
+        "size": [
+          0.392,
+          0.28,
+          0.392
+        ],
+        "color": "#465969",
+        "id": "hub",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.570796,
+        "at": [
+          0.565,
+          3.844,
+          0
+        ],
+        "size": [
+          0.202,
+          0.31,
+          0.202
+        ],
+        "color": 0,
+        "id": "boss",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.967,
+          0
+        ],
+        "size": [
+          2.822,
+          0.151,
+          2.023
+        ],
+        "color": "#5da6c2",
+        "name": "Skylight reflection",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.316,
+        "at": [
+          -1.071,
+          1.519,
+          0
+        ],
+        "size": [
+          0.247,
+          1.015,
+          2.012
+        ],
+        "color": "#4185a8",
+        "name": "Window sheen"
+      },
+      {
+        "type": "box",
+        "roll": -0.316,
+        "at": [
+          -0.856,
+          1.519,
+          0
+        ],
+        "size": [
+          0.047,
+          1.015,
+          2.012
+        ],
+        "color": "#a4f5ff",
+        "name": "Window sheen"
+      },
+      {
+        "type": "box",
+        "roll": -0.316,
+        "at": [
+          -0.185,
+          1.519,
+          0
+        ],
+        "size": [
+          0.247,
+          1.015,
+          2.012
+        ],
+        "color": "#4185a8",
+        "name": "Window sheen"
+      },
+      {
+        "type": "box",
+        "roll": -0.316,
+        "at": [
+          0.03,
+          1.519,
+          0
+        ],
+        "size": [
+          0.047,
+          1.015,
+          2.012
+        ],
+        "color": "#a4f5ff",
+        "name": "Window sheen"
+      },
+      {
+        "type": "box",
+        "roll": -0.316,
+        "at": [
+          0.7010000000000001,
+          1.519,
+          0
+        ],
+        "size": [
+          0.247,
+          1.015,
+          2.012
+        ],
+        "color": "#4185a8",
+        "name": "Window sheen"
+      },
+      {
+        "type": "box",
+        "roll": -0.316,
+        "at": [
+          0.916,
+          1.519,
+          0
+        ],
+        "size": [
+          0.047,
+          1.015,
+          2.012
+        ],
+        "color": "#a4f5ff",
+        "name": "Window sheen"
+      },
+      {
+        "type": "box",
+        "pitch": 0.293,
+        "at": [
+          0,
+          1.53,
+          0
+        ],
+        "size": [
+          2.828,
+          1,
+          0.284
+        ],
+        "color": "#427ea8",
+        "name": "End reflection",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.937,
+          0
+        ],
+        "size": [
+          2.875,
+          0.079,
+          2.045
+        ],
+        "color": 1,
+        "name": "Gasket",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.071,
+          0
+        ],
+        "size": [
+          2.875,
+          0.079,
+          2.045
+        ],
+        "color": 1,
+        "name": "Gasket",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.393,
+          0.543,
+          0
+        ],
+        "size": [
+          0.055,
+          0.741,
+          2.013
+        ],
+        "color": 1,
+        "name": "Door trim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.066
+        ],
+        "mirror": true,
+        "at": [
+          0.296,
+          1.145,
+          1.033
+        ],
+        "size": [
+          0.075,
+          0.445,
+          0.087
+        ],
+        "color": "#7b97b8",
+        "name": "Door grip",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.173,
+          0
+        ],
+        "size": [
+          1.14,
+          0.129,
+          2.175
+        ],
+        "color": "#485e82",
+        "name": "Running board",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.079,
+          0.51,
+          0
+        ],
+        "size": [
+          0.452,
+          0.298,
+          2.004
+        ],
+        "color": 1,
+        "name": "Lamp socket",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -2.042
+        ],
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          1.079,
+          0.51,
+          1.021
+        ],
+        "size": [
+          0.207,
+          0.085,
+          0.207
+        ],
+        "color": "#fff0bb",
+        "name": "Headlight",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.724,
+          2.524,
+          0
+        ],
+        "size": [
+          0.422,
+          0.24,
+          0.545
+        ],
+        "color": "#485e82",
+        "name": "Suspension bracket",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.723,
+          2.547,
+          0
+        ],
+        "size": [
+          0.154,
+          0.584,
+          0.154
+        ],
+        "color": "#ffb135",
+        "name": "Axle cover",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          3.713,
+          0
+        ],
+        "size": [
+          0.356,
+          0.337,
+          0.356
+        ],
+        "color": 1,
+        "name": "Pivot",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          3.713,
+          0
+        ],
+        "size": [
+          0.237,
+          0.404,
+          0.237
+        ],
+        "color": "#7b97b8",
+        "name": "Pivot cap",
+        "finish": "rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk lift",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffac19",
+      "#1e2d4d",
+      "#e4f2fd"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.235,
+            0
+          ],
+          "size": [
+            2.74,
+            2.17,
+            1.94
+          ],
+          "color": "#ec4b28",
+          "id": "cabin"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.11,
+            0
+          ],
+          "size": [
+            2.58,
+            0.22,
+            1.8
+          ],
+          "color": 1,
+          "id": "floor"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.517,
+            0
+          ],
+          "size": [
+            2.8,
+            1.12,
+            2
+          ],
+          "color": "#193853",
+          "id": "glass"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -1.924
+          ],
+          "mirror": true,
+          "at": [
+            1.354,
+            1.54,
+            0.962
+          ],
+          "size": [
+            0.12,
+            1.22,
+            0.13
+          ],
+          "color": "#eb4f22",
+          "id": "corner"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0.424,
+            1.53,
+            0
+          ],
+          "size": [
+            0.084,
+            1.21,
+            2.035
+          ],
+          "color": "#ed562a",
+          "id": "frame"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.889,
+            0
+          ],
+          "size": [
+            2.81,
+            0.079,
+            2.01
+          ],
+          "color": "#65bec7",
+          "id": "glint"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.293,
+            0
+          ],
+          "size": [
+            2.98,
+            0.14,
+            2.18
+          ],
+          "color": 1,
+          "id": "roof"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.41,
+            0
+          ],
+          "size": [
+            2.92,
+            0.1,
+            2.12
+          ],
+          "color": 2,
+          "id": "layer"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.809,
+            0
+          ],
+          "size": [
+            2.79,
+            0.11,
+            1.995
+          ],
+          "color": 2,
+          "id": "band"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.49,
+            0
+          ],
+          "size": [
+            0.41,
+            0.34,
+            2
+          ],
+          "color": 1,
+          "id": "badge"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            -0.099,
+            0
+          ],
+          "at": [
+            0,
+            0.536,
+            0
+          ],
+          "size": [
+            0.22,
+            0.066,
+            2.04
+          ],
+          "color": 0,
+          "id": "sign"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "roll": 0.471239,
+          "at": [
+            0.41,
+            3.083,
+            0
+          ],
+          "size": [
+            0.136,
+            1.54,
+            0.14
+          ],
+          "color": 1,
+          "id": "sling"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            3.73,
+            0
+          ],
+          "size": [
+            1.58,
+            0.164,
+            0.25
+          ],
+          "color": 1,
+          "id": "beam"
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "pitch": 1.570796,
+          "at": [
+            0.565,
+            3.844,
+            0
+          ],
+          "size": [
+            0.392,
+            0.28,
+            0.392
+          ],
+          "color": "#465969",
+          "id": "hub"
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "pitch": 1.570796,
+          "at": [
+            0.565,
+            3.844,
+            0
+          ],
+          "size": [
+            0.202,
+            0.31,
+            0.202
+          ],
+          "color": 0,
+          "id": "boss"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk lift",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#ffac19",
+        "#14253c",
+        "#e4f2fd"
+      ]
+    }
+  }
+}

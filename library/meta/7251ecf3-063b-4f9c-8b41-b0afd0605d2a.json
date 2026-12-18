@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7251ecf3-063b-4f9c-8b41-b0afd0605d2a",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Acht Segel mit Nabe. Für Drehung um Z den Gruppenursprung in die Nabenmitte legen.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.895Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:08.517Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:06.102Z",
-  "updatedAt": "2026-12-18T20:40:07.901Z"
+  "updatedAt": "2026-12-18T21:47:08.524Z"
 }

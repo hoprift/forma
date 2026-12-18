@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "92de34ad-1148-4ed0-aee5-49710ddb1531",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sechs Auszüge mit Griffleisten und Arbeitsplatte",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:39.262Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:14.289Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:03.058Z",
-  "updatedAt": "2026-12-18T20:58:39.272Z"
+  "updatedAt": "2026-12-18T21:47:14.296Z"
 }

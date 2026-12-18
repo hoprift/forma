@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a2b76e76-b655-48b1-993f-cd2bfc621823",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "Racing",
     "Neon Coast",
@@ -14,9 +14,9 @@
   "style": "Neon",
   "favorite": false,
   "status": "Approved",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:01.470Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:03.245Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T15:54:55.747Z",
-  "updatedAt": "2026-12-18T20:40:01.477Z"
+  "updatedAt": "2026-12-18T21:47:03.252Z"
 }

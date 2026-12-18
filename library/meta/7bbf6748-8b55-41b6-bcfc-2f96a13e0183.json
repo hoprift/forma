@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7bbf6748-8b55-41b6-bcfc-2f96a13e0183",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Marineblauer Ausfahrtsträger mit korallfarbener Lichtschrift.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:00.708Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:02.691Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:26.990Z",
-  "updatedAt": "2026-12-18T20:40:00.714Z"
+  "updatedAt": "2026-12-18T21:47:02.698Z"
 }

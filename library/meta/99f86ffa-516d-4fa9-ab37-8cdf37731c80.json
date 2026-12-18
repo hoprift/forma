@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "99f86ffa-516d-4fa9-ab37-8cdf37731c80",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Schutzbügel am heißen Rohr",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.965Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:06.903Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:20.861Z",
-  "updatedAt": "2026-12-18T20:40:05.972Z"
+  "updatedAt": "2026-12-18T21:47:06.910Z"
 }

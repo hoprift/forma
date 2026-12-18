@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "09fe1bdd-9694-4098-954d-261cfcfd5698",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-22",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kabinenwand des Oberdecks mit abgesetzter Fensterlaibung.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.038Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.404Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:09:37.525Z",
-  "updatedAt": "2026-12-18T20:40:10.045Z"
+  "updatedAt": "2026-12-18T21:47:10.414Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "91afcbaa-c18e-4895-bc9f-4f8b504026a1",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "16 Rücksprünge entlang des Kerns",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:39.073Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:13.770Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.753Z",
-  "updatedAt": "2026-12-18T20:58:39.084Z"
+  "updatedAt": "2026-12-18T21:47:13.777Z"
 }

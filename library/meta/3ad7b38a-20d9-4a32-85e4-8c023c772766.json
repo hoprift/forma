@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3ad7b38a-20d9-4a32-85e4-8c023c772766",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Lager mit sichtbarer Plattformkante.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.164Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:09.801Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:58.293Z",
-  "updatedAt": "2026-12-18T20:58:37.172Z"
+  "updatedAt": "2026-12-18T21:47:09.809Z"
 }

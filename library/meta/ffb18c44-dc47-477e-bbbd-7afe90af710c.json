@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ffb18c44-dc47-477e-bbbd-7afe90af710c",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Pendlerwagen der Hafenhochbahn mit zwei Einstiegen je Seite.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.844Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:05.231Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:06.395Z",
-  "updatedAt": "2026-12-18T20:40:03.850Z"
+  "updatedAt": "2026-12-18T21:47:05.239Z"
 }

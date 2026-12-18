@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "628c8811-c2a8-4e14-b4b5-a57b8369e51a",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Hafentor mit angehobenem Gitter",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.438Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:12.775Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:56.977Z",
-  "updatedAt": "2026-12-18T20:58:37.448Z"
+  "updatedAt": "2026-12-18T21:15:12.782Z"
 }

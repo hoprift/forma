@@ -1,0 +1,648 @@
+{
+  "id": "806ee517-1470-4eba-817a-742e91122ef0",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.18,
+        "at": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          2.36,
+          1.04,
+          4.95
+        ],
+        "color": "#e9b36c",
+        "name": "Body",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.14,
+        "at": [
+          0,
+          1.79,
+          -0.56
+        ],
+        "size": [
+          2.17,
+          1.11,
+          3.74
+        ],
+        "color": "#1b5672",
+        "name": "Glazing",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0,
+          0,
+          1.18
+        ],
+        "mirror": true,
+        "at": [
+          1.08,
+          1.82,
+          -2.31
+        ],
+        "size": [
+          0.09,
+          1,
+          0.14
+        ],
+        "color": "#e9b36c",
+        "name": "Pillars"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.35,
+          -0.56
+        ],
+        "size": [
+          2.29,
+          0.19,
+          3.89
+        ],
+        "color": "#fff6d8",
+        "name": "Roof",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.54,
+          -1
+        ],
+        "size": [
+          2.13,
+          0.19,
+          2.23
+        ],
+        "color": "#794634",
+        "name": "Roof rack",
+        "finish": "chamfer"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.1,
+        "mirror": true,
+        "at": [
+          0.48,
+          2.91,
+          -1
+        ],
+        "size": [
+          0.89,
+          0.61,
+          1.98
+        ],
+        "color": "#b02d37",
+        "name": "Luggage",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          1.4
+        ],
+        "at": [
+          0,
+          2.92,
+          -1.7
+        ],
+        "size": [
+          1.92,
+          0.65,
+          0.13
+        ],
+        "color": "#ffbe3b",
+        "name": "Straps",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.49,
+          1.84
+        ],
+        "size": [
+          0.56,
+          0.04,
+          1.21
+        ],
+        "color": "#dd4a38",
+        "name": "Hood stripe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.61,
+          2.47
+        ],
+        "size": [
+          2.42,
+          0.27,
+          0.25
+        ],
+        "color": "#132e48",
+        "name": "Bumper",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.1,
+          2.48
+        ],
+        "size": [
+          1.11,
+          0.49,
+          0.1
+        ],
+        "color": "#794634",
+        "name": "Grille",
+        "finish": "panel"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.86,
+          1.12,
+          2.47
+        ],
+        "size": [
+          0.42,
+          0.18,
+          0.42
+        ],
+        "color": "#fff6d8",
+        "name": "Headlights",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          1.35,
+          -2.57
+        ],
+        "size": [
+          1.21,
+          0.41,
+          1.21
+        ],
+        "color": "#132e48",
+        "name": "Spare",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.09,
+          0.55,
+          -1.55
+        ],
+        "size": [
+          1.1,
+          0.46,
+          1.1
+        ],
+        "color": "#132e48",
+        "name": "Tyres",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.33,
+          0.55,
+          -1.55
+        ],
+        "size": [
+          0.59,
+          0.05,
+          0.59
+        ],
+        "color": "#fbd593",
+        "name": "Rim",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.09,
+          0.55,
+          1.55
+        ],
+        "size": [
+          1.1,
+          0.46,
+          1.1
+        ],
+        "color": "#132e48",
+        "name": "Tyres",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.33,
+          0.55,
+          1.55
+        ],
+        "size": [
+          0.59,
+          0.05,
+          0.59
+        ],
+        "color": "#fbd593",
+        "name": "Rim",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.1
+        ],
+        "mirror": true,
+        "pitch": 0,
+        "at": [
+          1.35,
+          0.55,
+          1.55
+        ],
+        "size": [
+          0.045,
+          0.5225,
+          0.06325000000000001
+        ],
+        "color": "#fff4d7",
+        "name": "Alloy spoke"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.1
+        ],
+        "mirror": true,
+        "pitch": 1.0471975511965976,
+        "at": [
+          1.35,
+          0.55,
+          1.55
+        ],
+        "size": [
+          0.045,
+          0.5225,
+          0.06325000000000001
+        ],
+        "color": "#fff4d7",
+        "name": "Alloy spoke"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.1
+        ],
+        "mirror": true,
+        "pitch": -1.0471975511965976,
+        "at": [
+          1.35,
+          0.55,
+          1.55
+        ],
+        "size": [
+          0.045,
+          0.5225,
+          0.06325000000000001
+        ],
+        "color": "#fff4d7",
+        "name": "Alloy spoke"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -3.1
+        ],
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.3760000000000001,
+          0.55,
+          1.55
+        ],
+        "size": [
+          0.1705,
+          0.054,
+          0.1705
+        ],
+        "color": "#ffba36",
+        "name": "Axle button",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.7103999999999999,
+          2.47
+        ],
+        "size": [
+          1.593,
+          0.169,
+          0.145
+        ],
+        "color": "#182343",
+        "name": "Lower intake",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.629,
+          2.5220000000000002
+        ],
+        "size": [
+          1.9941999999999998,
+          0.06,
+          0.139
+        ],
+        "color": "#adcae6",
+        "name": "Splitter",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.1752799999999999,
+          1.56,
+          0.72618
+        ],
+        "size": [
+          0.35753999999999997,
+          0.194,
+          0.23
+        ],
+        "color": "#182343",
+        "name": "Side mirror",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.2626,
+          1.56,
+          0.6141800000000001
+        ],
+        "size": [
+          0.17581999999999998,
+          0.114,
+          0.044
+        ],
+        "color": "#80e5ff",
+        "name": "Mirror insert",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.16112,
+          0.67044,
+          0
+        ],
+        "size": [
+          0.102,
+          0.116,
+          2.201
+        ],
+        "color": "#adcae6",
+        "name": "Sill",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          1.103
+        ],
+        "mirror": true,
+        "at": [
+          1.17174,
+          1.32164,
+          -0.78
+        ],
+        "size": [
+          0.068,
+          0.064,
+          0.237
+        ],
+        "color": "#adcae6",
+        "name": "Door handle",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0.112,
+          0,
+          0
+        ],
+        "at": [
+          -0.28,
+          1.01676,
+          2.5170000000000003
+        ],
+        "size": [
+          0.035,
+          0.152,
+          0.058
+        ],
+        "color": "#adcae6",
+        "name": "Radiator"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.616,
+          2.553
+        ],
+        "size": [
+          2.538,
+          0.33,
+          0.214
+        ],
+        "color": "#132049",
+        "name": "Rally bumper",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.744,
+          1.08,
+          2.572
+        ],
+        "size": [
+          0.091,
+          0.794,
+          0.121
+        ],
+        "color": "#132049",
+        "name": "Bull bar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.357,
+          2.577
+        ],
+        "size": [
+          1.636,
+          0.1,
+          0.116
+        ],
+        "color": "#ffaf29",
+        "name": "Crossbar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          0.339,
+          0,
+          0
+        ],
+        "pitch": 1.5707963267948966,
+        "at": [
+          -0.511,
+          1.304,
+          2.613
+        ],
+        "size": [
+          0.232,
+          0.119,
+          0.232
+        ],
+        "color": "#fff1ca",
+        "name": "Rally lamp",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.011,
+          2.779,
+          -1
+        ],
+        "size": [
+          0.128,
+          0.515,
+          2.224
+        ],
+        "color": "#132049",
+        "name": "Roof rack",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.604,
+          2.966,
+          -1
+        ],
+        "size": [
+          0.19,
+          0.601,
+          2.076
+        ],
+        "color": "#ffaf29",
+        "name": "Luggage strap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.171,
+          1.18,
+          0
+        ],
+        "size": [
+          0.114,
+          0.394,
+          4.608
+        ],
+        "color": "#ec3559",
+        "name": "Rally decal",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Desert Rover",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ]
+  }
+}

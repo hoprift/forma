@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "91ad7f77-b1d8-405e-b64d-06f61b29fdc5",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Drei seitlich versetzte Türme ohne Untergrund",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.319Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:03.571Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:25.284Z",
-  "updatedAt": "2026-12-18T20:58:34.327Z"
+  "updatedAt": "2026-12-18T21:47:03.579Z"
 }

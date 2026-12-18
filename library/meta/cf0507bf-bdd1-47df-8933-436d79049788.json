@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "cf0507bf-bdd1-47df-8933-436d79049788",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Eisnadel mit Bruchstücken",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.257Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:03.820Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:20.424Z",
-  "updatedAt": "2026-12-18T20:40:02.263Z"
+  "updatedAt": "2026-12-18T21:47:03.826Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f1a30ef9-cd5a-4af1-b582-b18a4ba56b2e",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelner Stützpfeiler mit Auflager und beiden Randlichtern",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:04.469Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:05.789Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:32.020Z",
-  "updatedAt": "2026-12-18T20:40:04.475Z"
+  "updatedAt": "2026-12-18T21:47:05.796Z"
 }

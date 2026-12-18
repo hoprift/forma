@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b5b01ada-7dae-42c2-b1a1-91af7d93658b",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Facettierter Kern des Sammelrings",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:15.727Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.075Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:21.377Z",
-  "updatedAt": "2026-12-18T20:40:15.733Z"
+  "updatedAt": "2026-12-18T21:47:14.081Z"
 }

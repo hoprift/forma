@@ -1,0 +1,419 @@
+{
+  "id": "a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          1.27,
+          0
+        ],
+        "size": [
+          0.65,
+          0.82,
+          0.39
+        ],
+        "color": 0,
+        "name": "Shirt",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.69,
+          0
+        ],
+        "size": [
+          0.38,
+          0.09,
+          0.31
+        ],
+        "color": "#fff7eb",
+        "name": "Collar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.16,
+          0.19
+        ],
+        "size": [
+          0.63,
+          0.1,
+          0.03
+        ],
+        "color": "#fff7eb",
+        "name": "Stripe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.065,
+        "at": [
+          0,
+          1.94,
+          0
+        ],
+        "size": [
+          0.45,
+          0.48,
+          0.44
+        ],
+        "color": 1,
+        "name": "Face",
+        "segments": 1
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.19,
+          -0.04
+        ],
+        "size": [
+          0.73,
+          0.54,
+          0.74
+        ],
+        "color": 2,
+        "name": "Curls",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.98,
+          0.22
+        ],
+        "size": [
+          0.484,
+          0.117,
+          0.075
+        ],
+        "color": 2,
+        "name": "Shades",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.19,
+        "at": [
+          0.21,
+          0.46,
+          0
+        ],
+        "size": [
+          0.24,
+          1,
+          0.28
+        ],
+        "color": 2,
+        "name": "Leg",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.29,
+          0.09,
+          0.07
+        ],
+        "size": [
+          0.28,
+          0.18,
+          0.42
+        ],
+        "color": "#fff7eb",
+        "name": "Sneaker",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.43,
+          1.48,
+          0
+        ],
+        "size": [
+          0.32,
+          0.24,
+          0.31
+        ],
+        "color": 0,
+        "name": "Sleeve",
+        "group": "left",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.69,
+          1.48,
+          0
+        ],
+        "size": [
+          0.36,
+          0.18,
+          0.2
+        ],
+        "color": 1,
+        "name": "Arm",
+        "group": "left",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.39,
+        "at": [
+          -0.92,
+          1.67,
+          0.04
+        ],
+        "size": [
+          0.18,
+          0.51,
+          0.21
+        ],
+        "color": 1,
+        "name": "Forearm",
+        "group": "left",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.03,
+          1.91,
+          0.04
+        ],
+        "size": [
+          0.27,
+          0.29,
+          0.25
+        ],
+        "color": 1,
+        "name": "Hand",
+        "group": "left",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.43,
+          1.48,
+          0
+        ],
+        "size": [
+          0.32,
+          0.24,
+          0.31
+        ],
+        "color": 0,
+        "name": "Sleeve",
+        "group": "right",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.69,
+          1.48,
+          0
+        ],
+        "size": [
+          0.36,
+          0.18,
+          0.2
+        ],
+        "color": 1,
+        "name": "Arm",
+        "group": "right",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.39,
+        "at": [
+          0.92,
+          1.67,
+          0.04
+        ],
+        "size": [
+          0.18,
+          0.51,
+          0.21
+        ],
+        "color": 1,
+        "name": "Forearm",
+        "group": "right",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.03,
+          1.91,
+          0.04
+        ],
+        "size": [
+          0.27,
+          0.29,
+          0.25
+        ],
+        "color": 1,
+        "name": "Hand",
+        "group": "right",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.121,
+          1.974,
+          0.24
+        ],
+        "size": [
+          0.263,
+          0.204,
+          0.062
+        ],
+        "color": "#ffbb32",
+        "name": "Neon glasses",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.121,
+          1.974,
+          0.256
+        ],
+        "size": [
+          0.218,
+          0.153,
+          0.064
+        ],
+        "color": "#1b1835",
+        "name": "Mirror lens",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "roll": -0.5,
+        "at": [
+          0.103,
+          1.993,
+          0.279
+        ],
+        "size": [
+          0.051,
+          0.108,
+          0.028
+        ],
+        "color": "#63ebff",
+        "name": "Lens reflection",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1.841,
+          0.218
+        ],
+        "size": [
+          0.172,
+          0.07,
+          0.041
+        ],
+        "color": "#ffffff",
+        "name": "Smile",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.21,
+          2.184,
+          0.138
+        ],
+        "size": [
+          0.292,
+          0.315,
+          0.312
+        ],
+        "color": 2,
+        "name": "Curls",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.184,
+          0.138
+        ],
+        "size": [
+          0.292,
+          0.315,
+          0.312
+        ],
+        "color": 2,
+        "name": "Curls",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.21,
+          2.184,
+          0.138
+        ],
+        "size": [
+          0.292,
+          0.315,
+          0.312
+        ],
+        "color": 2,
+        "name": "Curls",
+        "finish": "round"
+      }
+    ],
+    "groups": [
+      {
+        "id": "left",
+        "name": "left"
+      },
+      {
+        "id": "right",
+        "name": "right"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Coast Dancer Azure",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#20c2ff",
+      "#67332c",
+      "#1f2149"
+    ]
+  }
+}

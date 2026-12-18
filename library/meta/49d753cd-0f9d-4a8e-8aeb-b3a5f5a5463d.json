@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "49d753cd-0f9d-4a8e-8aeb-b3a5f5a5463d",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Eine 11,8 Meter lange Spannweite des schmalen Holzstegs.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.978Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:10.457Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:06.949Z",
-  "updatedAt": "2026-12-18T20:40:07.985Z"
+  "updatedAt": "2026-12-18T21:15:10.463Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7b95607b-d914-4f8f-af31-f81904a9945b",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "36 Meter langes Schienenfeld",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.459Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:03.993Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:24.483Z",
-  "updatedAt": "2026-12-18T20:40:02.472Z"
+  "updatedAt": "2026-12-18T21:47:04.001Z"
 }

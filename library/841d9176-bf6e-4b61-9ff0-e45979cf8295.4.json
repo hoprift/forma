@@ -1,0 +1,488 @@
+{
+  "id": "841d9176-bf6e-4b61-9ff0-e45979cf8295",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          14,
+          7,
+          0
+        ],
+        "size": [
+          0.22,
+          14,
+          0.22
+        ],
+        "color": 2,
+        "name": "Pole",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          14,
+          13.81,
+          0
+        ],
+        "size": [
+          0.32,
+          0.28,
+          0.32
+        ],
+        "color": 1,
+        "name": "Collar"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.27,
+        "at": [
+          -13.5,
+          13.8,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -13.5,
+          13.48,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#3effdd",
+        "name": "Bulb",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.243,
+        "at": [
+          -12.15,
+          13.458,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -12.15,
+          13.138,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#7e5bff",
+        "name": "Bulb",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.216,
+        "at": [
+          -10.8,
+          13.152,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -10.8,
+          12.831999999999999,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#ff8059",
+        "name": "Bulb",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.189,
+        "at": [
+          -9.450000000000001,
+          12.882,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -9.450000000000001,
+          12.562,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#20c2ff",
+        "name": "Bulb"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.162,
+        "at": [
+          -8.100000000000001,
+          12.648,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -8.100000000000001,
+          12.328,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#ff336e",
+        "name": "Bulb"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.135,
+        "at": [
+          -6.75,
+          12.45,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -6.75,
+          12.129999999999999,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#ffc540",
+        "name": "Bulb"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.108,
+        "at": [
+          -5.4,
+          12.288,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -5.4,
+          11.968,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#3effdd",
+        "name": "Bulb"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.081,
+        "at": [
+          -4.050000000000001,
+          12.162,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -4.050000000000001,
+          11.842,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#7e5bff",
+        "name": "Bulb"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.054,
+        "at": [
+          -2.7,
+          12.072,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -2.7,
+          11.751999999999999,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#ff8059",
+        "name": "Bulb"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.027,
+        "at": [
+          -1.35,
+          12.018,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          -1.35,
+          11.698,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#20c2ff",
+        "name": "Bulb"
+      },
+      {
+        "type": "box",
+        "roll": 0,
+        "at": [
+          0,
+          12,
+          0
+        ],
+        "size": [
+          1.46,
+          0.08,
+          0.09
+        ],
+        "color": 2,
+        "name": "Wire",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          11.68,
+          0
+        ],
+        "size": [
+          0.52,
+          0.76,
+          0.52
+        ],
+        "color": "#ff336e",
+        "name": "Bulb",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          14,
+          2.282,
+          0
+        ],
+        "size": [
+          0.22924,
+          0.08360000000000001,
+          0.22924
+        ],
+        "color": "#253954",
+        "name": "Joint",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          14,
+          2.282,
+          0
+        ],
+        "size": [
+          0.23165999999999998,
+          0.034276,
+          0.23165999999999998
+        ],
+        "color": "#ff4868",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          14,
+          11.718,
+          0
+        ],
+        "size": [
+          0.22924,
+          0.08360000000000001,
+          0.22924
+        ],
+        "color": "#253954",
+        "name": "Joint",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          14,
+          11.718,
+          0
+        ],
+        "size": [
+          0.23165999999999998,
+          0.034276,
+          0.23165999999999998
+        ],
+        "color": "#ff4868",
+        "name": "Gilt seam"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Festival Lights",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff336e",
+      "#3effdd",
+      "#1f2149"
+    ]
+  }
+}

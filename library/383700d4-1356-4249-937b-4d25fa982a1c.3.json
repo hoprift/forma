@@ -1,0 +1,544 @@
+{
+  "id": "383700d4-1356-4249-937b-4d25fa982a1c",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.133,
+          0.066,
+          0.037
+        ],
+        "size": [
+          0.18,
+          0.13,
+          0.32
+        ],
+        "color": "#241e2d",
+        "name": "Shoe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.09,
+        "path": [
+          [
+            -0.18,
+            1.363,
+            0
+          ],
+          [
+            -0.346,
+            1.03,
+            0.095
+          ],
+          [
+            -0.32,
+            1.12,
+            0.385
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Sleeve"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.32,
+          1.12,
+          0.385
+        ],
+        "size": [
+          0.18,
+          0.221,
+          0.183
+        ],
+        "color": "#b95a2f",
+        "name": "Hand",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.133,
+          0.066,
+          0.037
+        ],
+        "size": [
+          0.18,
+          0.13,
+          0.32
+        ],
+        "color": "#241e2d",
+        "name": "Shoe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.09,
+        "path": [
+          [
+            0.18,
+            1.363,
+            0
+          ],
+          [
+            0.346,
+            1.03,
+            0.095
+          ],
+          [
+            0.32,
+            1.12,
+            0.385
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Sleeve"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.32,
+          1.12,
+          0.385
+        ],
+        "size": [
+          0.18,
+          0.221,
+          0.183
+        ],
+        "color": "#b95a2f",
+        "name": "Hand",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          0.775,
+          0
+        ],
+        "size": [
+          0.545,
+          1.36,
+          0.354
+        ],
+        "color": 0,
+        "name": "Tunic",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.626,
+          0.017
+        ],
+        "size": [
+          0.407,
+          0.444,
+          0.402
+        ],
+        "color": "#b95a2f",
+        "name": "Face",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.758,
+          -0.019
+        ],
+        "size": [
+          0.455,
+          0.248,
+          0.42
+        ],
+        "color": "#fffaee",
+        "name": "Hair",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.658,
+          0.181
+        ],
+        "size": [
+          0.36,
+          0.083,
+          0.061
+        ],
+        "color": "#241e2d",
+        "name": "Sunglasses",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.541,
+          0.177
+        ],
+        "size": [
+          0.104,
+          0.026,
+          0.021
+        ],
+        "color": "#fffaee",
+        "name": "Smile"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.452,
+          0
+        ],
+        "size": [
+          0.444,
+          0.125,
+          0.402
+        ],
+        "color": "#ffc242",
+        "name": "Scarf",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0.14,
+        "at": [
+          0,
+          1.839,
+          -0.033
+        ],
+        "size": [
+          0.462,
+          0.197,
+          0.452
+        ],
+        "color": "#fffaee",
+        "name": "Turban",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.504,
+          0.09
+        ],
+        "size": [
+          0.368,
+          0.175,
+          0.218
+        ],
+        "color": "#241e2d",
+        "name": "Beard",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          0.816,
+          0.163
+        ],
+        "size": [
+          0.043,
+          1.26,
+          0.019
+        ],
+        "color": "#ffc242",
+        "name": "Embroidered seam"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.014,
+          0
+        ],
+        "size": [
+          0.56,
+          0.119,
+          0.368
+        ],
+        "color": "#e9304f",
+        "name": "Belt",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.193,
+          0.395
+        ],
+        "size": [
+          0.697,
+          0.057,
+          0.54
+        ],
+        "color": "#ffc242",
+        "name": "Tray",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.164,
+          1.283,
+          0.315
+        ],
+        "size": [
+          0.176,
+          0.176,
+          0.176
+        ],
+        "color": "#ff7b1e",
+        "name": "Orange",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.164,
+          1.283,
+          0.47500000000000003
+        ],
+        "size": [
+          0.176,
+          0.176,
+          0.176
+        ],
+        "color": "#ff7b1e",
+        "name": "Orange",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.283,
+          0.315
+        ],
+        "size": [
+          0.176,
+          0.176,
+          0.176
+        ],
+        "color": "#ffce41",
+        "name": "Orange",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.283,
+          0.47500000000000003
+        ],
+        "size": [
+          0.176,
+          0.176,
+          0.176
+        ],
+        "color": "#ffce41",
+        "name": "Orange",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.164,
+          1.283,
+          0.315
+        ],
+        "size": [
+          0.176,
+          0.176,
+          0.176
+        ],
+        "color": "#ff7b1e",
+        "name": "Orange",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.164,
+          1.283,
+          0.47500000000000003
+        ],
+        "size": [
+          0.176,
+          0.176,
+          0.176
+        ],
+        "color": "#ff7b1e",
+        "name": "Orange"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.394,
+          0.395
+        ],
+        "size": [
+          0.176,
+          0.176,
+          0.176
+        ],
+        "color": "#ff901e",
+        "name": "Orange"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.098,
+          1.654,
+          0.213
+        ],
+        "size": [
+          0.191,
+          0.144,
+          0.069
+        ],
+        "color": "#1b1835",
+        "name": "Lens",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "roll": -0.53,
+        "at": [
+          -0.128,
+          1.67,
+          0.24
+        ],
+        "size": [
+          0.033,
+          0.081,
+          0.021
+        ],
+        "color": "#63ebff",
+        "name": "Sky reflection"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.098,
+          1.654,
+          0.213
+        ],
+        "size": [
+          0.191,
+          0.144,
+          0.069
+        ],
+        "color": "#1b1835",
+        "name": "Lens",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "roll": -0.53,
+        "at": [
+          0.068,
+          1.67,
+          0.24
+        ],
+        "size": [
+          0.033,
+          0.081,
+          0.021
+        ],
+        "color": "#63ebff",
+        "name": "Sky reflection"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Vendor",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#1195a1",
+      "#ffc242",
+      "#fffaee"
+    ]
+  }
+}

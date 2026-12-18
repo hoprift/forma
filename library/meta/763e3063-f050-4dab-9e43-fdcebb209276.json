@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "763e3063-f050-4dab-9e43-fdcebb209276",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gerades Rücklaufsegment",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:35.881Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:06.882Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.708Z",
-  "updatedAt": "2026-12-18T20:58:35.891Z"
+  "updatedAt": "2026-12-18T21:47:06.889Z"
 }

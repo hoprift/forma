@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "fe22d222-9926-498a-8255-cf9c13149354",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Trommler mit Schultergurt in Spielpose",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.603Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:13.369Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:42.352Z",
-  "updatedAt": "2026-12-18T20:40:14.612Z"
+  "updatedAt": "2026-12-18T21:47:13.377Z"
 }

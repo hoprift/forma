@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1b6f44e3-faf7-4b34-b8de-255f2048d0b5",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "20 × 12 m mit Mittellinie und Strafräumen, Tore und Banden separat.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:39.018Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:13.586Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:04.361Z",
-  "updatedAt": "2026-12-18T20:58:39.029Z"
+  "updatedAt": "2026-12-18T21:47:13.594Z"
 }

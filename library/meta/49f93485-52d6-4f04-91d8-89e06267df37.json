@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "49f93485-52d6-4f04-91d8-89e06267df37",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelnes Pagodendach mit First und Sparren",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:35.650Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:06.373Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:30.640Z",
-  "updatedAt": "2026-12-18T20:58:35.665Z"
+  "updatedAt": "2026-12-18T21:47:06.380Z"
 }

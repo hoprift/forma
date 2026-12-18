@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8fff4e3e-74ea-4976-a787-3e0279649ed7",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gerades Fassadenmodul",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.723Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.737Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:17.284Z",
-  "updatedAt": "2026-12-18T20:40:13.732Z"
+  "updatedAt": "2026-12-18T21:47:12.744Z"
 }

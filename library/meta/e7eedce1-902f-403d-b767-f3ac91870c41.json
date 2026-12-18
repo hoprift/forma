@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e7eedce1-902f-403d-b767-f3ac91870c41",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Lichtpaar und oberer Lichtstreifen mit Trägern an der Felswand.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.611Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:06.603Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:19.824Z",
-  "updatedAt": "2026-12-18T20:40:05.618Z"
+  "updatedAt": "2026-12-18T21:47:06.611Z"
 }

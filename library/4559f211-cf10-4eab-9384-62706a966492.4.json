@@ -1,0 +1,241 @@
+{
+  "id": "4559f211-cf10-4eab-9384-62706a966492",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.75,
+          0
+        ],
+        "size": [
+          1.75,
+          19.5,
+          2
+        ],
+        "color": 2,
+        "name": "Pier",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          18.75,
+          0
+        ],
+        "size": [
+          3.6,
+          1.4,
+          2.4
+        ],
+        "color": 1,
+        "name": "Cap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          18,
+          0
+        ],
+        "size": [
+          1.94,
+          0.37,
+          2.15
+        ],
+        "color": 0,
+        "name": "Collar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.68,
+        "at": [
+          1.08,
+          17.92,
+          0
+        ],
+        "size": [
+          0.44,
+          1.66,
+          1.6
+        ],
+        "color": 1,
+        "name": "Brace",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.1784999999999997,
+          0
+        ],
+        "size": [
+          1.8235000000000001,
+          0.665,
+          2.084
+        ],
+        "color": "#253954",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.1784999999999997,
+          0
+        ],
+        "size": [
+          1.8427499999999999,
+          0.27265,
+          2.106
+        ],
+        "color": "#ff4868",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          16.3215,
+          0
+        ],
+        "size": [
+          1.8235000000000001,
+          0.665,
+          2.084
+        ],
+        "color": "#253954",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          16.3215,
+          0
+        ],
+        "size": [
+          1.8427499999999999,
+          0.27265,
+          2.106
+        ],
+        "color": "#ff4868",
+        "name": "Gilt seam"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.75,
+          1
+        ],
+        "size": [
+          0.3675,
+          13.454999999999998,
+          0.228
+        ],
+        "color": "#a3bfce",
+        "name": "Spine"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.2619999999999996,
+          0
+        ],
+        "size": [
+          1.8445,
+          4.2705,
+          2.108
+        ],
+        "color": "#07b4ae",
+        "name": "Boot"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.9195,
+          0
+        ],
+        "size": [
+          1.8655000000000002,
+          0.7995,
+          2.132
+        ],
+        "color": "#ffb633",
+        "name": "Trim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          17.238,
+          0
+        ],
+        "size": [
+          1.8445,
+          4.2705,
+          2.108
+        ],
+        "color": "#07b4ae",
+        "name": "Boot"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          15.5805,
+          0
+        ],
+        "size": [
+          1.8655000000000002,
+          0.7995,
+          2.132
+        ],
+        "color": "#ffb633",
+        "name": "Trim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.75,
+          0
+        ],
+        "size": [
+          0.8574999999999999,
+          12.1095,
+          2.154
+        ],
+        "color": "#ff51a5",
+        "name": "Rib"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Skytrain Pier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff336e",
+      "#fff7eb",
+      "#8d82a1"
+    ]
+  }
+}

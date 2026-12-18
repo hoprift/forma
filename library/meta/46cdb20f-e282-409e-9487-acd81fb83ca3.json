@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "46cdb20f-e282-409e-9487-acd81fb83ca3",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zylinderhotel mit Leuchtkrone ohne unterirdischen Sockel",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:33.702Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:03.010Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:04.170Z",
-  "updatedAt": "2026-12-18T20:58:33.712Z"
+  "updatedAt": "2026-12-18T21:47:03.017Z"
 }

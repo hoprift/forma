@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7172588d-cadf-431f-9097-5445a0633f6f",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Steinerner Endpfosten mit Goldkugel",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:12.330Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:14.532Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:07.025Z",
-  "updatedAt": "2026-12-18T20:40:12.338Z"
+  "updatedAt": "2026-12-18T21:15:14.538Z"
 }

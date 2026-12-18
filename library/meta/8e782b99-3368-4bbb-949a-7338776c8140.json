@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8e782b99-3368-4bbb-949a-7338776c8140",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein Hallenfeld ohne Roboter oder Bodenplatte.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.667Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:10.813Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:59.000Z",
-  "updatedAt": "2026-12-18T20:58:37.677Z"
+  "updatedAt": "2026-12-18T21:47:10.820Z"
 }

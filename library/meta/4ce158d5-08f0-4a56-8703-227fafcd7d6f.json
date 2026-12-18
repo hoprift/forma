@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4ce158d5-08f0-4a56-8703-227fafcd7d6f",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kurze 14-Meter-Wandkonsole der großen Festbespannung.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:14.881Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:16.729Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:21.533Z",
-  "updatedAt": "2026-12-18T20:40:14.888Z"
+  "updatedAt": "2026-12-18T21:15:16.734Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ca163d07-b448-4835-b7e6-7a6ed8922d5a",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Pyramide mit Mast und leuchtenden Graten",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.928Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:09.239Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:09.885Z",
-  "updatedAt": "2026-12-18T20:58:36.936Z"
+  "updatedAt": "2026-12-18T21:47:09.248Z"
 }

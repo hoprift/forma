@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a5999bab-bf38-489b-81e1-e438a07a9b7f",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Offenes Schleusentor",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.244Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.919Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:18.439Z",
-  "updatedAt": "2026-12-18T20:40:07.251Z"
+  "updatedAt": "2026-12-18T21:47:07.925Z"
 }

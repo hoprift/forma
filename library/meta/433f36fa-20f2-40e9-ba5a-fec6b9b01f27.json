@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein offenes Marktjoch",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:18:39.849Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:18.116Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.992Z",
-  "updatedAt": "2026-12-18T20:18:41.822Z"
+  "updatedAt": "2026-12-18T21:15:18.123Z"
 }

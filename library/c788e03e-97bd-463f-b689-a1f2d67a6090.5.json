@@ -1,0 +1,423 @@
+{
+  "id": "c788e03e-97bd-463f-b689-a1f2d67a6090",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.32,
+          0
+        ],
+        "size": [
+          18.86,
+          0.64,
+          5
+        ],
+        "color": "#fff2d6",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "size": [
+          18,
+          0.45,
+          6
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.03,
+          -2
+        ],
+        "size": [
+          16,
+          3,
+          0.38
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -8,
+          2,
+          -2
+        ],
+        "size": [
+          0.396,
+          4,
+          0.49
+        ],
+        "color": "#cfdbd8"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.719,
+          -2
+        ],
+        "size": [
+          16.56,
+          0.337,
+          0.35
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.961,
+          3
+        ],
+        "size": [
+          18.2,
+          0.219,
+          0.167
+        ],
+        "color": "#cfdbd8",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.66,
+          2.16
+        ],
+        "size": [
+          18.73,
+          0.056,
+          0.204
+        ],
+        "color": "#ffb63d"
+      },
+      {
+        "type": "box",
+        "pitch": 1.074,
+        "at": [
+          -7.99,
+          3.28,
+          -1
+        ],
+        "size": [
+          0.213,
+          2.766,
+          0.217
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "pitch": 1.074,
+        "at": [
+          7.99,
+          3.28,
+          -1
+        ],
+        "size": [
+          0.213,
+          2.766,
+          0.217
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.47552,
+          -2.475
+        ],
+        "size": [
+          18.3885,
+          0.06656,
+          0.167
+        ],
+        "color": "#ffba36",
+        "name": "Edge flashing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.41024,
+          -2.455
+        ],
+        "size": [
+          18.35078,
+          0.056319999999999995,
+          0.183
+        ],
+        "color": "#182343",
+        "name": "Shadow line",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.47552,
+          2.475
+        ],
+        "size": [
+          18.3885,
+          0.06656,
+          0.167
+        ],
+        "color": "#ffba36",
+        "name": "Edge flashing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.41024,
+          2.455
+        ],
+        "size": [
+          18.35078,
+          0.056319999999999995,
+          0.183
+        ],
+        "color": "#182343",
+        "name": "Shadow line",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          15.540639999999998,
+          0,
+          0
+        ],
+        "at": [
+          -7.770319999999999,
+          0.32,
+          2.44
+        ],
+        "size": [
+          0.6789599999999999,
+          0.5184000000000001,
+          0.315
+        ],
+        "color": "#adcae6",
+        "name": "Clamp",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          15.540639999999998,
+          0,
+          0
+        ],
+        "at": [
+          -7.770319999999999,
+          0.32,
+          2.59
+        ],
+        "size": [
+          0.33947999999999995,
+          0.07168000000000001,
+          0.155
+        ],
+        "color": "#182343",
+        "name": "Bolt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          2.6406,
+          0,
+          0
+        ],
+        "at": [
+          -7.92,
+          4.181,
+          0
+        ],
+        "size": [
+          1.1520000000000001,
+          0.326,
+          5.991
+        ],
+        "color": "#fff1ca",
+        "name": "Striped awning",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.688,
+          2.981
+        ],
+        "size": [
+          18,
+          0.529,
+          0.214
+        ],
+        "color": 0,
+        "name": "Scallop",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          2.6406,
+          0,
+          0
+        ],
+        "at": [
+          -7.92,
+          3.688,
+          2.981
+        ],
+        "size": [
+          1.1520000000000001,
+          0.531,
+          0.228
+        ],
+        "color": "#fff1ca",
+        "name": "Cream scallop",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.688,
+          -2.981
+        ],
+        "size": [
+          18,
+          0.529,
+          0.214
+        ],
+        "color": 0,
+        "name": "Scallop",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          2.6406,
+          0,
+          0
+        ],
+        "at": [
+          -7.92,
+          3.688,
+          -2.981
+        ],
+        "size": [
+          1.1520000000000001,
+          0.531,
+          0.228
+        ],
+        "color": "#fff1ca",
+        "name": "Cream scallop",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.082,
+          -1.218
+        ],
+        "size": [
+          13.213,
+          0.21,
+          1.128
+        ],
+        "color": "#9c472e",
+        "name": "Platform bench",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.56,
+          -1.703
+        ],
+        "size": [
+          13.211,
+          0.721,
+          0.18
+        ],
+        "color": "#ffaf29",
+        "name": "Seat back",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          5,
+          0,
+          0
+        ],
+        "at": [
+          -5,
+          0.82,
+          -1.294
+        ],
+        "size": [
+          0.406,
+          0.527,
+          0.921
+        ],
+        "color": "#132049",
+        "name": "Plinth",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Leipzig Tram Shelter",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#348077",
+      "#305d87",
+      "#353646"
+    ]
+  }
+}

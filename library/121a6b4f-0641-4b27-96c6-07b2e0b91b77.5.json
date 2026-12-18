@@ -1,0 +1,392 @@
+{
+  "id": "121a6b4f-0641-4b27-96c6-07b2e0b91b77",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.044,
+          0
+        ],
+        "size": [
+          0.791,
+          0.088,
+          0.791
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.094,
+          0
+        ],
+        "size": [
+          0.612,
+          0.048,
+          0.612
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.427,
+          0
+        ],
+        "size": [
+          0.282,
+          0.671,
+          0.282
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.188,
+          0
+        ],
+        "size": [
+          0.31,
+          0.05,
+          0.31
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.69,
+          0
+        ],
+        "size": [
+          0.593,
+          0.1,
+          0.593
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.764,
+          0
+        ],
+        "size": [
+          1.72,
+          0.111,
+          1.72
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.831,
+          0
+        ],
+        "size": [
+          1.74,
+          0.048,
+          1.74
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.862,
+          0
+        ],
+        "size": [
+          1.619,
+          0.041,
+          1.619
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "radial": true,
+        "at": [
+          0,
+          0.889,
+          0.654
+        ],
+        "size": [
+          0.101,
+          0.015,
+          0.159
+        ],
+        "yaw": 0.15,
+        "color": "#fff2d6",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "radial": true,
+        "at": [
+          0,
+          0.9,
+          0.654
+        ],
+        "size": [
+          0.039,
+          0.011,
+          0.039
+        ],
+        "yaw": 0.785,
+        "color": "#bc1945"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0.031,
+          0
+        ],
+        "at": [
+          -0.11,
+          0.899,
+          0.219
+        ],
+        "size": [
+          0.091,
+          0.032,
+          0.091
+        ],
+        "color": "#f4432b",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          0.031,
+          0
+        ],
+        "at": [
+          0,
+          0.899,
+          0.219
+        ],
+        "size": [
+          0.091,
+          0.032,
+          0.091
+        ],
+        "color": "#14344d"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          0,
+          0.031,
+          0
+        ],
+        "at": [
+          0.11,
+          0.899,
+          0.219
+        ],
+        "size": [
+          0.091,
+          0.032,
+          0.091
+        ],
+        "color": "#ffb63d"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.89,
+          0
+        ],
+        "size": [
+          0.278,
+          0.017,
+          0.278
+        ],
+        "color": "#fff1cd",
+        "name": "Casino chip",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.9,
+          0
+        ],
+        "size": [
+          0.243,
+          0.014,
+          0.243
+        ],
+        "color": "#30334e",
+        "name": "Medallion",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.909,
+          0
+        ],
+        "size": [
+          0.133,
+          0.008,
+          0.133
+        ],
+        "yaw": 0.785,
+        "color": "#ffbc43",
+        "name": "Diamond",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 14,
+        "radial": true,
+        "at": [
+          0,
+          0.885,
+          0.487
+        ],
+        "size": [
+          0.042,
+          0.011,
+          0.085
+        ],
+        "color": "#ffbc43",
+        "name": "Chip",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.881,
+          0
+        ],
+        "size": [
+          0.766,
+          0.014,
+          0.766
+        ],
+        "color": "#242641",
+        "name": "Inlay",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.889,
+          0
+        ],
+        "size": [
+          0.661,
+          0.01,
+          0.661
+        ],
+        "color": "#178c7e",
+        "name": "Felt",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "radial": true,
+        "at": [
+          0,
+          0.884,
+          0.624
+        ],
+        "size": [
+          0.246,
+          0.009,
+          0.265
+        ],
+        "color": "#242641",
+        "name": "Bet pad",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 16,
+        "radial": true,
+        "at": [
+          0,
+          0.859,
+          0.824
+        ],
+        "size": [
+          0.205,
+          0.045,
+          0.079
+        ],
+        "color": "#ffbf2c",
+        "name": "Gilt rail",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.898,
+          0.233
+        ],
+        "size": [
+          0.065,
+          0.017,
+          0.065
+        ],
+        "yaw": 0.785,
+        "color": "#fff4c9",
+        "name": "Star",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Emerald Gaming Table",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#06a36e",
+      "#ffb63d",
+      "#243049"
+    ]
+  }
+}

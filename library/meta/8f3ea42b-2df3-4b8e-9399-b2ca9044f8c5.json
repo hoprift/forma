@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sieben breite Palmwedel und dichter Unterwuchs",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:10.150Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:12.557Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:57.450Z",
-  "updatedAt": "2026-12-18T20:40:10.157Z"
+  "updatedAt": "2026-12-18T21:15:12.565Z"
 }

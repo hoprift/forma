@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "029bb1c0-34eb-47c6-9239-4bbdf0aeb266",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gerades Gerinne mit Schaumkämmen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.791Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.474Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:41.763Z",
-  "updatedAt": "2026-12-18T20:40:11.800Z"
+  "updatedAt": "2026-12-18T21:47:11.494Z"
 }

@@ -1,0 +1,389 @@
+{
+  "id": "1e2d5ec9-5013-4ca1-aaa6-0ac564607c22",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.086,
+          0
+        ],
+        "size": [
+          0.416,
+          0.172,
+          0.416
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.186,
+          0
+        ],
+        "size": [
+          0.235,
+          0.047,
+          0.235
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.779,
+          0
+        ],
+        "size": [
+          0.082,
+          3.369,
+          0.082
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.477,
+          2.287,
+          0
+        ],
+        "size": [
+          0.876,
+          1.968,
+          0.05
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          1.719,
+          0
+        ],
+        "at": [
+          0.469,
+          1.436,
+          0
+        ],
+        "size": [
+          0.876,
+          0.082,
+          0.062
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "roll": 0.785,
+        "at": [
+          0.486,
+          2.319,
+          0
+        ],
+        "size": [
+          0.401,
+          0.401,
+          0.056
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.785,
+        "at": [
+          0.486,
+          2.319,
+          0
+        ],
+        "size": [
+          0.244,
+          0.244,
+          0.064
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "roll": 1.5708,
+        "at": [
+          0.452,
+          3.28,
+          0
+        ],
+        "size": [
+          0.055,
+          1.038,
+          0.055
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          0.921,
+          0
+        ],
+        "at": [
+          0,
+          1.37,
+          0
+        ],
+        "size": [
+          0.115,
+          0.131,
+          0.115
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.3876029999999999,
+          0
+        ],
+        "size": [
+          0.09348,
+          0.05822,
+          0.09348
+        ],
+        "color": "#0e293e",
+        "name": "Base casting"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.2839999999999999,
+          0
+        ],
+        "size": [
+          0.11544,
+          0.0748,
+          0.11544
+        ],
+        "color": "#243253",
+        "name": "Turned collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.896,
+          0
+        ],
+        "size": [
+          0.11544,
+          0.0748,
+          0.11544
+        ],
+        "color": "#ffb83c",
+        "name": "Turned collar"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "radial": true,
+        "at": [
+          0,
+          0.59,
+          0.051688
+        ],
+        "size": [
+          0.006968,
+          0.6120000000000001,
+          0.008216
+        ],
+        "color": "#a76436",
+        "name": "Fluting"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Elster Canal Banner",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#078f81",
+      "#ffb63d",
+      "#14344d"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "parts": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.086,
+            0
+          ],
+          "size": [
+            0.416,
+            0.172,
+            0.416
+          ],
+          "color": 2
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.186,
+            0
+          ],
+          "size": [
+            0.235,
+            0.047,
+            0.235
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.779,
+            0
+          ],
+          "size": [
+            0.082,
+            3.369,
+            0.082
+          ],
+          "color": 2
+        },
+        {
+          "type": "box",
+          "at": [
+            0.477,
+            2.287,
+            0
+          ],
+          "size": [
+            0.876,
+            1.968,
+            0.05
+          ],
+          "color": 0
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            1.719,
+            0
+          ],
+          "at": [
+            0.469,
+            1.436,
+            0
+          ],
+          "size": [
+            0.876,
+            0.082,
+            0.062
+          ],
+          "color": 1
+        },
+        {
+          "type": "box",
+          "roll": 0.785,
+          "at": [
+            0.486,
+            2.319,
+            0
+          ],
+          "size": [
+            0.401,
+            0.401,
+            0.056
+          ],
+          "color": 1
+        },
+        {
+          "type": "box",
+          "roll": 0.785,
+          "at": [
+            0.486,
+            2.319,
+            0
+          ],
+          "size": [
+            0.244,
+            0.244,
+            0.064
+          ],
+          "color": 2
+        },
+        {
+          "type": "cylinder",
+          "roll": 1.5708,
+          "at": [
+            0.452,
+            3.28,
+            0
+          ],
+          "size": [
+            0.055,
+            1.038,
+            0.055
+          ],
+          "color": 2
+        },
+        {
+          "type": "cylinder",
+          "repeat": 3,
+          "step": [
+            0,
+            0.921,
+            0
+          ],
+          "at": [
+            0,
+            1.37,
+            0
+          ],
+          "size": [
+            0.115,
+            0.131,
+            0.115
+          ],
+          "color": 1
+        }
+      ],
+      "kind": "assembly",
+      "name": "Elster Canal Banner",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#078f81",
+        "#ffb63d",
+        "#14344d"
+      ]
+    }
+  }
+}

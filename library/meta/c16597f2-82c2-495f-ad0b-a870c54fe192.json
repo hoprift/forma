@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c16597f2-82c2-495f-ad0b-a870c54fe192",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelstütze mit Ausleger",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.757Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.500Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.353Z",
-  "updatedAt": "2026-12-18T20:40:06.763Z"
+  "updatedAt": "2026-12-18T21:47:07.507Z"
 }

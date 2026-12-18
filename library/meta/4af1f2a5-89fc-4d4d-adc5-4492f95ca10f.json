@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4af1f2a5-89fc-4d4d-adc5-4492f95ca10f",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Runder Tisch mit integriertem Sonnenschirm.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:08.062Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:10.541Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:06.623Z",
-  "updatedAt": "2026-12-18T20:40:08.068Z"
+  "updatedAt": "2026-12-18T21:15:10.548Z"
 }

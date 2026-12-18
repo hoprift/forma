@@ -1,0 +1,286 @@
+{
+  "id": "029bb1c0-34eb-47c6-9239-4bbdf0aeb266",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.143,
+          0
+        ],
+        "size": [
+          7,
+          0.286,
+          6
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.619,
+          0
+        ],
+        "size": [
+          6.5,
+          0.736,
+          6
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          6.5,
+          0,
+          0
+        ],
+        "at": [
+          -3.25,
+          0.618,
+          0
+        ],
+        "size": [
+          0.52,
+          1.236,
+          6
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          3.41
+        ],
+        "at": [
+          0,
+          0.995,
+          -1.7
+        ],
+        "size": [
+          5.2,
+          0.073,
+          0.4
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          2.015
+        ],
+        "at": [
+          -3.25,
+          1.22,
+          -2.015
+        ],
+        "size": [
+          0.634,
+          0.193,
+          1.936
+        ],
+        "color": "#f7ddb7"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          2.015
+        ],
+        "at": [
+          3.25,
+          1.22,
+          -2.015
+        ],
+        "size": [
+          0.634,
+          0.193,
+          1.936
+        ],
+        "color": "#f7ddb7"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.25,
+          0.78,
+          0
+        ],
+        "size": [
+          0.702,
+          0.88,
+          0.702
+        ],
+        "color": "#243253",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.25,
+          0.46320000000000006,
+          0
+        ],
+        "size": [
+          0.73008,
+          0.1144,
+          0.73008
+        ],
+        "color": "#ffb83c",
+        "name": "Band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.25,
+          1.0968,
+          0
+        ],
+        "size": [
+          0.73008,
+          0.1144,
+          0.73008
+        ],
+        "color": "#ffb83c",
+        "name": "Band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.7854,
+        "at": [
+          3.25,
+          0.78,
+          0.36504
+        ],
+        "size": [
+          0.18954000000000001,
+          0.18954000000000001,
+          0.11231999999999999
+        ],
+        "color": "#8eaecd",
+        "name": "Bolt"
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "step": [
+          0.85,
+          0,
+          0
+        ],
+        "at": [
+          -2.61,
+          1.01,
+          -2.1
+        ],
+        "size": [
+          1.19,
+          0.281,
+          0.523
+        ],
+        "color": 2,
+        "name": "Cluster"
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "step": [
+          0.85,
+          0,
+          0
+        ],
+        "at": [
+          -2.61,
+          1.01,
+          -0.11699999999999999
+        ],
+        "size": [
+          1.19,
+          0.281,
+          0.523
+        ],
+        "color": "#fffbda",
+        "name": "Cluster"
+      },
+      {
+        "type": "sphere",
+        "repeat": 7,
+        "step": [
+          0.85,
+          0,
+          0
+        ],
+        "at": [
+          -2.61,
+          1.01,
+          1.866
+        ],
+        "size": [
+          1.19,
+          0.281,
+          0.523
+        ],
+        "color": 2,
+        "name": "Cluster"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          1.95
+        ],
+        "mirror": true,
+        "at": [
+          3.25,
+          0.618,
+          -1.95
+        ],
+        "size": [
+          0.8,
+          1.251,
+          1.822
+        ],
+        "color": 0,
+        "name": "Carved trim",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Millrace Water Channel",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#a08775",
+      "#249dba",
+      "#9bedeb"
+    ]
+  }
+}

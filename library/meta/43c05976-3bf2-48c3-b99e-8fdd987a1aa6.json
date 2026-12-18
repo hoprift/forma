@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "43c05976-3bf2-48c3-b99e-8fdd987a1aa6",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Dreigeschossiges Segment unter dem Fahrweg",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:33.577Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:02.772Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:21.818Z",
-  "updatedAt": "2026-12-18T20:58:33.586Z"
+  "updatedAt": "2026-12-18T21:47:02.778Z"
 }

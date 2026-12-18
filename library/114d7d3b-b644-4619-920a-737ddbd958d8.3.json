@@ -1,0 +1,320 @@
+{
+  "id": "114d7d3b-b644-4619-920a-737ddbd958d8",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          10,
+          0
+        ],
+        "size": [
+          15,
+          0.8,
+          6.2
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          13.8,
+          0,
+          0
+        ],
+        "at": [
+          -6.9,
+          5,
+          0
+        ],
+        "size": [
+          1.04,
+          10,
+          1.052
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          13.8,
+          0,
+          0
+        ],
+        "at": [
+          -6.9,
+          7,
+          0
+        ],
+        "size": [
+          1.2,
+          0.7,
+          1.2
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9,
+          0
+        ],
+        "size": [
+          0.28,
+          2,
+          0.28
+        ],
+        "color": "#743b26"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          8,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": "#ffd772"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.47,
+          0
+        ],
+        "size": [
+          1.127,
+          0.163,
+          1.167
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          8.523,
+          0
+        ],
+        "size": [
+          1.127,
+          0.163,
+          1.167
+        ],
+        "color": 0
+      },
+      {
+        "type": "extrude",
+        "profile": [
+          [
+            -8.5,
+            0
+          ],
+          [
+            8.5,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "at": [
+          0,
+          10.245,
+          -3.5
+        ],
+        "size": [
+          1,
+          1,
+          7
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "roll": 0.76732,
+        "at": [
+          -5.675,
+          8.6915,
+          0
+        ],
+        "size": [
+          3.40386,
+          0.511,
+          0.612
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -6.9,
+          0.661,
+          0
+        ],
+        "size": [
+          1.461,
+          1.322,
+          1.471
+        ],
+        "color": "#a08775",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 2.37427,
+        "at": [
+          5.675,
+          8.6915,
+          0
+        ],
+        "size": [
+          3.40386,
+          0.511,
+          0.612
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          6.9,
+          0.661,
+          0
+        ],
+        "size": [
+          1.461,
+          1.322,
+          1.471
+        ],
+        "color": "#a08775",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          6.9,
+          1.21,
+          0
+        ],
+        "size": [
+          1.5,
+          2.42,
+          1.5
+        ],
+        "color": "#243253",
+        "name": "Joint",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          6.9,
+          0.3388,
+          0
+        ],
+        "size": [
+          1.56,
+          0.3146,
+          1.56
+        ],
+        "color": "#ffb83c",
+        "name": "Band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          6.9,
+          2.0812,
+          0
+        ],
+        "size": [
+          1.56,
+          0.3146,
+          1.56
+        ],
+        "color": "#ffb83c",
+        "name": "Band"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.7854,
+        "at": [
+          6.9,
+          1.21,
+          0.78
+        ],
+        "size": [
+          0.405,
+          0.405,
+          0.24
+        ],
+        "color": "#8eaecd",
+        "name": "Bolt"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.768,
+          0
+        ],
+        "size": [
+          15.403,
+          0.124,
+          6.603
+        ],
+        "color": "#243253",
+        "name": "Edge binding"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          10.232,
+          0
+        ],
+        "size": [
+          15.403,
+          0.124,
+          6.603
+        ],
+        "color": "#ffb83c",
+        "name": "Edge binding"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sawmill Loading Bay",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#6a3a1f",
+      "#f7ddb7",
+      "#933b24"
+    ]
+  }
+}

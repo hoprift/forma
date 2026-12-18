@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "53454624-7260-4107-b82b-1d25d3763bfd",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Locker gesetzte Latten mit zwei Querbändern.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.002Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.680Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:19.696Z",
-  "updatedAt": "2026-12-18T20:40:07.010Z"
+  "updatedAt": "2026-12-18T21:47:07.687Z"
 }

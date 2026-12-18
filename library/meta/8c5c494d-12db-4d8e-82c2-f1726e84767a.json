@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8c5c494d-12db-4d8e-82c2-f1726e84767a",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Veranda mit Stufen",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.087Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:09.450Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.196Z",
-  "updatedAt": "2026-12-18T20:58:36.098Z"
+  "updatedAt": "2026-12-18T21:15:09.456Z"
 }

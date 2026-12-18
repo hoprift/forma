@@ -1,0 +1,242 @@
+{
+  "id": "00292bb1-44e9-4fef-808c-efee1ae65f70",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.12,
+          0
+        ],
+        "size": [
+          4,
+          0.24,
+          12
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          1.56,
+          0,
+          0
+        ],
+        "at": [
+          -0.78,
+          0.27,
+          0
+        ],
+        "size": [
+          0.24,
+          0.13,
+          12
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          1.62,
+          0,
+          0
+        ],
+        "at": [
+          -0.81,
+          0.34,
+          0
+        ],
+        "size": [
+          0.1,
+          0.041,
+          12
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "step": [
+          0,
+          0,
+          1
+        ],
+        "at": [
+          0,
+          0.234,
+          -5.5
+        ],
+        "size": [
+          1.35,
+          0.032,
+          0.051
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          3.78,
+          0,
+          0
+        ],
+        "at": [
+          -1.89,
+          0.23,
+          0
+        ],
+        "size": [
+          0.057,
+          0.06,
+          12
+        ],
+        "color": "#323f51"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.17831999999999998,
+          -5.9399999999999995
+        ],
+        "size": [
+          3.9,
+          0.02496,
+          0.167
+        ],
+        "color": "#ffba36",
+        "name": "Edge flashing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.15383999999999998,
+          -5.8919999999999995
+        ],
+        "size": [
+          3.892,
+          0.021119999999999996,
+          0.183
+        ],
+        "color": "#182343",
+        "name": "Shadow line",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.17831999999999998,
+          5.9399999999999995
+        ],
+        "size": [
+          3.9,
+          0.02496,
+          0.167
+        ],
+        "color": "#ffba36",
+        "name": "Edge flashing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.15383999999999998,
+          5.8919999999999995
+        ],
+        "size": [
+          3.892,
+          0.021119999999999996,
+          0.183
+        ],
+        "color": "#182343",
+        "name": "Shadow line",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "step": [
+          0,
+          0,
+          0.99
+        ],
+        "at": [
+          0,
+          0.239,
+          -5.451
+        ],
+        "size": [
+          2.872,
+          0.076,
+          0.259
+        ],
+        "color": "#9c472e",
+        "name": "Ties",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "step": [
+          0,
+          0,
+          0.99
+        ],
+        "mirror": true,
+        "at": [
+          0.794,
+          0.286,
+          -5.451
+        ],
+        "size": [
+          0.411,
+          0.066,
+          0.288
+        ],
+        "color": "#132049",
+        "name": "Rail chair"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.669,
+          0.247,
+          0
+        ],
+        "size": [
+          0.141,
+          0.036,
+          11.98
+        ],
+        "color": "#ffaf29",
+        "name": "Warning paint",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Leipzig Inlaid Tramway",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#74706d",
+      "#495970",
+      "#cfdbd8"
+    ]
+  }
+}

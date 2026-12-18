@@ -1,0 +1,199 @@
+{
+  "id": "59dd0198-963d-41bf-b20a-88a4cd29c3d4",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "extrude",
+        "profile": [
+          [
+            -2.307,
+            -0.45
+          ],
+          [
+            2.307,
+            -0.45
+          ],
+          [
+            2.5,
+            -0.257
+          ],
+          [
+            2.5,
+            0.257
+          ],
+          [
+            2.307,
+            0.45
+          ],
+          [
+            -2.307,
+            0.45
+          ],
+          [
+            -2.5,
+            0.257
+          ],
+          [
+            -2.5,
+            -0.257
+          ]
+        ],
+        "at": [
+          0,
+          0.488,
+          -3
+        ],
+        "size": [
+          1,
+          1,
+          6
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          2.44,
+          0.488,
+          0
+        ],
+        "size": [
+          0.19,
+          0.95,
+          6
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.958,
+          0
+        ],
+        "size": [
+          0.22,
+          0.07,
+          3
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.071,
+          0
+        ],
+        "size": [
+          4.574,
+          0.142,
+          5.68
+        ],
+        "color": "#243049",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0,
+          0,
+          0.973
+        ],
+        "at": [
+          -2.397,
+          0.575,
+          -2.43
+        ],
+        "size": [
+          0.246,
+          0.314,
+          0.56
+        ],
+        "color": "#243049"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.623,
+          0
+        ],
+        "size": [
+          4.961,
+          0.129,
+          6.027
+        ],
+        "color": "#87fbff",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.454,
+          0.59,
+          0
+        ],
+        "size": [
+          0.231,
+          0.293,
+          5.92
+        ],
+        "color": "#55f7ef",
+        "name": "Edge guards",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -1.61,
+          0.929,
+          0
+        ],
+        "size": [
+          0.411,
+          0.111,
+          4.71
+        ],
+        "color": "#32ebff",
+        "name": "Binding",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          1.61,
+          0.929,
+          0
+        ],
+        "size": [
+          0.411,
+          0.111,
+          4.71
+        ],
+        "color": "#32ebff",
+        "name": "Binding",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Orbit Drift Slab",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#5e5384",
+      "#f1f5f8",
+      "#fffaee"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f273e680-b4f1-418c-8ab4-4519e7d0b242",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Acht Meter langes Sichtfenster mit Farbdüse",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.059Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:10.925Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:52.884Z",
-  "updatedAt": "2026-12-18T20:40:11.067Z"
+  "updatedAt": "2026-12-18T21:47:10.931Z"
 }

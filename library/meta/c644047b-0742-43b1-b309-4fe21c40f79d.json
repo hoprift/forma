@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c644047b-0742-43b1-b309-4fe21c40f79d",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing",
     "cairo"
@@ -12,9 +12,9 @@
   "track": "cairo",
   "favorite": false,
   "status": "Approved",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:00.030Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:02.128Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-18T18:12:13.830Z",
-  "updatedAt": "2026-12-18T20:40:00.036Z"
+  "updatedAt": "2026-12-18T21:47:02.134Z"
 }

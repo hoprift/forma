@@ -1,0 +1,299 @@
+{
+  "id": "b12adc2e-7286-40ee-98b3-2e063500fd43",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.48,
+    "bakedLight": 0.21,
+    "lodError": 0.012,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.55,
+          0
+        ],
+        "size": [
+          12,
+          1.1,
+          75
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          11,
+          0,
+          0
+        ],
+        "at": [
+          -5.5,
+          1.51,
+          0
+        ],
+        "size": [
+          0.36,
+          1,
+          75
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          11,
+          0,
+          0
+        ],
+        "at": [
+          -5.5,
+          2.05,
+          0
+        ],
+        "size": [
+          0.41,
+          0.13,
+          75
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          2.2,
+          0,
+          0
+        ],
+        "at": [
+          -1.1,
+          1.19,
+          0
+        ],
+        "size": [
+          0.21,
+          0.21,
+          75
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "repeat": 24,
+        "step": [
+          0,
+          0,
+          3
+        ],
+        "at": [
+          0,
+          1.11,
+          -34.5
+        ],
+        "size": [
+          3.36,
+          0.1,
+          0.38
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          0,
+          5
+        ],
+        "at": [
+          -5.96,
+          0.79,
+          -35
+        ],
+        "size": [
+          0.27,
+          1.48,
+          0.34
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          -5.95,
+          0.49,
+          0
+        ],
+        "size": [
+          0.21,
+          0.13,
+          75
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          0,
+          5
+        ],
+        "at": [
+          5.96,
+          0.79,
+          -35
+        ],
+        "size": [
+          0.27,
+          1.48,
+          0.34
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          5.95,
+          0.49,
+          0
+        ],
+        "size": [
+          0.21,
+          0.13,
+          75
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.297,
+          1.152,
+          0
+        ],
+        "size": [
+          0.217,
+          0.104,
+          75
+        ],
+        "color": "#30334e",
+        "name": "Track side",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          0,
+          5
+        ],
+        "mirror": true,
+        "at": [
+          5.498,
+          2.107,
+          -35
+        ],
+        "size": [
+          0.355,
+          0.039,
+          1.56
+        ],
+        "color": "#ffbc43",
+        "name": "Reflector"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.08,
+          0
+        ],
+        "size": [
+          3.562,
+          0.067,
+          75
+        ],
+        "color": "#242641",
+        "name": "Track bed"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.75,
+          1.102,
+          0
+        ],
+        "size": [
+          0.34,
+          0.04,
+          74.997
+        ],
+        "color": "#ffbf2c",
+        "name": "Safety marking"
+      },
+      {
+        "type": "box",
+        "repeat": 24,
+        "step": [
+          0,
+          0,
+          3
+        ],
+        "mirror": true,
+        "at": [
+          1.329,
+          1.176,
+          -34.5
+        ],
+        "size": [
+          0.38,
+          0.086,
+          0.588
+        ],
+        "color": "#ffbf2c",
+        "name": "Fixings"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          0,
+          5
+        ],
+        "mirror": true,
+        "at": [
+          5.517,
+          1.561,
+          -34.5
+        ],
+        "size": [
+          0.662,
+          1.077,
+          0.623
+        ],
+        "color": "#242641",
+        "name": "Guard"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Elster Tram Crossing",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#078f81",
+      "#152c58",
+      "#fff2d6"
+    ]
+  }
+}

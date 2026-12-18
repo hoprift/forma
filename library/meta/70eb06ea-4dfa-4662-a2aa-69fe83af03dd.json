@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "70eb06ea-4dfa-4662-a2aa-69fe83af03dd",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zentraler Sendemast mit roter Flugmarkierung",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:04.291Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:05.616Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:04.396Z",
-  "updatedAt": "2026-12-18T20:40:04.299Z"
+  "updatedAt": "2026-12-18T21:47:05.625Z"
 }

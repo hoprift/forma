@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ad08c949-7fdb-4cb0-97b7-7c76746dff52",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Großer Vulkankegel mit fünf Lavaströmen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:05.804Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:06.773Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:22.730Z",
-  "updatedAt": "2026-12-18T20:40:05.811Z"
+  "updatedAt": "2026-12-18T21:47:06.781Z"
 }

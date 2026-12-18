@@ -1,0 +1,836 @@
+{
+  "id": "a21c36a3-9afa-43a4-aece-279af1d2cf4b",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.53,
+          -2
+        ],
+        "size": [
+          7.1,
+          5.06,
+          8
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.07,
+          -2
+        ],
+        "size": [
+          7.42,
+          0.19,
+          8.32
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "extrude",
+        "profile": [
+          [
+            -1.05,
+            -2.095
+          ],
+          [
+            1.05,
+            -2.095
+          ],
+          [
+            1.16,
+            -1.985
+          ],
+          [
+            1.16,
+            1.985
+          ],
+          [
+            1.05,
+            2.095
+          ],
+          [
+            -1.05,
+            2.095
+          ],
+          [
+            -1.16,
+            1.985
+          ],
+          [
+            -1.16,
+            -1.985
+          ]
+        ],
+        "at": [
+          0,
+          2.05,
+          1.85
+        ],
+        "size": [
+          1,
+          1,
+          0.3
+        ],
+        "color": "#fff2d6"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.05,
+          2.18
+        ],
+        "size": [
+          2,
+          3.9,
+          0.14
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0.35,
+          0,
+          0
+        ],
+        "at": [
+          -0.7,
+          2.05,
+          2.26
+        ],
+        "size": [
+          0.045,
+          3.9,
+          0.04
+        ],
+        "color": "#14344d"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0.62,
+          1.933,
+          2.31
+        ],
+        "size": [
+          0.208,
+          0.1,
+          0.208
+        ],
+        "color": "#f2bd4f"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          5.4,
+          0,
+          0
+        ],
+        "at": [
+          -2.7,
+          2.12,
+          7.51
+        ],
+        "size": [
+          0.27,
+          4.24,
+          0.27
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4.2,
+          7.51
+        ],
+        "size": [
+          6.21,
+          0.31,
+          0.41
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          1.076,
+          0,
+          0
+        ],
+        "at": [
+          -2.69,
+          4.37,
+          4.72
+        ],
+        "size": [
+          0.24,
+          0.29,
+          5.99
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "step": [
+          0,
+          0,
+          0.59
+        ],
+        "at": [
+          0,
+          4.55,
+          2.21
+        ],
+        "size": [
+          6.12,
+          0.14,
+          0.33
+        ],
+        "color": "#f0ac60",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.35,
+          2.4,
+          2
+        ],
+        "size": [
+          1.46,
+          1.95,
+          0.27
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.35,
+          2.4,
+          2.16
+        ],
+        "size": [
+          1.19,
+          1.72,
+          0.12
+        ],
+        "color": "#305d87",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.35,
+          2.4,
+          2.24
+        ],
+        "size": [
+          0.105,
+          1.72,
+          0.09
+        ],
+        "color": "#fff2d6",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.35,
+          2.6408,
+          2.24
+        ],
+        "size": [
+          1.19,
+          0.12,
+          0.08
+        ],
+        "color": "#fff2d6"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.35,
+          1.54,
+          2.23
+        ],
+        "size": [
+          1.66,
+          0.17,
+          0.54
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.72,
+          1.1,
+          5.01
+        ],
+        "size": [
+          0.13,
+          0.16,
+          4.93
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0,
+          0,
+          0.75
+        ],
+        "at": [
+          -2.72,
+          0.54,
+          3.13
+        ],
+        "size": [
+          0.14,
+          1.09,
+          0.14
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          2.35,
+          2.4,
+          2
+        ],
+        "size": [
+          1.46,
+          1.95,
+          0.27
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.35,
+          2.4,
+          2.16
+        ],
+        "size": [
+          1.19,
+          1.72,
+          0.12
+        ],
+        "color": "#305d87",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.35,
+          2.4,
+          2.24
+        ],
+        "size": [
+          0.105,
+          1.72,
+          0.09
+        ],
+        "color": "#fff2d6",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.35,
+          2.6408,
+          2.24
+        ],
+        "size": [
+          1.19,
+          0.12,
+          0.08
+        ],
+        "color": "#fff2d6"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.35,
+          1.54,
+          2.23
+        ],
+        "size": [
+          1.66,
+          0.17,
+          0.54
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.72,
+          1.1,
+          5.01
+        ],
+        "size": [
+          0.13,
+          0.16,
+          4.93
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0,
+          0,
+          0.75
+        ],
+        "at": [
+          2.72,
+          0.54,
+          3.13
+        ],
+        "size": [
+          0.14,
+          1.09,
+          0.14
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.05,
+          0.97
+        ],
+        "size": [
+          7.54,
+          0.18,
+          14.4
+        ],
+        "color": "#c0ac93",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.16,
+          7.39
+        ],
+        "size": [
+          7.56,
+          0.09,
+          0.22
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.99,
+          2.147
+        ],
+        "size": [
+          7.08,
+          0.157,
+          0.29
+        ],
+        "color": 2,
+        "name": "Awning support",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          -3.2880000000000003,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 0,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -3.2880000000000003,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 0,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          -2.74,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 1,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -2.74,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 1,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          -2.192,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 0,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -2.192,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 0,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          -1.6440000000000001,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 1,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.6440000000000001,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 1,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          -1.096,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 0,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.096,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 0,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          -0.548,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 1,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -0.548,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 1,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          0,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 0,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 0,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          0.548,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 1,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.548,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 1,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          1.096,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 0,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.096,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 0,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          1.6440000000000001,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 1,
+        "name": "Canvas",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.6440000000000001,
+          3.649,
+          3.37
+        ],
+        "size": [
+          0.636,
+          0.475,
+          0.135
+        ],
+        "color": 1,
+        "name": "Valance",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0.259,
+        "at": [
+          2.192,
+          3.906,
+          2.689
+        ],
+        "size": [
+          0.549,
+          0.105,
+          1.469
+        ],
+        "color": 0,
+        "name": "Canvas",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Aegean Fishing Tavern",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fff9e9",
+      "#0059ca",
+      "#ac5427"
+    ]
+  }
+}

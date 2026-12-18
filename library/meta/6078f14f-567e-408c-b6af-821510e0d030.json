@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6078f14f-567e-408c-b6af-821510e0d030",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kleines Lager am Anschlussgleis, 32 × 55 Meter",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.696Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:13.221Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:53.830Z",
-  "updatedAt": "2026-12-18T20:58:37.705Z"
+  "updatedAt": "2026-12-18T21:15:13.227Z"
 }

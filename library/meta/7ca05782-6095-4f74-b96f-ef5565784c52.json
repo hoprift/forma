@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7ca05782-6095-4f74-b96f-ef5565784c52",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Greifer in abgesenkter Position. Sockel für unabhängige Aufstellung.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.681Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:05.087Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:09.305Z",
-  "updatedAt": "2026-12-18T20:40:03.688Z"
+  "updatedAt": "2026-12-18T21:47:05.094Z"
 }

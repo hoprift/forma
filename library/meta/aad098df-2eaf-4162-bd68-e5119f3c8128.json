@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "aad098df-2eaf-4162-bd68-e5119f3c8128",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Breiter Torbogen mit blühenden Ranken",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:07.915Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:08.540Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:55.057Z",
-  "updatedAt": "2026-12-18T20:40:07.921Z"
+  "updatedAt": "2026-12-18T21:47:08.548Z"
 }

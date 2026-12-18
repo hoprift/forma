@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "056f1959-a9dd-476c-a818-533e1d631345",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Verbindungsbrücke mit zwei Stützen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.099Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:13.459Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:52.762Z",
-  "updatedAt": "2026-12-18T20:40:11.106Z"
+  "updatedAt": "2026-12-18T21:15:13.465Z"
 }

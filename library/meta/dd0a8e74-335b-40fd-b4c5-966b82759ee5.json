@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "dd0a8e74-335b-40fd-b4c5-966b82759ee5",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zwölf Meter langes Fachwerk",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:03.531Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:04.939Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:40.577Z",
-  "updatedAt": "2026-12-18T20:40:03.538Z"
+  "updatedAt": "2026-12-18T21:47:04.946Z"
 }

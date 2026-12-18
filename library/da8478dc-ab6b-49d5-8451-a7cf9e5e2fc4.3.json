@@ -1,0 +1,215 @@
+{
+  "id": "da8478dc-ab6b-49d5-8451-a7cf9e5e2fc4",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          6.65,
+          0
+        ],
+        "size": [
+          24,
+          13.3,
+          4
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.736,
+          0
+        ],
+        "size": [
+          25.32,
+          1.472,
+          5.47
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          12.77,
+          0
+        ],
+        "size": [
+          25.04,
+          1.38,
+          4.81
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          5,
+          0,
+          0
+        ],
+        "at": [
+          -10,
+          6.41,
+          0
+        ],
+        "size": [
+          1.57,
+          11.94,
+          4.58
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          5,
+          0,
+          0
+        ],
+        "at": [
+          -10,
+          13.69,
+          0
+        ],
+        "size": [
+          2.77,
+          0.521,
+          3.71
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          11.942,
+          0
+        ],
+        "size": [
+          24.21,
+          0.331,
+          4.269
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.7328151017865066,
+        "at": [
+          0,
+          6.65,
+          2
+        ],
+        "size": [
+          0.855,
+          13.453624047073712,
+          0.819
+        ],
+        "color": "#8eaecd",
+        "name": "Diagonal"
+      },
+      {
+        "type": "box",
+        "roll": 0.7328151017865066,
+        "at": [
+          0,
+          6.65,
+          2
+        ],
+        "size": [
+          0.855,
+          13.453624047073712,
+          0.819
+        ],
+        "color": "#8eaecd",
+        "name": "Diagonal"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          6.65,
+          2.495
+        ],
+        "size": [
+          2.61,
+          2.61,
+          0.45
+        ],
+        "color": "#243253",
+        "name": "Gusset"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          6.65,
+          2.81
+        ],
+        "size": [
+          1.377,
+          1.377,
+          1.377
+        ],
+        "color": "#ffb83c",
+        "name": "Raised bead"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.30912,
+          0
+        ],
+        "size": [
+          25.67555,
+          0.22816,
+          5.82555
+        ],
+        "color": "#243253",
+        "name": "Edge binding"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.16288,
+          0
+        ],
+        "size": [
+          25.67555,
+          0.22816,
+          5.82555
+        ],
+        "color": "#ffb83c",
+        "name": "Edge binding"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Tijuca Abutment",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#625c54",
+      "#8c7a67",
+      "#243049"
+    ]
+  }
+}

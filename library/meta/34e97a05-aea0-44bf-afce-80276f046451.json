@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "34e97a05-aea0-44bf-afce-80276f046451",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Lobbyflügel ohne lose Möbel und Leuchter",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.833Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:10.965Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:55.021Z",
-  "updatedAt": "2026-12-18T20:58:36.841Z"
+  "updatedAt": "2026-12-18T21:15:10.971Z"
 }

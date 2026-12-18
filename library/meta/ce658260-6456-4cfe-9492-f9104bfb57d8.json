@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ce658260-6456-4cfe-9492-f9104bfb57d8",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kurzes Freizeitruderboot mit zwei Sitzbänken. Mannschaft separat.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:12.482Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.947Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:23.994Z",
-  "updatedAt": "2026-12-18T20:40:12.489Z"
+  "updatedAt": "2026-12-18T21:47:11.954Z"
 }

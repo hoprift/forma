@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "48ee07f9-fb0c-4998-850c-50b46d3aab5e",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Spielfeld mit 16 Rasenstreifen, ergänztem Mittelkreis und verstärkten Linien",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:11.976Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:11.590Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:58.013Z",
-  "updatedAt": "2026-12-18T20:40:11.983Z"
+  "updatedAt": "2026-12-18T21:47:11.597Z"
 }

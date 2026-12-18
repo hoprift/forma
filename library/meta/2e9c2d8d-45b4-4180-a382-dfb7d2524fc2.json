@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2e9c2d8d-45b4-4180-a382-dfb7d2524fc2",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier Reifen mit offener Mitte",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:16.324Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:14.417Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:03.319Z",
-  "updatedAt": "2026-12-18T20:40:16.330Z"
+  "updatedAt": "2026-12-18T21:47:14.423Z"
 }

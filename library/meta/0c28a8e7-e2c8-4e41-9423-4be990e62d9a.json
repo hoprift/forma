@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "0c28a8e7-e2c8-4e41-9423-4be990e62d9a",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Bahnhofschild mit ausgeschriebenem Ortsnamen an zwei Deckenhaltern.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:13.245Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:12.424Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:26.584Z",
-  "updatedAt": "2026-12-18T20:40:13.252Z"
+  "updatedAt": "2026-12-18T21:47:12.433Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f625cefc-cb16-43cd-854e-754a24f333d3",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Rennläufer in Abfahrtshocke mit Skiern, Spielmaßstab 1,59, Front +Z.",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.276Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:03.838Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:07.183Z",
-  "updatedAt": "2026-12-18T20:40:02.283Z"
+  "updatedAt": "2026-12-18T21:47:03.845Z"
 }

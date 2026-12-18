@@ -2,14 +2,14 @@
   "format": "forma.meta",
   "version": 1,
   "id": "dcff0cca-5d17-49ab-949c-8ecaf525b6a4",
-  "etag": 1,
+  "etag": 3,
   "tags": [],
   "collections": [],
   "favorite": false,
   "status": "Approved",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:09.562Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:09.992Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-14T23:42:45.462Z",
-  "updatedAt": "2026-12-18T20:40:09.568Z"
+  "updatedAt": "2026-12-18T21:47:10.000Z"
 }

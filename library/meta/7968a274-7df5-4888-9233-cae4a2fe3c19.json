@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7968a274-7df5-4888-9233-cae4a2fe3c19",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kleine Kuppelkapelle",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.315Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:08.194Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.458Z",
-  "updatedAt": "2026-12-18T20:58:36.327Z"
+  "updatedAt": "2026-12-18T21:47:08.203Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "536d0a9f-3372-49e7-b5af-dc4ebbc88c4f",
-  "etag": 4,
+  "etag": 5,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Parkendes Coupé",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.019Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:15:11.286Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:09.346Z",
-  "updatedAt": "2026-12-18T20:58:37.028Z"
+  "updatedAt": "2026-12-18T21:15:11.293Z"
 }

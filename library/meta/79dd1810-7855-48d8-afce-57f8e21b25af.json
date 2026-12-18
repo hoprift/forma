@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "79dd1810-7855-48d8-afce-57f8e21b25af",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier beleuchtete Sitzstufen",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:08.356Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:08.884Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:09.704Z",
-  "updatedAt": "2026-12-18T20:40:08.363Z"
+  "updatedAt": "2026-12-18T21:47:08.892Z"
 }

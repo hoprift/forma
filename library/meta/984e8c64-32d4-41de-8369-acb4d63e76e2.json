@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "984e8c64-32d4-41de-8369-acb4d63e76e2",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Drei Hallentore pro Seite",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:34.856Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:04.798Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:16.141Z",
-  "updatedAt": "2026-12-18T20:58:34.865Z"
+  "updatedAt": "2026-12-18T21:47:04.806Z"
 }

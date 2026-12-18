@@ -1,0 +1,268 @@
+{
+  "id": "1742f5f2-29e2-4e4e-bc55-5098580d7403",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.193,
+          0
+        ],
+        "size": [
+          0.624,
+          0.386,
+          0.624
+        ],
+        "color": "#353646",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.528,
+          0
+        ],
+        "size": [
+          0.286,
+          5.056,
+          0.286
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.682,
+          0
+        ],
+        "size": [
+          0.344,
+          0.83,
+          0.344
+        ],
+        "color": "#353646",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          1.8,
+          0.213,
+          1.8
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          1.591,
+          0.251,
+          1.591
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0.628,
+          0,
+          0
+        ],
+        "at": [
+          -0.314,
+          5,
+          0
+        ],
+        "size": [
+          0.201,
+          0.978,
+          0.292
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          0.741,
+          0.177,
+          0.289
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.289886,
+          0
+        ],
+        "size": [
+          0.643968,
+          0.067936,
+          0.643968
+        ],
+        "color": "#ffba36",
+        "name": "Ferrule",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.218862,
+          0
+        ],
+        "size": [
+          0.63648,
+          0.058672,
+          0.63648
+        ],
+        "color": "#182343",
+        "name": "Rubber stop",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.642,
+          0
+        ],
+        "size": [
+          0.477,
+          1.077,
+          0.477
+        ],
+        "color": "#132049",
+        "name": "Pedestal",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.199,
+          0
+        ],
+        "size": [
+          0.52,
+          0.24,
+          0.52
+        ],
+        "color": "#ffaf29",
+        "name": "Brass band",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.629,
+          0
+        ],
+        "size": [
+          0.356,
+          0.774,
+          0.356
+        ],
+        "color": 1,
+        "name": "Mast boot",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.871,
+          0
+        ],
+        "size": [
+          1.158,
+          1.578,
+          0.406
+        ],
+        "color": 1,
+        "name": "Timetable case",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.836,
+          0.208
+        ],
+        "size": [
+          0.895,
+          1.158,
+          0.032
+        ],
+        "color": "#fff1ca",
+        "name": "Route board",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0,
+          -0.224,
+          0
+        ],
+        "at": [
+          0,
+          3.151,
+          0.231
+        ],
+        "size": [
+          0.639,
+          0.071,
+          0.028
+        ],
+        "color": "#132049",
+        "name": "Stop row",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Leipzig Tram Stop Sign",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffb63d",
+      "#268250",
+      "#fff2d6"
+    ]
+  }
+}

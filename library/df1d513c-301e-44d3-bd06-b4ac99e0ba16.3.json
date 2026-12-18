@@ -1,0 +1,166 @@
+{
+  "id": "df1d513c-301e-44d3-bd06-b4ac99e0ba16",
+  "revision": 3,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "parts": [
+      {
+        "type": "pipe",
+        "radius": 1,
+        "path": [
+          [
+            -5,
+            7,
+            0
+          ],
+          [
+            0,
+            7,
+            0
+          ],
+          [
+            2,
+            6.39,
+            0
+          ],
+          [
+            2.46,
+            4.765,
+            0
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          2.46,
+          2.5,
+          0
+        ],
+        "size": [
+          2,
+          5.15,
+          2
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "roll": 1.5708,
+        "at": [
+          -4.76,
+          7,
+          0
+        ],
+        "size": [
+          2.732,
+          0.58,
+          2.732
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "roll": 1.5708,
+        "at": [
+          -1.7,
+          7,
+          0
+        ],
+        "size": [
+          2.26,
+          0.381,
+          2.26
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          2.46,
+          0.347,
+          0
+        ],
+        "size": [
+          2.794,
+          0.694,
+          2.794
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          2.46,
+          4.945,
+          0
+        ],
+        "size": [
+          2.327,
+          0.487,
+          2.327
+        ],
+        "color": "#ffb63d",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          2.46,
+          3.9,
+          0
+        ],
+        "size": [
+          2.41,
+          0.64,
+          2.41
+        ],
+        "color": "#352840",
+        "name": "Banded rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          2.46,
+          3.93,
+          0
+        ],
+        "size": [
+          2.53,
+          0.23,
+          2.53
+        ],
+        "color": "#ff8b24",
+        "name": "Banded rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Caldera Junction Elbow",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff5a1a",
+      "#a0b2ba",
+      "#243049"
+    ]
+  }
+}

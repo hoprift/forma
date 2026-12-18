@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f71b7df3-ad52-482d-ad50-3a934480a7c9",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Terrassenhaus mit Dachzimmer",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:36.456Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:08.426Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.645Z",
-  "updatedAt": "2026-12-18T20:58:36.466Z"
+  "updatedAt": "2026-12-18T21:47:08.434Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a055316e-dc16-4201-b5f5-f95af9e57557",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Reduzierter Sockel ohne Seile",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:02.092Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:03.711Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:42.508Z",
-  "updatedAt": "2026-12-18T20:40:02.099Z"
+  "updatedAt": "2026-12-18T21:47:03.717Z"
 }

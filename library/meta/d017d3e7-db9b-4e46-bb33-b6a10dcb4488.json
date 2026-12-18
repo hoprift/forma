@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d017d3e7-db9b-4e46-bb33-b6a10dcb4488",
-  "etag": 4,
+  "etag": 6,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Langer Wagen der Weststrecke mit vier verladenen Autos. Untergestell ohne Gleis.",
-  "approvedRevision": 3,
-  "approvedAt": "2026-12-18T20:58:37.840Z",
+  "approvedRevision": 5,
+  "approvedAt": "2026-12-18T21:47:11.073Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:08.483Z",
-  "updatedAt": "2026-12-18T20:58:37.851Z"
+  "updatedAt": "2026-12-18T21:47:11.081Z"
 }

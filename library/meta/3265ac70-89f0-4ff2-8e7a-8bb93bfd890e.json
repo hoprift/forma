@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3265ac70-89f0-4ff2-8e7a-8bb93bfd890e",
-  "etag": 3,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Flaches Neondeck mit Stellplatzmarkierung",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:08.446Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:15:10.868Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:54.884Z",
-  "updatedAt": "2026-12-18T20:40:08.455Z"
+  "updatedAt": "2026-12-18T21:15:10.874Z"
 }

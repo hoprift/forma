@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "713ff048-84d7-4b7b-a9c6-4fb8fc46a8cf",
-  "etag": 3,
+  "etag": 5,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gebogene Fahne mit Saum",
-  "approvedRevision": 2,
-  "approvedAt": "2026-12-18T20:40:06.408Z",
+  "approvedRevision": 4,
+  "approvedAt": "2026-12-18T21:47:07.244Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:20.352Z",
-  "updatedAt": "2026-12-18T20:40:06.415Z"
+  "updatedAt": "2026-12-18T21:47:07.251Z"
 }
