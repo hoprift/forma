@@ -12,7 +12,7 @@
  *   overview                         high oblique view over a whole terrain
  * Worlds with terrain render it with roads, water and vegetation (blobs: the tile blobs the terrain references).
  */
-import {weatherPoints} from "./weather"
+import {particles,weatherPoints} from "./weather"
 import * as T from "three"
 import type { Entry } from "../../catalog"
 import { ready } from "../../quality"
@@ -74,6 +74,8 @@ export async function worldPreview(
         terrain.setWorld(w, { entries, approved: (id) => approvals[id] })
         three.add(terrain.root)
     }
+    const effects=particles(w.atmosphere)
+    for(const points of effects)three.add(points)
     const weather=w.atmosphere?.weather
     const rain=weather==="snow" || weather==="rain" ? weatherPoints(weather,w.atmosphere!.wind) : undefined
     if(rain) three.add(rain)
@@ -216,6 +218,7 @@ export async function worldPreview(
         }
         return canvas.toDataURL("image/png")
     } finally {
+        for(const points of effects){points.geometry.dispose();points.material.dispose()}
         rain?.geometry.dispose()
         rain?.material.dispose()
         env.dispose()

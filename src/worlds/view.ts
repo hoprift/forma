@@ -1,4 +1,4 @@
-import {weatherPoints} from "./weather"
+import {particles,weatherPoints} from "./weather"
 /**
  * Viewport of the World workspace: renderer, orbit camera, gizmo, picking, placement ghost, storey visibility,
  * collision view and the player reference. The React side owns the document; this class only displays it and reports
@@ -222,7 +222,14 @@ export class WorldView {
         if (on) this.invalidate()
     }
     private rain?: ReturnType<typeof weatherPoints>
+    private effects:ReturnType<typeof particles>=[]
     private clearRain(){
+        for(const points of this.effects){
+            points.removeFromParent()
+            points.geometry.dispose()
+            points.material.dispose()
+        }
+        this.effects=[]
         this.rain?.removeFromParent()
         this.rain?.geometry.dispose()
         this.rain?.material.dispose()
@@ -236,6 +243,10 @@ export class WorldView {
         if (this.probePending) this.runProbe()
         // Water waves animate; terrain chunks rebuild within a per-frame budget.
         if (this.terrainOn && (this.terrain.pending || this.waterAnimated())) this.dirty = true
+        for(const points of this.effects){
+            points.material.uniforms.t.value=now/1000
+            this.dirty=true
+        }
         if(this.rain){
             this.rain.position.copy(this.cam.position)
             this.rain.material.uniforms.t.value=now/1000
@@ -311,6 +322,8 @@ export class WorldView {
             box.union(this.terrain.bounds())
         } else this.terrain.setWorld({ ...w, terrain: undefined }, library)
         this.clearRain()
+        this.effects=particles(w.atmosphere)
+        for(const points of this.effects)this.scene.add(points)
         if(w.atmosphere?.weather==="rain" || w.atmosphere?.weather==="snow"){
             this.rain=weatherPoints(w.atmosphere.weather,w.atmosphere.wind)
             this.scene.add(this.rain)

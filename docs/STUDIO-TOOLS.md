@@ -124,6 +124,29 @@ Unter **Gameplay** die Analysefläche auf das Viertel einstellen, ein Ziel wähl
 - **Learn palette** sucht nach Name oder Asset-Typ. Ein Klick auf eine Farbe tönt den angegebenen Materialslot in der gesamten Welt. `style_memory` akzeptiert auch konkrete `ids` und ein optionales `asset` als Entwurf. Die drei Farbslots stammen aus der freigegebenen Palette mit der kleinsten Abweichung vom Mittelwert. Bei einem Entwurf haben Treffer derselben Familie Vorrang. Die Antwort nennt ID und Revision der Vorlage. Individuelle Bauteilfarben bleiben erhalten.
 - **CLI/MCP** mit `world_quality` vergleicht Helligkeit, Kontrast und Kanten in vier Ansichten. Der lokale Klassifikator vergleicht jede Ansicht mit der Referenz sowie abgedunkelten, aufgehellten und kontrastarmen Varianten. Ohne `referenceRevision` dient der erste Entwurf als Vergleich für die weiteren Korrekturen. `frames` und `visual` enthalten auch verworfene Versuche. Bei `repairExposure:true` und angegebener Referenz prüft Forma bei Bildfehlern zusätzlich die frühere Belichtung. Nur erfolgreiche Korrekturen können mit `apply:true` gespeichert werden. Den Stil und die Form weiterhin anhand der Bilder beurteilen.
 
+## Art Director und Varianten
+
+Im Arbeitsbereich **Variants** unter **Art director** ein freigestelltes Einzelobjekt als PNG, JPEG oder WebP laden. Bei undurchsichtigem Hintergrund dient die Farbe oben links als Näherung für den Hintergrund. Kameraansicht an die Vorlage anpassen. Forma vergleicht die gerenderten Varianten mit der Silhouette, dem Seitenverhältnis und der Farbverteilung der Vorlage. Die Prozentwerte zeigen Ähnlichkeit. Sie treffen keine Aussage über die konstruktive Qualität. Das Referenzbild bleibt im Browser.
+
+Mit **Prefer** und **Avoid** werden die ausgewählten Varianten als positive oder negative Beispiele vorgemerkt. Die letzten 128 Bewertungen je Generatorfamilie bleiben im lokalen Browserspeicher, bis sie mit **Reset** gelöscht werden. Ähnliche Proportionen, Anzahlen und Farbslots erhalten ähnliche Bewertungen. Liegt ein Bild vor, zählt seine Ähnlichkeit zu 80 Prozent und der gelernte Wert zu 20 Prozent. Ohne Bewertungen zählt nur das Bild.
+
+**Evolve best in budget** merkt den bestplatzierten Entwurf innerhalb des LOD-0-Dreiecksbudgets als Favoriten vor und erzeugt eine weitere Generation mit den aktuellen Sperren. Zur Übernahme weiterhin die Varianten vergleichen, prüfen und explizit speichern.
+
+## Workshop für Architektur und Komposition
+
+- **Compose → Remodel** bearbeitet ein Gebäude anhand seiner ID. Dachform, Neigung, Material je Bauteil, Stufenanzahl, Tiefe generierter Südbalkone und Fensterüberdachungen lassen sich separat ändern. Die Treppen behalten ihre Lauflänge. Nach Änderungen an Balkonen und Vordächern die Abstände zu Nachbargebäuden überprüfen.
+- **Gameplay → Review area** teilt den Analysebereich in 36 Felder. Grau bedeutet leer, Orange steht für mindestens drei Objekte mit mindestens 75 Prozent desselben Typs. Die Zahl gibt an, wie viele Objekte das Feld berühren. Ein Klick zeigt den Bereich im Viewport. Ein hohes Objekt kann als Orientierungspunkt dienen. Freie Flächen können gewollt sein.
+- **Compose → Compare 4 mixed layouts** vergleicht auf einer freien Fläche vier neue gemischte Viertel mit unterschiedlicher Bebauung und Deckung. Die Analyse unterstützt bis zu 160 m, vier Reihen und vier Geschosse. Sie lässt die offene Welt unverändert. **Build recommended layout** übernimmt den Vorschlag. Unpassierbare Entwürfe und solche mit Validierungsfehlern erhalten keine Wertung. Der Vergleich zieht von 100 Punkten Abzüge für Zeitunterschiede, Sichtkontakt, Wiederholungen, große Leerflächen und fehlende Orientierungspunkte ab. Es werden Wege zum Mittelpunkt simuliert. Kampflogik bleibt bei Kern.
+- **Surfaces → Particles** platziert Rauch, Glut oder Glühwürmchen am gewählten Ursprung. **Remove nearest emitter** entfernt den nächsten Effekt innerhalb eines Meters. Maximal 32 Quellen pro Welt. Der Runtime-Loader animiert sie in `world.update(camera,time)`.
+- **Gameplay → Streaming & LOD** begrenzt gleichzeitige Ladevorgänge und optional die Summe der GLB-Dateigrößen der gewünschten Kacheln. Null MB hebt das Budget auf. Nahe Kacheln haben Vorrang. Bei Platzmangel wird eine kleinere Detailstufe gewählt oder die Kachel ausgelassen. Residentes Grundmodell, laufende Downloads und tatsächliche GPU-Speicherbelegung sind nicht Teil dieser Schätzung. Beim Laden `streaming:true` setzen. `world.studio.streamingStats` liefert `plannedBytes` und `skipped`.
+
+Beispiele für Agenten. `world_composition` liefert mit `compare` einen ausführbaren Schritt in `best`. Ohne `compare` analysiert es die bestehende Welt. Die Beispiel-IDs und Revisionen anpassen.
+
+```json
+{"op":"world_composition","a":{"id":"stadt","compare":{"span":96,"seed":7,"rows":2,"floors":2}}}
+{"op":"world_macro","a":{"id":"stadt","expectedRevision":1,"dryRun":true,"steps":[{"op":"remodel","id":"b1","roof":"gable","pitch":24,"part":"window","material":"wood","awnings":true},{"op":"particles","kind":"smoke","position":[4,8,2],"scale":0.8}]}}
+```
+
 ## Nachprüfen
 
 - `npm run test:workshop` startet den Browserlauf mit temporärer Bibliothek. Dafür werden das lokale SDK und Edge benötigt.

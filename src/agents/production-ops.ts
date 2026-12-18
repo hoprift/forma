@@ -1,3 +1,4 @@
+import { composition, compareLayouts, layoutSpec } from "../worlds/composition"
 import { features, classify, views } from "./vision"
 import { playtest } from "../worlds/playtest"
 import { styleMemory } from "./style-memory"
@@ -247,6 +248,21 @@ async function search(i: z.infer<typeof embedding>) {
 export const productionOps: Record<string, Op> = {
     style_memory: styleMemory,
     material_pattern: materialPattern,
+    world_composition: {
+        mcp: true,
+        browser: true,
+        input: z.object({ ...read, area: navArea.optional(), compare: layoutSpec.optional() }),
+        description:
+            "Inspect empty areas, repetition and landmarks. Supply compare {position,span,rows,floors,seed} to simulate four mixed districts and get a recommended world_macro step.",
+        run: async (i: { id: string; revision?: number; area?: z.infer<typeof navArea>; compare?: z.infer<typeof layoutSpec> }) => {
+            const w = get(i.id, i.revision),
+                opts = await tools(w)
+            if (opts.missing.length) throw Error(opts.missing.join(", "))
+            return i.compare
+                ? compareLayouts(w, i.compare, opts)
+                : composition(w, i.area ?? w.navigation ?? { center: w.ground.center, size: w.ground.size, cell: 1 }, opts)
+        },
+    },
     world_gameplay: {
         mcp: true,
         browser: true,

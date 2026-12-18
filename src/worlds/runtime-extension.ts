@@ -55,7 +55,7 @@ export function interactiveData(w: World, c: Compiled) {
 }
 
 // Shipped only with opted-in packs. The core loader remains available for legacy projects.
-import {precipitation} from "./weather"
+import {particleShader,precipitation} from "./weather"
 export const runtimeExtension = String.raw`
 import * as T from "three"
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js"
@@ -219,6 +219,16 @@ export async function loadWorld(scene, base, options = {}) {
         })
     }
     prepare(world.root)
+    const effects=(options.environment===false?[]:at?.emitters??[]).map(e=>{
+        const g=new T.BufferGeometry()
+        g.setAttribute("position",new T.BufferAttribute(new Float32Array(288),3))
+        const points=new T.Points(g,new T.ShaderMaterial({...${JSON.stringify(particleShader)},transparent:true,depthWrite:false,
+            uniforms:{wind:{value:at.wind},t:{value:0},size:{value:e.scale},mode:{value:["smoke","embers","fireflies"].indexOf(e.kind)}}}))
+        points.position.fromArray(e.position)
+        points.frustumCulled=false
+        world.root.add(points)
+        return points
+    })
     let rain
     if(options.environment!==false && (at?.weather==="rain" || at?.weather==="snow")){
         const g=new T.BufferGeometry()
@@ -268,6 +278,14 @@ export async function loadWorld(scene, base, options = {}) {
     }
     const pending = new Set()
     let disposed = false
+    const queue=[]
+    const streamingStats={plannedBytes:0,skipped:0}
+    function pump(){
+        while(!disposed && queue.length && pending.size < (stream?.parallel ?? 4)){
+            const tile=queue.shift()
+            if(!tile.busy)request(tile,tile.wanted)
+        }
+    }
     function request(tile, level) {
         tile.wanted = level
         if (level < 0) {
@@ -310,7 +328,8 @@ export async function loadWorld(scene, base, options = {}) {
             .finally(() => {
                 tile.busy = false
                 pending.delete(task)
-                if (!disposed && tile.wanted !== level) request(tile, tile.wanted)
+                if (!disposed && tile.wanted !== level && tile.wanted>=0 && !queue.includes(tile)) queue.push(tile)
+                pump()
             })
         pending.add(task)
     }
@@ -323,6 +342,7 @@ export async function loadWorld(scene, base, options = {}) {
         last = time
         const p = world.root.worldToLocal(camera.getWorldPosition(new T.Vector3()))
         if(rain){rain.position.copy(p);rain.material.uniforms.t.value=time}
+        for(const points of effects)points.material.uniforms.t.value=time
         wind.value = time * (at?.wind ?? 0)
         for (const m of fog) {
             m.position.x = p.x
@@ -383,7 +403,11 @@ export async function loadWorld(scene, base, options = {}) {
             }
         }
         while (debris.length && debris[0].time > 8) release(debris.shift().m)
-        for (const tile of tiles) {
+        queue.length=0
+        streamingStats.plannedBytes=streamingStats.skipped=0
+        const budget=(stream?.budgetMB ?? Infinity)*1048576
+        const ordered=tiles.map(tile=>({tile,range:p.distanceTo(vec(tile.center))-tile.r})).sort((a,b)=>a.range-b.range)
+        for (const {tile} of ordered) {
             const center = vec(tile.center),
                 r = tile.r,
                 d = p.distanceTo(center)
@@ -401,8 +425,19 @@ export async function loadWorld(scene, base, options = {}) {
                     })
                 })
             }
-            request(tile, hidden ? -1 : Math.min(tile.files.length - 1, d > stream.far ? 2 : d > stream.near ? 1 : 0))
+            let level=Math.min(tile.files.length-1,d>stream.far?2:d>stream.near?1:0)
+            if(!hidden && tile.bytes){
+                while(level<tile.files.length && streamingStats.plannedBytes+tile.bytes[level]>budget)level++
+                if(level===tile.files.length){hidden=true;streamingStats.skipped++}
+                else streamingStats.plannedBytes+=tile.bytes[level]
+            }
+            if(hidden)request(tile,-1)
+            else{
+                tile.wanted=level
+                if(tile.level!==level && !tile.busy)queue.push(tile)
+            }
         }
+        pump()
         return update(camera, time)
     }
     world.studio = {
@@ -413,6 +448,7 @@ export async function loadWorld(scene, base, options = {}) {
         zoneAt,
         startAudio,
         tiles,
+        streamingStats,
         ready: async () => {
             while (pending.size) await Promise.all([...pending])
         },
@@ -420,6 +456,7 @@ export async function loadWorld(scene, base, options = {}) {
     world.dispose = () => {
         disposed = true
         if(rain){rain.removeFromParent();rain.geometry.dispose();rain.material.dispose()}
+        for(const points of effects){points.removeFromParent();points.geometry.dispose();points.material.dispose()}
         loaded.clear()
         for (const { s } of sources) {
             if (s.isPlaying) s.stop()

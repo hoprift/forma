@@ -63,8 +63,9 @@ test("Interactive pack contains reproducible nav, runtime bodies, fragments, zon
                 { op: "body", id: "switch", item: { kind: "switch", target: "door" } },
                 { op: "audio", name: "hall", item: { position: [0, 1, 0], size: [8, 4, 8], kind: "room" } },
                 { op: "navmesh", area },
-                { op: "optimize", settings: { radius: 95 } },
+                { op: "optimize", settings: { radius: 95, parallel:1, budgetMB:8 } },
                 { op: "sky", hour: 14, bake: true },
+                {op:"particles",kind:"embers"},
                 { op: "decal", design: "warning" },
                 { op: "finish", name: "wood", pattern: "grain" },
                 { op: "grove", count: 2, species: "grass", position: [-3, 0, -3] },
@@ -106,6 +107,16 @@ test("Interactive pack contains reproducible nav, runtime bodies, fragments, zon
             assert.ok(lodTiles.every((t: any) => t.level === (z === 40 ? 1 : z === 75 ? 2 : 0)))
             assert.ok(world.prop("seat"))
         }
+        assert.ok(s.streamingStats.plannedBytes>0)
+        const tile=s.tiles.find((t:any)=>t.files.length===3)
+        tile.bytes[0]=10*1048576
+        world.update(camera,.21)
+        await s.ready()
+        assert.equal(tile.level,1)
+        tile.bytes.fill(10*1048576)
+        world.update(camera,.22)
+        assert.equal(tile.root,null)
+        assert.ok(s.streamingStats.skipped>=1)
         assert.ok(s.damage("crate", 100))
         assert.equal(s.states.get("crate").obj.visible, false)
         camera.position.x = 300

@@ -155,7 +155,7 @@ export const studioOps: Record<string, Op> = {
     world_macro: {
         ...shared,
         description:
-            "Execute saved project macro or steps in one guarded revision. District blueprints accept origin, seed, span. Ops district (theme mixed for mixed use), venue (use studio/cafe/inn/academy), interior (aisles:true for clear routes), grove, arrange, sky, decal, finish, audio, body, optimize, navmesh, define/place linked recipes, variant, reset/unlink, capture, pull_prefab (name, revision), import_prefab, match (exact asset name), module, building, snap, spline, scatter, material, light, environment, edit. See docs/STUDIO-TOOLS.md. dryRun supported.",
+            "Execute saved project macro or steps in one guarded revision. District blueprints accept origin, seed, span. Ops remodel (building id, roof, pitch, part/material, steps, awnings, balconyDepth), district (theme mixed for mixed use), venue (use studio/cafe/inn/academy), interior (aisles:true for clear routes), grove, arrange, sky, particles (kind smoke/embers/fireflies/remove), decal, finish, audio, body, optimize, navmesh, define/place linked recipes, variant, reset/unlink, capture, pull_prefab (name, revision), import_prefab, match (exact asset name), module, building, snap, spline, scatter, material, light, environment, edit. See docs/STUDIO-TOOLS.md. dryRun supported.",
         input: run,
         run: async (i: z.infer<typeof run>) => {
             const w = base(i.id, i.expectedRevision)

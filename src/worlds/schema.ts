@@ -141,6 +141,7 @@ export const ROOM_FUNCTIONS = [
 export type RoomFunction = (typeof ROOM_FUNCTIONS)[number]
 
 export const opening = z.object({
+    frameMaterial: matName.optional(),
     id: sid,
     side: z.enum(SIDES),
     kind: z.enum(["door", "window", "arch"]).default("door"),
@@ -590,13 +591,13 @@ export const audioSettings=z.object({
  position:vec3,size:size3,kind:z.enum(["source","room","outside"]),clip:z.string().regex(/^[\w/-]+\.(wav|mp3|ogg)$/i).optional(),
  volume:num.min(0).max(2).default(.6),reverb:num.min(0).max(1).default(.2),loop:z.boolean().default(true)
 })
-export const streamingSettings=z.object({tile:num.min(8).max(256).default(32),radius:num.min(12).max(2000).default(120),near:num.positive().default(24),far:num.positive().default(65),occlusion:z.boolean().default(true)}).refine(v=>v.near<v.far,"Require near < far")
+export const streamingSettings=z.object({budgetMB:num.min(1).max(4096).optional(),parallel:num.int().min(1).max(16).optional(),tile:num.min(8).max(256).default(32),radius:num.min(12).max(2000).default(120),near:num.positive().default(24),far:num.positive().default(65),occlusion:z.boolean().default(true)}).refine(v=>v.near<v.far,"Require near < far")
 export const worldSchema = z.object({
  navigation:navArea.optional(),
  bodies:z.record(sid,bodySettings).optional(),
  audioZones:z.record(sid,audioSettings).optional(),
  streaming:streamingSettings.optional(),
- atmosphere:z.object({weather:z.enum(["clear","rain","snow","overcast"]).optional(),hour:num.min(0).max(24),wind:num.min(0).max(5),mist:num.min(0).max(1),bake:z.boolean()}).optional(),
+ atmosphere:z.object({emitters:z.array(z.object({position:vec3,kind:z.enum(["smoke","embers","fireflies"]),scale:num.min(.1).max(10)})).max(32).optional(),weather:z.enum(["clear","rain","snow","overcast"]).optional(),hour:num.min(0).max(24),wind:num.min(0).max(5),mist:num.min(0).max(1),bake:z.boolean()}).optional(),
     format: z.literal(WORLD_FORMAT),
     version: z.number().int().min(1).default(WORLD_VERSION),
     id: sid,

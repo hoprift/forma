@@ -1,3 +1,4 @@
+import { composition, compareLayouts, layoutSpec } from "./composition"
 import { playtest } from "./playtest"
 import { api } from "../library/client"
 import { useEffect, useState } from "react"
@@ -54,7 +55,17 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
         [grime, setGrime] = useState(0)
     const [query, setQuery] = useState(""),
         [memory, setMemory] = useState<{ colors: string[]; source: string; revision: number; samples: number }>()
+    const [report, setReport] = useState<ReturnType<typeof composition>>()
+    const [layouts, setLayouts] = useState<ReturnType<typeof compareLayouts>>()
+    const [building, setBuilding] = useState(""),
+        [part, setPart] = useState("facade"),
+        [roof, setRoof] = useState("gable")
+    const [pitch, setPitch] = useState(32),
+        [steps, setSteps] = useState(18),
+        [balcony, setBalcony] = useState(1.1)
     const [race, setRace] = useState<ReturnType<typeof playtest>>()
+    const [effect, setEffect] = useState("smoke"),
+        [scale, setScale] = useState(1)
     const [sky, setSky] = useState<NonNullable<World["atmosphere"]>>(w.atmosphere ?? { hour: 14, wind: 0.6, mist: 0.1, bake: false })
     const [stream, setStream] = useState(w.streaming ?? streamingSettings.parse({}))
     const [area, setArea] = useState(w.navigation ?? { center: [0, 0] as [number, number], cell: 0.5, size: [80, 80] as [number, number] })
@@ -109,6 +120,25 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
             {btn("Pick origin", () => pick(pos))}
         </>
     )
+    const target = building || w.buildings[0]?.id || ""
+    useEffect(() => {
+        setLayouts(undefined)
+    }, [w, p, span, rows, floors, seed])
+    useEffect(() => {
+        setReport(undefined)
+    }, [w, area])
+    useEffect(() => {
+        if (sel?.coll === "buildings") setBuilding(sel.id)
+        else if (building && !w.buildings.some((b) => b.id === building)) setBuilding("")
+    }, [w, sel?.coll, id])
+    useEffect(() => {
+        const b = w.buildings.find((b) => b.id === target)
+        if (b) {
+            setRoof(b.roof.type)
+            setPitch(b.roof.pitch)
+            setSteps(w.modules.find((m) => m.building === target && m.kind === "stairs")?.steps ?? 18)
+        }
+    }, [w, target])
     const run = (a: unknown) => apply(production.parse(a))
     useEffect(() => {
         setRace(undefined)
@@ -218,11 +248,44 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
                         {btn("Include navigation in export", () => run({ op: "navmesh", area }))}
                     </div>
                 )}
+                <strong>Composition</strong>
+                {btn("Review area", () => setReport(composition(w, area, options)))}
+                {report && (
+                    <>
+                        <small>
+                            {report.empty} open / {report.repeated} repetitive / 36 zones
+                        </small>
+                        <div style={{ display: "grid", gridTemplateColumns: "repeat(6,1fr)", gap: 2 }}>
+                            {report.cells.map((c, i) => (
+                                <button
+                                    type="button"
+                                    key={i}
+                                    style={{ background: c.repeated ? "#994923" : c.count ? "#266756" : "#414756", color: "white", border: 0, padding: 4 }}
+                                    title={"Frame " + c.x.toFixed(1) + ", " + c.z.toFixed(1)}
+                                    onClick={() =>
+                                        view?.frame({
+                                            min: [c.x - area.size[0] / 12, 0, c.z - area.size[1] / 12],
+                                            max: [c.x + area.size[0] / 12, Math.max(3, c.height), c.z + area.size[1] / 12],
+                                        })
+                                    }
+                                >
+                                    {c.count}
+                                </button>
+                            ))}
+                        </div>
+                        {report.hints.map((s) => (
+                            <small key={s}>{s}</small>
+                        ))}
+                    </>
+                )}
                 <strong>Streaming & LOD</strong>
                 {(["tile", "radius", "near", "far"] as const).map((k) => (
                     <div key={k}>{number(k, stream[k], (n) => setStream({ ...stream, [k]: n }), 1, 1000, 1)}</div>
                 ))}
                 <Check label="Occlusion culling" value={stream.occlusion} onChange={(occlusion) => setStream({ ...stream, occlusion })} />
+                {number("Tile budget MB", stream.budgetMB ?? 0, (v) => setStream({ ...stream, budgetMB: v || undefined }), 0, 4096, 1)}
+                <small>0 = unlimited GLB bytes</small>
+                {number("Parallel loads", stream.parallel ?? 4, (parallel) => setStream({ ...stream, parallel }), 1, 16, 1)}
                 {btn("Enable streaming export", () => run({ op: "optimize", settings: stream }))}
                 {w.streaming && btn("Disable streaming", () => commit({ ...w, streaming: undefined }))}
             </>
@@ -298,6 +361,12 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
                 {number("Wind", sky.wind, (wind) => setSky({ ...sky, wind }), 0, 5)}
                 <Check label="Bake vertex light & AO" value={sky.bake} onChange={(bake) => setSky({ ...sky, bake })} />
                 {btn("Set sky", () => run({ op: "sky", ...sky }))}
+                <strong>Particles / {w.atmosphere?.emitters?.length ?? 0}</strong>
+                {origin}
+                {menu("Effect", effect, ["smoke", "embers", "fireflies"], setEffect)}
+                {number("Scale", scale, setScale, 0.1, 10)}
+                {btn("Place emitter", () => run({ op: "particles", kind: effect, scale, position: p }))}
+                {btn("Remove nearest emitter", () => run({ op: "particles", kind: "remove", position: p }))}
                 <strong>Material layer</strong>
                 {text("Slot", slot, setSlot)}
                 {menu("Finish", pattern, ["grain", "rust", "concrete", "wear", "dirt"], setPattern)}
@@ -332,8 +401,7 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
                         ))}
                     </>
                 )}
-                <strong>Decal</strong>
-                {origin}
+                <strong>Decal at origin</strong>
                 {menu("Design", design, ["stripe", "warning", "impact", "stain", "graffiti"], setDesign)}
                 <ColorField value={color} onChange={setColor} />
                 {number("Yaw °", yaw, setYaw, -360, 360, 1)}
@@ -362,6 +430,21 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
             {number("Floors", floors, setFloors, 1, 6, 1)}
             {menu("Prefab", prefab, ["", ...new Set([...Object.keys(w.recipes ?? {}), ...Object.keys(w.variants ?? {})])], setPrefab)}
             {btn("Build district", () => run({ op: "district", theme, position: p, rows, floors, span, seed, prefab: prefab || undefined }))}
+            <small>Compare mixed layouts up to 160 m, 4 rows and 4 floors.</small>
+            {btn("Compare 4 mixed layouts", () => {
+                const spec = layoutSpec.parse({ position: p, span, rows, floors, seed })
+                setLayouts(compareLayouts(w, spec, { ...options, walkable: view && w.terrain ? walkSurface(w, view.terrain.state) : undefined }))
+            })}
+            {layouts && (
+                <>
+                    {layouts.candidates.map((c) => (
+                        <small key={c.step.layout}>
+                            {c.step.layout} / {c.score ?? "invalid"} / gap {c.gap ?? "-"} s / visible {Math.round(c.exposure * 100)}%
+                        </small>
+                    ))}
+                    {layouts.best && btn("Build recommended layout", () => run(layouts.best))}
+                </>
+            )}
             <strong>Building planner</strong>
             {menu("Use", venue, ["studio", "cafe", "inn", "academy"], setVenue)}
             {number("Width", width, setWidth, 14, 48)}
@@ -369,6 +452,30 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
             {btn("Build furnished venue", () => run({ op: "venue", use: venue, width, depth, position: p, seed, floors }))}
             {btn("Furnish with clear aisles", () => run({ op: "interior", aisles: true, seed, rooms: sel?.coll === "rooms" ? [id] : undefined }))}
             {btn("Furnish rooms", () => run({ op: "interior", seed, rooms: sel?.coll === "rooms" ? [id] : undefined }))}
+            {target && (
+                <>
+                    <strong>Remodel</strong>
+                    {menu(
+                        "Building ID",
+                        target,
+                        w.buildings.map((b) => b.id),
+                        setBuilding
+                    )}
+                    {menu("Roof", roof, ["flat", "gable", "shed", "none"], setRoof)}
+                    {number("Pitch", pitch, setPitch, 5, 60, 1)}
+                    {btn("Change roof", () => run({ op: "remodel", id: target, roof, pitch }))}
+                    {menu("Part", part, ["facade", "trim", "balcony", "roof", "stairs", "gutter", "window"], setPart)}
+                    {text("Material", slot, setSlot)}
+                    {btn("Apply material to part", () => run({ op: "remodel", id: target, part, material: slot }))}
+                    {number("Risers", steps, setSteps, 3, 100, 1)}
+                    {btn("Change stairs", () => run({ op: "remodel", id: target, steps }))}
+                    {number("Depth m", balcony, setBalcony, 0.7, 2)}
+                    {btn("Resize balconies", () => run({ op: "remodel", id: target, balconyDepth: balcony }))}
+                    {btn(w.blocks.some((b) => b.building === target && b.name === "Window canopy") ? "Remove window canopies" : "Add window canopies", () =>
+                        run({ op: "remodel", id: target, awnings: !w.blocks.some((b) => b.building === target && b.name === "Window canopy") })
+                    )}
+                </>
+            )}
             <strong>Placement</strong>
             {menu("Around selection", relation, ["chairs", "lamps", "stack", "beside"], setRelation)}
             {btn("Arrange at anchor", () => run({ op: "arrange", target: id, relation, prefab: prefab || undefined }))}

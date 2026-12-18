@@ -16,6 +16,7 @@ import {
     nextId,
     usedIds,
     parseWorld,
+    sideLine,
     type RoomFunction,
     type World,
     type Vec3,
@@ -40,12 +41,24 @@ export const production = z.discriminatedUnion("op", [
         floors: z.number().int().min(1).max(6).default(2),
         interiors: z.boolean().default(true),
     }),
+    z.object({
+        op: z.literal("remodel"),
+        id: sid,
+        roof: z.enum(["flat", "gable", "shed", "none"]).optional(),
+        pitch: z.number().min(5).max(60).optional(),
+        part: z.enum(["facade", "roof", "trim", "balcony", "stairs", "gutter", "window"]).optional(),
+        material: matName.optional(),
+        steps: z.number().int().min(3).max(100).optional(),
+        awnings: z.boolean().optional(),
+        balconyDepth: z.number().min(0.7).max(2).optional(),
+    }),
     z.object({ op: z.literal("navmesh"), area: navArea }),
     z.object({ op: z.literal("optimize"), settings: streamingSettings }),
     z.object({ op: z.literal("body"), id: sid, item: bodySettings.nullable() }),
     z.object({ op: z.literal("audio"), name: sid, item: audioSettings.nullable() }),
     z.object({
         op: z.literal("district"),
+        layout: z.enum(["standard", "offset", "close", "wide"]).default("standard"),
         theme: z.enum(["harbor", "industrial", "residential", "market", "mixed"]),
         position,
         seed,
@@ -100,6 +113,12 @@ export const production = z.discriminatedUnion("op", [
         scale: z.number().min(0.01).max(100).default(2),
         seed,
         target: sid.optional(),
+    }),
+    z.object({
+        op: z.literal("particles"),
+        position,
+        kind: z.enum(["smoke", "embers", "fireflies", "remove"]),
+        scale: z.number().min(0.1).max(10).default(1),
     }),
     z.object({
         op: z.literal("sky"),
@@ -166,6 +185,77 @@ export function produce(input: World, a: Command, opts: Options = {}) {
             } else if (w.audioZones) delete w.audioZones[a.name]
             break
         }
+        case "remodel": {
+            const b = w.buildings.find((b) => b.id === a.id)
+            if (!b) throw Error("Choose a building")
+            if (a.roof) b.roof.type = a.roof
+            if (a.pitch) b.roof.pitch = a.pitch
+            const parts = w.blocks.filter((p) => p.building === b.id)
+            const stairs = w.modules.filter((m) => m.building === b.id && m.kind === "stairs")
+            if (a.steps !== undefined) {
+                if (!stairs.length) throw Error("No stairs")
+                for (const m of stairs) {
+                    if (m.size[1] / a.steps > w.settings.player.step) throw Error("Risers exceed player step height")
+                    m.steps = a.steps
+                }
+            }
+            if (a.material && a.part) {
+                if (!Object.hasOwn(DEFAULT_MATERIALS, a.material) && !Object.hasOwn(w.materials, a.material)) throw Error("Unknown material")
+                if (a.part === "window")
+                    for (const r of w.rooms) if (r.building === b.id) for (const o of r.openings) if (o.kind === "window") o.frameMaterial = a.material
+                if (a.part === "facade") b.facade = a.material
+                if (a.part === "roof") b.roof.material = a.material
+                if (a.part === "stairs") for (const m of stairs) m.material = a.material
+                for (const p of parts)
+                    if (p.detail === a.part || (a.part === "facade" && p.detail === "shell")) {
+                        p.material = a.material
+                        delete p.color
+                    }
+            }
+            if (a.balconyDepth !== undefined) {
+                const balcony = parts.filter((p) => p.detail === "balcony")
+                const slab = balcony.find((p) => p.collider === "auto")
+                if (!slab) throw Error("No generated balcony")
+                const edge = b.min[1] + b.size[1] + (b.shell ? 0 : w.settings.wall / 2)
+                const factor = a.balconyDepth / slab.size[2]
+                for (const p of balcony) {
+                    p.position[2] = edge + (p.position[2] - edge) * factor
+                    if (p.size[2] > 0.3) p.size[2] *= factor
+                }
+            }
+            if (a.awnings !== undefined) {
+                const existing = parts.filter((p) => p.name === "Window canopy")
+                if (!a.awnings) w.blocks = w.blocks.filter((p) => !existing.includes(p))
+                else if (!existing.length) {
+                    for (const r of w.rooms.filter((r) => r.building === b.id))
+                        for (const o of r.openings) {
+                            if (o.kind !== "window") continue
+                            const line = sideLine(r, o.side),
+                                outer = sideLine(b, o.side)
+                            if (Math.abs(line.fixed - outer.fixed) > 0.01) continue
+                            const n = o.side === "n" || o.side === "w" ? -1 : 1,
+                                along = line.a + o.at
+                            const h = r.y + o.sill + o.height + 0.14,
+                                edge = line.fixed + n * (w.settings.wall / 2 + 0.34)
+                            const axis = o.side === "s" || o.side === "n"
+                            w.blocks.push(
+                                block.parse({
+                                    id: nextId(ids, "canopy"),
+                                    name: "Window canopy",
+                                    building: b.id,
+                                    detail: "trim",
+                                    position: axis ? [along, h, edge] : [edge, h, along],
+                                    size: axis ? [o.width + 0.35, 0.09, 0.7] : [0.7, 0.09, o.width + 0.35],
+                                    material: a.material ?? "metal",
+                                    decorative: true,
+                                    collider: "none",
+                                })
+                            )
+                        }
+                }
+            }
+            break
+        }
         case "venue": {
             const [x, y, z] = a.position
             for (const b of elementBounds(w, opts).values())
@@ -197,9 +287,20 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                           .map(([, b]) => b)
                     : undefined,
             }).world
+        case "particles": {
+            const at = (w.atmosphere ??= { hour: 12, wind: 0.5, mist: 0, bake: false })
+            const emitters = (at.emitters ??= [])
+            if (a.kind === "remove") {
+                const distance = (p: Vec3) => Math.hypot(...p.map((n, i) => n - a.position[i]))
+                const nearest = [...emitters].sort((a, b) => distance(a.position) - distance(b.position))[0]
+                if (!nearest || distance(nearest.position) > 1) throw Error("Pick within 1 m of an emitter")
+                emitters.splice(emitters.indexOf(nearest), 1)
+            } else emitters.push({ kind: a.kind, scale: a.scale, position: a.position })
+            break
+        }
         case "sky": {
             const { hour, wind, mist, bake } = a
-            w.atmosphere = { hour, wind, mist, bake, ...(a.weather ? { weather: a.weather } : {}) }
+            w.atmosphere = { ...w.atmosphere, hour, wind, mist, bake, ...(a.weather ? { weather: a.weather } : {}) }
             const angle = ((hour - 6) * Math.PI) / 12,
                 day = Math.max(0, Math.sin(angle))
             const night = day < 0.01,
@@ -231,8 +332,8 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                     groundColor: "#92775d",
                 })
             )
-            if (a.weather && a.weather !== "clear") {
-                const snow = a.weather === "snow"
+            if (w.atmosphere.weather && w.atmosphere.weather !== "clear") {
+                const snow = w.atmosphere.weather === "snow"
                 w.environment.background = night ? "#192134" : snow ? "#dce4ec" : "#7e919f"
                 w.environment.fogColor = night ? "#24334b" : snow ? "#edf4fa" : "#96a6b1"
                 w.lights[0].intensity *= 0.4
@@ -407,12 +508,13 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                         }
                 // Mirrored chicanes interrupt the main sightline without closing either sidewalk.
                 for (const side of [-1, 1]) {
-                    const Z = z + side * D * 0.19
+                    const offset = a.layout === "offset" ? 1.5 : a.layout === "wide" ? -0.45 : 0.6
+                    const Z = z + side * D * (a.layout === "close" ? 0.12 : a.layout === "wide" ? 0.27 : 0.19)
                     const Y = opts.height?.(x, Z) ?? y
                     if (blocked(x, Z, 3.8, 1)) throw Error("Main road occupied")
-                    add([x + side * 0.6, Y, Z], [6, 2.1, 1.3], "#526878", "Road barrier", "box", 0, true)
+                    add([x + side * offset, Y, Z], [6, 2.1, 1.3], "#526878", "Road barrier", "box", 0, true)
                     for (const dz of [-1, 1])
-                        for (const dx of [-2, 0, 2]) add([x + side * 0.6 + dx, Y + 1.6, Z + dz * 0.66], [1.2, 0.17, 0.025], "#efd194", "Reflector")
+                        for (const dx of [-2, 0, 2]) add([x + side * offset + dx, Y + 1.6, Z + dz * 0.66], [1.2, 0.17, 0.025], "#efd194", "Reflector")
                 }
             }
             const generated = usedIds(w)

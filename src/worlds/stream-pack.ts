@@ -15,7 +15,7 @@ export async function streamPack(
     props: (w: World, lod: number) => Promise<ArrayBuffer>
 ) {
     const stream = w.streaming,
-        tiles: { center: number[]; corners: number[][]; r: number; files: string[] }[] = []
+        tiles: { center: number[]; corners: number[][]; r: number; files: string[]; bytes: number[] }[] = []
     const walls: { min: number[]; max: number[] }[] = []
     if (!stream) return { tiles, walls }
     const buckets = new Map<string, { box: Box3; solids: Solid[]; refs: Prop[] }>()
@@ -35,15 +35,7 @@ export async function streamPack(
         const b = solidBounds(s)
         const dynamic = /^(block|group):/.test(plan.solidPart[i] ?? "")
         if (!dynamic && s.role === "wall" && !s.yaw && !s.q && s.s[1] > 2 && walls.length < 96) walls.push(b)
-        if (
-            dynamic ||
-            s.role === "ground" ||
-            owners?.has(s.src) ||
-            s.role === "wall" ||
-            s.role === "floor" ||
-            s.role === "roof" ||
-            s.role === "ceiling"
-        )
+        if (dynamic || s.role === "ground" || owners?.has(s.src) || s.role === "wall" || s.role === "floor" || s.role === "roof" || s.role === "ceiling")
             fixed.push(s)
         else if (s.role === "furniture") bucket("kit", bounds.get("props:" + s.src) ?? b).solids.push(s)
         else bucket("geo", b).solids.push(s)
@@ -101,7 +93,7 @@ export async function streamPack(
                     geometry({ ...w, props: [], meshes: [], markers: [], lights: [] }, { ...c, solids: b.solids, lights: [], colliders: [] })
                 )
             )
-        tiles.push(item)
+        tiles.push({ ...item, bytes: files.slice(-item.files.length).map((f) => f.data.byteLength) })
     }
     return { tiles, walls }
 }

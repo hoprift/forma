@@ -7,6 +7,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEve
 import { BookmarkPlus, Columns3, ExternalLink, LoaderCircle, RefreshCw, Save, Shuffle, Sparkles, Star, X } from "lucide-react"
 import type { WorkspaceProps } from "../editor/workspace"
 import { adjustable, type Asset } from "../../catalog"
+import { describeImage, match, vector, predict, type Vote, type Descriptor } from "./director"
 import { preview } from "../../render"
 import { thumbnail, cachedThumbnail, cancelThumbnail, recipeKey } from "../library/thumbs"
 import { saveRevision } from "../library/client"
@@ -129,12 +130,68 @@ export function VariantsWorkspace(props: WorkspaceProps) {
         }
     }, [paramsKey, props.active])
 
+    const [reference, setReference] = useState<Descriptor>()
+    const [rated, setRated] = useState(new Map<string, ReturnType<typeof match>>())
+    const memoryKey = "forma.director.1." + base.kind
+    const [votes, setVotes] = useState<Vote[]>([])
+    useEffect(() => {
+        try {
+            setVotes(JSON.parse(localStorage.getItem(memoryKey) ?? "[]"))
+        } catch {
+            setVotes([])
+        }
+        setReference(undefined)
+    }, [memoryKey])
+    function remember(like?: boolean) {
+        const examples = chosen.map((v) => ({ features: vector(v.asset), like: !!like }))
+        const next =
+            like === undefined ? [] : [...votes.filter((v) => !examples.some((e) => e.features.every((n, i) => n === v.features[i]))), ...examples].slice(-128)
+        setVotes(next)
+        try {
+            localStorage.setItem(memoryKey, JSON.stringify(next))
+        } catch {
+            props.notify("Preferences available for this session only")
+        }
+    }
+    useEffect(() => {
+        setRated(new Map())
+        if (!reference || progress || !props.active) return
+        let live = true
+        async function score(ref: Descriptor) {
+            const scores = new Map<string, ReturnType<typeof match>>()
+            for (const v of results) {
+                if (!live) return
+                const image = await fetch(preview(v.asset, view, 128)).then((r) => r.blob())
+                scores.set(keyOf(v), match(await describeImage(image), ref))
+                await new Promise((resolve) => setTimeout(resolve, 0))
+            }
+            if (live) setRated(scores)
+        }
+        score(reference).catch((e) => {
+            if (live) props.notify(e.message)
+        })
+        return () => {
+            live = false
+        }
+    }, [reference, results, progress, props.active, view])
+    const ranked = useMemo(
+        () =>
+            results
+                .map((v) => {
+                    const visual = rated.get(keyOf(v)),
+                        taste = predict(vector(v.asset), votes)
+                    return { v, visual, score: visual ? (votes.length ? 0.8 * visual.score + 0.2 * taste : visual.score) : taste }
+                })
+                .sort((a, b) => b.score - a.score),
+        [results, votes, rated]
+    )
+    const best = ranked.find((r) => budget(r.v).within && (!reference || r.visual))
     // Favourites from earlier runs stay pinned in front of the current results.
     const items = useMemo(() => {
         const current = new Set(results.map(keyOf))
         const pinned = [...favourites.entries()].filter(([k]) => !current.has(k)).map(([, v]) => v)
-        return [...pinned.map((v) => ({ v, key: keyOf(v), pinned: true })), ...results.map((v) => ({ v, key: keyOf(v), pinned: false }))]
-    }, [results, favourites])
+        return [...pinned.map((v) => ({ v, key: keyOf(v), pinned: true })), ...ranked.map(({ v }) => ({ v, key: keyOf(v), pinned: false }))]
+    }, [results, favourites, ranked])
     const byKey = useMemo(() => new Map(items.map((i) => [i.key, i.v])), [items])
     const chosen = selected.filter((k) => byKey.has(k)).map((k) => byKey.get(k)!)
 
@@ -184,6 +241,12 @@ export function VariantsWorkspace(props: WorkspaceProps) {
         } finally {
             setSaving(false)
         }
+    }
+    function toggleBest(v: VariantResult) {
+        setFavourites((prev) => new Map(prev).set(keyOf(v), v))
+        setSimilarOf(v)
+        setSelected([])
+        setSeed((s) => s + 1)
     }
     function similar() {
         if (!chosen.length) return
@@ -392,6 +455,65 @@ export function VariantsWorkspace(props: WorkspaceProps) {
                                 <X />
                             </button>
                         </div>
+                    )}
+                </section>
+                <section>
+                    <h4>Art director</h4>
+                    <small>Match the camera to a single object on a plain background.</small>
+                    <input
+                        type="file"
+                        aria-label="Reference image"
+                        accept="image/png,image/jpeg,image/webp"
+                        style={{ maxWidth: "100%" }}
+                        onChange={async (e) => {
+                            const file = e.target.files?.[0]
+                            if (file)
+                                try {
+                                    setReference(await describeImage(file))
+                                } catch {
+                                    props.notify("Choose a clear PNG, JPEG or WebP object image")
+                                }
+                        }}
+                    />
+                    {reference && (
+                        <button className="vg-btn" onClick={() => setReference(undefined)}>
+                            Clear reference
+                        </button>
+                    )}
+                    <small>
+                        {votes.length} local ratings for {base.kind}
+                    </small>
+                    <div className="vg-row">
+                        <button className="vg-btn" disabled={!chosen.length} onClick={() => remember(true)}>
+                            Prefer
+                        </button>
+                        <button className="vg-btn" disabled={!chosen.length} onClick={() => remember(false)}>
+                            Avoid
+                        </button>
+                        <button className="vg-btn" disabled={!votes.length} onClick={() => remember()}>
+                            Reset
+                        </button>
+                    </div>
+                    {best && (reference || votes.length > 0) && (
+                        <>
+                            <b>
+                                {best.v.asset.name} / {Math.round(best.score * 100)}%
+                            </b>
+                            {best.visual && (
+                                <small>
+                                    Shape {Math.round(best.visual.shape * 100)}% / Color {Math.round(best.visual.color * 100)}%
+                                </small>
+                            )}
+                            <button
+                                className="vg-btn"
+                                disabled={!!progress}
+                                onClick={() => {
+                                    toggleBest(best.v)
+                                }}
+                            >
+                                Evolve best in budget
+                            </button>
+                        </>
                     )}
                 </section>
             </aside>

@@ -112,7 +112,7 @@ const roomTop = (r: Room) => r.y + r.height
 
 // ---------- Room walls ----------
 type Seg = { room: Room; side: Side; a: number; b: number; y0: number; y1: number }
-type Hole = { a0: number; a1: number; y0: number; y1: number; kind: Opening["kind"]; id: string; room: string }
+type Hole = { frameMaterial?: string; a0: number; a1: number; y0: number; y1: number; kind: Opening["kind"]; id: string; room: string }
 function wallLines(w: World) {
     const slab = w.settings.slab
     const lines = new Map<string, { along: "x" | "z"; fixed: number; segs: Seg[]; holes: Hole[] }>()
@@ -126,7 +126,7 @@ function wallLines(w: World) {
             line.segs.push({ room: r, side, a: l.a, b: l.b, y0: r.y - (r.floorSlab ? slab : 0), y1: roomTop(r) })
             for (const o of r.openings)
                 if (o.side === side)
-                    line.holes.push({ a0: l.a + o.at - o.width / 2, a1: l.a + o.at + o.width / 2, y0: r.y + o.sill, y1: r.y + o.sill + o.height, kind: o.kind, id: o.id, room: r.id })
+                    line.holes.push({ a0: l.a + o.at - o.width / 2, a1: l.a + o.at + o.width / 2, y0: r.y + o.sill, y1: r.y + o.sill + o.height, kind: o.kind, frameMaterial:o.frameMaterial, id: o.id, room: r.id })
         }
     return lines
 }
@@ -218,7 +218,7 @@ function openingTrim(along: "x" | "z", fixed: number, h: Hole, t: number, level:
         put(ca, h.y1 - f / 2, w, f, t + 0.04, mat, "frame")
         return
     }
-    const mat = "steel_dark"
+    const mat = h.frameMaterial ?? "steel_dark"
     put(ca, h.y0 - 0.02, w + 0.12, 0.04, t + 0.1, "stone", "frame")
     put(h.a0 + f / 2, h.y0 + hh / 2, f, hh, t * 0.6, mat, "frame")
     put(h.a1 - f / 2, h.y0 + hh / 2, f, hh, t * 0.6, mat, "frame")
@@ -359,7 +359,7 @@ function compileModule(w: World, m: KitModule, out: Solid[]) {
             for (const p of pieces) add((p.a0 + p.a1) / 2, (p.b0 + p.b1) / 2, 0, [p.a1 - p.a0, p.b1 - p.b0, D], mat, "wall")
             for (const o of m.openings) {
                 const tmp: Solid[] = []
-                openingTrim("x", 0, { a0: -W / 2 + o.at - o.width / 2, a1: -W / 2 + o.at + o.width / 2, y0: o.sill, y1: o.sill + o.height, kind: o.kind, id: o.id, room: m.id }, D, level, tmp)
+                openingTrim("x", 0, { a0: -W / 2 + o.at - o.width / 2, a1: -W / 2 + o.at + o.width / 2, y0: o.sill, y1: o.sill + o.height, kind: o.kind, frameMaterial:o.frameMaterial, id: o.id, room: m.id }, D, level, tmp)
                 for (const s of tmp) add(s.c[0], s.c[1], s.c[2], s.s, s.mat, s.role)
             }
             return
