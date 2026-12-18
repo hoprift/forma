@@ -63,7 +63,8 @@ import { loadWorld as load } from "./forma-base.js"
 export * from "./forma-base.js"
 export async function loadWorld(scene, base, options = {}) {
     const prefix = String(base).replace(/\/?$/, "/")
-    const fetcher = options.fetch ?? globalThis.fetch
+    const fetcher = options.assetCache?.fetcher(options.fetch) ?? options.fetch ?? globalThis.fetch
+    if(options.assetCache)options={...options,fetch:fetcher}
     const data = await (await fetcher(prefix + "studio.json")).json()
     const world = await load(scene, base, options)
     const vec = (a) => new T.Vector3(...a),
@@ -279,7 +280,34 @@ export async function loadWorld(scene, base, options = {}) {
     const pending = new Set()
     let disposed = false
     const queue=[]
-    const streamingStats={plannedBytes:0,skipped:0}
+    const priority=new Map()
+    const streamingStats={plannedBytes:0,skipped:0,plans:0}
+    const localCamera=new T.Vector3(), plannedCamera=new T.Vector3(NaN,NaN,NaN)
+    const ordered=tiles.map((tile,index)=>({tile,index,center:vec(tile.center),corners:tile.corners.map(vec),range:0,d:0}))
+    const walls=stream?.occlusion?data.walls.map(b=>new T.Box3(vec(b.min),vec(b.max))):[]
+    const ray=new T.Ray(),hit=new T.Vector3()
+    function obstructed(box,target,limit){
+        ray.origin.copy(localCamera)
+        ray.direction.subVectors(target,localCamera).normalize()
+        return ray.intersectBox(box,hit) && hit.distanceToSquared(localCamera)<limit*limit
+    }
+    function occluded(item){
+        for(const box of walls){
+            if(box.containsPoint(localCamera)||!obstructed(box,item.center,item.range))continue
+            let blocked=true
+            for(const target of item.corners){
+                if(!obstructed(box,target,target.distanceTo(localCamera))){blocked=false;break}
+            }
+            if(blocked)return true
+        }
+        return false
+    }
+    async function readTile(url){
+        if(!options.fetch)return loader.loadAsync(url)
+        const response=await fetcher(url)
+        if(!response.ok)throw Error("Cannot load "+url+" ("+response.status+")")
+        return loader.parseAsync(await response.arrayBuffer(),url.slice(0,url.lastIndexOf("/")+1))
+    }
     function pump(){
         while(!disposed && queue.length && pending.size < (stream?.parallel ?? 4)){
             const tile=queue.shift()
@@ -295,8 +323,7 @@ export async function loadWorld(scene, base, options = {}) {
         }
         if (tile.level === level || tile.busy || tile.failed === level) return
         tile.busy = true
-        const task = loader
-            .loadAsync(prefix + tile.files[level])
+        const task = readTile(prefix + tile.files[level])
             .then((g) => {
                 if (disposed || tile.wanted !== level) {
                     release(g.scene)
@@ -340,7 +367,7 @@ export async function loadWorld(scene, base, options = {}) {
         if (disposed) return
         const dt = Math.max(0, Math.min(0.1, time - (last ?? time)))
         last = time
-        const p = world.root.worldToLocal(camera.getWorldPosition(new T.Vector3()))
+        const p = world.root.worldToLocal(camera.getWorldPosition(localCamera))
         if(rain){rain.position.copy(p);rain.material.uniforms.t.value=time}
         for(const points of effects)points.material.uniforms.t.value=time
         wind.value = time * (at?.wind ?? 0)
@@ -403,28 +430,22 @@ export async function loadWorld(scene, base, options = {}) {
             }
         }
         while (debris.length && debris[0].time > 8) release(debris.shift().m)
+        // Tile visibility depends on the camera position, not its rotation.
+        if(!ordered.length || plannedCamera.equals(p))return update(camera,time)
+        plannedCamera.copy(p)
+        streamingStats.plans++
         queue.length=0
         streamingStats.plannedBytes=streamingStats.skipped=0
         const budget=(stream?.budgetMB ?? Infinity)*1048576
-        const ordered=tiles.map(tile=>({tile,range:p.distanceTo(vec(tile.center))-tile.r})).sort((a,b)=>a.range-b.range)
-        for (const {tile} of ordered) {
-            const center = vec(tile.center),
-                r = tile.r,
-                d = p.distanceTo(center)
-            let hidden = d > stream.radius + r
-            if (!hidden && stream.occlusion && d > r * 2) {
-                const ray = new T.Ray(p, center.clone().sub(p).normalize())
-                const hit = new T.Vector3()
-                hidden = data.walls.some((b) => {
-                    const box = new T.Box3(vec(b.min), vec(b.max))
-                    if (box.containsPoint(p) || !ray.intersectBox(box, hit) || hit.distanceTo(p) >= d - r) return false
-                    return tile.corners.every((c) => {
-                        const target = vec(c),
-                            test = new T.Ray(p, target.clone().sub(p).normalize())
-                        return test.intersectBox(box, hit) && hit.distanceTo(p) < target.distanceTo(p)
-                    })
-                })
-            }
+        for(const item of ordered){
+            item.d=p.distanceTo(item.center)
+            item.range=item.d-item.tile.r
+        }
+        // Only a finite budget or a constrained request queue needs near-first sorting.
+        if(stream.budgetMB)ordered.sort((a,b)=>a.range-b.range||a.index-b.index)
+        for(const item of ordered){
+            const {tile,d}=item
+            let hidden=item.range>stream.radius || (stream.occlusion && d>tile.r*2 && occluded(item))
             let level=Math.min(tile.files.length-1,d>stream.far?2:d>stream.near?1:0)
             if(!hidden && tile.bytes){
                 while(level<tile.files.length && streamingStats.plannedBytes+tile.bytes[level]>budget)level++
@@ -434,9 +455,10 @@ export async function loadWorld(scene, base, options = {}) {
             if(hidden)request(tile,-1)
             else{
                 tile.wanted=level
-                if(tile.level!==level && !tile.busy)queue.push(tile)
+                if(tile.level!==level && !tile.busy && tile.failed!==level){priority.set(tile,item.range);queue.push(tile)}
             }
         }
+        if(!stream.budgetMB && queue.length>1)queue.sort((a,b)=>priority.get(a)-priority.get(b))
         pump()
         return update(camera, time)
     }
@@ -449,6 +471,7 @@ export async function loadWorld(scene, base, options = {}) {
         startAudio,
         tiles,
         streamingStats,
+        invalidateStreaming:()=>plannedCamera.set(NaN,NaN,NaN),
         ready: async () => {
             while (pending.size) await Promise.all([...pending])
         },

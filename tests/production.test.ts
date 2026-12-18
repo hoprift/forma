@@ -108,12 +108,17 @@ test("Interactive pack contains reproducible nav, runtime bodies, fragments, zon
             assert.ok(world.prop("seat"))
         }
         assert.ok(s.streamingStats.plannedBytes>0)
+        const plans=s.streamingStats.plans
+        for(let i=0;i<60;i++)world.update(camera,.2)
+        assert.equal(s.streamingStats.plans,plans)
         const tile=s.tiles.find((t:any)=>t.files.length===3)
         tile.bytes[0]=10*1048576
+        s.invalidateStreaming()
         world.update(camera,.21)
         await s.ready()
         assert.equal(tile.level,1)
         tile.bytes.fill(10*1048576)
+        s.invalidateStreaming()
         world.update(camera,.22)
         assert.equal(tile.root,null)
         assert.ok(s.streamingStats.skipped>=1)
