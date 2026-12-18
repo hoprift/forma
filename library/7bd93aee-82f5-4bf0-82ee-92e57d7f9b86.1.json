@@ -1,0 +1,536 @@
+{
+  "id": "7bd93aee-82f5-4bf0-82ee-92e57d7f9b86",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.05,
+          0
+        ],
+        "size": [
+          25.08,
+          0.1,
+          25.08
+        ],
+        "color": "#0e1520",
+        "name": "Subfloor"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          3.135,
+          0,
+          0
+        ],
+        "at": [
+          -10.9725,
+          0.106,
+          -10.9725
+        ],
+        "size": [
+          3.111,
+          0.044,
+          3.102
+        ],
+        "color": "#323e55",
+        "name": "Epoxy slabs"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          3.135,
+          0,
+          0
+        ],
+        "at": [
+          -10.9725,
+          0.106,
+          -7.8375
+        ],
+        "size": [
+          3.111,
+          0.044,
+          3.102
+        ],
+        "color": "#354159",
+        "name": "Epoxy slabs"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          3.135,
+          0,
+          0
+        ],
+        "at": [
+          -10.9725,
+          0.106,
+          -4.702500000000001
+        ],
+        "size": [
+          3.111,
+          0.044,
+          3.102
+        ],
+        "color": "#323e55",
+        "name": "Epoxy slabs"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          3.135,
+          0,
+          0
+        ],
+        "at": [
+          -10.9725,
+          0.106,
+          -1.5675000000000008
+        ],
+        "size": [
+          3.111,
+          0.044,
+          3.102
+        ],
+        "color": "#354159",
+        "name": "Epoxy slabs"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          3.135,
+          0,
+          0
+        ],
+        "at": [
+          -10.9725,
+          0.106,
+          1.567499999999999
+        ],
+        "size": [
+          3.111,
+          0.044,
+          3.102
+        ],
+        "color": "#323e55",
+        "name": "Epoxy slabs"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          3.135,
+          0,
+          0
+        ],
+        "at": [
+          -10.9725,
+          0.106,
+          4.702499999999999
+        ],
+        "size": [
+          3.111,
+          0.044,
+          3.102
+        ],
+        "color": "#354159",
+        "name": "Epoxy slabs"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          3.135,
+          0,
+          0
+        ],
+        "at": [
+          -10.9725,
+          0.106,
+          7.837499999999999
+        ],
+        "size": [
+          3.111,
+          0.044,
+          3.102
+        ],
+        "color": "#323e55",
+        "name": "Epoxy slabs"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          3.135,
+          0,
+          0
+        ],
+        "at": [
+          -10.9725,
+          0.106,
+          10.9725
+        ],
+        "size": [
+          3.111,
+          0.044,
+          3.102
+        ],
+        "color": "#354159",
+        "name": "Epoxy slabs"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.119,
+          -11.99
+        ],
+        "size": [
+          25.08,
+          0.082,
+          1.1
+        ],
+        "color": "#1c2536",
+        "name": "Rear apron"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.146,
+          -12.413
+        ],
+        "size": [
+          25.08,
+          0.062,
+          0.105
+        ],
+        "color": "#708297",
+        "name": "Drain lip"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "step": [
+          2.09,
+          0,
+          0
+        ],
+        "at": [
+          -11.495,
+          0.16,
+          -11.83
+        ],
+        "size": [
+          1.951,
+          0.014,
+          0.089
+        ],
+        "color": "#00ffee",
+        "name": "Horizon guides"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.13,
+          -11.12
+        ],
+        "size": [
+          25.08,
+          0.016,
+          0.063
+        ],
+        "color": "#aebfd1",
+        "name": "Grid offset line"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.68,
+          0.123,
+          0.81
+        ],
+        "size": [
+          0.787,
+          0.024,
+          23.44
+        ],
+        "color": "#1c2536",
+        "name": "Floor channel"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.994,
+          0.135,
+          0.81
+        ],
+        "size": [
+          0.045,
+          0.012,
+          23.44
+        ],
+        "color": "#708297",
+        "name": "Channel edge"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.399,
+          0.135,
+          0.81
+        ],
+        "size": [
+          0.066,
+          0.01,
+          23.44
+        ],
+        "color": "#00ffee",
+        "name": "Track guide"
+      },
+      {
+        "type": "box",
+        "repeat": 11,
+        "step": [
+          0,
+          0,
+          2.1
+        ],
+        "mirror": true,
+        "at": [
+          3.68,
+          0.134,
+          -10.24
+        ],
+        "size": [
+          0.411,
+          0.01,
+          0.51
+        ],
+        "color": "#0e1520",
+        "name": "Channel ribs"
+      },
+      {
+        "type": "box",
+        "repeat": 11,
+        "step": [
+          0,
+          0,
+          2.1
+        ],
+        "mirror": true,
+        "at": [
+          3.7510000000000003,
+          0.138,
+          -10.344
+        ],
+        "size": [
+          0.208,
+          0.012,
+          0.092
+        ],
+        "color": "#aebfd1",
+        "name": "Reflector"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          9.95,
+          0.123,
+          0.81
+        ],
+        "size": [
+          0.787,
+          0.024,
+          23.44
+        ],
+        "color": "#1c2536",
+        "name": "Floor channel"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          10.264,
+          0.135,
+          0.81
+        ],
+        "size": [
+          0.045,
+          0.012,
+          23.44
+        ],
+        "color": "#708297",
+        "name": "Channel edge"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          9.668999999999999,
+          0.135,
+          0.81
+        ],
+        "size": [
+          0.066,
+          0.01,
+          23.44
+        ],
+        "color": "#00ffee",
+        "name": "Track guide"
+      },
+      {
+        "type": "box",
+        "repeat": 11,
+        "step": [
+          0,
+          0,
+          2.1
+        ],
+        "mirror": true,
+        "at": [
+          9.95,
+          0.134,
+          -10.24
+        ],
+        "size": [
+          0.411,
+          0.01,
+          0.51
+        ],
+        "color": "#0e1520",
+        "name": "Channel ribs"
+      },
+      {
+        "type": "box",
+        "repeat": 11,
+        "step": [
+          0,
+          0,
+          2.1
+        ],
+        "mirror": true,
+        "at": [
+          10.020999999999999,
+          0.138,
+          -10.344
+        ],
+        "size": [
+          0.208,
+          0.012,
+          0.092
+        ],
+        "color": "#aebfd1",
+        "name": "Reflector"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.52,
+          0.128,
+          -7.42
+        ],
+        "size": [
+          0.746,
+          0.013,
+          3.16
+        ],
+        "color": "#1c2536",
+        "name": "Chevron field"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0,
+          0,
+          0.39
+        ],
+        "mirror": true,
+        "at": [
+          4.52,
+          0.134,
+          -8.63
+        ],
+        "size": [
+          0.629,
+          0.013,
+          0.147
+        ],
+        "yaw": 0.418,
+        "color": "#ffb324",
+        "name": "Warning stripes"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0,
+          0,
+          5.92
+        ],
+        "mirror": true,
+        "at": [
+          5.013,
+          0.131,
+          -8.684
+        ],
+        "size": [
+          0.083,
+          0.014,
+          3.37
+        ],
+        "color": "#aebfd1",
+        "name": "Grid brackets"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0,
+          0,
+          5.92
+        ],
+        "mirror": true,
+        "at": [
+          5.446,
+          0.132,
+          -10.34
+        ],
+        "size": [
+          0.93,
+          0.014,
+          0.092
+        ],
+        "color": "#f1f9ff",
+        "name": "Gate mark"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Apex Grid Apron",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#1c2536",
+      "#00ffee",
+      "#374457"
+    ]
+  }
+}

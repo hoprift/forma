@@ -1,0 +1,35 @@
+{
+  "id": "7bd93aee-82f5-4bf0-82ee-92e57d7f9b86",
+  "revision": 2,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.05,
+          0
+        ],
+        "size": [
+          100,
+          0.1,
+          100
+        ],
+        "color": 0,
+        "name": "Continuous course surface"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Apex Grid Apron",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffffff",
+      "#00ffee",
+      "#27303c"
+    ]
+  }
+}

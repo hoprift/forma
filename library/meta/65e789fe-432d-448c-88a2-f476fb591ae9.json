@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "65e789fe-432d-448c-88a2-f476fb591ae9",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Statisches Fahrzeug nach body.js · 12 und car.js, Front +Z. Lack und Akzent frei wählbar.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:26:22.411Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T23:18:06.652Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:02.507Z",
-  "updatedAt": "2026-12-15T09:26:22.519Z"
+  "updatedAt": "2026-12-18T23:18:06.657Z"
 }

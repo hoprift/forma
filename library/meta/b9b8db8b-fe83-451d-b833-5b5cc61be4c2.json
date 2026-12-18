@@ -1,0 +1,20 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "b9b8db8b-fe83-451d-b833-5b5cc61be4c2",
+  "etag": 3,
+  "tags": [
+    "racing",
+    "lobby"
+  ],
+  "collections": [],
+  "source": "Apex Rush · Lobby",
+  "track": "Lobby",
+  "style": "Low Poly",
+  "favorite": false,
+  "status": "Approved",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T23:41:56.858Z",
+  "createdAt": "2026-12-18T23:30:25.655Z",
+  "updatedAt": "2026-12-18T23:41:56.873Z"
+}
