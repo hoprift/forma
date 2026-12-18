@@ -1,0 +1,18 @@
+{
+  "id": "703b72da-c41c-401e-bd0a-427d736beaea",
+  "revision": 1,
+  "asset": {
+    "kind": "stall",
+    "name": "Sirocco stall",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 9,
+    "seed": 42,
+    "colors": [
+      "#ef602c",
+      "#fff0cb",
+      "#33857b"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "7652b1d7-0f84-41ec-bab6-f02b836a88ac",
+  "revision": 1,
+  "asset": {
+    "kind": "fountain",
+    "name": "Sirocco fountain",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 42,
+    "colors": [
+      "#ecd3a2",
+      "#48cae8",
+      "#b96c45"
+    ]
+  }
+}

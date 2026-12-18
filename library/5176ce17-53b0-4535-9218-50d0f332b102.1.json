@@ -1,0 +1,18 @@
+{
+  "id": "5176ce17-53b0-4535-9218-50d0f332b102",
+  "revision": 1,
+  "asset": {
+    "kind": "palm",
+    "name": "Sirocco palm",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 11,
+    "seed": 42,
+    "colors": [
+      "#49a861",
+      "#92ce51",
+      "#a86537"
+    ]
+  }
+}

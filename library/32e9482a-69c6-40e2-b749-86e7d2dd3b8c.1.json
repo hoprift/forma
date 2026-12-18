@@ -1,0 +1,18 @@
+{
+  "id": "32e9482a-69c6-40e2-b749-86e7d2dd3b8c",
+  "revision": 1,
+  "asset": {
+    "kind": "crate",
+    "name": "Sirocco crate",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 5,
+    "seed": 42,
+    "colors": [
+      "#f99821",
+      "#76ad44",
+      "#bd723c"
+    ]
+  }
+}

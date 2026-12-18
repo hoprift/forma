@@ -1,0 +1,15 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "32e9482a-69c6-40e2-b749-86e7d2dd3b8c",
+  "etag": 2,
+  "tags": [
+    "sh-sirocco"
+  ],
+  "collections": [],
+  "favorite": false,
+  "status": "Draft",
+  "alias": "sh-sirocco-crate",
+  "createdAt": "2026-12-18T14:39:11.982Z",
+  "updatedAt": "2026-12-18T14:39:12.024Z"
+}

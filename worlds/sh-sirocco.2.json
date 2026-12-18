@@ -1,0 +1,733 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "sh-sirocco",
+ "name": "Sirocco",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "high",
+  "fog": {
+   "enabled": true,
+   "density": 0.009
+  },
+  "background": "#74ccef",
+  "fogColor": "#ffe8ce",
+  "fogMode": "exp2",
+  "presetLights": false
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [
+  {
+   "id": "plaza",
+   "shape": "box",
+   "position": [
+    0,
+    -0.4,
+    -21
+   ],
+   "yaw": 0,
+   "size": [
+    45,
+    0.4,
+    94
+   ],
+   "material": "blockout",
+   "color": "#eec18f",
+   "collider": "none"
+  },
+  {
+   "id": "edge-b",
+   "shape": "box",
+   "position": [
+    -16.3,
+    0,
+    -21
+   ],
+   "yaw": 0,
+   "size": [
+    0.6,
+    3.8,
+    84
+   ],
+   "material": "blockout",
+   "color": "#eab478",
+   "collider": "auto"
+  },
+  {
+   "id": "gate-b",
+   "shape": "box",
+   "position": [
+    0,
+    0,
+    -63.3
+   ],
+   "yaw": 0,
+   "size": [
+    33,
+    4,
+    0.6
+   ],
+   "material": "blockout",
+   "color": "#eab478",
+   "collider": "auto"
+  },
+  {
+   "id": "riadb",
+   "shape": "box",
+   "position": [
+    0,
+    0,
+    -49
+   ],
+   "yaw": 0,
+   "size": [
+    9,
+    5.6,
+    5
+   ],
+   "material": "blockout",
+   "color": "#cb5936",
+   "collider": "auto"
+  },
+  {
+   "id": "riadb-rim",
+   "shape": "box",
+   "position": [
+    0,
+    5.4399999999999995,
+    -49
+   ],
+   "yaw": 0,
+   "size": [
+    9.22,
+    0.16,
+    5.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "towerb",
+   "shape": "box",
+   "position": [
+    10,
+    0,
+    -41
+   ],
+   "yaw": 0,
+   "size": [
+    7,
+    7.8,
+    8
+   ],
+   "material": "blockout",
+   "color": "#e0905d",
+   "collider": "auto"
+  },
+  {
+   "id": "towerb-rim",
+   "shape": "box",
+   "position": [
+    10,
+    7.64,
+    -41
+   ],
+   "yaw": 0,
+   "size": [
+    7.22,
+    0.16,
+    8.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "hallb",
+   "shape": "box",
+   "position": [
+    -6,
+    0,
+    -34
+   ],
+   "yaw": 0,
+   "size": [
+    9,
+    4.6,
+    6
+   ],
+   "material": "blockout",
+   "color": "#efac64",
+   "collider": "auto"
+  },
+  {
+   "id": "hallb-rim",
+   "shape": "box",
+   "position": [
+    -6,
+    4.4399999999999995,
+    -34
+   ],
+   "yaw": 0,
+   "size": [
+    9.22,
+    0.16,
+    6.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "kioskb",
+   "shape": "box",
+   "position": [
+    11,
+    0,
+    -25
+   ],
+   "yaw": 0,
+   "size": [
+    5,
+    3.4,
+    6
+   ],
+   "material": "blockout",
+   "color": "#e48552",
+   "collider": "auto"
+  },
+  {
+   "id": "kioskb-rim",
+   "shape": "box",
+   "position": [
+    11,
+    3.2399999999999998,
+    -25
+   ],
+   "yaw": 0,
+   "size": [
+    5.22,
+    0.16,
+    6.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "wellb",
+   "shape": "box",
+   "position": [
+    -7,
+    0,
+    -42
+   ],
+   "yaw": 0,
+   "size": [
+    4,
+    1.25,
+    3
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "auto"
+  },
+  {
+   "id": "wellb-rim",
+   "shape": "box",
+   "position": [
+    -7,
+    1.09,
+    -42
+   ],
+   "yaw": 0,
+   "size": [
+    4.22,
+    0.16,
+    3.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "storeb",
+   "shape": "box",
+   "position": [
+    12,
+    0,
+    -53
+   ],
+   "yaw": 0,
+   "size": [
+    4,
+    2.4,
+    4
+   ],
+   "material": "blockout",
+   "color": "#cb5936",
+   "collider": "auto"
+  },
+  {
+   "id": "storeb-rim",
+   "shape": "box",
+   "position": [
+    12,
+    2.2399999999999998,
+    -53
+   ],
+   "yaw": 0,
+   "size": [
+    4.22,
+    0.16,
+    4.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "edge-a",
+   "shape": "box",
+   "position": [
+    16.3,
+    0,
+    -21
+   ],
+   "yaw": 0,
+   "size": [
+    0.6,
+    3.8,
+    84
+   ],
+   "material": "blockout",
+   "color": "#eab478",
+   "collider": "auto"
+  },
+  {
+   "id": "gate-a",
+   "shape": "box",
+   "position": [
+    0,
+    0,
+    21.299999999999997
+   ],
+   "yaw": 0,
+   "size": [
+    33,
+    4,
+    0.6
+   ],
+   "material": "blockout",
+   "color": "#eab478",
+   "collider": "auto"
+  },
+  {
+   "id": "riada",
+   "shape": "box",
+   "position": [
+    0,
+    0,
+    7
+   ],
+   "yaw": 0,
+   "size": [
+    9,
+    5.6,
+    5
+   ],
+   "material": "blockout",
+   "color": "#087784",
+   "collider": "auto"
+  },
+  {
+   "id": "riada-rim",
+   "shape": "box",
+   "position": [
+    0,
+    5.4399999999999995,
+    7
+   ],
+   "yaw": 0,
+   "size": [
+    9.22,
+    0.16,
+    5.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "towera",
+   "shape": "box",
+   "position": [
+    -10,
+    0,
+    -1
+   ],
+   "yaw": 0,
+   "size": [
+    7,
+    7.8,
+    8
+   ],
+   "material": "blockout",
+   "color": "#e0905d",
+   "collider": "auto"
+  },
+  {
+   "id": "towera-rim",
+   "shape": "box",
+   "position": [
+    -10,
+    7.64,
+    -1
+   ],
+   "yaw": 0,
+   "size": [
+    7.22,
+    0.16,
+    8.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "halla",
+   "shape": "box",
+   "position": [
+    6,
+    0,
+    -8
+   ],
+   "yaw": 0,
+   "size": [
+    9,
+    4.6,
+    6
+   ],
+   "material": "blockout",
+   "color": "#efac64",
+   "collider": "auto"
+  },
+  {
+   "id": "halla-rim",
+   "shape": "box",
+   "position": [
+    6,
+    4.4399999999999995,
+    -8
+   ],
+   "yaw": 0,
+   "size": [
+    9.22,
+    0.16,
+    6.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "kioska",
+   "shape": "box",
+   "position": [
+    -11,
+    0,
+    -17
+   ],
+   "yaw": 0,
+   "size": [
+    5,
+    3.4,
+    6
+   ],
+   "material": "blockout",
+   "color": "#e48552",
+   "collider": "auto"
+  },
+  {
+   "id": "kioska-rim",
+   "shape": "box",
+   "position": [
+    -11,
+    3.2399999999999998,
+    -17
+   ],
+   "yaw": 0,
+   "size": [
+    5.22,
+    0.16,
+    6.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "wella",
+   "shape": "box",
+   "position": [
+    7,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    4,
+    1.25,
+    3
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "auto"
+  },
+  {
+   "id": "wella-rim",
+   "shape": "box",
+   "position": [
+    7,
+    1.09,
+    0
+   ],
+   "yaw": 0,
+   "size": [
+    4.22,
+    0.16,
+    3.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  },
+  {
+   "id": "storea",
+   "shape": "box",
+   "position": [
+    -12,
+    0,
+    11
+   ],
+   "yaw": 0,
+   "size": [
+    4,
+    2.4,
+    4
+   ],
+   "material": "blockout",
+   "color": "#cb5936",
+   "collider": "auto"
+  },
+  {
+   "id": "storea-rim",
+   "shape": "box",
+   "position": [
+    -12,
+    2.2399999999999998,
+    11
+   ],
+   "yaw": 0,
+   "size": [
+    4.22,
+    0.16,
+    4.22
+   ],
+   "material": "blockout",
+   "color": "#ffe2ad",
+   "collider": "none"
+  }
+ ],
+ "props": [
+  {
+   "id": "spring",
+   "ref": {
+    "asset": "fountain",
+    "mode": "pinned",
+    "revision": 1
+   },
+   "position": [
+    0,
+    0,
+    -21
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none"
+  }
+ ],
+ "markers": [
+  {
+   "id": "spawn-b2",
+   "kind": "spawn",
+   "position": [
+    2,
+    0,
+    -58
+   ],
+   "yaw": 3.14159,
+   "tags": [
+    "side-b"
+   ]
+  },
+  {
+   "id": "spawn-b1",
+   "kind": "spawn",
+   "position": [
+    -2,
+    0,
+    -58
+   ],
+   "yaw": 3.14159,
+   "tags": [
+    "side-b"
+   ]
+  },
+  {
+   "id": "spawn-a2",
+   "kind": "spawn",
+   "position": [
+    -2,
+    0,
+    16
+   ],
+   "yaw": 0,
+   "tags": [
+    "side-a"
+   ]
+  },
+  {
+   "id": "spawn-a1",
+   "kind": "spawn",
+   "position": [
+    2,
+    0,
+    16
+   ],
+   "yaw": 0,
+   "tags": [
+    "side-a"
+   ]
+  }
+ ],
+ "colliders": [
+  {
+   "id": "basin",
+   "shape": "box",
+   "position": [
+    0,
+    0.47,
+    -21
+   ],
+   "yaw": 0,
+   "size": [
+    5.85,
+    0.94,
+    5.85
+   ],
+   "trigger": false
+  },
+  {
+   "id": "jet",
+   "shape": "box",
+   "position": [
+    0,
+    1.45,
+    -21
+   ],
+   "yaw": 0,
+   "size": [
+    1.6,
+    2.9,
+    1.6
+   ],
+   "trigger": false
+  }
+ ],
+ "connections": [],
+ "groups": [],
+ "meshes": [],
+ "lights": [
+  {
+   "id": "sky",
+   "kind": "hemisphere",
+   "color": "#c3e6ff",
+   "groundColor": "#f6b788",
+   "intensity": 1.75,
+   "position": [
+    0,
+    10,
+    0
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "sun",
+   "kind": "directional",
+   "color": "#fff1d6",
+   "intensity": 2.1,
+   "position": [
+    -32,
+    49,
+    5
+   ],
+   "target": [
+    0,
+    0,
+    -21
+   ],
+   "castShadow": true,
+   "shadow": {
+    "mapSize": 2048,
+    "bias": -0.0002,
+    "normalBias": 0.025,
+    "camera": {
+     "left": -50,
+     "right": 50,
+     "top": 50,
+     "bottom": -50,
+     "near": 0.1,
+     "far": 144
+    }
+   }
+  }
+ ],
+ "imports": []
+}
