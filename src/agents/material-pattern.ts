@@ -5,6 +5,8 @@ import { material } from "../worlds/schema"
 import type { Op } from "./ops"
 const spec = z.object({
     pattern: z.enum(["rust", "grain", "dirt", "wear", "concrete"]),
+    substrate: z.enum(["plain", "planks", "brick", "panels"]).default("plain"),
+    grime: z.number().min(0).max(1).default(0),
     seed: z.number().int().default(7),
     amount: z.number().min(0).max(1).default(0.7),
     tile: z.number().min(0.1).max(50).default(2),
@@ -31,7 +33,7 @@ function noise(x: number, y: number, n: number, m: number, seed: number) {
         v = smooth(y * m - b)
     return (hash(a, b) * (1 - u) + hash(a + 1, b) * u) * (1 - v) + (hash(a, b + 1) * (1 - u) + hash(a + 1, b + 1) * u) * v
 }
-function generate({ pattern, seed, amount, tile, resolution: size }: z.infer<typeof spec>) {
+function generate({ pattern, substrate, grime, seed, amount, tile, resolution: size }: z.infer<typeof spec>) {
     const pixels = new Uint8Array(size * size * 4),
         p = palette[pattern]
     for (let j = 0; j < size; j++)
@@ -53,7 +55,16 @@ function generate({ pattern, seed, amount, tile, resolution: size }: z.infer<typ
                         : pattern === "dirt"
                           ? f ** 2
                           : 0.6 * c + 0.4 * f
-            for (let n = 0; n < 3; n++) pixels[k + n] = Math.round(p[n] + (p[n + 3] - p[n]) * amount * mix)
+            const row = y * (substrate === "panels" ? 2 : 8)
+            const u = (x * (substrate === "brick" ? 4 : 2) + (substrate !== "panels" && Math.floor(row) % 2 ? 0.5 : 0)) % 1
+            const edge = Math.min(u, 1 - u, (row % 1) * 0.5, (1 - (row % 1)) * 0.5)
+            const joint = substrate !== "plain" && edge < 0.018
+            const bevel = substrate !== "plain" && edge >= 0.018 && edge < 0.035
+            const shade = (joint ? 0.52 : bevel ? 1.12 : 1) * (1 - grime * (0.2 + 0.65 * a) * (0.3 + 0.7 * b))
+            for (let n = 0; n < 3; n++) {
+                const base = p[n] + (p[n + 3] - p[n]) * amount * mix
+                pixels[k + n] = Math.min(255, Math.round(joint && substrate === "brick" ? 185 - 30 * grime : base * shade))
+            }
             pixels[k + 3] = 255
         }
     const { texture, created } = putTexture(encodePng(size, size, pixels, { bits: 8, channels: 4 }), {
@@ -73,6 +84,6 @@ export const materialPattern: Op = {
     browser: true,
     input: spec,
     description:
-        "Bake a deterministic tileable PNG to the shared texture store. Use item in a material step. Patterns grain, rust, concrete, dirt, wear.",
+        "Bake a deterministic tileable PNG to the shared texture store. Use item in a material step. Optional substrate plain/planks/brick/panels and grime 0..1. Patterns grain, rust, concrete, dirt, wear.",
     run: generate,
 }

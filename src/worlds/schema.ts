@@ -596,7 +596,7 @@ export const worldSchema = z.object({
  bodies:z.record(sid,bodySettings).optional(),
  audioZones:z.record(sid,audioSettings).optional(),
  streaming:streamingSettings.optional(),
- atmosphere:z.object({hour:num.min(0).max(24),wind:num.min(0).max(5),mist:num.min(0).max(1),bake:z.boolean()}).optional(),
+ atmosphere:z.object({weather:z.enum(["clear","rain","snow","overcast"]).optional(),hour:num.min(0).max(24),wind:num.min(0).max(5),mist:num.min(0).max(1),bake:z.boolean()}).optional(),
     format: z.literal(WORLD_FORMAT),
     version: z.number().int().min(1).default(WORLD_VERSION),
     id: sid,

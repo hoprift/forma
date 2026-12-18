@@ -1,4 +1,7 @@
-import {materialPattern} from "./material-pattern"
+import { features, classify, views } from "./vision"
+import { playtest } from "../worlds/playtest"
+import { styleMemory } from "./style-memory"
+import { materialPattern } from "./material-pattern"
 import { landscapeSteps } from "../terrain/landscape"
 import { z } from "zod"
 import fs from "node:fs"
@@ -24,6 +27,8 @@ const read = { id: sid, revision: revision.optional() }
 const scan = z.object({
     ...read,
     area: navArea.optional(),
+    goal: vec3.optional(),
+    speed: z.number().min(0.5).max(20).default(5),
     from: vec3.optional(),
     to: vec3.optional(),
     limit: z.number().int().min(1).max(1000).default(24),
@@ -38,6 +43,8 @@ const quality = z.object({
     maxMove: z.number().min(0.01).max(5).default(0.5),
     maxFixes: z.number().int().min(1).max(50).default(8),
     render: z.boolean().default(true),
+    referenceRevision: revision.optional(),
+    repairExposure: z.boolean().default(false),
     maxTriangles: z.number().int().positive().optional(),
     maxDrawCalls: z.number().int().positive().optional(),
 })
@@ -62,9 +69,10 @@ async function inspect(w: World) {
     const { drawCalls, triangles } = estimate
     return { issues, drawCalls, triangles, suggestions: suggestions.slice(0, 3), errors: quickCheck(w).errors }
 }
-async function snapshot(w: World, pins: number[][]) {
-    const bytes = dataUrlToBuffer(await renderWorld(w, { views: ["iso_se", "top", "eye", "collision"], pins, cell: 320, cols: 2 }))
-    const { data, channels } = decodePng(bytes)
+async function snapshot(w: World) {
+    const bytes = dataUrlToBuffer(await renderWorld(w, { views, markers: false, cell: 320, cols: 2 }))
+    const image = decodePng(bytes)
+    const { data, channels } = image
     let min = Infinity,
         max = 0
     for (let i = 0; i < data.length; i += channels) {
@@ -75,7 +83,7 @@ async function snapshot(w: World, pins: number[][]) {
     fs.mkdirSync(outDir(), { recursive: true })
     const file = path.join(outDir(), "qa-" + w.id + "-" + stamp() + ".png")
     fs.writeFileSync(file, bytes)
-    return file
+    return { file, samples: features(image) }
 }
 async function loop(i: z.infer<typeof quality>) {
     const before = base(i.id, i.expectedRevision)
@@ -84,16 +92,31 @@ async function loop(i: z.infer<typeof quality>) {
     const initial = state.issues.length,
         fixes: string[] = [],
         frames: string[] = []
-    const render = async () => {
-        if (i.render)
-            frames.push(
-                await snapshot(
-                    w,
-                    state.issues.slice(0, 8).map((f) => f.at)
-                )
-            )
+    if (i.referenceRevision && !i.render) throw Error("Reference comparison needs render")
+    const reference = i.referenceRevision ? await snapshot(get(i.id, i.referenceRevision)) : undefined
+    let baseline = reference?.samples
+    const visual: ReturnType<typeof classify>[][] = []
+    async function check(candidate: World) {
+        if (!i.render) return true
+        const { file, samples } = await snapshot(candidate)
+        frames.push(file)
+        baseline ??= samples
+        const result = samples.map((sample, j) => classify(sample, baseline![j]))
+        visual.push(result)
+        return result.every((s) => s.label === "reference")
     }
-    await render()
+    if (i.repairExposure && !reference) throw Error("Exposure repair requires referenceRevision")
+    let passed = await check(w)
+    if (!passed && reference && i.repairExposure && i.iterations) {
+        const original = get(i.id, i.referenceRevision)
+        const candidate = structuredClone(w)
+        candidate.environment.exposure = original.environment.exposure
+        if (w.environment.exposure !== candidate.environment.exposure && (await check(candidate))) {
+            fixes.push("environment:exposure")
+            w = candidate
+            passed = true
+        }
+    }
     for (let n = 0; n < i.iterations && fixes.length < i.maxFixes; n++) {
         const safe = state.issues
             .filter(
@@ -118,13 +141,14 @@ async function loop(i: z.infer<typeof quality>) {
             next.issues.some((f) => !state.issues.some((p) => p.code === f.code && p.key === f.key && p.other === f.other))
         )
             break
+        if (!(await check(candidate))) break
+        passed = true
         fixes.push(...safe.map((f) => f.key))
         state = next
         w = candidate
-        await render()
     }
     const { drawCalls, triangles, issues, errors, suggestions } = state
-    const allowed = triangles <= (i.maxTriangles ?? Infinity) && drawCalls <= (i.maxDrawCalls ?? Infinity) && errors <= quickCheck(before).errors
+    const allowed = passed && triangles <= (i.maxTriangles ?? Infinity) && drawCalls <= (i.maxDrawCalls ?? Infinity) && errors <= quickCheck(before).errors
     const save = i.apply && allowed && w !== before
     return commit(before, w, !save, {
         saved: save,
@@ -134,6 +158,8 @@ async function loop(i: z.infer<typeof quality>) {
         remaining: issues.length,
         issues: issues.slice(0, 6),
         frames,
+        visual,
+        reference: reference?.file,
         drawCalls,
         triangles,
         suggestions,
@@ -219,12 +245,14 @@ async function search(i: z.infer<typeof embedding>) {
         .map(({ e, score }) => [e.id, e.revision, e.asset.name, +score.toFixed(3)])
 }
 export const productionOps: Record<string, Op> = {
-    material_pattern:materialPattern,
+    style_memory: styleMemory,
+    material_pattern: materialPattern,
     world_gameplay: {
         mcp: true,
         browser: true,
         input: scan,
-        description: "Layered navigation, spawn visibility, cover, choke points and heat. Optional from/to returns a route and eye visibility.",
+        description:
+            "Layered navigation, spawn visibility, cover, choke points and heat. goal simulates spawn races at speed m/s. Optional from/to returns a route and eye visibility.",
         run: async (i: z.infer<typeof scan>) => {
             const w = get(i.id, i.revision)
             if (!!i.from !== !!i.to) throw Error("Specify both endpoints")
@@ -238,6 +266,7 @@ export const productionOps: Record<string, Op> = {
             return {
                 revision: w.revision,
                 ...nav.summary,
+                simulation: i.goal ? playtest(w, nav, i.goal, i.speed) : undefined,
                 route: route ? { ...route, path: route.path.slice(0, i.limit), total: route.path.length } : route,
                 visible: i.from && i.to ? nav.sight(eye(i.from), eye(i.to)) : undefined,
             }
@@ -247,7 +276,7 @@ export const productionOps: Record<string, Op> = {
         mcp: true,
         input: quality,
         description:
-            "Plan or apply workshop steps and bounded automatic support repairs. Renders each accepted iteration, checks draw/triangle budgets. Preview by default. iterations:0 for planning only.",
+            "Plan or apply workshop steps and bounded automatic support repairs. Compares four camera views with referenceRevision or the initial draft, rejects exposure/contrast regressions. repairExposure retries reference exposure, checks draw/triangle budgets. Preview by default. iterations:0 for planning only.",
         run: loop,
     },
     asset_embedding: {

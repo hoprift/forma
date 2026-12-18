@@ -155,7 +155,7 @@ export const studioOps: Record<string, Op> = {
     world_macro: {
         ...shared,
         description:
-            "Execute saved project macro or steps in one guarded revision. District blueprints accept origin, seed, span. Ops district, interior, grove, arrange, sky, decal, finish, audio, body, optimize, navmesh, define/place linked recipes, variant, reset/unlink, capture, pull_prefab (name, revision), import_prefab, match (exact asset name), module, building, snap, spline, scatter, material, light, environment, edit. See docs/STUDIO-TOOLS.md. dryRun supported.",
+            "Execute saved project macro or steps in one guarded revision. District blueprints accept origin, seed, span. Ops district (theme mixed for mixed use), venue (use studio/cafe/inn/academy), interior (aisles:true for clear routes), grove, arrange, sky, decal, finish, audio, body, optimize, navmesh, define/place linked recipes, variant, reset/unlink, capture, pull_prefab (name, revision), import_prefab, match (exact asset name), module, building, snap, spline, scatter, material, light, environment, edit. See docs/STUDIO-TOOLS.md. dryRun supported.",
         input: run,
         run: async (i: z.infer<typeof run>) => {
             const w = base(i.id, i.expectedRevision)
@@ -180,7 +180,7 @@ export const studioOps: Record<string, Op> = {
                     const step = { ...s }
                     if (i.origin) {
                         const move = (p: number[]) => p.map((x, j) => x + i.origin![j])
-                        if (Array.isArray(s.position) || ["district", "place", "building", "decal", "grove", "scatter", "module"].includes(s.op))
+                        if (Array.isArray(s.position) || ["district", "venue", "place", "building", "decal", "grove", "scatter", "module"].includes(s.op))
                             step.position = move((s.position ?? [0, 0, 0]) as number[])
                         else if (s.op === "spline") step.points = (s.points as number[][]).map(move)
                         else if (s.op === "audio" || s.op === "light") {

@@ -136,6 +136,17 @@ test("Tiled PBR patterns deduplicate and shape search ranks a matching bench", a
         storeAsset(preset("bench"), ids[0])
         storeAsset({ ...preset("bench"), name: "Garden seat" }, ids[1])
         storeAsset(preset("lamp"), ids[2])
+        const layered = { pattern:"grain", substrate:"planks", grime:.65, resolution:128 }
+        const bake = async () => (await call("material_pattern", layered)) as typeof first
+        const planks = await bake()
+        assert.notEqual(planks.item.texture.id, first.item.texture.id)
+        assert.deepEqual(planks.item, (await bake()).item)
+        await assert.rejects(call("style_memory", { ids: [ids[0]] }), /unapproved/)
+        await call("assets_approve", {id:ids[0],revision:1})
+        storeAsset({...preset("bench"),colors:["#000000","#000000","#000000"]},ids[0],1)
+        const style = await call("style_memory", {ids:[ids[0]], asset:preset("lamp")}) as {revision:number;asset:{colors:string[]}}
+        assert.equal(style.revision,1)
+        assert.deepEqual(style.asset.colors,preset("bench").colors)
         const search = async (query: object) => (await call("asset_embedding", query)) as string[][]
         assert.equal((await search({ like: ids[0] }))[0][0], ids[1])
         assert.equal((await search({ query: "Laterne" }))[0][0], ids[2])

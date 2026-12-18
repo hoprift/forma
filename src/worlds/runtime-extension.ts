@@ -55,6 +55,7 @@ export function interactiveData(w: World, c: Compiled) {
 }
 
 // Shipped only with opted-in packs. The core loader remains available for legacy projects.
+import {precipitation} from "./weather"
 export const runtimeExtension = String.raw`
 import * as T from "three"
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js"
@@ -218,6 +219,15 @@ export async function loadWorld(scene, base, options = {}) {
         })
     }
     prepare(world.root)
+    let rain
+    if(options.environment!==false && (at?.weather==="rain" || at?.weather==="snow")){
+        const g=new T.BufferGeometry()
+        g.setAttribute("position",new T.BufferAttribute(new Float32Array(3600*3),3))
+        rain=new T.Points(g,new T.ShaderMaterial({...${JSON.stringify(precipitation)},transparent:true,depthWrite:false,
+            uniforms:{t:{value:0},wind:{value:at.wind},snow:{value:Number(at.weather==="snow")}}}))
+        rain.frustumCulled=false
+        world.root.add(rain)
+    }
     const fog = []
     if (at?.mist && options.environment !== false) {
         const mist = new T.ShaderMaterial({
@@ -312,6 +322,7 @@ export async function loadWorld(scene, base, options = {}) {
         const dt = Math.max(0, Math.min(0.1, time - (last ?? time)))
         last = time
         const p = world.root.worldToLocal(camera.getWorldPosition(new T.Vector3()))
+        if(rain){rain.position.copy(p);rain.material.uniforms.t.value=time}
         wind.value = time * (at?.wind ?? 0)
         for (const m of fog) {
             m.position.x = p.x
@@ -408,6 +419,7 @@ export async function loadWorld(scene, base, options = {}) {
     }
     world.dispose = () => {
         disposed = true
+        if(rain){rain.removeFromParent();rain.geometry.dispose();rain.material.dispose()}
         loaded.clear()
         for (const { s } of sources) {
             if (s.isPlaying) s.stop()

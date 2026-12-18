@@ -1,3 +1,4 @@
+import {weatherPoints} from "./weather"
 /**
  * Viewport of the World workspace: renderer, orbit camera, gizmo, picking, placement ghost, storey visibility,
  * collision view and the player reference. The React side owns the document; this class only displays it and reports
@@ -220,6 +221,13 @@ export class WorldView {
         this.active = on
         if (on) this.invalidate()
     }
+    private rain?: ReturnType<typeof weatherPoints>
+    private clearRain(){
+        this.rain?.removeFromParent()
+        this.rain?.geometry.dispose()
+        this.rain?.material.dispose()
+        this.rain=undefined
+    }
     private loop = () => {
         this.raf = requestAnimationFrame(this.loop)
         if (!this.active) return
@@ -228,6 +236,11 @@ export class WorldView {
         if (this.probePending) this.runProbe()
         // Water waves animate; terrain chunks rebuild within a per-frame budget.
         if (this.terrainOn && (this.terrain.pending || this.waterAnimated())) this.dirty = true
+        if(this.rain){
+            this.rain.position.copy(this.cam.position)
+            this.rain.material.uniforms.t.value=now/1000
+            this.dirty=true
+        }
         if (!this.dirty) return
         this.dirty = false
         const cam = this.cam
@@ -297,6 +310,11 @@ export class WorldView {
             this.terrainOn = true
             box.union(this.terrain.bounds())
         } else this.terrain.setWorld({ ...w, terrain: undefined }, library)
+        this.clearRain()
+        if(w.atmosphere?.weather==="rain" || w.atmosphere?.weather==="snow"){
+            this.rain=weatherPoints(w.atmosphere.weather,w.atmosphere.wind)
+            this.scene.add(this.rain)
+        }
         this.env.apply(w.environment, box)
         this.applyAuthored(w)
         this.grid.visible = !w.terrain
@@ -810,6 +828,7 @@ export class WorldView {
         this.props.dispose()
         if (this.authored) this.scene.remove(this.authored)
         this.env.dispose()
+        this.clearRain()
         this.renderer.dispose()
         this.renderer.domElement.remove()
     }

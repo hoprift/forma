@@ -12,6 +12,7 @@
  *   overview                         high oblique view over a whole terrain
  * Worlds with terrain render it with roads, water and vegetation (blobs: the tile blobs the terrain references).
  */
+import {weatherPoints} from "./weather"
 import * as T from "three"
 import type { Entry } from "../../catalog"
 import { ready } from "../../quality"
@@ -73,6 +74,9 @@ export async function worldPreview(
         terrain.setWorld(w, { entries, approved: (id) => approvals[id] })
         three.add(terrain.root)
     }
+    const weather=w.atmosphere?.weather
+    const rain=weather==="snow" || weather==="rain" ? weatherPoints(weather,w.atmosphere!.wind) : undefined
+    if(rain) three.add(rain)
     const env = new EnvironmentRig(three, renderer)
     env.ground.visible = false
     const box = new T.Box3().setFromObject(geo)
@@ -94,6 +98,8 @@ export async function worldPreview(
     if (content.isEmpty()) content.copy(box.isEmpty() ? new T.Box3(new T.Vector3(-10, 0, -10), new T.Vector3(10, 4, 10)) : box)
     renderer.toneMappingExposure = 1
     env.apply(w.environment, content)
+    if (w.environment.background) three.background = new T.Color(w.environment.background)
+    if (three.fog && w.environment.fogColor) three.fog.color.set(w.environment.fogColor)
     env.hemi.visible = env.sun.visible = env.fill.visible = w.environment.presetLights !== false
     renderer.toneMappingExposure = w.environment.exposure ?? renderer.toneMappingExposure
     const canvas = document.createElement("canvas")
@@ -176,10 +182,14 @@ export async function worldPreview(
             ;(camera as T.PerspectiveCamera).updateProjectionMatrix?.()
             camera.updateMatrixWorld()
             // Landscape views from far away: cap the exponential fog by the camera distance so the terrain stays visible.
-            if (three.fog instanceof T.FogExp2 && terrain)
+            if (three.fog instanceof T.FogExp2 && (terrain || weather))
                 three.fog.density = Math.min(baseFog, 0.45 / Math.max(1, camera.position.distanceTo(center)))
             props.update(camera)
             if (terrain) for (let k = 0; k < 64 && (k === 0 || terrain.pending); k++) terrain.update(camera, 0)
+            if(rain){
+                rain.visible=camera instanceof T.PerspectiveCamera
+                rain.position.copy(camera.position)
+            }
             renderer.render(three, camera)
             if (markers) markers.visible = opts.markers !== false
             const x = (i % cols) * cell,
@@ -206,6 +216,8 @@ export async function worldPreview(
         }
         return canvas.toDataURL("image/png")
     } finally {
+        rain?.geometry.dispose()
+        rain?.material.dispose()
         env.dispose()
         props.dispose()
         terrain?.dispose()

@@ -1,8 +1,9 @@
+import { playtest } from "./playtest"
 import { api } from "../library/client"
 import { useEffect, useState } from "react"
 import * as T from "three"
 import { Num, Row, Select, Vec, Check, ColorField } from "./controls"
-import { bodySettings, audioSettings, streamingSettings, type World, type Vec3 } from "./schema"
+import { mat, bodySettings, audioSettings, streamingSettings, type World, type Vec3 } from "./schema"
 import { production } from "./production"
 import type { WorldView, Sel } from "./view"
 import type { Action } from "./workshop"
@@ -46,7 +47,15 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
         [vertical, setVertical] = useState(false),
         [yaw, setYaw] = useState(0),
         [strength, setStrength] = useState(0.6)
-    const [sky, setSky] = useState(w.atmosphere ?? { hour: 14, wind: 0.6, mist: 0.1, bake: false })
+    const [venue, setVenue] = useState("studio"),
+        [width, setWidth] = useState(18),
+        [depth, setDepth] = useState(12)
+    const [substrate, setSubstrate] = useState("plain"),
+        [grime, setGrime] = useState(0)
+    const [query, setQuery] = useState(""),
+        [memory, setMemory] = useState<{ colors: string[]; source: string; revision: number; samples: number }>()
+    const [race, setRace] = useState<ReturnType<typeof playtest>>()
+    const [sky, setSky] = useState<NonNullable<World["atmosphere"]>>(w.atmosphere ?? { hour: 14, wind: 0.6, mist: 0.1, bake: false })
     const [stream, setStream] = useState(w.streaming ?? streamingSettings.parse({}))
     const [area, setArea] = useState(w.navigation ?? { center: [0, 0] as [number, number], cell: 0.5, size: [80, 80] as [number, number] })
     const [scan, setScan] = useState<ReturnType<typeof bakeNav>>(),
@@ -101,13 +110,23 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
         </>
     )
     const run = (a: unknown) => apply(production.parse(a))
+    useEffect(() => {
+        setRace(undefined)
+    }, [scan, q])
     const route = scan?.route(p, q)
     useEffect(() => {
         if (!view || tab !== "Gameplay" || !scan) return
         const heat = overlay === "Heat",
             choke = overlay === "Chokes"
-        const data = heat ? scan.summary.heat.map((h) => [h.center[0], 0.4, h.center[1]]) : choke ? scan.summary.bottlenecks : scan.points
-        const size = heat ? 15 : choke ? 0.65 : scan.cell * 0.93
+        const data =
+            overlay === "Contact"
+                ? (race?.contacts ?? [])
+                : heat
+                  ? scan.summary.heat.map((h) => [h.center[0], 0.4, h.center[1]])
+                  : choke
+                    ? scan.summary.bottlenecks
+                    : scan.points
+        const size = overlay === "Contact" ? 0.42 : heat ? 15 : choke ? 0.65 : scan.cell * 0.93
         const g = new T.BoxGeometry(size, 0.045, size),
             m = new T.MeshBasicMaterial({ transparent: true, opacity: 0.48, depthWrite: false, depthTest: !heat })
         const instances = new T.InstancedMesh(g, m, data.length)
@@ -118,7 +137,7 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
                 i,
                 heat
                     ? new T.Color().setHSL(0.32 * (1 - scan.summary.heat[i].solids / Math.max(1, scan.summary.heat[0].solids)), 0.9, 0.5)
-                    : new T.Color(choke ? "#ff6330" : "#16b995")
+                    : new T.Color(choke || overlay === "Contact" ? "#ff6330" : "#16b995")
             )
         })
         view.scene.add(instances)
@@ -130,7 +149,7 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
             g.dispose()
             view.setMeasure([], "path")
         }
-    }, [view, scan, tab, overlay, p, q])
+    }, [view, scan, tab, overlay, p, q, race])
     useEffect(() => {
         if (!view || tab !== "Audio") return
         const b = new T.Box3Helper(new T.Box3().setFromCenterAndSize(new T.Vector3(...audio.position), new T.Vector3(...audio.size)), 0x55beef)
@@ -154,7 +173,7 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
                 {origin}
                 {xyz("Goal", q, end)}
                 {btn("Pick goal", () => pick(end))}
-                {menu("Overlay", overlay, ["Walkable", "Chokes", "Heat"], layer)}
+                {menu("Overlay", overlay, ["Walkable", "Chokes", "Heat", "Contact"], layer)}
                 {btn("Analyze map", () =>
                     setScan(bakeNav(w, area, { ...options, walkable: view && w.terrain ? walkSurface(w, view.terrain.state) : undefined }))
                 )}
@@ -179,6 +198,23 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
                                 {s.id} · {s.walkable ? "walkable" : "blocked"} · cover {s.cover}/8 · visible to {s.visible.join(", ") || "none"}
                             </small>
                         ))}
+                        {btn("Race bots to goal", () => {
+                            setRace(playtest(w, scan, q))
+                            layer("Contact")
+                        })}
+                        {race && (
+                            <>
+                                <strong>Arrival gap {race.gap ?? "-"} s</strong>
+                                {race.bots.map((b) => (
+                                    <small key={b.id}>
+                                        {b.id} / {b.seconds === null ? "blocked" : b.seconds + " s"} / exposed {b.exposure} s
+                                    </small>
+                                ))}
+                                {race.warnings.map((x) => (
+                                    <small key={x}>{x}</small>
+                                ))}
+                            </>
+                        )}
                         {btn("Include navigation in export", () => run({ op: "navmesh", area }))}
                     </div>
                 )}
@@ -254,6 +290,9 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
         return (
             <>
                 <strong>Atmosphere</strong>
+                {menu("Weather", sky.weather ?? "clear", ["clear", "rain", "snow", "overcast"], (weather) =>
+                    setSky({ ...sky, weather: weather as typeof sky.weather })
+                )}
                 {number("Hour", sky.hour, (hour) => setSky({ ...sky, hour }), 0, 24)}
                 {number("Mist", sky.mist, (mist) => setSky({ ...sky, mist }), 0, 1, 0.05)}
                 {number("Wind", sky.wind, (wind) => setSky({ ...sky, wind }), 0, 5)}
@@ -263,11 +302,36 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
                 {text("Slot", slot, setSlot)}
                 {menu("Finish", pattern, ["grain", "rust", "concrete", "wear", "dirt"], setPattern)}
                 {number("Amount", strength, setStrength, 0, 1, 0.05)}
+                {menu("Substrate", substrate, ["plain", "planks", "brick", "panels"], setSubstrate)}
+                {number("Grime", grime, setGrime, 0, 1, 0.05)}
                 {btn("Bake seamless texture", async () => {
-                    const { item } = await api<{ item: import("./schema").Material }>("material_pattern", { pattern, seed, amount: strength })
+                    const { item } = await api<{ item: import("./schema").Material }>("material_pattern", { pattern, seed, amount: strength, substrate, grime })
                     apply({ op: "material", name: slot, item, target: id || undefined })
                 })}
                 {btn("Apply finish", () => run({ op: "finish", name: slot, pattern, amount: strength, target: id || undefined }))}
+                <strong>Style memory</strong>
+                {text("Approved assets", query, (v) => {
+                    setQuery(v)
+                    setMemory(undefined)
+                })}
+                {btn("Learn palette", async () => setMemory(await api("style_memory", { query: query.trim() || undefined })))}
+                {memory && (
+                    <>
+                        <small title={memory.source}>
+                            From {memory.samples} approved assets / source r{memory.revision}
+                        </small>
+                        {memory.colors.map((color, i) => (
+                            <button
+                                className="sc-btn"
+                                key={i}
+                                style={{ borderLeft: "18px solid " + color }}
+                                onClick={() => run({ op: "material", name: slot, item: { ...mat(w, slot), color } })}
+                            >
+                                Tint {slot} {color}
+                            </button>
+                        ))}
+                    </>
+                )}
                 <strong>Decal</strong>
                 {origin}
                 {menu("Design", design, ["stripe", "warning", "impact", "stain", "graffiti"], setDesign)}
@@ -287,18 +351,23 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
                 let world = w
                 const state = new TerrainState(editorStore)
                 if (w.terrain) state.update(w)
-                for (const op of landscapeSteps({ kind: land, size: Math.max(64, span), seed }))
-                    world = runTerrainEdit(world, op.op, op.a, state).world
+                for (const op of landscapeSteps({ kind: land, size: Math.max(64, span), seed })) world = runTerrainEdit(world, op.op, op.a, state).world
                 commit(world)
                 message("Terrain updated · Ctrl+Z to undo")
             })}
             <strong>District blueprint</strong>
-            {menu("Theme", theme, ["harbor", "industrial", "residential", "market"], setTheme)}
+            {menu("Theme", theme, ["harbor", "industrial", "residential", "market", "mixed"], setTheme)}
             {number("Span m", span, setSpan, 56, 350, 1)}
             {number("Rows", rows, setRows, 1, 5, 1)}
             {number("Floors", floors, setFloors, 1, 6, 1)}
             {menu("Prefab", prefab, ["", ...new Set([...Object.keys(w.recipes ?? {}), ...Object.keys(w.variants ?? {})])], setPrefab)}
             {btn("Build district", () => run({ op: "district", theme, position: p, rows, floors, span, seed, prefab: prefab || undefined }))}
+            <strong>Building planner</strong>
+            {menu("Use", venue, ["studio", "cafe", "inn", "academy"], setVenue)}
+            {number("Width", width, setWidth, 14, 48)}
+            {number("Depth", depth, setDepth, 10, 40)}
+            {btn("Build furnished venue", () => run({ op: "venue", use: venue, width, depth, position: p, seed, floors }))}
+            {btn("Furnish with clear aisles", () => run({ op: "interior", aisles: true, seed, rooms: sel?.coll === "rooms" ? [id] : undefined }))}
             {btn("Furnish rooms", () => run({ op: "interior", seed, rooms: sel?.coll === "rooms" ? [id] : undefined }))}
             <strong>Placement</strong>
             {menu("Around selection", relation, ["chairs", "lamps", "stack", "beside"], setRelation)}

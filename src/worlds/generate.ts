@@ -799,7 +799,7 @@ function footprint(x: number, z: number, w: number, d: number, yaw: number): Box
         ez = (w * s + d * c) / 2
     return { x0: x - ex, z0: z - ez, x1: x + ex, z1: z + ez }
 }
-export type FurnishOptions = { seed?: number; density?: "sparse" | "normal" | "full"; replace?: boolean }
+export type FurnishOptions = { aisles?: boolean; obstacles?: {min: Vec3; max: Vec3}[]; seed?: number; density?: "sparse" | "normal" | "full"; replace?: boolean }
 /** Furnish rooms according to their function. Keeps doors, stairs and a walkway free. */
 export function furnish(input: World, roomIds: string[] | undefined, opts: FurnishOptions = {}): GenResult {
     const w = structuredClone(input)
@@ -839,6 +839,21 @@ export function furnish(input: World, roomIds: string[] | undefined, opts: Furni
                 )
             }
         }
+        // Link each door to the room centre with a player-width L-shaped aisle.
+        if (opts.aisles) {
+            const cx = (inner.x0 + inner.x1) / 2, cz = (inner.z0 + inner.z1) / 2
+            const radius = w.settings.player.radius + 0.14
+            for (const door of [...blocked]) {
+                const x = (door.x0 + door.x1) / 2, z = (door.z0 + door.z1) / 2
+                const vertical = door.z0 < inner.z0 || door.z1 > inner.z1
+                const u = vertical ? x : cx, v = vertical ? cz : z
+                for (const [a,b] of [[x,z],[cx,cz]])
+                    blocked.push({x0:Math.min(a,u)-radius,x1:Math.max(a,u)+radius,z0:Math.min(b,v)-radius,z1:Math.max(b,v)+radius})
+            }
+        }
+        for (const {min,max} of opts.obstacles ?? [])
+            if (max[1] > r.y + .05 && min[1] < r.y + 2)
+                blocked.push({x0:min[0]-.1,x1:max[0]+.1,z0:min[2]-.1,z1:max[2]+.1})
         // Stairs, voids and their landings.
         for (const v of r.voids) blocked.push({ x0: v.min[0] - 0.3, z0: v.min[1] - 0.3, x1: v.min[0] + v.size[0] + 0.3, z1: v.min[1] + v.size[1] + 0.3 })
         for (const m of w.modules)

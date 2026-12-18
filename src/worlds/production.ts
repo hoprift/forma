@@ -16,6 +16,7 @@ import {
     nextId,
     usedIds,
     parseWorld,
+    type RoomFunction,
     type World,
     type Vec3,
 } from "./schema"
@@ -29,13 +30,23 @@ const seed = z.number().int().default(1),
     position = vec3.default([0, 0, 0]),
     amount = z.number().min(0).max(1)
 export const production = z.discriminatedUnion("op", [
+    z.object({
+        op: z.literal("venue"),
+        position,
+        seed,
+        use: z.enum(["studio", "cafe", "inn", "academy"]),
+        width: z.number().min(14).max(48).default(18),
+        depth: z.number().min(10).max(40).default(12),
+        floors: z.number().int().min(1).max(6).default(2),
+        interiors: z.boolean().default(true),
+    }),
     z.object({ op: z.literal("navmesh"), area: navArea }),
     z.object({ op: z.literal("optimize"), settings: streamingSettings }),
     z.object({ op: z.literal("body"), id: sid, item: bodySettings.nullable() }),
     z.object({ op: z.literal("audio"), name: sid, item: audioSettings.nullable() }),
     z.object({
         op: z.literal("district"),
-        theme: z.enum(["harbor", "industrial", "residential", "market"]),
+        theme: z.enum(["harbor", "industrial", "residential", "market", "mixed"]),
         position,
         seed,
         span: z.number().min(56).max(350).default(96),
@@ -47,6 +58,7 @@ export const production = z.discriminatedUnion("op", [
     }),
     z.object({
         op: z.literal("interior"),
+        aisles: z.boolean().optional(),
         rooms: z.array(sid).optional(),
         seed,
         density: z.enum(["sparse", "normal", "full"]).default("normal"),
@@ -91,6 +103,7 @@ export const production = z.discriminatedUnion("op", [
     }),
     z.object({
         op: z.literal("sky"),
+        weather: z.enum(["clear", "rain", "snow", "overcast"]).optional(),
         hour: z.number().min(0).max(24),
         wind: z.number().min(0).max(5).default(0.5),
         mist: amount.default(0.15),
@@ -103,15 +116,7 @@ export function produce(input: World, a: Command, opts: Options = {}) {
     let w = structuredClone(input)
     const ids = usedIds(w),
         rng = prng("seed" in a ? a.seed : 1)
-    function add(
-        position: Vec3,
-        size: Vec3,
-        color: string,
-        name: string,
-        shape: "box" | "cone" | "cylinder" | "sphere" = "box",
-        yaw = 0,
-        solid = false
-    ) {
+    function add(position: Vec3, size: Vec3, color: string, name: string, shape: "box" | "cone" | "cylinder" | "sphere" = "box", yaw = 0, solid = false) {
         const id = nextId(ids, "fx" + ids.size + "_")
         w.blocks.push(
             block.parse({
@@ -161,11 +166,40 @@ export function produce(input: World, a: Command, opts: Options = {}) {
             } else if (w.audioZones) delete w.audioZones[a.name]
             break
         }
+        case "venue": {
+            const [x, y, z] = a.position
+            for (const b of elementBounds(w, opts).values())
+                if (
+                    b.max[1] > y &&
+                    b.min[1] < y + 4 * a.floors + 3 &&
+                    b.max[0] > x - a.width / 2 - 1 &&
+                    b.min[0] < x + a.width / 2 + 1 &&
+                    b.max[2] > z - a.depth / 2 - 1 &&
+                    b.min[2] < z + a.depth / 2 + 1
+                )
+                    throw Error("Occupied venue footprint. Move the origin.")
+            return planVenue(w, a)
+        }
         case "interior":
-            return furnish(w, a.rooms, a).world
+            return furnish(w, a.rooms, {
+                ...a,
+                obstacles: a.aisles
+                    ? [...elementBounds(w, opts)]
+                          .filter(
+                              ([k]) =>
+                                  /^(blocks|meshes|props|colliders):/.test(k) &&
+                                  !(
+                                      a.replace &&
+                                      k.startsWith("props:") &&
+                                      w.props.some((p) => p.id === k.slice(6) && p.room && (!a.rooms?.length || a.rooms.includes(p.room)))
+                                  )
+                          )
+                          .map(([, b]) => b)
+                    : undefined,
+            }).world
         case "sky": {
             const { hour, wind, mist, bake } = a
-            w.atmosphere = { hour, wind, mist, bake }
+            w.atmosphere = { hour, wind, mist, bake, ...(a.weather ? { weather: a.weather } : {}) }
             const angle = ((hour - 6) * Math.PI) / 12,
                 day = Math.max(0, Math.sin(angle))
             const night = day < 0.01,
@@ -197,6 +231,13 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                     groundColor: "#92775d",
                 })
             )
+            if (a.weather && a.weather !== "clear") {
+                const snow = a.weather === "snow"
+                w.environment.background = night ? "#192134" : snow ? "#dce4ec" : "#7e919f"
+                w.environment.fogColor = night ? "#24334b" : snow ? "#edf4fa" : "#96a6b1"
+                w.lights[0].intensity *= 0.4
+                w.lights[1].intensity *= snow ? 1.35 : 1.05
+            }
             let budget = a.maxShadows
             for (const l of w.lights) if (l.castShadow) l.castShadow = budget-- > 0
             break
@@ -247,6 +288,20 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                     const X = x + side * D * 0.275,
                         Z = z + (row - (a.rows - 1) / 2) * step
                     if (blocked(X, Z, W / 2 + 1, L / 2 + 1)) throw Error("Occupied district footprint. Move the origin.")
+                    if (a.theme === "mixed") {
+                        const uses = ["studio", "cafe", "inn", "academy"] as const
+                        const use = uses[(row * 2 + (side === 1 ? 1 : 0) + Math.abs(a.seed)) % uses.length]
+                        w = planVenue(w, {
+                            position: [X, opts.height?.(X, Z) ?? y, Z],
+                            use,
+                            width: Math.max(13, W - 2 * rng()),
+                            depth: Math.max(9, L - 2 * rng()),
+                            floors: 1 + Math.floor(rng() * a.floors),
+                            seed: a.seed + row * 2 + side,
+                            interiors: a.interiors,
+                        })
+                        continue
+                    }
                     w = architecture(w, {
                         position: [X, opts.height?.(X, Z) ?? y, Z],
                         width: W,
@@ -272,15 +327,7 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                         h = harbor ? 2.55 : 2.1
                     if (blocked(x, Z, length / 2 + 0.1, depth / 2 + 0.1) || blocked(x, spawn, 0.6, 0.6)) throw Error("Spawn approach occupied")
                     const Y = opts.height?.(x, Z) ?? y
-                    const color = harbor
-                        ? side === 1
-                            ? "#a14b32"
-                            : "#2d6379"
-                        : industrial
-                          ? "#7a8084"
-                          : a.theme === "market"
-                            ? "#caa877"
-                            : "#adaea6"
+                    const color = harbor ? (side === 1 ? "#a14b32" : "#2d6379") : industrial ? "#7a8084" : a.theme === "market" ? "#caa877" : "#adaea6"
                     add([x, Y, Z], [length, h, depth], color, harbor ? "Freight container" : "Approach wall", "box", 0, true)
                     if (harbor) {
                         for (const face of [-1, 1])
@@ -294,8 +341,7 @@ export function produce(input: World, a: Command, opts: Options = {}) {
             if (!opts.height) {
                 const deck = industrial ? "#888985" : a.theme === "market" ? "#d1b894" : "#a1a39a"
                 add([x, y - 0.025, z], [D, 0.03, D], deck, "District paving")
-                const street = (X: number, Z: number, width: number, depth: number) =>
-                    add([X, y + 0.006, Z], [width, 0.012, depth], "#505761", "Road")
+                const street = (X: number, Z: number, width: number, depth: number) => add([X, y + 0.006, Z], [width, 0.012, depth], "#505761", "Road")
                 street(x, z, 7, D)
                 for (const side of [-1, 1]) {
                     const X = x + side * (D * 0.275 - W / 2 - 2)
@@ -330,8 +376,7 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                         const cx = quay - 3.7,
                             cz = z + sign * D * 0.28
                         add([cx, y, cz], [1.5, 1.05, 1.5], "#3d4d57", "Crane footing", "box", 0, true)
-                        for (const u of [-0.42, 0.42])
-                            for (const v of [-0.42, 0.42]) add([cx + u, y + 1.05, cz + v], [0.18, 7, 0.18], "#d88628", "Crane tower")
+                        for (const u of [-0.42, 0.42]) for (const v of [-0.42, 0.42]) add([cx + u, y + 1.05, cz + v], [0.18, 7, 0.18], "#d88628", "Crane tower")
                         for (let j = 1; j <= 7; j++) add([cx, y + j + 0.05, cz], [1.08, 0.12, 1.08], "#e59b33", "Crane brace")
                         add([cx + 1.3, y + 8.05, cz], [8.6, 0.6, 1], "#eab244", "Crane boom")
                         add([cx - 2, y + 7.15, cz], [1.68, 0.9, 1.15], "#52636d", "Counterweight")
@@ -339,6 +384,35 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                         add([cx + 4.7, y + 4, cz], [0.06, 4.05, 0.06], "#31383b", "Cable")
                         add([cx + 4.7, y + 3.65, cz], [0.42, 0.36, 0.38], "#e8a12c", "Hook block")
                     }
+                }
+            }
+            if (a.theme === "mixed") {
+                // Plant only in the verge between the main street and the service lanes.
+                const verge = D * 0.275 - W / 2 - 3.7
+                if (verge > 8)
+                    for (const side of [-1, 1])
+                        for (let row = 0; row < a.rows; row++) {
+                            const X = x + side * (verge - 1.6)
+                            const center = z + (row - (a.rows - 1) / 2) * step
+                            for (const offset of [-0.24, 0, 0.24]) {
+                                const Z = center + step * offset
+                                if (blocked(X, Z, 1.5, 1.5)) continue
+                                const Y = opts.height?.(X, Z) ?? y
+                                const h = 2.2 + rng() * 0.6
+                                add([X, Y, Z], [1.75, 0.28, 1.75], "#b7a993", "Planter", "cylinder", 0, true)
+                                add([X, Y + 0.28, Z], [0.32, h, 0.32], "#74533a", "Trunk", "cylinder", 0, true)
+                                add([X, Y + h, Z], [2.65, 2.4, 2.65], "#376554", "wind crown", "sphere")
+                                add([X + 0.18, Y + h + 1.15, Z], [2.1, 1.65, 2.1], "#608853", "wind crown", "sphere")
+                            }
+                        }
+                // Mirrored chicanes interrupt the main sightline without closing either sidewalk.
+                for (const side of [-1, 1]) {
+                    const Z = z + side * D * 0.19
+                    const Y = opts.height?.(x, Z) ?? y
+                    if (blocked(x, Z, 3.8, 1)) throw Error("Main road occupied")
+                    add([x + side * 0.6, Y, Z], [6, 2.1, 1.3], "#526878", "Road barrier", "box", 0, true)
+                    for (const dz of [-1, 1])
+                        for (const dx of [-2, 0, 2]) add([x + side * 0.6 + dx, Y + 1.6, Z + dz * 0.66], [1.2, 0.17, 0.025], "#efd194", "Reflector")
                 }
             }
             const generated = usedIds(w)
@@ -389,11 +463,7 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                     stack = a.relation === "stack",
                     lamp = a.relation === "lamps"
                 const X = stack ? x : lamp ? b.max[0] + 0.7 : x + Math.sin(angle) * ((b.max[0] - b.min[0]) / 2 + 0.55)
-                const Z = stack
-                    ? z
-                    : lamp
-                      ? b.min[2] + ((i + 0.5) * (b.max[2] - b.min[2])) / a.count
-                      : z + Math.cos(angle) * ((b.max[2] - b.min[2]) / 2 + 0.55)
+                const Z = stack ? z : lamp ? b.min[2] + ((i + 0.5) * (b.max[2] - b.min[2])) / a.count : z + Math.cos(angle) * ((b.max[2] - b.min[2]) / 2 + 0.55)
                 const p: Vec3 = [X, stack ? b.max[1] : (opts.height?.(X, Z) ?? b.min[1]), Z]
                 const before = usedIds(w),
                     candidate = structuredClone(w),
@@ -469,9 +539,7 @@ export function produce(input: World, a: Command, opts: Options = {}) {
                             rng() * 3
                         )
                 } else if (kind === "shrubs") add([x, y, z], [1.3 * s, 0.9 * s, s], "#568047", "wind shrub", "sphere")
-                else
-                    for (let j = 0; j < 3; j++)
-                        add([x + (j - 1) * 0.07, y, z], [0.08, (0.2 + rng() * 0.3) * s, 0.08], "#779144", "wind grass", "cone")
+                else for (let j = 0; j < 3; j++) add([x + (j - 1) * 0.07, y, z], [0.08, (0.2 + rng() * 0.3) * s, 0.08], "#779144", "wind grass", "cone")
             }
             if (!spots.length) throw Error("No free planting sites")
             w.atmosphere ??= { hour: 12, wind: 0.5, mist: 0, bake: false }
@@ -484,11 +552,7 @@ export function produce(input: World, a: Command, opts: Options = {}) {
             const mark = (u: number, v: number, width: number, h: number) => {
                 const d = a.scale
                 add(
-                    [
-                        x + u * d * c + (a.vertical ? 0.006 : v * d) * s,
-                        y + (a.vertical ? v * d : 0.003),
-                        z - u * d * s + (a.vertical ? 0.006 : v * d) * c,
-                    ],
+                    [x + u * d * c + (a.vertical ? 0.006 : v * d) * s, y + (a.vertical ? v * d : 0.003), z - u * d * s + (a.vertical ? 0.006 : v * d) * c],
                     a.vertical ? [width * d, h * d, 0.01] : [width * d, 0.01, h * d],
                     a.color,
                     "decal " + a.design,
@@ -508,4 +572,42 @@ export function produce(input: World, a: Command, opts: Options = {}) {
         }
     }
     return parseWorld(w)
+}
+
+const venues = {
+    studio: { style: "industrial", ground: ["workshop", "storage", "office"], upper: ["workshop", "meeting", "office"] },
+    cafe: { style: "mediterranean", ground: ["dining", "kitchen", "storage"], upper: ["dining", "bathroom", "meeting"] },
+    inn: { style: "japanese", ground: ["lobby", "dining", "kitchen"], upper: ["bedroom", "bathroom", "bedroom"] },
+    academy: { style: "modern", ground: ["lobby", "classroom", "office"], upper: ["classroom", "meeting", "bathroom"] },
+} as const
+function planVenue(w: World, a: Omit<Extract<Command, { op: "venue" }>, "op">) {
+    const plan = venues[a.use],
+        rand = prng(a.seed)
+    const capacity = Math.min(8, Math.floor(Math.max(a.width, a.depth) / 4) * 2)
+    const program = Array.from({ length: a.floors }, (_, floor) => {
+        const rooms: RoomFunction[] = [...(floor ? plan.upper : plan.ground)]
+        const count = Math.min(capacity, Math.floor((a.width * a.depth) / 50 + rand()))
+        while (rooms.length < count) rooms.push(rooms[0])
+        if (rand() < 0.5) rooms.reverse()
+        return rooms
+    })
+    const start = w.rooms.length
+    const built = architecture(w, {
+        ...a,
+        type: "custom",
+        style: plan.style,
+        program,
+        facade: "facade",
+        shell: false,
+        furnish: false,
+        roof: plan.style === "modern" || plan.style === "industrial" ? "flat" : "gable",
+    })
+    built.buildings.at(-1)!.name = a.use + " " + built.buildings.at(-1)!.id
+    return a.interiors
+        ? furnish(
+              built,
+              built.rooms.slice(start).map((r) => r.id),
+              { seed: a.seed, aisles: true }
+          ).world
+        : built
 }

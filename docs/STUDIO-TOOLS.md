@@ -100,6 +100,30 @@ Der Index enthält nur Schlüssel. Hole einzelne Inhalte per key. Entfernen mit 
 {"op":"world_feedback","a":{"id":"sh-hafen","revision":2,"since":1,"changedOnly":true,"maxDiff":0.01,"limit":5}}
 ```
 
+## Gebäude, Quartiere und Spieltests
+
+Im World Workshop unter **Compose** einen freien Ursprung wählen. **Build furnished venue** plant Werkstatt (`studio`), Café (`cafe`), Gasthaus (`inn`) oder Schule (`academy`). Breite, Tiefe, Etagen und Seed steuern den Grundriss. **Furnish with clear aisles** reserviert L-förmige Wege zwischen Türen und Raummitte und beachtet vorhandene Hindernisse. Die Auswahl eines Raums begrenzt die Einrichtung auf diesen Raum. Die Reservierung räumt bestehende Hindernisse nicht weg.
+
+Für ein komplettes Viertel **Theme → mixed** und **Build district** wählen. Die Etagenzahl ist hier eine Obergrenze. Der Generator variiert Gebäudeprogramme und Abmessungen, ergänzt Deckungen und bepflanzt breite Seitenstreifen. Auf flachem Boden entstehen Straßen und Kreuzungen. Für modelliertes Terrain die vorhandenen Landschafts- und Straßenwerkzeuge nutzen.
+
+Beispiel für `steps` in `world_macro` auf einer leeren, ebenen Welt
+
+```json
+[
+  {"op":"district","theme":"mixed","position":[0,0,0],"seed":7,"span":96,"rows":2,"floors":2},
+  {"op":"sky","hour":15,"weather":"rain","mist":0.15,"wind":0.5,"bake":true}
+]
+```
+
+Unter **Gameplay** die Analysefläche auf das Viertel einstellen, ein Ziel wählen, **Analyze map** und **Race bots to goal** starten. Das Overlay **Contact** zeigt Positionen mit Sichtkontakt. `world_gameplay` nimmt `goal:[0,0,0]` und optional `speed` in m/s an. Bis zu acht Spawns laufen gleichzeitig auf kürzesten Navigationspfaden zum Ziel. Jeder andere Läufer gilt als Gegner. Wer ankommt, bleibt am Ziel sichtbar. Die eigene Expositionszeit endet bei Ankunft. Die Simulation nutzt Collider und berücksichtigt weder Schüsse noch Ausweichmanöver.
+
+## Oberflächen und Bildprüfung
+
+- **Surfaces → Weather** bietet klaren Himmel, Wolken, Regen und Schnee. Niederschlag folgt der Kamera in Studio und Runtime. Er kennt keine Dächer. Der Licht-Bake bleibt separat schaltbar.
+- **Bake seamless texture** verbindet ein Muster mit Planken, Mauerwerk oder Paneelen und einer einstellbaren Schmutzschicht. Beispiel für `material_pattern` ist `{"pattern":"grain","substrate":"planks","grime":0.4,"seed":7}`. **Apply finish** bleibt die reine Vertexfarbe.
+- **Learn palette** sucht nach Name oder Asset-Typ. Ein Klick auf eine Farbe tönt den angegebenen Materialslot in der gesamten Welt. `style_memory` akzeptiert auch konkrete `ids` und ein optionales `asset` als Entwurf. Die drei Farbslots stammen aus der freigegebenen Palette mit der kleinsten Abweichung vom Mittelwert. Bei einem Entwurf haben Treffer derselben Familie Vorrang. Die Antwort nennt ID und Revision der Vorlage. Individuelle Bauteilfarben bleiben erhalten.
+- **CLI/MCP** mit `world_quality` vergleicht Helligkeit, Kontrast und Kanten in vier Ansichten. Der lokale Klassifikator vergleicht jede Ansicht mit der Referenz sowie abgedunkelten, aufgehellten und kontrastarmen Varianten. Ohne `referenceRevision` dient der erste Entwurf als Vergleich für die weiteren Korrekturen. `frames` und `visual` enthalten auch verworfene Versuche. Bei `repairExposure:true` und angegebener Referenz prüft Forma bei Bildfehlern zusätzlich die frühere Belichtung. Nur erfolgreiche Korrekturen können mit `apply:true` gespeichert werden. Den Stil und die Form weiterhin anhand der Bilder beurteilen.
+
 ## Nachprüfen
 
 - `npm run test:workshop` startet den Browserlauf mit temporärer Bibliothek. Dafür werden das lokale SDK und Edge benötigt.
