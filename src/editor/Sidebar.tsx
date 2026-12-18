@@ -2,15 +2,15 @@
  * Left sidebar panels: compact asset browser, collections tree (create, rename, nest, delete, drag & drop,
  * auto rules) and favourites. The Outliner panel comes from src/modeling/Outliner.tsx.
  */
-import React, { useMemo, useRef, useState } from "react"
-import { ArrowDownAZ, Search, X, Plus, ChevronDown, ChevronRight, Folder, FolderCog, Star, SlidersHorizontal } from "lucide-react"
+import React, { useLayoutEffect, useMemo, useRef, useState } from "react"
+import { ArrowDownAZ, Search, X, Plus, ChevronDown, ChevronRight, Folder, FolderCog, Star, SlidersHorizontal, LayoutGrid, List } from "lucide-react"
 import { preset, type Asset, type Entry } from "../../catalog"
 import { IconButton, Modal, useContextMenu } from "../components/controls"
 import { Thumb } from "../library/Thumb"
 import { filterItems, sortItems, type Item, type Filter } from "../library/items"
 import { api, type LibraryState, type ResolvedCollection } from "../library/client"
 import { useVirtual } from "../library/LibraryWorkspace"
-import { pushRecent, useSettings } from "./settings"
+import { pushRecent, settings, useSettings } from "./settings"
 
 type Open = (asset: Asset, entry?: Entry, newTab?: boolean) => void
 type Notify = (m: string, kind?: "info" | "error") => void
@@ -29,13 +29,29 @@ export function LibraryPanel(props: { items: Item[]; activeKey?: string; open: O
         const out = filterItems(props.items, f, { recent: s.recent }).filter((i) => (i.asset.kind === "promenade") === props.scenes)
         return sorted ? sortItems(out, "name", s.recent, "all") : out
     }, [props.items, query, s.recent, props.scenes, sorted])
-    const v = useVirtual(list.length, 56, 1, ref)
+    const gallery = s.sidebarGallery
+    const rowHeight = gallery ? 124 : 56
+    const columns = gallery ? 2 : 1
+    const v = useVirtual(list.length, rowHeight, columns, ref)
+    // Keep the first visible asset in view when changing the number of columns.
+    const anchor = useRef(0)
+    useLayoutEffect(() => {
+        if (ref.current) ref.current.scrollTop = Math.floor(anchor.current / columns) * rowHeight
+    }, [columns, rowHeight])
     return (
         <div className="sb-panel">
             <div className="sb-head">
                 <h3>
                     {props.scenes ? "Scene" : "Asset"} Library <small>{list.length}</small>
                 </h3>
+                <IconButton
+                    label={gallery ? "Show asset list" : "Show asset gallery"}
+                    icon={gallery ? <List /> : <LayoutGrid />}
+                    onClick={() => {
+                        anchor.current = Math.floor((ref.current?.scrollTop ?? 0) / rowHeight) * columns
+                        settings.set({ sidebarGallery: !gallery })
+                    }}
+                />
                 <IconButton label="New custom model" icon={<Plus />} onClick={() => props.open(preset("assembly"), undefined, true)} />
                 <IconButton label="Open library workspace" icon={<SlidersHorizontal />} onClick={props.showAll} />
             </div>
@@ -52,7 +68,10 @@ export function LibraryPanel(props: { items: Item[]; activeKey?: string; open: O
             </div>
             <div className="sb-scroll" ref={ref}>
                 <div style={{ height: v.total, position: "relative" }}>
-                    <div style={{ transform: "translateY(" + v.offset + "px)" }}>
+                    <div
+                        className={gallery ? "sb-gallery" : undefined}
+                        style={{ transform: "translateY(" + v.offset + "px)", gridAutoRows: rowHeight }}
+                    >
                         {list.slice(v.start, v.end).map((it) => (
                             <button
                                 key={it.key}
@@ -68,9 +87,9 @@ export function LibraryPanel(props: { items: Item[]; activeKey?: string; open: O
                                 }}
                                 title={it.asset.name + (it.entry ? " · v" + it.entry.revision : " · preset") + " (Ctrl+click: new tab)"}
                             >
-                                <Thumb asset={it.asset} size={48} />
+                                <Thumb asset={it.asset} size={gallery ? 120 : 48} />
                                 <span>
-                                    {it.asset.name}
+                                    <b>{it.asset.name}</b>
                                     <small>
                                         {it.entry ? "v" + it.entry.revision + " · " + it.status : "Preset"}
                                         {it.meta?.favorite ? " ★" : ""}

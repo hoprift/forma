@@ -4,7 +4,7 @@
  */
 import React, { useMemo, useRef, useState } from "react"
 import * as T from "three"
-import { ChevronDown, ChevronRight, Copy, ClipboardPaste, Plus, Pipette, Shuffle, History, Star, Check } from "lucide-react"
+import { ChevronDown, ChevronRight, Copy, ClipboardPaste, Plus, Pipette, Shuffle, History, Star, Check, SlidersHorizontal } from "lucide-react"
 import { families, labels, adjustable, preset, part as partSchema, component, kinds, type Asset, type Entry } from "../../catalog"
 import { aliasProblem, suggestAlias } from "../core/alias"
 import { partId } from "../../model"
@@ -131,7 +131,6 @@ export function Inspector(props: {
 
     // ---------- Transform ----------
     const transform = () => {
-        if (!a.parts) return <p className="in-note">Generator presets have no editable parts. Use Parameters.</p>
         if (!sel.length) return <p className="in-note">Select a part in the viewport or the outliner.</p>
         if (single) {
             const id = sel[0]
@@ -815,8 +814,9 @@ export function Inspector(props: {
     return (
         <div className="in">
             <div className="in-identity">
+                <SlidersHorizontal aria-hidden />
                 <div className="in-identity-text">
-                    <strong title={a.name}>{a.name}</strong>
+                    <strong>Inspector</strong>
                     <span>
                         {families[a.kind][1]} · {ctx.entry ? "v" + ctx.entry.revision : "Preset"}
                         {props.meta ? " · " + props.meta.status : ""}
@@ -824,7 +824,7 @@ export function Inspector(props: {
                 </div>
                 {ctx.entry && <IconButton label="Version history" icon={<History />} onClick={props.showHistory} />}
             </div>
-            {sec(
+            {a.parts && sec(
                 "Transform",
                 transform(),
                 single && (

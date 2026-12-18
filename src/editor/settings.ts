@@ -9,6 +9,7 @@ export type ViewMode = "material" | "solid" | "wireframe" | "flat" | "normals" |
 export type Settings = {
     version: 1
     workspace: WorkspaceId
+    sidebarGallery: boolean
     left: { width: number; collapsed: boolean; tab: "library" | "collections" | "outliner" | "favorites" }
     right: { width: number; collapsed: boolean }
     zen: boolean
@@ -31,6 +32,7 @@ const KEY = "forma.settings"
 const defaults: Settings = {
     version: 1,
     workspace: "model",
+    sidebarGallery: true,
     left: { width: 280, collapsed: false, tab: "library" },
     right: { width: 300, collapsed: false },
     zen: false,

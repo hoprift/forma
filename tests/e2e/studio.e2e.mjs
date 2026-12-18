@@ -61,8 +61,16 @@ try {
         await p.getByText("Asset Library").waitFor()
         await p.locator(".sb-row").first().waitFor()
     })
-    await step("open saved asset", async () => {
+    await step("switch sidebar layout without losing the search", async () => {
         await p.getByLabel("Search sidebar").fill("Sole Scooter")
+        await p.locator(".sb-gallery").getByTitle(/^Sole Scooter · v2/).waitFor()
+        await p.getByLabel("Show asset list").click()
+        assert.equal(await p.locator(".sb-gallery").count(), 0)
+        assert.equal(await p.getByLabel("Search sidebar").inputValue(), "Sole Scooter")
+        await p.getByLabel("Show asset gallery").click()
+        await p.locator(".sb-gallery").getByTitle(/^Sole Scooter · v2/).waitFor()
+    })
+    await step("open saved asset", async () => {
         await p.getByTitle(/^Sole Scooter · v2/).click()
         await p.locator(".identity").getByText("Sole Scooter").waitFor()
         assert.match(await p.locator(".identity").innerText(), /v2/)

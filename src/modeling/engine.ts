@@ -162,7 +162,7 @@ export class ModelEngine {
         this.scene.add(this.floor)
         this.grid = new T.GridHelper(160, 160, 0x8994a4, 0x8491a3)
         ;(this.grid.material as T.Material).transparent = true
-        ;(this.grid.material as T.Material).opacity = 0.24
+        ;(this.grid.material as T.Material).opacity = 0.13
         this.scene.add(this.grid)
         this.scene.fog = new T.FogExp2(0x282e37, 0.046)
         this.materials = {
