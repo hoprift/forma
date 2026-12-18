@@ -123,6 +123,8 @@ export const groupSchema = z.strictObject({
 })
 export type Group = z.infer<typeof groupSchema>
 const recipe = z.strictObject({
+    // Opt-in colour bake for stylised environments, including nested components.
+    sunlight: z.number().min(0).max(1).optional(),
     bakedLight: z.number().min(0).max(1).optional(),
     // Relative error cap for thin silhouettes, lettering and striped surfaces.
     lodError: z.number().min(0).max(0.1).optional(),

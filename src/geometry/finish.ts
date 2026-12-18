@@ -5,10 +5,10 @@ type Part = NonNullable<Asset["parts"]>[number]
 
 // A single flat bevel around each edge. Long edges share corners with the face
 // rings, so even very thin shutters and repeated planks remain closed solids.
-function cabinet(w: number, h: number, d: number, finish: Part["finish"]) {
+function cabinet(w: number, h: number, d: number, finish: Part["finish"], sunlight: number) {
     const half = [w / 2, h / 2, d / 2]
     const axis = half.indexOf(Math.min(...half))
-    const r = Math.min(half[axis] * 0.38, Math.max(...half) * 0.065)
+    const r = Math.min(half[axis] * (0.38 + 0.15 * sunlight), Math.max(...half) * (0.065 + 0.054 * sunlight))
     const positions: number[] = [], light: number[] = []
     const corner = (mask: number, normal: number) =>
         new T.Vector3(...half.map((v, i) => ((mask >> i) & 1 ? 1 : -1) * (v - (normal === i ? 0 : r))))
@@ -56,11 +56,11 @@ function cabinet(w: number, h: number, d: number, finish: Part["finish"]) {
     return geo
 }
 
-export function profileGeometry(part: Part) {
+export function profileGeometry(part: Part, sunlight = 0) {
     const [w, h, d] = part.size ?? [1, 1, 1]
     const f = part.finish
     if (!f) return
-    if (part.type === "box" && (f === "chamfer" || f === "panel" || f === "glass")) return cabinet(w, h, d, f)
+    if (part.type === "box" && (f === "chamfer" || f === "panel" || f === "glass")) return cabinet(w, h, d, f, sunlight)
     if (part.type === "cylinder" && (f === "rim" || f === "collar")) {
         const b = Math.min(0.13, (0.08 * Math.min(w, d)) / h)
         const profile = [[0, -0.5], [0.42, -0.5], [0.5, b - 0.5]]
@@ -94,5 +94,45 @@ export function bakeTint(geo: T.BufferGeometry, color: T.Color, amount: number, 
         const y = (p.getY(i) - box.min.y) / height
         const k = (tone?.getX(i) ?? 1) * (1 + amount * (0.49 * y - 0.28))
         output.push(Math.min(1, color.r * k * (1 + amount * (y - 0.5) * 0.09)), Math.min(1, color.g * k), Math.min(1, color.b * k + amount * (1 - y) * 0.014))
+    }
+}
+
+// Bake a warm sky gradient, cool reflected light and a narrow highlight along
+// upward-facing bevels. Object-space colours survive instancing and GLB export.
+// The canopy map is intentionally coarse so tiny hardware casts no hard lines.
+export function bakeSunlight(geo: T.BufferGeometry, amount: number) {
+    const { position: p, normal: n, color: c } = geo.attributes
+    const box = geo.boundingBox!
+    const size = box.getSize(new T.Vector3())
+    const height = Math.max(size.y, 0.00001)
+    const span = Math.max(size.x, size.z, 0.00001)
+    const cell = (i: number) =>
+        1 + Math.floor(21 * (p.getX(i) - box.min.x) / span) +
+        24 * (1 + Math.floor(21 * (p.getZ(i) - box.min.z) / span))
+    const canopy = new Float32Array(24 * 24)
+    for (let i = 0; i < p.count; i++) {
+        const k = cell(i)
+        canopy[k] = Math.max(canopy[k], p.getY(i) - box.min.y)
+    }
+    const clamp = (x: number) => Math.min(1, Math.max(0, x))
+    const shading = Math.min(1, 4 * height / span)
+    for (let i = 0; i < p.count; i++) {
+        const x = n.getX(i), y = n.getY(i), z = n.getZ(i)
+        const h = (p.getY(i) - box.min.y) / height
+        const k = cell(i)
+        const cover = Math.max(canopy[k], canopy[k-1], canopy[k+1], canopy[k-24], canopy[k+24])
+        const shade = clamp((cover / height - h) * 4) * shading
+        const sky = clamp(0.54 + y * 0.45 + x * 0.11 + z * 0.08)
+        const light = 1 + amount * (0.50 * (h - 0.45) * shading + 0.46 * (sky - 0.48) - 0.21 * shade)
+        const edge = Math.max(0, 1 - Math.abs(y - 0.71) * 3.35)
+        const glint = amount * (0.24 * edge * edge + 0.044 * sky ** 5) * (1 - 0.55 * shade)
+        const r = c.getX(i), g = c.getY(i), b = c.getZ(i)
+        const mid = 0.26 * r + 0.60 * g + 0.14 * b
+        const sat = 0.18 * amount
+        const bounce = amount * (0.024 + 0.048 * (1 - sky)) * (1 - mid)
+        c.setXYZ(i,
+            clamp((r + sat * (r - mid)) * light + glint + 0.35 * bounce),
+            clamp((g + sat * (g - mid)) * light + 0.88 * glint + 0.16 * bounce),
+            clamp((b + sat * (b - mid)) * light + 0.68 * glint + bounce))
     }
 }

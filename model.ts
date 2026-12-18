@@ -5,7 +5,7 @@ import { palm, broadleaf, fir } from "./vegetation.js"
 import { type Asset, preset, schema, workload } from "./catalog"
 import { needsKernel, isKernelType, evaluatePart, resolveConstraints, consumedTargets, groupChainMatrix, hasTransform } from "./src/geometry/stack"
 import { toGeometry } from "./src/geometry/mesh"
-import { bakeTint, profileGeometry } from "./src/geometry/finish"
+import { bakeTint, profileGeometry, bakeSunlight } from "./src/geometry/finish"
 const tau = Math.PI * 2
 export const recipes = new WeakMap<T.Mesh, Asset>()
 /** Triangle range of one editable part inside the merged geometry. Base generator geometry uses part "base". */
@@ -421,7 +421,7 @@ export function build(input: Asset, low: boolean | number = false, original = fa
             // A kernel-only part without geometry is skipped; legacy primitives fall back to their plain shape.
             if (!kernelGeo && isKernelType(part.type)) continue
         }
-        if (!kernelGeo && !part.snapshot && part.finish) kernelGeo = profileGeometry(part)
+        if (!kernelGeo && !part.snapshot && part.finish) kernelGeo = profileGeometry(part, a.sunlight)
         const parentNode = groupNode(part.group)
         for (let j = 0; j < count; j++)
             for (const sign of part.mirror ? [1, -1] : [1]) {
@@ -580,6 +580,7 @@ export function build(input: Asset, low: boolean | number = false, original = fa
             const k = 0.875 + 0.125 * Math.sin(pos.getX(i) * 71 + pos.getY(i) * 19 + pos.getZ(i) * 9)
             for (let j = 0; j < 3; j++) geo.attributes.color.array[3 * i + j] *= k
         }
+    if (a.sunlight && !original) bakeSunlight(geo, a.sunlight)
     const mesh = new T.Mesh(
         geo,
         new T.MeshStandardMaterial({
