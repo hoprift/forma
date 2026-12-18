@@ -1,0 +1,134 @@
+{
+  "id": "dabb789b-868a-4483-b038-59ccd59efaf9",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          5.82,
+          0,
+          0
+        ],
+        "at": [
+          -2.91,
+          0.59,
+          0
+        ],
+        "size": [
+          0.18,
+          1.18,
+          0.24
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.06,
+          0
+        ],
+        "size": [
+          6,
+          0.21,
+          0.24
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.32,
+          0
+        ],
+        "size": [
+          5.84,
+          0.12,
+          0.15
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          0.575,
+          0,
+          0
+        ],
+        "at": [
+          -2.3,
+          0.69,
+          0
+        ],
+        "size": [
+          0.08,
+          0.71,
+          0.084
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          5.7,
+          0,
+          0
+        ],
+        "at": [
+          -2.85,
+          0.069,
+          0
+        ],
+        "size": [
+          0.3,
+          0.14,
+          0.41
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          5.8,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -2.9,
+          1.06,
+          0.135
+        ],
+        "size": [
+          0.116,
+          0.065,
+          0.116
+        ],
+        "color": 2,
+        "finish": "rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Elster Red Handrail",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ea103b",
+      "#152c58",
+      "#fff2d6"
+    ]
+  }
+}

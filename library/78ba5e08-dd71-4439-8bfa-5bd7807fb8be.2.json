@@ -1,0 +1,274 @@
+{
+  "id": "78ba5e08-dd71-4439-8bfa-5bd7807fb8be",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          3,
+          0,
+          0
+        ],
+        "at": [
+          -3,
+          0.71,
+          0
+        ],
+        "size": [
+          0.17,
+          1.42,
+          0.17
+        ],
+        "color": "#794634",
+        "name": "Stanchions"
+      },
+      {
+        "type": "sphere",
+        "repeat": 3,
+        "step": [
+          3,
+          0,
+          0
+        ],
+        "at": [
+          -3,
+          1.43,
+          0
+        ],
+        "size": [
+          0.28,
+          0.28,
+          0.28
+        ],
+        "color": "#ffbe3b",
+        "name": "Finials"
+      },
+      {
+        "type": "box",
+        "roll": -0.28,
+        "at": [
+          -2.25,
+          1,
+          0
+        ],
+        "size": [
+          1.57,
+          0.1,
+          0.1
+        ],
+        "color": "#b02d37",
+        "name": "Cord",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.28,
+        "at": [
+          -0.75,
+          1,
+          0
+        ],
+        "size": [
+          1.57,
+          0.1,
+          0.1
+        ],
+        "color": "#b02d37",
+        "name": "Cord",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.28,
+        "at": [
+          0.75,
+          1,
+          0
+        ],
+        "size": [
+          1.57,
+          0.1,
+          0.1
+        ],
+        "color": "#b02d37",
+        "name": "Cord",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.28,
+        "at": [
+          2.25,
+          1,
+          0
+        ],
+        "size": [
+          1.57,
+          0.1,
+          0.1
+        ],
+        "color": "#b02d37",
+        "name": "Cord",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          3,
+          0,
+          0
+        ],
+        "at": [
+          -3,
+          0.12353999999999998,
+          0
+        ],
+        "size": [
+          0.1938,
+          0.1207,
+          0.1938
+        ],
+        "color": "#623829",
+        "name": "Base casting"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Rope Barrier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ],
+    "distanceModel": {
+      "parts": [
+        {
+          "type": "cylinder",
+          "repeat": 3,
+          "step": [
+            3,
+            0,
+            0
+          ],
+          "at": [
+            -3,
+            0.71,
+            0
+          ],
+          "size": [
+            0.17,
+            1.42,
+            0.17
+          ],
+          "color": "#794634",
+          "name": "Stanchions"
+        },
+        {
+          "type": "sphere",
+          "repeat": 3,
+          "step": [
+            3,
+            0,
+            0
+          ],
+          "at": [
+            -3,
+            1.43,
+            0
+          ],
+          "size": [
+            0.28,
+            0.28,
+            0.28
+          ],
+          "color": "#ffbe3b",
+          "name": "Finials"
+        },
+        {
+          "type": "box",
+          "roll": -0.28,
+          "at": [
+            -2.25,
+            1,
+            0
+          ],
+          "size": [
+            1.57,
+            0.1,
+            0.1
+          ],
+          "color": "#b02d37",
+          "name": "Cord"
+        },
+        {
+          "type": "box",
+          "roll": 0.28,
+          "at": [
+            -0.75,
+            1,
+            0
+          ],
+          "size": [
+            1.57,
+            0.1,
+            0.1
+          ],
+          "color": "#b02d37",
+          "name": "Cord"
+        },
+        {
+          "type": "box",
+          "roll": -0.28,
+          "at": [
+            0.75,
+            1,
+            0
+          ],
+          "size": [
+            1.57,
+            0.1,
+            0.1
+          ],
+          "color": "#b02d37",
+          "name": "Cord"
+        },
+        {
+          "type": "box",
+          "roll": 0.28,
+          "at": [
+            2.25,
+            1,
+            0
+          ],
+          "size": [
+            1.57,
+            0.1,
+            0.1
+          ],
+          "color": "#b02d37",
+          "name": "Cord"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Cairo Rope Barrier",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#e9b36c",
+        "#fbd593",
+        "#c5793f"
+      ]
+    }
+  }
+}

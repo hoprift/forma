@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4f4b8334-200d-4f80-8921-1b13aa6215a8",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Elf Meter hohe Hofzypresse mit zweistufiger Krone.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:43:46.495Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:19:50.951Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:21.860Z",
-  "updatedAt": "2026-12-15T09:43:46.640Z"
+  "updatedAt": "2026-12-18T20:19:53.065Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8f99e126-235e-4ff1-8f1a-406188c6fc6f",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fünf Sheddächer mit Oberlicht und drei Verladetoren",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:03.057Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:11.012Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:52.045Z",
-  "updatedAt": "2026-12-15T08:35:03.199Z"
+  "updatedAt": "2026-12-18T20:40:11.019Z"
 }

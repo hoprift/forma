@@ -1,0 +1,161 @@
+{
+  "id": "7b95607b-d914-4f8f-af31-f81904a9945b",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          14,
+          0
+        ],
+        "size": [
+          36,
+          1.45,
+          6.6
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          6
+        ],
+        "at": [
+          0,
+          14.4,
+          -3
+        ],
+        "size": [
+          36,
+          0.25,
+          0.72
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7,
+          0
+        ],
+        "size": [
+          2.1,
+          14,
+          4.7
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.751,
+          0
+        ],
+        "size": [
+          3.719,
+          1.502,
+          5.532
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          13,
+          0
+        ],
+        "size": [
+          21,
+          0.873,
+          5.371
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.85,
+        "at": [
+          -4,
+          10,
+          0
+        ],
+        "size": [
+          1.12,
+          12,
+          4
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          14.864,
+          -1.412
+        ],
+        "size": [
+          36,
+          0.366,
+          0.234
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "roll": -0.85,
+        "at": [
+          4,
+          10,
+          0
+        ],
+        "size": [
+          1.12,
+          12,
+          4
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          14.864,
+          1.412
+        ],
+        "size": [
+          36,
+          0.366,
+          0.234
+        ],
+        "color": "#869ba5"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Express Y Viaduct",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#14344d",
+      "#869ba5",
+      "#87fbff"
+    ]
+  }
+}

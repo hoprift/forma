@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ff76cf49-f4c2-422a-a74d-4c12f1c5a3c2",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Bäckerei am Hang mit zwei Oberfenstern",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:50:05.529Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:36.537Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:54.010Z",
-  "updatedAt": "2026-12-15T08:50:05.724Z"
+  "updatedAt": "2026-12-18T20:58:36.547Z"
 }

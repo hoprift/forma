@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "faac9b36-d0c9-40d5-acf8-19fb54f368fb",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Jubelpose mit erhobenem Arm und Schirmmütze.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:57:41.417Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:04.652Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:20.094Z",
-  "updatedAt": "2026-12-15T09:57:41.527Z"
+  "updatedAt": "2026-12-18T20:40:04.660Z"
 }

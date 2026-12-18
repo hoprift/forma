@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "bd63b687-7621-43e4-a669-ff928ec934a0",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Geschlossenes Segmenttor mit Führungsschienen",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:13.306Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:16.247Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:02.978Z",
-  "updatedAt": "2026-12-15T08:19:13.389Z"
+  "updatedAt": "2026-12-18T20:40:16.254Z"
 }

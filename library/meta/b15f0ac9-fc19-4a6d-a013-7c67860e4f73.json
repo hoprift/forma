@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b15f0ac9-fc19-4a6d-a013-7c67860e4f73",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Box 01 als geometrische Schrift",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:16.275Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:16.123Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:03.402Z",
-  "updatedAt": "2026-12-15T08:19:16.359Z"
+  "updatedAt": "2026-12-18T20:40:16.130Z"
 }

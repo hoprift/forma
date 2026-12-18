@@ -1,0 +1,104 @@
+{
+  "id": "d7576678-4f37-4206-b152-ab7f4e9357e8",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.81,
+          0
+        ],
+        "size": [
+          40,
+          1.62,
+          2.85
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -17,
+          1.71,
+          0
+        ],
+        "size": [
+          0.63,
+          0.2,
+          2.8
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.288,
+          0
+        ],
+        "size": [
+          40.13,
+          0.321,
+          2.963
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.174,
+          1.431
+        ],
+        "size": [
+          39.6,
+          0.147,
+          0.079
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 10,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -18,
+          0.783,
+          1.46
+        ],
+        "size": [
+          0.507,
+          0.691,
+          0.131
+        ],
+        "color": "#869ba5"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Bay Bridge Side Beam",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#14344d",
+      "#ff4a7c",
+      "#87fbff"
+    ]
+  }
+}

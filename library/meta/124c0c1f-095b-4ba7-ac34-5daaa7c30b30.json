@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "124c0c1f-095b-4ba7-ac34-5daaa7c30b30",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Büschel aus der Böschung",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:08:31.411Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:06.983Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:21.080Z",
-  "updatedAt": "2026-12-15T08:08:31.485Z"
+  "updatedAt": "2026-12-18T20:40:06.989Z"
 }

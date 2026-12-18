@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b30482d6-f456-451c-9d08-16c4f996ad9f",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Umlaufende Balkonbänder",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:22.218Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:34.246Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:04.277Z",
-  "updatedAt": "2026-12-15T08:19:22.300Z"
+  "updatedAt": "2026-12-18T20:58:34.255Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "df00b994-3ed4-47e6-95c4-6b80ec40244d",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Seitenwand mit rotem Banner",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:34.526Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:37.517Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:57.117Z",
-  "updatedAt": "2026-12-15T08:35:34.636Z"
+  "updatedAt": "2026-12-18T20:58:37.526Z"
 }

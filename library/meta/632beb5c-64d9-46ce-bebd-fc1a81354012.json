@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "632beb5c-64d9-46ce-bebd-fc1a81354012",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sitzinsel mit segmentiertem Schirm",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:23:20.432Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:33.601Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:15.108Z",
-  "updatedAt": "2026-12-15T07:23:20.486Z"
+  "updatedAt": "2026-12-18T20:58:33.610Z"
 }

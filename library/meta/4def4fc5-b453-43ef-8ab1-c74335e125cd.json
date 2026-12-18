@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4def4fc5-b453-43ef-8ab1-c74335e125cd",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Flagge mit Raute und blauem Rundfeld",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:27.049Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:14.480Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:05.136Z",
-  "updatedAt": "2026-12-15T08:19:27.130Z"
+  "updatedAt": "2026-12-18T20:40:14.487Z"
 }

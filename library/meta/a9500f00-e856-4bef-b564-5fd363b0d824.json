@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a9500f00-e856-4bef-b564-5fd363b0d824",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Drei Dachgauben auf der Straßenseite",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:50:58.598Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:14.215Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:41.231Z",
-  "updatedAt": "2026-12-15T07:50:58.674Z"
+  "updatedAt": "2026-12-18T20:40:14.222Z"
 }

@@ -1,0 +1,249 @@
+{
+  "id": "bf3be074-5156-447a-b607-98fd3df0f080",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.22,
+        "at": [
+          0,
+          0.66,
+          0
+        ],
+        "size": [
+          1.99,
+          0.84,
+          4.55
+        ],
+        "color": "#fff6d8",
+        "name": "Cab",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.26,
+        "at": [
+          0,
+          1.14,
+          -0.27
+        ],
+        "size": [
+          1.8,
+          0.85,
+          2.96
+        ],
+        "color": "#1b5672",
+        "name": "Glazing",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.07,
+        "at": [
+          0,
+          1.54,
+          -0.27
+        ],
+        "size": [
+          1.71,
+          0.16,
+          2.48
+        ],
+        "color": "#fff6d8",
+        "name": "Roof",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.9,
+          1.27,
+          -0.32
+        ],
+        "size": [
+          0.04,
+          0.56,
+          0.11
+        ],
+        "color": "#fff6d8",
+        "name": "Pillar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 11,
+        "step": [
+          0,
+          0,
+          0.36
+        ],
+        "mirror": true,
+        "at": [
+          0.991,
+          0.85,
+          -1.8
+        ],
+        "size": [
+          0.04,
+          0.14,
+          0.18
+        ],
+        "color": "#132e48",
+        "name": "Checker band"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.73,
+          0
+        ],
+        "size": [
+          0.68,
+          0.22,
+          0.29
+        ],
+        "color": "#ffbe3b",
+        "name": "Roof sign",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.61,
+          0.71,
+          2.26
+        ],
+        "size": [
+          0.46,
+          0.21,
+          0.08
+        ],
+        "color": "#ffbe3b",
+        "name": "Lamp",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.65,
+          0.71,
+          -2.26
+        ],
+        "size": [
+          0.46,
+          0.24,
+          0.08
+        ],
+        "color": "#dd4a38",
+        "name": "Brake light",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.65,
+          2.28
+        ],
+        "size": [
+          0.72,
+          0.26,
+          0.05
+        ],
+        "color": "#132e48",
+        "name": "Grille",
+        "finish": "glass"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          0.92,
+          0.35,
+          -1.46
+        ],
+        "size": [
+          0.7,
+          0.3,
+          0.7
+        ],
+        "color": "#132e48",
+        "name": "Tyre",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.09,
+          0.35,
+          -1.46
+        ],
+        "size": [
+          0.39,
+          0.03,
+          0.39
+        ],
+        "color": "#abcbd3",
+        "name": "Hub",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          0.92,
+          0.35,
+          1.46
+        ],
+        "size": [
+          0.7,
+          0.3,
+          0.7
+        ],
+        "color": "#132e48",
+        "name": "Tyre",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.09,
+          0.35,
+          1.46
+        ],
+        "size": [
+          0.39,
+          0.03,
+          0.39
+        ],
+        "color": "#abcbd3",
+        "name": "Hub",
+        "finish": "rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Taxi",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ]
+  }
+}

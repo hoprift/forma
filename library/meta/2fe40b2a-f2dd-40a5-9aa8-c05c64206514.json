@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2fe40b2a-f2dd-40a5-9aa8-c05c64206514",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "16 Etagen und Aussichtskanzel",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:41.078Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.175Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.455Z",
-  "updatedAt": "2026-12-15T00:18:41.114Z"
+  "updatedAt": "2026-12-18T20:40:15.183Z"
 }

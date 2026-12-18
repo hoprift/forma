@@ -1,0 +1,421 @@
+{
+  "id": "ccaf9271-0f62-431a-94f3-d7d7a200a547",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.8,
+        "at": [
+          0,
+          0.9,
+          0
+        ],
+        "size": [
+          18,
+          1.8,
+          46
+        ],
+        "color": 2,
+        "name": "Plinth",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 2.7,
+        "at": [
+          0,
+          5,
+          -4
+        ],
+        "size": [
+          13,
+          7.8,
+          30
+        ],
+        "color": 0,
+        "name": "Lion torso",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 2.8,
+        "mirror": true,
+        "at": [
+          5.2,
+          5,
+          -12
+        ],
+        "size": [
+          6.4,
+          7.9,
+          14
+        ],
+        "color": 0,
+        "name": "Haunches",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 1.2,
+        "mirror": true,
+        "at": [
+          6.7,
+          2.8,
+          -6
+        ],
+        "size": [
+          3.9,
+          3.4,
+          14
+        ],
+        "color": 1,
+        "name": "Hind leg",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 1.1,
+        "mirror": true,
+        "at": [
+          4.4,
+          3.2,
+          13
+        ],
+        "size": [
+          4.6,
+          3.9,
+          17
+        ],
+        "color": 0,
+        "name": "Foreleg",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.5,
+        "repeat": 4,
+        "step": [
+          1.13,
+          0,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          2.8,
+          2.9,
+          20
+        ],
+        "size": [
+          1.13,
+          2.6,
+          4.7
+        ],
+        "color": 1,
+        "name": "Toes",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 2.6,
+        "at": [
+          0,
+          7,
+          6
+        ],
+        "size": [
+          13.2,
+          9.6,
+          11
+        ],
+        "color": 0,
+        "name": "Shoulders",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 1.7,
+        "at": [
+          0,
+          8,
+          9
+        ],
+        "size": [
+          7.6,
+          8.5,
+          6
+        ],
+        "color": 1,
+        "name": "Breast",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.8,
+          13
+        ],
+        "size": [
+          3,
+          4.1,
+          0.95
+        ],
+        "color": 2,
+        "name": "Dream stele"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          4,
+          13.5
+        ],
+        "size": [
+          1.8,
+          2.4,
+          0.08
+        ],
+        "color": "#724535",
+        "name": "Stele inscription"
+      },
+      {
+        "type": "bevel",
+        "radius": 2.4,
+        "at": [
+          0,
+          17.1,
+          6.9
+        ],
+        "size": [
+          12,
+          9.7,
+          9
+        ],
+        "color": 0,
+        "name": "Nemes crown",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 1,
+        "mirror": true,
+        "roll": 0.25,
+        "at": [
+          5.1,
+          14.4,
+          8
+        ],
+        "size": [
+          4.1,
+          10.6,
+          6.5
+        ],
+        "color": 0,
+        "name": "Nemes folds",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          -0.246,
+          0.96,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          5.84,
+          11,
+          11.27
+        ],
+        "size": [
+          3.63,
+          0.19,
+          0.15
+        ],
+        "color": 2,
+        "name": "Nemes incisions"
+      },
+      {
+        "type": "bevel",
+        "radius": 1.75,
+        "at": [
+          0,
+          16.5,
+          10.6
+        ],
+        "size": [
+          7.1,
+          8.3,
+          6.6
+        ],
+        "color": 1,
+        "name": "Face",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.38,
+        "at": [
+          0,
+          20,
+          10
+        ],
+        "size": [
+          9.1,
+          1,
+          7.6
+        ],
+        "color": 2,
+        "name": "Brow band",
+        "segments": 1
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          20.6,
+          13.7
+        ],
+        "size": [
+          1.2,
+          2.65,
+          1.2
+        ],
+        "color": 0,
+        "name": "Cobra"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          3.79,
+          16.3,
+          10.8
+        ],
+        "size": [
+          1.26,
+          2.4,
+          1.41
+        ],
+        "color": 1,
+        "name": "Ear"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.18,
+        "mirror": true,
+        "roll": 0.12,
+        "at": [
+          1.65,
+          18,
+          13.88
+        ],
+        "size": [
+          2.5,
+          0.51,
+          0.5
+        ],
+        "color": "#BA7541",
+        "name": "Brow",
+        "segments": 1
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          1.53,
+          17.35,
+          13.91
+        ],
+        "size": [
+          2,
+          0.54,
+          0.24
+        ],
+        "color": "#724535",
+        "name": "Eye recess"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          1.52,
+          17.31,
+          13.99
+        ],
+        "size": [
+          1.24,
+          0.35,
+          0.29
+        ],
+        "color": "#E1AD68",
+        "name": "Eye"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.27,
+        "at": [
+          0,
+          16.75,
+          14.1
+        ],
+        "size": [
+          1.1,
+          2.3,
+          1.18
+        ],
+        "color": 0,
+        "name": "Nose bridge",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.28,
+        "at": [
+          0,
+          14.97,
+          13.9
+        ],
+        "size": [
+          2.89,
+          0.59,
+          0.63
+        ],
+        "color": 2,
+        "name": "Lips",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.52,
+        "at": [
+          0,
+          13.7,
+          13.35
+        ],
+        "size": [
+          3.6,
+          1.82,
+          1.21
+        ],
+        "color": 1,
+        "name": "Chin",
+        "segments": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Great Sphinx",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#E1AD68",
+      "#F5CE8B",
+      "#BA7541"
+    ]
+  }
+}

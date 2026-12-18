@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6a6adeaa-098e-4c32-9d90-44db608dc3f7",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "27 m langes Zufahrtsdeck mit seitlichen goldenen Kanten.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:44:19.235Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:04.921Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:28.067Z",
-  "updatedAt": "2026-12-15T09:44:19.467Z"
+  "updatedAt": "2026-12-18T20:40:04.929Z"
 }

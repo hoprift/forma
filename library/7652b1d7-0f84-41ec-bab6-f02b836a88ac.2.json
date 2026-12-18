@@ -1,0 +1,91 @@
+{
+  "id": "7652b1d7-0f84-41ec-bab6-f02b836a88ac",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.48,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            3.26,
+            0
+          ],
+          [
+            3.36,
+            0.009
+          ],
+          [
+            3.36,
+            0.09
+          ],
+          [
+            3.26,
+            0.09
+          ]
+        ],
+        "at": [
+          0,
+          0.42,
+          0
+        ],
+        "color": "#33857b",
+        "name": "Glazed band"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            3.26,
+            0
+          ],
+          [
+            3.36,
+            0.009
+          ],
+          [
+            3.36,
+            0.04
+          ],
+          [
+            3.26,
+            0.04
+          ]
+        ],
+        "at": [
+          0,
+          0.56,
+          0
+        ],
+        "color": "#e6ac50",
+        "name": "Glazed band"
+      }
+    ],
+    "kind": "fountain",
+    "name": "Sirocco fountain",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 42,
+    "colors": [
+      "#ecd3a2",
+      "#48cae8",
+      "#b96c45"
+    ],
+    "distanceModel": {
+      "kind": "fountain",
+      "name": "Sirocco fountain",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 8,
+      "seed": 42,
+      "colors": [
+        "#ecd3a2",
+        "#48cae8",
+        "#b96c45"
+      ]
+    }
+  }
+}

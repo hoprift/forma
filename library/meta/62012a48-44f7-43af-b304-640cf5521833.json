@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "62012a48-44f7-43af-b304-640cf5521833",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Wandleuchte mit Ausleger",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:50:55.192Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:14.156Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:40.797Z",
-  "updatedAt": "2026-12-15T07:50:55.269Z"
+  "updatedAt": "2026-12-18T20:40:14.164Z"
 }

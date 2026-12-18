@@ -167,15 +167,17 @@ test("runtime export writes each revision once; createForma spawns assets and cl
             ],
             expectedRevision: 0,
         })
-        const out = (await call("runtime_export", { assets: ["sole-scooter", SCOOTER + "@2", "bench", "lamp"], clusters: ["scooter-pair"], dir: "pkg" })) as {
+        const latest = Math.max(...box.revisionFiles().filter((f) => f.startsWith(SCOOTER + ".")).map((f) => Number(f.split(".")[1])))
+        const pinned = SCOOTER + "@" + latest
+        const out = (await call("runtime_export", { assets: ["sole-scooter", pinned, "bench", "lamp"], clusters: ["scooter-pair"], dir: "pkg" })) as {
             dir: string
             assets: number
             names: string[]
         }
-        assert.equal(out.assets, 3, "scooter (alias, UUID@2, cluster member) exported once, plus bench and lamp")
+        assert.equal(out.assets, 3, "scooter (alias, pinned UUID, cluster member) exported once, plus bench and lamp")
         const manifest = JSON.parse(fs.readFileSync(path.join(out.dir, "forma.json"), "utf8"))
         assert.equal(manifest.format, "forma.runtime")
-        assert.equal(manifest.names["sole-scooter"], SCOOTER + "@2")
+        assert.equal(manifest.names["sole-scooter"], pinned)
         assert.equal(fs.readdirSync(path.join(out.dir, "assets")).length, 3)
         for (const f of ["runtime.js", "forma-runtime.js", "forma-game.js", "game-cache.js"]) assert.ok(fs.existsSync(path.join(out.dir, f)))
 

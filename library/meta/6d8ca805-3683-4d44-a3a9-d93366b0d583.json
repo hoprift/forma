@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6d8ca805-3683-4d44-a3a9-d93366b0d583",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zwei Decks mit sechs Rettungsbooten",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:39.010Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:36.564Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.879Z",
-  "updatedAt": "2026-12-15T00:18:39.050Z"
+  "updatedAt": "2026-12-18T20:58:36.574Z"
 }

@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "703b72da-c41c-401e-bd0a-427d736beaea",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-sirocco"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-sirocco-stall",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.338Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-18T14:39:12.232Z",
-  "updatedAt": "2026-12-18T14:39:12.271Z"
+  "updatedAt": "2026-12-18T20:58:39.347Z"
 }

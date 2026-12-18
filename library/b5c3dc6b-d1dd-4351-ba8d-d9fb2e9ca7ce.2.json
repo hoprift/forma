@@ -1,0 +1,172 @@
+{
+  "id": "b5c3dc6b-d1dd-4351-ba8d-d9fb2e9ca7ce",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.33,
+          0
+        ],
+        "size": [
+          16,
+          4.66,
+          13
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.5,
+          0
+        ],
+        "size": [
+          16.18,
+          0.47,
+          13.18
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          2.964,
+          0,
+          0
+        ],
+        "at": [
+          -7.41,
+          2.39,
+          0
+        ],
+        "size": [
+          0.41,
+          4.78,
+          13.42
+        ],
+        "color": "#7b989a"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.269,
+          0
+        ],
+        "size": [
+          16.43,
+          0.538,
+          13.51
+        ],
+        "color": "#243049",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -4.7,
+          4.78,
+          0
+        ],
+        "size": [
+          7.269,
+          6,
+          12.67
+        ],
+        "color": 2,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -4.7,
+          4.718,
+          3
+        ],
+        "size": [
+          5,
+          3.9,
+          6.24
+        ],
+        "color": "#b54320"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          4.78,
+          0
+        ],
+        "size": [
+          7.269,
+          6,
+          12.67
+        ],
+        "color": "#f0ac60",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          4.718,
+          3
+        ],
+        "size": [
+          5,
+          3.9,
+          6.24
+        ],
+        "color": 2
+      },
+      {
+        "type": "sphere",
+        "at": [
+          4.7,
+          4.78,
+          0
+        ],
+        "size": [
+          7.269,
+          6,
+          12.67
+        ],
+        "color": 2
+      },
+      {
+        "type": "sphere",
+        "at": [
+          4.7,
+          4.718,
+          3
+        ],
+        "size": [
+          5,
+          3.9,
+          6.24
+        ],
+        "color": "#b54320"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Mesa Ore Bunker",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#554544",
+      "#ffb02a",
+      "#d36620"
+    ]
+  }
+}

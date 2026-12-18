@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2769921a-f574-4480-8728-a1f4c905dbb4",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Schneegiebel mit sichtbaren Stirnbrettern",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:44:32.452Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:34.447Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:31.141Z",
-  "updatedAt": "2026-12-15T09:44:32.479Z"
+  "updatedAt": "2026-12-18T20:58:34.457Z"
 }

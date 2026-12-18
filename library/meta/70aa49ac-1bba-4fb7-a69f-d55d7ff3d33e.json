@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "70aa49ac-1bba-4fb7-a69f-d55d7ff3d33e",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gestreiftes Sonnendach",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:38.428Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:08.156Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.741Z",
-  "updatedAt": "2026-12-15T00:18:38.465Z"
+  "updatedAt": "2026-12-18T20:40:08.165Z"
 }

@@ -1,0 +1,140 @@
+{
+  "id": "288e084b-bac5-4283-97e0-6d9e3aa645a3",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.079,
+          0
+        ],
+        "size": [
+          0.623,
+          0.158,
+          0.623
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.353,
+          0
+        ],
+        "size": [
+          0.309,
+          0.543,
+          0.309
+        ],
+        "color": "#869ba5",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.637,
+          0
+        ],
+        "size": [
+          0.348,
+          0.09,
+          0.348
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.53,
+          0
+        ],
+        "size": [
+          0.194,
+          4.34,
+          0.213
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.54,
+          0
+        ],
+        "size": [
+          0.202,
+          3.732,
+          0.221
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.581,
+          4.7,
+          0
+        ],
+        "size": [
+          1.459,
+          0.292,
+          0.333
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.581,
+          4.713,
+          0
+        ],
+        "size": [
+          1.493,
+          0.154,
+          0.354
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.771,
+          4.539,
+          0
+        ],
+        "size": [
+          0.938,
+          0.043,
+          0.206
+        ],
+        "color": "#fffaee",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Vegas Neon Corner Light",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff4f8e",
+      "#22ebff",
+      "#243049"
+    ]
+  }
+}

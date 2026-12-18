@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e9ac1d7a-4091-4563-9530-880fa77fdf09",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Uferstein mit dunkler Wasserlinie und Moospolster",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:44:31.384Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:05.362Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:30.407Z",
-  "updatedAt": "2026-12-15T09:44:31.401Z"
+  "updatedAt": "2026-12-18T20:40:05.369Z"
 }

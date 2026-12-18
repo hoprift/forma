@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Poller mit Sockel und Kontrastring",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:41:30.317Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:20:59.352Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.537Z",
-  "updatedAt": "2026-12-15T07:41:30.383Z"
+  "updatedAt": "2026-12-18T20:21:01.550Z"
 }

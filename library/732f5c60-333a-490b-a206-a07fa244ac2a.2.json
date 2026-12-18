@@ -1,0 +1,125 @@
+{
+  "id": "732f5c60-333a-490b-a206-a07fa244ac2a",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "size": [
+          11.5,
+          13,
+          13.4
+        ],
+        "color": 0,
+        "finish": "rock"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          7.7,
+          0
+        ],
+        "size": [
+          11,
+          8,
+          12.3
+        ],
+        "color": 1,
+        "finish": "rock"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          10,
+          0
+        ],
+        "size": [
+          10,
+          4.95,
+          11.64
+        ],
+        "color": 2,
+        "finish": "rock"
+      },
+      {
+        "type": "sphere",
+        "roll": 0.27,
+        "at": [
+          -3.86,
+          3.6,
+          2
+        ],
+        "size": [
+          5.25,
+          8,
+          6.1
+        ],
+        "color": 0,
+        "finish": "rock"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -4.48,
+          6.64,
+          2
+        ],
+        "size": [
+          4.18,
+          2.74,
+          4.71
+        ],
+        "color": 2
+      },
+      {
+        "type": "sphere",
+        "roll": -0.27,
+        "at": [
+          3.86,
+          3.6,
+          2
+        ],
+        "size": [
+          5.25,
+          8,
+          6.1
+        ],
+        "color": 0
+      },
+      {
+        "type": "sphere",
+        "at": [
+          4.48,
+          6.64,
+          2
+        ],
+        "size": [
+          4.18,
+          2.74,
+          4.71
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Glacier Bypass Ridge",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#7ca1bb",
+      "#cfecfa",
+      "#ebfcff"
+    ]
+  }
+}

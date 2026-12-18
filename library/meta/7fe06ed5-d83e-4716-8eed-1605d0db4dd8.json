@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7fe06ed5-d83e-4716-8eed-1605d0db4dd8",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Schmale Säulenzypresse",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:38.620Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:07.708Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.788Z",
-  "updatedAt": "2026-12-15T00:18:38.658Z"
+  "updatedAt": "2026-12-18T20:40:07.714Z"
 }

@@ -1,0 +1,241 @@
+{
+  "id": "6078f14f-567e-408c-b6af-821510e0d030",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.5,
+          0
+        ],
+        "size": [
+          32,
+          15,
+          55
+        ],
+        "color": 1,
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          15,
+          0
+        ],
+        "size": [
+          33,
+          1,
+          56
+        ],
+        "color": 0,
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          10,
+          0
+        ],
+        "size": [
+          32.33,
+          5,
+          55.33
+        ],
+        "color": "#2f7ba3",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7,
+          0
+        ],
+        "size": [
+          32.5,
+          1,
+          55.54
+        ],
+        "color": 2,
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -14,
+          10,
+          0
+        ],
+        "size": [
+          0.35,
+          5,
+          55.55
+        ],
+        "color": "#f1f5f8"
+      },
+      {
+        "type": "box",
+        "repeat": 14,
+        "step": [
+          0,
+          0,
+          4
+        ],
+        "at": [
+          0,
+          10,
+          -26
+        ],
+        "size": [
+          32.61,
+          5,
+          0.34
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          -8,
+          3.26,
+          27.53
+        ],
+        "size": [
+          11,
+          6.52,
+          0.41
+        ],
+        "color": 0,
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0,
+          1,
+          0
+        ],
+        "at": [
+          -8,
+          0.55,
+          27.79
+        ],
+        "size": [
+          10,
+          0.21,
+          0.15
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "at": [
+          -8,
+          6.32,
+          28
+        ],
+        "size": [
+          12,
+          0.31,
+          2.36
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          8,
+          3.26,
+          27.53
+        ],
+        "size": [
+          11,
+          6.52,
+          0.41
+        ],
+        "color": 0,
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0,
+          1,
+          0
+        ],
+        "at": [
+          8,
+          0.55,
+          27.79
+        ],
+        "size": [
+          10,
+          0.21,
+          0.15
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "at": [
+          8,
+          6.32,
+          28
+        ],
+        "size": [
+          12,
+          0.31,
+          2.36
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          6.5,
+          0,
+          0
+        ],
+        "at": [
+          -13,
+          15.54,
+          0
+        ],
+        "size": [
+          4,
+          0.49,
+          50
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Factory Freight Terminal",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#14344d",
+      "#495970",
+      "#ffb02a"
+    ]
+  }
+}

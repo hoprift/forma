@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e95deb9b-6b2c-473a-85eb-7c0ad7371981",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Böschungsgruppe ohne Flussbett",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:23:27.833Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.502Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:16.855Z",
-  "updatedAt": "2026-12-15T07:23:27.904Z"
+  "updatedAt": "2026-12-18T20:40:15.509Z"
 }

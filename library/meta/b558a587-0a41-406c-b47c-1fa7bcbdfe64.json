@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "b558a587-0a41-406c-b47c-1fa7bcbdfe64",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Freistehendes Portal über der Pressenstraße.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:11:53.476Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:11.277Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:09.490Z",
-  "updatedAt": "2026-12-15T09:11:53.591Z"
+  "updatedAt": "2026-12-18T20:40:11.283Z"
 }

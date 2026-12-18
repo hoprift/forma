@@ -1,0 +1,582 @@
+{
+  "id": "711d4cf2-1e96-48c9-8eca-45d7794bb2fc",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.28,
+        "at": [
+          0,
+          3.8,
+          0
+        ],
+        "size": [
+          12,
+          7.6,
+          8.8
+        ],
+        "color": "#FFF1CA",
+        "name": "Mud brick facade",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.66,
+          0
+        ],
+        "size": [
+          12.08,
+          3.04,
+          8.88
+        ],
+        "color": "#149897",
+        "name": "Painted base"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.46,
+          0
+        ],
+        "size": [
+          12.3,
+          0.36,
+          9.03
+        ],
+        "color": "#FFBA30",
+        "name": "Coping"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.91,
+          0
+        ],
+        "size": [
+          11.98,
+          0.62,
+          8.78
+        ],
+        "color": "#FFF2C8",
+        "name": "Parapet"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -2.8,
+          7.92,
+          0
+        ],
+        "size": [
+          5.83,
+          5.75,
+          5.83
+        ],
+        "color": "#FFF1CA",
+        "name": "Dome"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          -2.8,
+          8.27,
+          0
+        ],
+        "size": [
+          5.96,
+          0.34,
+          5.96
+        ],
+        "color": "#149897",
+        "name": "Dome collar"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -2.8,
+          10.62,
+          0
+        ],
+        "size": [
+          0.42,
+          0.61,
+          0.42
+        ],
+        "color": "#FFBA30",
+        "name": "Finial"
+      },
+      {
+        "type": "box",
+        "at": [
+          4.1,
+          6.32,
+          -1.7
+        ],
+        "size": [
+          3.3,
+          5.75,
+          4.14
+        ],
+        "color": "#CB7742",
+        "name": "Stair tower"
+      },
+      {
+        "type": "box",
+        "at": [
+          4.1,
+          9.29,
+          -1.7
+        ],
+        "size": [
+          3.6,
+          0.32,
+          4.45
+        ],
+        "color": "#FFF1CA",
+        "name": "Roof edge"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0.57,
+          0,
+          0
+        ],
+        "at": [
+          3.23,
+          8.63,
+          0.39
+        ],
+        "size": [
+          0.34,
+          0.73,
+          0.11
+        ],
+        "color": "#215263",
+        "name": "Lattice"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.38,
+          -4.47
+        ],
+        "size": [
+          2.43,
+          4.14,
+          0.18
+        ],
+        "color": "#FFBA30",
+        "name": "Door frame"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          4.41,
+          -4.47
+        ],
+        "size": [
+          2.44,
+          0.2,
+          2.44
+        ],
+        "color": "#FFBA30",
+        "name": "Horseshoe arch"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.37,
+          -4.6041
+        ],
+        "size": [
+          1.94,
+          4.1,
+          0.19
+        ],
+        "color": "#215263",
+        "name": "Door"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          4.39,
+          -4.6041
+        ],
+        "size": [
+          1.95,
+          0.22,
+          1.95
+        ],
+        "color": "#215263",
+        "name": "Door top"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.54,
+          4.11,
+          -4.47
+        ],
+        "size": [
+          2.12,
+          2.47,
+          0.28
+        ],
+        "color": "#215263",
+        "name": "Shutters"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          0.4,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          3.54,
+          3.26,
+          -4.6488
+        ],
+        "size": [
+          1.88,
+          0.18,
+          0.1
+        ],
+        "color": "#157CC9",
+        "name": "Slats"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.54,
+          2.81,
+          -4.47
+        ],
+        "size": [
+          2.42,
+          0.27,
+          0.68
+        ],
+        "color": "#D34938",
+        "name": "Sills"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          1.25,
+          0,
+          0
+        ],
+        "roll": 0.785,
+        "at": [
+          -5,
+          6.49,
+          -4.47
+        ],
+        "size": [
+          0.76,
+          0.76,
+          0.14
+        ],
+        "color": "#B95D3B",
+        "name": "Lozenges"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          1.25,
+          0,
+          0
+        ],
+        "roll": 0.785,
+        "at": [
+          -5,
+          6.49,
+          -4.5594
+        ],
+        "size": [
+          0.39,
+          0.39,
+          0.1
+        ],
+        "color": "#FFBA30",
+        "name": "Inset"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.38,
+          4.47
+        ],
+        "size": [
+          2.43,
+          4.14,
+          0.18
+        ],
+        "color": "#FFBA30",
+        "name": "Door frame"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          4.41,
+          4.47
+        ],
+        "size": [
+          2.44,
+          0.2,
+          2.44
+        ],
+        "color": "#FFBA30",
+        "name": "Horseshoe arch"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.37,
+          4.6041
+        ],
+        "size": [
+          1.94,
+          4.1,
+          0.19
+        ],
+        "color": "#215263",
+        "name": "Door"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          4.39,
+          4.6041
+        ],
+        "size": [
+          1.95,
+          0.22,
+          1.95
+        ],
+        "color": "#215263",
+        "name": "Door top"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.54,
+          4.11,
+          4.47
+        ],
+        "size": [
+          2.12,
+          2.47,
+          0.28
+        ],
+        "color": "#215263",
+        "name": "Shutters"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          0.4,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          3.54,
+          3.26,
+          4.6488
+        ],
+        "size": [
+          1.88,
+          0.18,
+          0.1
+        ],
+        "color": "#157CC9",
+        "name": "Slats"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          3.54,
+          2.81,
+          4.47
+        ],
+        "size": [
+          2.42,
+          0.27,
+          0.68
+        ],
+        "color": "#D34938",
+        "name": "Sills"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          1.25,
+          0,
+          0
+        ],
+        "roll": 0.785,
+        "at": [
+          -5,
+          6.49,
+          4.47
+        ],
+        "size": [
+          0.76,
+          0.76,
+          0.14
+        ],
+        "color": "#B95D3B",
+        "name": "Lozenges"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          1.25,
+          0,
+          0
+        ],
+        "roll": 0.785,
+        "at": [
+          -5,
+          6.49,
+          4.5594
+        ],
+        "size": [
+          0.39,
+          0.39,
+          0.1
+        ],
+        "color": "#FFBA30",
+        "name": "Inset"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          2.46
+        ],
+        "at": [
+          -6.06,
+          4,
+          -2.46
+        ],
+        "size": [
+          0.18,
+          2,
+          1.63
+        ],
+        "color": "#215263",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          2.46
+        ],
+        "at": [
+          -6.06,
+          5.2,
+          -2.46
+        ],
+        "size": [
+          0.91,
+          0.24,
+          2.08
+        ],
+        "color": "#D34938",
+        "name": "Side awning"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          2.46
+        ],
+        "at": [
+          6.06,
+          4,
+          -2.46
+        ],
+        "size": [
+          0.18,
+          2,
+          1.63
+        ],
+        "color": "#215263",
+        "name": "Side windows"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0,
+          2.46
+        ],
+        "at": [
+          6.06,
+          5.2,
+          -2.46
+        ],
+        "size": [
+          0.91,
+          0.24,
+          2.08
+        ],
+        "color": "#D34938",
+        "name": "Side awning"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Nubian House",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#E1AD68",
+      "#F5CE8B",
+      "#BA7541"
+    ]
+  }
+}

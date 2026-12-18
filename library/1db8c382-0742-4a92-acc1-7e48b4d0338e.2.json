@@ -1,0 +1,147 @@
+{
+  "id": "1db8c382-0742-4a92-acc1-7e48b4d0338e",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -4,
+          3.5,
+          0
+        ],
+        "size": [
+          0.62,
+          7,
+          0.68
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4,
+          2.07,
+          0
+        ],
+        "size": [
+          0.73,
+          1.52,
+          0.79
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.05,
+          0
+        ],
+        "size": [
+          8.45,
+          0.56,
+          1.2
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          6.7,
+          0
+        ],
+        "size": [
+          7.45,
+          0.15,
+          0.65
+        ],
+        "color": "#87fbff",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          4,
+          7,
+          0
+        ],
+        "size": [
+          0.42,
+          0.68,
+          1.26
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4,
+          0.589,
+          0
+        ],
+        "size": [
+          1.247,
+          1.178,
+          1.341
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.85718,
+        "at": [
+          -3.05,
+          5.941,
+          0
+        ],
+        "size": [
+          2.78043,
+          0.22,
+          0.517
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.414,
+          0
+        ],
+        "at": [
+          -4,
+          1.573,
+          0
+        ],
+        "size": [
+          0.754,
+          0.182,
+          0.824
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Port Inspection Arm",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#869ba5",
+      "#ffb02a",
+      "#243049"
+    ]
+  }
+}

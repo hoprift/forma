@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d93cfe0f-4c23-4bd0-a694-ca13c6d4ffc3",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "28-m-Besuchersteg mit acht weiß abgesetzten Pfosten.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:11:18.212Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.522Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:03.740Z",
-  "updatedAt": "2026-12-15T09:11:18.337Z"
+  "updatedAt": "2026-12-18T20:40:12.529Z"
 }

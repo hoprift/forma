@@ -1,0 +1,103 @@
+{
+  "id": "cb4a6c84-9f1d-438d-baa7-c8aee3b21252",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.54,
+          0
+        ],
+        "size": [
+          3.6,
+          1.08,
+          24
+        ],
+        "color": "#BA7541",
+        "name": "Spine"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.22,
+          0
+        ],
+        "size": [
+          5.3,
+          0.55,
+          24
+        ],
+        "color": "#F5CE8B",
+        "name": "Deck"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.52,
+          1.62,
+          0
+        ],
+        "size": [
+          0.25,
+          0.4,
+          24
+        ],
+        "color": "#149897",
+        "name": "Lip"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.86,
+          1.59,
+          0
+        ],
+        "size": [
+          0.17,
+          0.2,
+          24
+        ],
+        "color": "#152C43",
+        "name": "Rail"
+      },
+      {
+        "type": "box",
+        "repeat": 24,
+        "step": [
+          0,
+          0,
+          1
+        ],
+        "at": [
+          0,
+          1.52,
+          -11.5
+        ],
+        "size": [
+          2.72,
+          0.1,
+          0.36
+        ],
+        "color": "#724535",
+        "name": "Ties"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Viaduct",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#E1AD68",
+      "#F5CE8B",
+      "#BA7541"
+    ]
+  }
+}

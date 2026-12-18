@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a0217195-7d9e-4aba-92ad-fa5a9ed2ffdc",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Radachse lokal Z, statische Schaufeln.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:50:33.587Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:09.091Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:58.435Z",
-  "updatedAt": "2026-12-15T08:50:33.707Z"
+  "updatedAt": "2026-12-18T20:40:09.099Z"
 }

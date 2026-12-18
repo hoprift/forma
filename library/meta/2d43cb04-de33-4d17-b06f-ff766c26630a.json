@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2d43cb04-de33-4d17-b06f-ff766c26630a",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Eckhotel mit goldener Spitze und doppeltem Lichtband",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:18.690Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:08.766Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:54.276Z",
-  "updatedAt": "2026-12-15T08:35:18.787Z"
+  "updatedAt": "2026-12-18T20:40:08.774Z"
 }

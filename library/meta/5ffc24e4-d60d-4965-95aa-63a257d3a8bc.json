@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "5ffc24e4-d60d-4965-95aa-63a257d3a8bc",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein Klappflügel in Fahrposition",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:50:49.699Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:00.672Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:40.078Z",
-  "updatedAt": "2026-12-15T07:50:49.771Z"
+  "updatedAt": "2026-12-18T20:40:00.677Z"
 }

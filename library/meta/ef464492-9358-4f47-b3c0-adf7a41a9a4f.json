@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ef464492-9358-4f47-b3c0-adf7a41a9a4f",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelturm mit Uhr auf drei Uhr",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:29.127Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:38.772Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:12.181Z",
-  "updatedAt": "2026-12-15T07:32:29.184Z"
+  "updatedAt": "2026-12-18T20:58:38.782Z"
 }

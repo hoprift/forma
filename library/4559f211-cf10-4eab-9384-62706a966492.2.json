@@ -1,0 +1,88 @@
+{
+  "id": "4559f211-cf10-4eab-9384-62706a966492",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.75,
+          0
+        ],
+        "size": [
+          1.75,
+          19.5,
+          2
+        ],
+        "color": 2,
+        "name": "Pier",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          18.75,
+          0
+        ],
+        "size": [
+          3.6,
+          1.4,
+          2.4
+        ],
+        "color": 1,
+        "name": "Cap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          18,
+          0
+        ],
+        "size": [
+          1.94,
+          0.37,
+          2.15
+        ],
+        "color": 0,
+        "name": "Collar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.68,
+        "at": [
+          1.08,
+          17.92,
+          0
+        ],
+        "size": [
+          0.44,
+          1.66,
+          1.6
+        ],
+        "color": 1,
+        "name": "Brace",
+        "finish": "chamfer"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Skytrain Pier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ff336e",
+      "#fff7eb",
+      "#8d82a1"
+    ]
+  }
+}

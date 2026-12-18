@@ -1,0 +1,290 @@
+{
+  "id": "de6f3c96-3972-4e3c-b91d-e3b0dafce81b",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          20
+        ],
+        "at": [
+          -11.3,
+          8.5,
+          -10
+        ],
+        "size": [
+          0.994,
+          17,
+          0.994
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          20
+        ],
+        "at": [
+          11.3,
+          8.5,
+          -10
+        ],
+        "size": [
+          0.994,
+          17,
+          0.994
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          20,
+          0
+        ],
+        "size": [
+          32,
+          8,
+          21
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          16,
+          0
+        ],
+        "size": [
+          32.4,
+          0.48,
+          21.4
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          18,
+          0
+        ],
+        "size": [
+          32.4,
+          0.48,
+          21.4
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          21,
+          0
+        ],
+        "size": [
+          32.4,
+          0.48,
+          21.4
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          24,
+          0
+        ],
+        "size": [
+          32.4,
+          0.48,
+          21.4
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.8663,
+        "at": [
+          -8.55,
+          13,
+          10
+        ],
+        "size": [
+          7.87464,
+          0.55,
+          0.63
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          20
+        ],
+        "at": [
+          -10.76,
+          8,
+          -10
+        ],
+        "size": [
+          0.16,
+          16,
+          1.02
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          20
+        ],
+        "at": [
+          -11.3,
+          0.646,
+          -10
+        ],
+        "size": [
+          1.772,
+          1.292,
+          1.781
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          3.5,
+          0,
+          0
+        ],
+        "at": [
+          -14,
+          19.52,
+          -10.56
+        ],
+        "size": [
+          2.65,
+          2.17,
+          0.182
+        ],
+        "color": "#2f7ba3"
+      },
+      {
+        "type": "box",
+        "roll": 2.27529,
+        "at": [
+          8.55,
+          13,
+          10
+        ],
+        "size": [
+          7.87464,
+          0.55,
+          0.63
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          20
+        ],
+        "at": [
+          10.76,
+          8,
+          -10
+        ],
+        "size": [
+          0.16,
+          16,
+          1.02
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          20
+        ],
+        "at": [
+          11.3,
+          0.646,
+          -10
+        ],
+        "size": [
+          1.772,
+          1.292,
+          1.781
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          3.5,
+          0,
+          0
+        ],
+        "at": [
+          -14,
+          19.52,
+          10.56
+        ],
+        "size": [
+          2.65,
+          2.17,
+          0.182
+        ],
+        "color": "#2f7ba3"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Dubai Sky Lobby",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fff2d6",
+      "#ffb63d",
+      "#24425e"
+    ]
+  }
+}

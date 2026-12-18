@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ca5b6fe7-be40-425b-b930-78b3efc1a564",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Rankgerüst mit Trauben",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:41:31.378Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:21:53.305Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.730Z",
-  "updatedAt": "2026-12-15T07:41:31.444Z"
+  "updatedAt": "2026-12-18T20:21:54.237Z"
 }

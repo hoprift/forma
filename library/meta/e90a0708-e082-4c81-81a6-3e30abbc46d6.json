@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e90a0708-e082-4c81-81a6-3e30abbc46d6",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Stehendes Fass mit zwei Eisenreifen und Spund",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:50:12.446Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:07.645Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:54.814Z",
-  "updatedAt": "2026-12-15T08:50:12.578Z"
+  "updatedAt": "2026-12-18T20:40:07.653Z"
 }

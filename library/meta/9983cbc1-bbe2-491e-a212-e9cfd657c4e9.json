@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9983cbc1-bbe2-491e-a212-e9cfd657c4e9",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Modul mit Verbindungsträgern bis zum Dach.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:50:47.665Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:35.109Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:50:00.889Z",
-  "updatedAt": "2026-12-15T08:50:47.774Z"
+  "updatedAt": "2026-12-18T20:58:35.120Z"
 }

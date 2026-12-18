@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "bd960564-cb07-4167-843c-27ca19804068",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Steinpfeiler mit zweistufigem Auflager",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:39.728Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.890Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:58.394Z",
-  "updatedAt": "2026-12-15T08:35:39.824Z"
+  "updatedAt": "2026-12-18T20:40:12.897Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "65522fcf-c733-4435-b170-85ad38c0ce9a",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fassadentafel mit Holzrahmen und ausgeschriebener Beschriftung.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:44:08.160Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.295Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:26.106Z",
-  "updatedAt": "2026-12-15T09:44:08.341Z"
+  "updatedAt": "2026-12-18T20:40:12.304Z"
 }

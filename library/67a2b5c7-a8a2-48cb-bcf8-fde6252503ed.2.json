@@ -1,0 +1,195 @@
+{
+  "id": "67a2b5c7-a8a2-48cb-bcf8-fde6252503ed",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.34,
+          0
+        ],
+        "size": [
+          18,
+          0.34,
+          0.31
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.55,
+          0
+        ],
+        "size": [
+          18,
+          0.1,
+          0.51
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.18,
+          0
+        ],
+        "size": [
+          18,
+          0.1,
+          0.55
+        ],
+        "color": "#10151d"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4,
+          0.115,
+          0
+        ],
+        "size": [
+          5.22,
+          0.16,
+          0.51
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4,
+          0.046,
+          0
+        ],
+        "size": [
+          5,
+          0.092,
+          0.38
+        ],
+        "color": "#ebfcff",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -8.65,
+          0.33,
+          0
+        ],
+        "size": [
+          0.55,
+          0.59,
+          0.63
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0.3,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -8.8,
+          0.32,
+          0.32
+        ],
+        "size": [
+          0.11,
+          0.0418,
+          0.11
+        ],
+        "color": "#cfdbd8"
+      },
+      {
+        "type": "box",
+        "at": [
+          4,
+          0.115,
+          0
+        ],
+        "size": [
+          5.22,
+          0.16,
+          0.51
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          4,
+          0.046,
+          0
+        ],
+        "size": [
+          5,
+          0.092,
+          0.38
+        ],
+        "color": "#ebfcff",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          8.65,
+          0.33,
+          0
+        ],
+        "size": [
+          0.55,
+          0.59,
+          0.63
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0.3,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          8.5,
+          0.32,
+          0.32
+        ],
+        "size": [
+          0.11,
+          0.0418,
+          0.11
+        ],
+        "color": "#cfdbd8"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Pit Light Truss",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#d40532",
+      "#323f51",
+      "#9facbb"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a0a78aa1-2900-4f58-b698-8a967b73e932",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-22",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Drei zylindrische Decksbehälter als zusammengehörige Gruppe.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T10:10:17.867Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:37.303Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:09:37.404Z",
-  "updatedAt": "2026-12-15T10:10:17.978Z"
+  "updatedAt": "2026-12-18T20:58:37.313Z"
 }

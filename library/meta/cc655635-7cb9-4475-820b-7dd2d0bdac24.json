@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "cc655635-7cb9-4475-820b-7dd2d0bdac24",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Laufschienen gekürzt",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:23:25.186Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:03.764Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:16.212Z",
-  "updatedAt": "2026-12-15T07:23:25.240Z"
+  "updatedAt": "2026-12-18T20:40:03.770Z"
 }

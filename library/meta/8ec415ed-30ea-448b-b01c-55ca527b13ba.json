@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8ec415ed-30ea-448b-b01c-55ca527b13ba",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Auslage mit drei Warenschalen ohne Zeltdach.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T10:21:18.061Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:35.297Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:08.808Z",
-  "updatedAt": "2026-12-15T10:21:18.209Z"
+  "updatedAt": "2026-12-18T20:58:35.308Z"
 }

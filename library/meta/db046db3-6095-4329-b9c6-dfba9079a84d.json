@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "db046db3-6095-4329-b9c6-dfba9079a84d",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Beweglicher Ring in Nullstellung",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:21.316Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:09.953Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:10.643Z",
-  "updatedAt": "2026-12-15T07:32:21.400Z"
+  "updatedAt": "2026-12-18T20:40:09.960Z"
 }

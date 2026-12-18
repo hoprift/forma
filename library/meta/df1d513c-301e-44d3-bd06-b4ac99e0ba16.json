@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "df1d513c-301e-44d3-bd06-b4ac99e0ba16",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Eckstück mit vertikalem Anschluss",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:27.211Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:05.709Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.771Z",
-  "updatedAt": "2026-12-15T07:32:27.275Z"
+  "updatedAt": "2026-12-18T20:40:05.715Z"
 }

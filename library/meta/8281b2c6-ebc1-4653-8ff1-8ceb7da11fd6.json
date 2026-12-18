@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8281b2c6-ebc1-4653-8ff1-8ceb7da11fd6",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Offener Bogen ohne Glashaut",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:23.312Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:09.887Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.050Z",
-  "updatedAt": "2026-12-15T07:32:23.368Z"
+  "updatedAt": "2026-12-18T20:40:09.895Z"
 }

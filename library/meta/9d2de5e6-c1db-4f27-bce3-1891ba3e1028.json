@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9d2de5e6-c1db-4f27-bce3-1891ba3e1028",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zurückgesetzte Glasfront mit geometrischem Farbband",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:51:10.477Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:13.225Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:42.911Z",
-  "updatedAt": "2026-12-15T07:51:10.547Z"
+  "updatedAt": "2026-12-18T20:40:13.231Z"
 }

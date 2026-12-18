@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d63fde5e-9e71-46e8-aa69-4e59fbf7302b",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Offenes Obergeschoss mit Seilführung",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:50:07.917Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:36.428Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:54.281Z",
-  "updatedAt": "2026-12-15T08:50:08.087Z"
+  "updatedAt": "2026-12-18T20:58:36.438Z"
 }

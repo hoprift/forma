@@ -1,0 +1,166 @@
+{
+  "id": "100071be-817e-4e09-8cdb-e4398d51ec2d",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          10,
+          0
+        ],
+        "size": [
+          27,
+          20,
+          27
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          17,
+          0
+        ],
+        "size": [
+          27.3,
+          1.65,
+          27.3
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.52,
+          0
+        ],
+        "size": [
+          27.84,
+          1.04,
+          27.84
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          19.71,
+          0
+        ],
+        "size": [
+          27.32,
+          0.56,
+          27.32
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          21.64,
+          0
+        ],
+        "size": [
+          2,
+          2.79,
+          2
+        ],
+        "color": "#243049",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          23,
+          0
+        ],
+        "size": [
+          2.57,
+          0.57,
+          2.57
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          21,
+          0
+        ],
+        "size": [
+          27,
+          3,
+          27
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          1.764,
+          0,
+          0
+        ],
+        "at": [
+          -0.882,
+          10.593,
+          13.612
+        ],
+        "size": [
+          0.229,
+          21.186,
+          0.782
+        ],
+        "color": "#243049",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 21,
+        "step": [
+          0,
+          0.995,
+          0
+        ],
+        "at": [
+          0,
+          0.687,
+          13.956
+        ],
+        "size": [
+          1.917,
+          0.186,
+          0.182
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Dock Tank Farm",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fffaee",
+      "#f4432b",
+      "#869ba5"
+    ]
+  }
+}

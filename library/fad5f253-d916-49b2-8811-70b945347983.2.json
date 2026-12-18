@@ -1,0 +1,194 @@
+{
+  "id": "fad5f253-d916-49b2-8811-70b945347983",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.5,
+          0
+        ],
+        "size": [
+          7.63,
+          3,
+          7.63
+        ],
+        "yaw": 0.24,
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.558,
+          0
+        ],
+        "size": [
+          7.772,
+          0.363,
+          7.772
+        ],
+        "yaw": 0.24,
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.12,
+          4.089,
+          0
+        ],
+        "size": [
+          6.51,
+          2.24,
+          6.51
+        ],
+        "yaw": 0.65424,
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.12,
+          3.38564,
+          0
+        ],
+        "size": [
+          6.652,
+          0.27104,
+          6.652
+        ],
+        "yaw": 0.65424,
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.287,
+          6.377,
+          0
+        ],
+        "size": [
+          5.379,
+          2.372,
+          5.379
+        ],
+        "yaw": 1.02032,
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.287,
+          5.63219,
+          0
+        ],
+        "size": [
+          5.521,
+          0.28701,
+          5.521
+        ],
+        "yaw": 1.02032,
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.103,
+          8.646,
+          0
+        ],
+        "size": [
+          4.39,
+          2.209,
+          4.39
+        ],
+        "yaw": 1.38336,
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.103,
+          7.95237,
+          0
+        ],
+        "size": [
+          4.532,
+          0.26729,
+          4.532
+        ],
+        "yaw": 1.38336,
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.118,
+          10.278,
+          0
+        ],
+        "size": [
+          5.362,
+          1.176,
+          5.362
+        ],
+        "yaw": 1.64448,
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0.118,
+          9.90874,
+          0
+        ],
+        "size": [
+          5.504,
+          0.1423,
+          5.504
+        ],
+        "yaw": 1.64448,
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.141,
+          10.755,
+          -0.16
+        ],
+        "size": [
+          4.994,
+          1.616,
+          5.064
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Mesa Sandstone Hoodoo",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#a8432e",
+      "#df7e4e",
+      "#eba066"
+    ]
+  }
+}

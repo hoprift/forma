@@ -5,6 +5,7 @@ import { palm, broadleaf, fir } from "./vegetation.js"
 import { type Asset, preset, schema, workload } from "./catalog"
 import { needsKernel, isKernelType, evaluatePart, resolveConstraints, consumedTargets, groupChainMatrix, hasTransform } from "./src/geometry/stack"
 import { toGeometry } from "./src/geometry/mesh"
+import { bakeTint, profileGeometry } from "./src/geometry/finish"
 const tau = Math.PI * 2
 export const recipes = new WeakMap<T.Mesh, Asset>()
 /** Triangle range of one editable part inside the merged geometry. Base generator geometry uses part "base". */
@@ -420,6 +421,7 @@ export function build(input: Asset, low: boolean | number = false, original = fa
             // A kernel-only part without geometry is skipped; legacy primitives fall back to their plain shape.
             if (!kernelGeo && isKernelType(part.type)) continue
         }
+        if (!kernelGeo && !part.snapshot && part.finish) kernelGeo = profileGeometry(part)
         const parentNode = groupNode(part.group)
         for (let j = 0; j < count; j++)
             for (const sign of part.mirror ? [1, -1] : [1]) {
@@ -541,7 +543,8 @@ export function build(input: Asset, low: boolean | number = false, original = fa
         else if (tris) shapes.push(start)
         for (const v of geo.attributes.position.array) positions.push(v)
         for (const v of geo.attributes.normal.array) normals.push(v)
-        if (c) for (let i = 0; i < geo.attributes.position.count; i++) colors.push(c.r, c.g, c.b)
+        if (c && a.bakedLight && a.parts) bakeTint(geo, c, a.bakedLight, colors)
+        else if (c) for (let i = 0; i < geo.attributes.position.count; i++) colors.push(c.r, c.g, c.b)
         else for (const v of geo.attributes.color.array) colors.push(v)
         raw.dispose()
         geo.dispose()

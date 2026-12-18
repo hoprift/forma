@@ -9,8 +9,27 @@ export function dispose(m: Model) {
     m.geometry.dispose()
     m.material.dispose()
 }
-export function level(base: Model, lod: number) {
+export function level(base: Model, lod: number): Model {
     const recipe = recipes.get(base)
+    if (lod > 0 && recipe && (recipe.distanceModel || recipe.bakedLight)) {
+        // Strip profiles on the actual part subset. Animated exports can contain
+        // just one joint, which must keep its own frame at every distance.
+        const source = build(recipe.distanceModel ?? {
+            ...recipe,
+            bakedLight: undefined,
+            parts: recipe.parts?.map(({ finish: _finish, ...part }) => part),
+        })
+        try {
+            const result = level(source, lod)
+            // Simplification can collapse the lowest vertices of the distance model.
+            const floor = result.geometry.boundingBox!.min.y
+            if (floor) result.geometry.translate(0, -floor, 0)
+            result.name = base.name + " LOD " + lod
+            return result
+        } finally {
+            dispose(source)
+        }
+    }
     if (recipe?.kind === "stall" && !recipe.edits?.length && !recipe.parts) {
         const model = build(recipe, lod)
         model.name = base.name + " LOD " + lod
@@ -23,7 +42,8 @@ export function level(base: Model, lod: number) {
     // Weld by position for simplification, then transfer each face's original palette.
     const ratio = lod === 1 ? 0.54 : 0.22
     const target = Math.max(12, Math.floor((remap.length * ratio) / 3) * 3)
-    const [indices] = simplify.simplify(remap, p, 3, target, lod === 1 ? 0.038 : 0.1, ["Sparse"])
+    const maxError = Math.min(recipe?.lodError ?? 0.1, lod === 1 ? 0.038 : 0.1)
+    const [indices] = simplify.simplify(remap, p, 3, target, maxError, ["Sparse"])
     if (!indices.length) return new T.Mesh(src.clone(), base.material.clone())
     const geo = new T.BufferGeometry(),
         pos = new Float32Array(indices.length * 3),

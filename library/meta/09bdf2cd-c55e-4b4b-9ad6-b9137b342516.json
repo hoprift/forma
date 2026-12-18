@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "09bdf2cd-c55e-4b4b-9ad6-b9137b342516",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelstütze mit Rohrauflage",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:27.555Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:05.745Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.843Z",
-  "updatedAt": "2026-12-15T07:32:27.618Z"
+  "updatedAt": "2026-12-18T20:40:05.750Z"
 }

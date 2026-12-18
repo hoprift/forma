@@ -1,0 +1,979 @@
+{
+  "id": "e2338573-617e-4430-961f-7c0944d38b9f",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.43,
+          0
+        ],
+        "size": [
+          0.94,
+          1.04,
+          2.1
+        ],
+        "color": 0,
+        "name": "Torso",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0.13,
+        "roll": 0,
+        "at": [
+          0,
+          1.83,
+          -0.12
+        ],
+        "size": [
+          0.77,
+          0.94,
+          1.28
+        ],
+        "color": 0,
+        "name": "Hump",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.51,
+          -0.66
+        ],
+        "size": [
+          0.82,
+          0.81,
+          0.94
+        ],
+        "color": 0,
+        "name": "Croup",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.44,
+          0.68
+        ],
+        "size": [
+          0.79,
+          0.93,
+          0.88
+        ],
+        "color": 0,
+        "name": "Shoulder",
+        "finish": "round"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.181,
+        "path": [
+          [
+            0,
+            1.4,
+            0.74
+          ],
+          [
+            0,
+            1.45,
+            1.1
+          ],
+          [
+            0,
+            1.68,
+            1.35
+          ],
+          [
+            0,
+            2.07,
+            1.42
+          ],
+          [
+            0,
+            2.33,
+            1.49
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Neck"
+      },
+      {
+        "type": "sphere",
+        "pitch": -0.4,
+        "roll": 0,
+        "at": [
+          0,
+          1.5,
+          1.06
+        ],
+        "size": [
+          0.47,
+          0.47,
+          0.77
+        ],
+        "color": 0,
+        "name": "Throat",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          2.36,
+          1.53
+        ],
+        "size": [
+          0.44,
+          0.44,
+          0.6
+        ],
+        "color": 0,
+        "name": "Head",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0.16,
+        "roll": 0,
+        "at": [
+          0,
+          2.29,
+          1.81
+        ],
+        "size": [
+          0.36,
+          0.27,
+          0.39
+        ],
+        "color": "#ffe0a5",
+        "name": "Muzzle",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          2.215,
+          1.8
+        ],
+        "size": [
+          0.31,
+          0.18,
+          0.34
+        ],
+        "color": "#80452c",
+        "name": "Chin",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0.18,
+        "roll": 0,
+        "at": [
+          0,
+          2.315,
+          1.717
+        ],
+        "size": [
+          0.395,
+          0.35,
+          0.08
+        ],
+        "color": 1,
+        "name": "Halter",
+        "finish": "round"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.034,
+        "path": [
+          [
+            0,
+            1.66,
+            -1.03
+          ],
+          [
+            0,
+            1.32,
+            -1.2
+          ],
+          [
+            0.09,
+            1,
+            -1.24
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": "#80452c",
+        "name": "Tail"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.1,
+          0.94,
+          -1.24
+        ],
+        "size": [
+          0.14,
+          0.28,
+          0.14
+        ],
+        "color": "#80452c",
+        "name": "Tail brush",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.24,
+          1.21,
+          -0.75
+        ],
+        "size": [
+          0.36,
+          0.76,
+          0.44
+        ],
+        "color": 0,
+        "name": "Haunch",
+        "finish": "round"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.078,
+        "path": [
+          [
+            -0.24,
+            1.26,
+            -0.75
+          ],
+          [
+            -0.24,
+            0.62,
+            -0.88
+          ],
+          [
+            -0.24,
+            0.12,
+            -0.75
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Shank"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.24,
+          0.62,
+          -0.88
+        ],
+        "size": [
+          0.2,
+          0.22,
+          0.21
+        ],
+        "color": 0,
+        "name": "Knee",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.24,
+          0.088,
+          -0.702
+        ],
+        "size": [
+          0.238,
+          0.2,
+          0.324
+        ],
+        "color": "#80452c",
+        "name": "Foot",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.24,
+          1.21,
+          0.5900000000000001
+        ],
+        "size": [
+          0.36,
+          0.76,
+          0.44
+        ],
+        "color": 0,
+        "name": "Haunch",
+        "finish": "round"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.078,
+        "path": [
+          [
+            -0.24,
+            1.26,
+            0.5900000000000001
+          ],
+          [
+            -0.24,
+            0.62,
+            0.6000000000000001
+          ],
+          [
+            -0.24,
+            0.12,
+            0.5900000000000001
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Shank"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.24,
+          0.62,
+          0.6000000000000001
+        ],
+        "size": [
+          0.2,
+          0.22,
+          0.21
+        ],
+        "color": 0,
+        "name": "Knee",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.24,
+          0.088,
+          0.6380000000000001
+        ],
+        "size": [
+          0.238,
+          0.2,
+          0.324
+        ],
+        "color": "#80452c",
+        "name": "Foot",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.24,
+          1.21,
+          -0.5900000000000001
+        ],
+        "size": [
+          0.36,
+          0.76,
+          0.44
+        ],
+        "color": 0,
+        "name": "Haunch",
+        "finish": "round"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.078,
+        "path": [
+          [
+            0.24,
+            1.26,
+            -0.5900000000000001
+          ],
+          [
+            0.24,
+            0.62,
+            -0.7200000000000001
+          ],
+          [
+            0.24,
+            0.12,
+            -0.5900000000000001
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Shank"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.24,
+          0.62,
+          -0.7200000000000001
+        ],
+        "size": [
+          0.2,
+          0.22,
+          0.21
+        ],
+        "color": 0,
+        "name": "Knee",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.24,
+          0.088,
+          -0.542
+        ],
+        "size": [
+          0.238,
+          0.2,
+          0.324
+        ],
+        "color": "#80452c",
+        "name": "Foot",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.24,
+          1.21,
+          0.75
+        ],
+        "size": [
+          0.36,
+          0.76,
+          0.44
+        ],
+        "color": 0,
+        "name": "Haunch",
+        "finish": "round"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.078,
+        "path": [
+          [
+            0.24,
+            1.26,
+            0.75
+          ],
+          [
+            0.24,
+            0.62,
+            0.76
+          ],
+          [
+            0.24,
+            0.12,
+            0.75
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Shank"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.24,
+          0.62,
+          0.76
+        ],
+        "size": [
+          0.2,
+          0.22,
+          0.21
+        ],
+        "color": 0,
+        "name": "Knee",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.24,
+          0.088,
+          0.798
+        ],
+        "size": [
+          0.238,
+          0.2,
+          0.324
+        ],
+        "color": "#80452c",
+        "name": "Foot",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": -0.41,
+        "roll": -0.44,
+        "at": [
+          0.145,
+          2.55,
+          1.425
+        ],
+        "size": [
+          0.115,
+          0.249,
+          0.14
+        ],
+        "color": 0,
+        "name": "Ear",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.185,
+          2.404,
+          1.595
+        ],
+        "size": [
+          0.072,
+          0.09,
+          0.078
+        ],
+        "color": "#241e2d",
+        "name": "Eye",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.09,
+          2.33,
+          1.94
+        ],
+        "size": [
+          0.037,
+          0.04,
+          0.05
+        ],
+        "color": "#80452c",
+        "name": "Nostril"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.017,
+        "path": [
+          [
+            0.16,
+            2.29,
+            1.75
+          ],
+          [
+            0.215,
+            2.265,
+            1.5
+          ],
+          [
+            0.13,
+            2.47,
+            1.33
+          ]
+        ],
+        "mirror": true,
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 1,
+        "name": "Bridle"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.21,
+          2.24,
+          1.52
+        ],
+        "size": [
+          0.072,
+          0.088,
+          0.072
+        ],
+        "color": "#ffc242",
+        "name": "Bell"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0.22,
+        "at": [
+          0.405,
+          1.65,
+          -0.08
+        ],
+        "size": [
+          0.095,
+          0.7,
+          1.04
+        ],
+        "color": 1,
+        "name": "Saddle cloth",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0.22,
+        "at": [
+          0.506,
+          1.385,
+          -0.08
+        ],
+        "size": [
+          0.045,
+          0.082,
+          1.045
+        ],
+        "color": 2,
+        "name": "Woven border",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.785,
+        "roll": 0.22,
+        "at": [
+          0.477,
+          1.607,
+          -0.46
+        ],
+        "size": [
+          0.035,
+          0.13,
+          0.13
+        ],
+        "color": "#ffe0a5",
+        "name": "Diamond",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.498,
+          1.27,
+          -0.528
+        ],
+        "size": [
+          0.067,
+          0.14,
+          0.074
+        ],
+        "color": 1,
+        "name": "Tassel",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.785,
+        "roll": 0.22,
+        "at": [
+          0.477,
+          1.607,
+          -0.27
+        ],
+        "size": [
+          0.035,
+          0.13,
+          0.13
+        ],
+        "color": "#ffc242",
+        "name": "Diamond",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.498,
+          1.27,
+          -0.304
+        ],
+        "size": [
+          0.067,
+          0.14,
+          0.074
+        ],
+        "color": "#ffc242",
+        "name": "Tassel",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.785,
+        "roll": 0.22,
+        "at": [
+          0.477,
+          1.607,
+          -0.08
+        ],
+        "size": [
+          0.035,
+          0.13,
+          0.13
+        ],
+        "color": "#ffe0a5",
+        "name": "Diamond",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.498,
+          1.27,
+          -0.08
+        ],
+        "size": [
+          0.067,
+          0.14,
+          0.074
+        ],
+        "color": 1,
+        "name": "Tassel",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.785,
+        "roll": 0.22,
+        "at": [
+          0.477,
+          1.607,
+          0.11
+        ],
+        "size": [
+          0.035,
+          0.13,
+          0.13
+        ],
+        "color": "#ffc242",
+        "name": "Diamond",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.498,
+          1.27,
+          0.14400000000000002
+        ],
+        "size": [
+          0.067,
+          0.14,
+          0.074
+        ],
+        "color": "#ffc242",
+        "name": "Tassel",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "pitch": 0.785,
+        "roll": 0.22,
+        "at": [
+          0.477,
+          1.607,
+          0.3
+        ],
+        "size": [
+          0.035,
+          0.13,
+          0.13
+        ],
+        "color": "#ffe0a5",
+        "name": "Diamond",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.498,
+          1.27,
+          0.368
+        ],
+        "size": [
+          0.067,
+          0.14,
+          0.074
+        ],
+        "color": 1,
+        "name": "Tassel",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          2,
+          -0.08
+        ],
+        "size": [
+          0.97,
+          0.78,
+          1.21
+        ],
+        "color": 1,
+        "name": "Saddle",
+        "finish": "round"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Dromedary",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#d78b45",
+      "#c81d35",
+      "#018794"
+    ]
+  }
+}

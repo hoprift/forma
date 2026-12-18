@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "39035d3c-742a-4849-ac98-4b2f40f78cf4",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-frostwerk"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-frost-cable",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:40.169Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-15T22:17:47.011Z",
-  "updatedAt": "2026-12-15T22:17:47.077Z"
+  "updatedAt": "2026-12-18T20:58:40.178Z"
 }

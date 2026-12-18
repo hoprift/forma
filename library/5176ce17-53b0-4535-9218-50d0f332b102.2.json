@@ -1,0 +1,51 @@
+{
+  "id": "5176ce17-53b0-4535-9218-50d0f332b102",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.48,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.106,
+          0
+        ],
+        "size": [
+          0.84,
+          0.21,
+          0.84
+        ],
+        "color": "#86482a",
+        "name": "Root skirt",
+        "finish": "rim"
+      }
+    ],
+    "kind": "palm",
+    "name": "Sirocco palm",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 11,
+    "seed": 42,
+    "colors": [
+      "#49a861",
+      "#92ce51",
+      "#a86537"
+    ],
+    "distanceModel": {
+      "kind": "palm",
+      "name": "Sirocco palm",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 11,
+      "seed": 42,
+      "colors": [
+        "#49a861",
+        "#92ce51",
+        "#a86537"
+      ]
+    }
+  }
+}

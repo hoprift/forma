@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "64f913ee-0e89-4a78-9474-e865526aa148",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-22",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Bodenfeld mit Fugen und Markierungen der Serviceposition.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T10:09:59.329Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:16.166Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:09:34.894Z",
-  "updatedAt": "2026-12-15T10:09:59.440Z"
+  "updatedAt": "2026-12-18T20:40:16.172Z"
 }

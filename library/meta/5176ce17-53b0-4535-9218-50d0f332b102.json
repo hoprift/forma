@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "5176ce17-53b0-4535-9218-50d0f332b102",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-sirocco"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-sirocco-palm",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.312Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-18T14:39:11.874Z",
-  "updatedAt": "2026-12-18T14:39:11.920Z"
+  "updatedAt": "2026-12-18T20:58:39.321Z"
 }

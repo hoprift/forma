@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4cb1d820-6edf-4c3e-b626-385090652ac0",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Acht Meter Straße mit gepflasterten Gehwegen und Randsteinen.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:57:47.918Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.271Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:20.984Z",
-  "updatedAt": "2026-12-15T09:57:48.026Z"
+  "updatedAt": "2026-12-18T20:40:15.277Z"
 }

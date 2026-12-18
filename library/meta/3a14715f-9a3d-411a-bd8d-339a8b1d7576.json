@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3a14715f-9a3d-411a-bd8d-339a8b1d7576",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Orangefarbenes Beiboot am Wrack",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:29.430Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:37.330Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:56.250Z",
-  "updatedAt": "2026-12-15T08:35:29.568Z"
+  "updatedAt": "2026-12-18T20:58:37.340Z"
 }

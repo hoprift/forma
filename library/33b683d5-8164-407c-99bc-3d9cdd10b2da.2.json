@@ -1,0 +1,374 @@
+{
+  "id": "33b683d5-8164-407c-99bc-3d9cdd10b2da",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.133,
+          0.066,
+          0.037
+        ],
+        "size": [
+          0.18,
+          0.13,
+          0.32
+        ],
+        "color": "#241e2d",
+        "name": "Shoe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.133,
+          0.458,
+          0
+        ],
+        "size": [
+          0.17,
+          0.758,
+          0.198
+        ],
+        "color": "#243250",
+        "name": "Trousers",
+        "finish": "chamfer"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.09,
+        "path": [
+          [
+            -0.18,
+            1.363,
+            0
+          ],
+          [
+            -0.32,
+            1.13,
+            0.052
+          ],
+          [
+            -0.385,
+            0.91,
+            0.16
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Sleeve"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          -0.385,
+          0.91,
+          0.16
+        ],
+        "size": [
+          0.18,
+          0.221,
+          0.183
+        ],
+        "color": "#a4542e",
+        "name": "Hand",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.133,
+          0.066,
+          0.037
+        ],
+        "size": [
+          0.18,
+          0.13,
+          0.32
+        ],
+        "color": "#241e2d",
+        "name": "Shoe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.133,
+          0.458,
+          0
+        ],
+        "size": [
+          0.17,
+          0.758,
+          0.198
+        ],
+        "color": "#243250",
+        "name": "Trousers",
+        "finish": "chamfer"
+      },
+      {
+        "type": "pipe",
+        "radius": 0.09,
+        "path": [
+          [
+            0.18,
+            1.363,
+            0
+          ],
+          [
+            0.438,
+            1.618,
+            0.07
+          ],
+          [
+            0.433,
+            1.99,
+            0.18
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0,
+        "name": "Sleeve"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.433,
+          1.99,
+          0.18
+        ],
+        "size": [
+          0.18,
+          0.221,
+          0.183
+        ],
+        "color": "#a4542e",
+        "name": "Hand",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.126,
+          0
+        ],
+        "size": [
+          0.545,
+          0.646,
+          0.354
+        ],
+        "color": 0,
+        "name": "Tunic",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.626,
+          0.017
+        ],
+        "size": [
+          0.407,
+          0.444,
+          0.402
+        ],
+        "color": "#a4542e",
+        "name": "Face",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.758,
+          -0.019
+        ],
+        "size": [
+          0.455,
+          0.248,
+          0.42
+        ],
+        "color": "#241e2d",
+        "name": "Hair",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.658,
+          0.181
+        ],
+        "size": [
+          0.36,
+          0.083,
+          0.061
+        ],
+        "color": "#241e2d",
+        "name": "Sunglasses",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.541,
+          0.177
+        ],
+        "size": [
+          0.104,
+          0.026,
+          0.021
+        ],
+        "color": "#fffaee",
+        "name": "Smile"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.452,
+          0
+        ],
+        "size": [
+          0.444,
+          0.125,
+          0.402
+        ],
+        "color": "#ffc242",
+        "name": "Scarf",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.807,
+          0
+        ],
+        "size": [
+          0.478,
+          0.232,
+          0.463
+        ],
+        "color": "#e9304f",
+        "name": "Baseball cap",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0,
+          1.739,
+          0.19
+        ],
+        "size": [
+          0.403,
+          0.043,
+          0.39
+        ],
+        "color": "#e9304f",
+        "name": "Visor",
+        "finish": "round"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0.062,
+        "at": [
+          0.135,
+          1.249,
+          0.153
+        ],
+        "size": [
+          0.11,
+          0.402,
+          0.041
+        ],
+        "color": "#ffc242",
+        "name": "Scarf end",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "pitch": 0,
+        "roll": 0,
+        "at": [
+          0.146,
+          1.114,
+          0.177
+        ],
+        "size": [
+          0.111,
+          0.044,
+          0.017
+        ],
+        "color": "#e9304f",
+        "name": "Scarf stripe",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Spectator",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#487ae3",
+      "#ffc242",
+      "#e9304f"
+    ]
+  }
+}

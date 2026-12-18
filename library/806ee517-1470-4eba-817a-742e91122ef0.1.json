@@ -1,0 +1,291 @@
+{
+  "id": "806ee517-1470-4eba-817a-742e91122ef0",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.18,
+        "at": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          2.36,
+          1.04,
+          4.95
+        ],
+        "color": "#E1AD68",
+        "name": "Body",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.14,
+        "at": [
+          0,
+          1.79,
+          -0.56
+        ],
+        "size": [
+          2.17,
+          1.11,
+          3.74
+        ],
+        "color": "#1E526A",
+        "name": "Glazing",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0,
+          0,
+          1.18
+        ],
+        "mirror": true,
+        "at": [
+          1.08,
+          1.82,
+          -2.31
+        ],
+        "size": [
+          0.09,
+          1,
+          0.14
+        ],
+        "color": "#E1AD68",
+        "name": "Pillars"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.35,
+          -0.56
+        ],
+        "size": [
+          2.29,
+          0.19,
+          3.89
+        ],
+        "color": "#FFF2C8",
+        "name": "Roof"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.54,
+          -1
+        ],
+        "size": [
+          2.13,
+          0.19,
+          2.23
+        ],
+        "color": "#724535",
+        "name": "Roof rack"
+      },
+      {
+        "type": "bevel",
+        "radius": 0.1,
+        "mirror": true,
+        "at": [
+          0.48,
+          2.91,
+          -1
+        ],
+        "size": [
+          0.89,
+          0.61,
+          1.98
+        ],
+        "color": "#A4313A",
+        "name": "Luggage",
+        "segments": 1
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          1.4
+        ],
+        "at": [
+          0,
+          2.92,
+          -1.7
+        ],
+        "size": [
+          1.92,
+          0.65,
+          0.13
+        ],
+        "color": "#FFBA30",
+        "name": "Straps"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.49,
+          1.84
+        ],
+        "size": [
+          0.56,
+          0.04,
+          1.21
+        ],
+        "color": "#D34938",
+        "name": "Hood stripe"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.61,
+          2.47
+        ],
+        "size": [
+          2.42,
+          0.27,
+          0.25
+        ],
+        "color": "#152C43",
+        "name": "Bumper"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.1,
+          2.48
+        ],
+        "size": [
+          1.11,
+          0.49,
+          0.1
+        ],
+        "color": "#724535",
+        "name": "Grille"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.86,
+          1.12,
+          2.47
+        ],
+        "size": [
+          0.42,
+          0.18,
+          0.42
+        ],
+        "color": "#FFF2C8",
+        "name": "Headlights"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          1.35,
+          -2.57
+        ],
+        "size": [
+          1.21,
+          0.41,
+          1.21
+        ],
+        "color": "#152C43",
+        "name": "Spare"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.09,
+          0.55,
+          -1.55
+        ],
+        "size": [
+          1.1,
+          0.46,
+          1.1
+        ],
+        "color": "#152C43",
+        "name": "Tyres"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.33,
+          0.55,
+          -1.55
+        ],
+        "size": [
+          0.59,
+          0.05,
+          0.59
+        ],
+        "color": "#F5CE8B",
+        "name": "Rim"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.09,
+          0.55,
+          1.55
+        ],
+        "size": [
+          1.1,
+          0.46,
+          1.1
+        ],
+        "color": "#152C43",
+        "name": "Tyres"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "roll": 1.5707963267948966,
+        "at": [
+          1.33,
+          0.55,
+          1.55
+        ],
+        "size": [
+          0.59,
+          0.05,
+          0.59
+        ],
+        "color": "#F5CE8B",
+        "name": "Rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Desert Rover",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#E1AD68",
+      "#F5CE8B",
+      "#BA7541"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "accbe669-0f5f-4995-abd7-b4341b06ea7b",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kompakter Zweimaster",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:37.107Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:37.492Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.405Z",
-  "updatedAt": "2026-12-15T00:18:37.144Z"
+  "updatedAt": "2026-12-18T20:58:37.501Z"
 }

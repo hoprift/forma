@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e766fa88-bbed-4f81-8df4-4bbeb7ca4776",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Überdachung mit Rückwand und Stütze, Theke separat.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:58:06.738Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:36.759Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:23.732Z",
-  "updatedAt": "2026-12-15T09:58:06.861Z"
+  "updatedAt": "2026-12-18T20:58:36.769Z"
 }

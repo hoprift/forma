@@ -1,0 +1,142 @@
+{
+  "id": "7a2ca98b-12bf-483c-83ae-6c359c7e3972",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "size": [
+          6,
+          8,
+          0.2
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.65,
+          0.115
+        ],
+        "size": [
+          6,
+          0.22,
+          0.06
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          5.62,
+          0,
+          0
+        ],
+        "at": [
+          -2.81,
+          4,
+          0.28
+        ],
+        "size": [
+          0.35,
+          8,
+          0.4
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          5.62,
+          0,
+          0
+        ],
+        "at": [
+          -2.81,
+          2.6,
+          0.495
+        ],
+        "size": [
+          0.12,
+          3,
+          0.07
+        ],
+        "color": "#ebfdff"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.3,
+          0.121
+        ],
+        "size": [
+          5.61,
+          0.6,
+          0.095
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          1.73,
+          0,
+          0
+        ],
+        "at": [
+          -1.73,
+          4,
+          0.101
+        ],
+        "size": [
+          0.041,
+          7.99,
+          0.036
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.64,
+          0.18
+        ],
+        "size": [
+          5.66,
+          0.27,
+          0.25
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Pit Sidewall Bay",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#495970",
+      "#151528",
+      "#d40532"
+    ]
+  }
+}

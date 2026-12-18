@@ -1,0 +1,510 @@
+{
+  "id": "b4845e4a-1ade-4623-9c2d-f305a45590fb",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "lodError": 0.012,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.51,
+          0.73
+        ],
+        "size": [
+          4.58,
+          1.02,
+          1.17
+        ],
+        "color": "#794634",
+        "name": "Counter",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.88,
+          1.32
+        ],
+        "size": [
+          4.6,
+          0.1,
+          0.06
+        ],
+        "color": "#ffbe3b",
+        "name": "Trim"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0.895,
+          0,
+          0
+        ],
+        "at": [
+          -1.79,
+          0.47,
+          1.32
+        ],
+        "size": [
+          0.75,
+          0.54,
+          0.07
+        ],
+        "color": 2,
+        "name": "Panel",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0.895,
+          0,
+          0
+        ],
+        "roll": 0.785,
+        "at": [
+          -1.79,
+          0.47,
+          1.37
+        ],
+        "size": [
+          0.29,
+          0.29,
+          0.055
+        ],
+        "color": "#ffbe3b",
+        "name": "Diamond"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          2.2
+        ],
+        "mirror": true,
+        "at": [
+          2.24,
+          1.45,
+          -1.15
+        ],
+        "size": [
+          0.14,
+          2.9,
+          0.14
+        ],
+        "color": "#794634",
+        "name": "Timber",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.14,
+          -1.17
+        ],
+        "size": [
+          4.5,
+          2.28,
+          0.27
+        ],
+        "color": "#c5793f",
+        "name": "Back shelves",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0.62,
+          0
+        ],
+        "at": [
+          0,
+          1.13,
+          -0.94
+        ],
+        "size": [
+          4.5,
+          0.1,
+          0.62
+        ],
+        "color": "#fbd593",
+        "name": "Shelves",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 8,
+        "step": [
+          0.55,
+          0,
+          0
+        ],
+        "at": [
+          -1.95,
+          1.39,
+          -0.91
+        ],
+        "size": [
+          0.41,
+          0.4,
+          0.41
+        ],
+        "color": "#0ea5a4",
+        "name": "Spice tins"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 8,
+        "step": [
+          0.55,
+          0,
+          0
+        ],
+        "at": [
+          -1.95,
+          1.6,
+          -0.91
+        ],
+        "size": [
+          0.45,
+          0.07,
+          0.45
+        ],
+        "color": "#ffbe3b",
+        "name": "Lids",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 8,
+        "step": [
+          0.55,
+          0,
+          0
+        ],
+        "at": [
+          -1.95,
+          2.01,
+          -0.91
+        ],
+        "size": [
+          0.41,
+          0.4,
+          0.41
+        ],
+        "color": "#dd4a38",
+        "name": "Spice tins"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 8,
+        "step": [
+          0.55,
+          0,
+          0
+        ],
+        "at": [
+          -1.95,
+          2.22,
+          -0.91
+        ],
+        "size": [
+          0.45,
+          0.07,
+          0.45
+        ],
+        "color": "#ffbe3b",
+        "name": "Lids",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "pitch": -0.42,
+        "at": [
+          0,
+          3.21,
+          -0.73
+        ],
+        "size": [
+          5,
+          0.09,
+          1.65
+        ],
+        "color": 0,
+        "name": "Tent canvas",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          1,
+          0,
+          0
+        ],
+        "pitch": -0.42,
+        "at": [
+          -2,
+          3.22,
+          -0.73
+        ],
+        "size": [
+          0.44,
+          0.105,
+          1.65
+        ],
+        "color": 1,
+        "name": "Stripes",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.72,
+          -1.465
+        ],
+        "size": [
+          5,
+          0.36,
+          0.08
+        ],
+        "color": 0,
+        "name": "Trim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          1,
+          0,
+          0
+        ],
+        "at": [
+          -2,
+          2.72,
+          -1.465
+        ],
+        "size": [
+          0.44,
+          0.36,
+          0.093
+        ],
+        "color": 1,
+        "name": "Stripes"
+      },
+      {
+        "type": "box",
+        "pitch": 0.42,
+        "at": [
+          0,
+          3.21,
+          0.73
+        ],
+        "size": [
+          5,
+          0.09,
+          1.65
+        ],
+        "color": 0,
+        "name": "Tent canvas",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          1,
+          0,
+          0
+        ],
+        "pitch": 0.42,
+        "at": [
+          -2,
+          3.22,
+          0.73
+        ],
+        "size": [
+          0.44,
+          0.105,
+          1.65
+        ],
+        "color": 1,
+        "name": "Stripes",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.72,
+          1.465
+        ],
+        "size": [
+          5,
+          0.36,
+          0.08
+        ],
+        "color": 0,
+        "name": "Trim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          1,
+          0,
+          0
+        ],
+        "at": [
+          -2,
+          2.72,
+          1.465
+        ],
+        "size": [
+          0.44,
+          0.36,
+          0.093
+        ],
+        "color": 1,
+        "name": "Stripes"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 6,
+        "step": [
+          0.72,
+          0,
+          0
+        ],
+        "at": [
+          -1.8,
+          1.156,
+          0.8
+        ],
+        "size": [
+          0.66,
+          0.3,
+          0.66
+        ],
+        "color": "#fbd593",
+        "name": "Bowls",
+        "finish": "rim"
+      },
+      {
+        "type": "cone",
+        "at": [
+          -1.8,
+          1.51,
+          0.8
+        ],
+        "size": [
+          0.65,
+          0.43,
+          0.65
+        ],
+        "color": "#ce291d",
+        "name": "Ground spices"
+      },
+      {
+        "type": "cone",
+        "at": [
+          -1.08,
+          1.51,
+          0.8
+        ],
+        "size": [
+          0.65,
+          0.43,
+          0.65
+        ],
+        "color": "#ff9918",
+        "name": "Ground spices"
+      },
+      {
+        "type": "cone",
+        "at": [
+          -0.3600000000000001,
+          1.51,
+          0.8
+        ],
+        "size": [
+          0.65,
+          0.43,
+          0.65
+        ],
+        "color": "#ab2e6c",
+        "name": "Ground spices"
+      },
+      {
+        "type": "cone",
+        "at": [
+          0.3600000000000001,
+          1.51,
+          0.8
+        ],
+        "size": [
+          0.65,
+          0.43,
+          0.65
+        ],
+        "color": "#7caf3d",
+        "name": "Ground spices"
+      },
+      {
+        "type": "cone",
+        "at": [
+          1.0799999999999998,
+          1.51,
+          0.8
+        ],
+        "size": [
+          0.65,
+          0.43,
+          0.65
+        ],
+        "color": "#ffc71f",
+        "name": "Ground spices"
+      },
+      {
+        "type": "cone",
+        "at": [
+          1.7999999999999996,
+          1.51,
+          0.8
+        ],
+        "size": [
+          0.65,
+          0.43,
+          0.65
+        ],
+        "color": "#f24b1b",
+        "name": "Ground spices"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Spice Stall",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#dd4a38",
+      "#fff6d8",
+      "#0ea5a4"
+    ]
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "id": "48b2802b-e17c-4a8d-9b08-5ef851a6e0ba",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          -4.36,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#215263",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4.36,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#215263",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.75,
+          -3.93
+        ],
+        "size": [
+          10.9,
+          0.09,
+          0.16
+        ],
+        "color": "#FFBA30",
+        "name": "Gold hem"
+      },
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          -2.18,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#FFF2C8",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.18,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#FFF2C8",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          0,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#A4313A",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#A4313A",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          2.18,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#FFF2C8",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.18,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#FFF2C8",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": -0.31,
+        "at": [
+          4.36,
+          3.8,
+          -1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#215263",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          4.36,
+          2.95,
+          -3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#215263",
+        "name": "Valance"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          5,
+          1.66,
+          -3.63
+        ],
+        "size": [
+          0.18,
+          3.32,
+          0.18
+        ],
+        "color": "#724535",
+        "name": "Post"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.27,
+          0.41,
+          -1.37
+        ],
+        "size": [
+          1.11,
+          0.47,
+          2.64
+        ],
+        "color": "#A4313A",
+        "name": "Low seat"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.54,
+          0.87,
+          -1.37
+        ],
+        "size": [
+          0.51,
+          0.59,
+          1.1
+        ],
+        "color": "#149897",
+        "name": "Cushion"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          -4.36,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#215263",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4.36,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#215263",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.75,
+          3.93
+        ],
+        "size": [
+          10.9,
+          0.09,
+          0.16
+        ],
+        "color": "#FFBA30",
+        "name": "Gold hem"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          -2.18,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#FFF2C8",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          -2.18,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#FFF2C8",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          0,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#A4313A",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#A4313A",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          2.18,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#FFF2C8",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          2.18,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#FFF2C8",
+        "name": "Valance"
+      },
+      {
+        "type": "box",
+        "pitch": 0.31,
+        "at": [
+          4.36,
+          3.8,
+          1.95
+        ],
+        "size": [
+          2.19,
+          0.14,
+          4.16
+        ],
+        "color": "#215263",
+        "name": "Striped canvas"
+      },
+      {
+        "type": "box",
+        "at": [
+          4.36,
+          2.95,
+          3.93
+        ],
+        "size": [
+          2.19,
+          0.49,
+          0.12
+        ],
+        "color": "#215263",
+        "name": "Valance"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          5,
+          1.66,
+          3.63
+        ],
+        "size": [
+          0.18,
+          3.32,
+          0.18
+        ],
+        "color": "#724535",
+        "name": "Post"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.27,
+          0.41,
+          1.37
+        ],
+        "size": [
+          1.11,
+          0.47,
+          2.64
+        ],
+        "color": "#A4313A",
+        "name": "Low seat"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          4.54,
+          0.87,
+          1.37
+        ],
+        "size": [
+          0.51,
+          0.59,
+          1.1
+        ],
+        "color": "#149897",
+        "name": "Cushion"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.09,
+          0
+        ],
+        "size": [
+          10,
+          0.18,
+          7.65
+        ],
+        "color": "#A4313A",
+        "name": "Ground cloth"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.65,
+          -3.69
+        ],
+        "size": [
+          10,
+          3.22,
+          0.14
+        ],
+        "color": "#215263",
+        "name": "Back drape"
+      },
+      {
+        "type": "box",
+        "repeat": 12,
+        "step": [
+          0.85,
+          0,
+          0
+        ],
+        "at": [
+          -4.7,
+          1.6,
+          -3.59
+        ],
+        "size": [
+          0.19,
+          2.97,
+          0.1
+        ],
+        "color": "#FFBA30",
+        "name": "Woven bands"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          5,
+          2.25,
+          0
+        ],
+        "size": [
+          0.22,
+          4.5,
+          0.22
+        ],
+        "color": "#724535",
+        "name": "Ridge pole"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.55,
+          0
+        ],
+        "size": [
+          2.12,
+          0.13,
+          2.12
+        ],
+        "color": "#FFBA30",
+        "name": "Tea tray"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.34,
+          0
+        ],
+        "size": [
+          1,
+          0.47,
+          1
+        ],
+        "color": "#724535",
+        "name": "Stand"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Desert Pavilion",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#E1AD68",
+      "#F5CE8B",
+      "#BA7541"
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "id": "ec88bee4-d6f9-495a-8c69-40623884a569",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          8,
+          0,
+          0
+        ],
+        "at": [
+          -4,
+          2,
+          0
+        ],
+        "size": [
+          0.38,
+          4,
+          0.38
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.94,
+          0
+        ],
+        "size": [
+          8.44,
+          0.32,
+          0.44
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.25,
+          0
+        ],
+        "size": [
+          8.31,
+          0.33,
+          0.41
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -1.13966,
+        "at": [
+          0,
+          2.07,
+          0
+        ],
+        "size": [
+          0.29,
+          8.80582,
+          0.34
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4,
+          0.36,
+          0
+        ],
+        "size": [
+          0.51,
+          0.71,
+          0.56
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4,
+          3.65,
+          0
+        ],
+        "size": [
+          0.45,
+          0.51,
+          0.49
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          -4,
+          0.34,
+          0.29
+        ],
+        "size": [
+          0.17,
+          0.1,
+          0.17
+        ],
+        "color": "#243049"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          -4,
+          3.7,
+          0.26
+        ],
+        "size": [
+          0.18,
+          0.09,
+          0.18
+        ],
+        "color": "#cfdbd8"
+      },
+      {
+        "type": "box",
+        "at": [
+          4,
+          0.36,
+          0
+        ],
+        "size": [
+          0.51,
+          0.71,
+          0.56
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          4,
+          3.65,
+          0
+        ],
+        "size": [
+          0.45,
+          0.51,
+          0.49
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          4,
+          0.34,
+          0.29
+        ],
+        "size": [
+          0.17,
+          0.1,
+          0.17
+        ],
+        "color": "#243049"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          4,
+          3.7,
+          0.26
+        ],
+        "size": [
+          0.18,
+          0.09,
+          0.18
+        ],
+        "color": "#cfdbd8"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Mesa Bypass Timber Truss",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#6d3426",
+      "#ac5427",
+      "#869ba5"
+    ]
+  }
+}

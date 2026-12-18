@@ -1,0 +1,20 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "cb4a6c84-9f1d-438d-baa7-c8aee3b21252",
+  "etag": 3,
+  "tags": [
+    "racing",
+    "cairo"
+  ],
+  "collections": [],
+  "source": "Apex Rush · Cairo",
+  "track": "cairo",
+  "favorite": false,
+  "status": "Approved",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:00.613Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-18T17:52:15.296Z",
+  "updatedAt": "2026-12-18T20:40:00.620Z"
+}

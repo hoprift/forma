@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "dce61b8a-0f7e-4f59-b394-55ba5101d4f2",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Balkon mit einem Fassadenfeld",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:42.706Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.346Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.901Z",
-  "updatedAt": "2026-12-15T00:18:42.745Z"
+  "updatedAt": "2026-12-18T20:40:15.353Z"
 }

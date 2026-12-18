@@ -1,0 +1,133 @@
+{
+  "id": "1742f5f2-29e2-4e4e-bc55-5098580d7403",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.193,
+          0
+        ],
+        "size": [
+          0.624,
+          0.386,
+          0.624
+        ],
+        "color": "#353646",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.528,
+          0
+        ],
+        "size": [
+          0.286,
+          5.056,
+          0.286
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.682,
+          0
+        ],
+        "size": [
+          0.344,
+          0.83,
+          0.344
+        ],
+        "color": "#353646",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          1.8,
+          0.213,
+          1.8
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5708,
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          1.591,
+          0.251,
+          1.591
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0.628,
+          0,
+          0
+        ],
+        "at": [
+          -0.314,
+          5,
+          0
+        ],
+        "size": [
+          0.201,
+          0.978,
+          0.292
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5,
+          0
+        ],
+        "size": [
+          0.741,
+          0.177,
+          0.289
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Leipzig Tram Stop Sign",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffb63d",
+      "#268250",
+      "#fff2d6"
+    ]
+  }
+}

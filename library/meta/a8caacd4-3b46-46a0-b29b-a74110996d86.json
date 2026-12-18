@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a8caacd4-3b46-46a0-b29b-a74110996d86",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Inspektionspfeiler mit seitlichem Leuchtfenster",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:28.461Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:09.625Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:56.088Z",
-  "updatedAt": "2026-12-15T08:35:28.595Z"
+  "updatedAt": "2026-12-18T20:40:09.632Z"
 }

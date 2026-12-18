@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d6fda092-5589-4913-a383-926cfe4db5a5",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Becken mit Einstiegsleiter und Bahnmarkierung",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:23:21.059Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:33.779Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:15.236Z",
-  "updatedAt": "2026-12-15T07:23:21.113Z"
+  "updatedAt": "2026-12-18T20:58:33.787Z"
 }

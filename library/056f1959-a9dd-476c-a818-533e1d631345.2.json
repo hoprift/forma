@@ -1,0 +1,260 @@
+{
+  "id": "056f1959-a9dd-476c-a818-533e1d631345",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          12,
+          0
+        ],
+        "size": [
+          62,
+          5.5,
+          7
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          12,
+          0
+        ],
+        "size": [
+          61,
+          3,
+          7.22
+        ],
+        "color": "#2f7ba3",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 16,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -30,
+          12,
+          0
+        ],
+        "size": [
+          0.26,
+          3.15,
+          7.44
+        ],
+        "color": "#f1f5f8"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.54,
+          0
+        ],
+        "size": [
+          61,
+          0.38,
+          7.54
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          14.83,
+          0
+        ],
+        "size": [
+          62.12,
+          0.37,
+          7.38
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          30,
+          0,
+          0
+        ],
+        "at": [
+          -15,
+          0.5,
+          0
+        ],
+        "size": [
+          2.17,
+          1,
+          2.78
+        ],
+        "color": "#172531"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          30,
+          0,
+          0
+        ],
+        "at": [
+          -15,
+          1,
+          0
+        ],
+        "size": [
+          2.29,
+          0.19,
+          2.9
+        ],
+        "color": "#869ba5",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -15,
+          5,
+          0
+        ],
+        "size": [
+          1.5,
+          10,
+          2
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -15,
+          3,
+          0
+        ],
+        "size": [
+          1.65,
+          2,
+          2.21
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "roll": 1.01516,
+        "at": [
+          -17.585,
+          7.705,
+          0
+        ],
+        "size": [
+          0.83,
+          6.08547,
+          1.38
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -22,
+          9.09,
+          0
+        ],
+        "size": [
+          17,
+          0.51,
+          1.39
+        ],
+        "color": "#ff5a1a",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          15,
+          5,
+          0
+        ],
+        "size": [
+          1.5,
+          10,
+          2
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          15,
+          3,
+          0
+        ],
+        "size": [
+          1.65,
+          2,
+          2.21
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "roll": -1.01516,
+        "at": [
+          17.585,
+          7.705,
+          0
+        ],
+        "size": [
+          0.83,
+          6.08547,
+          1.38
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          22,
+          9.09,
+          0
+        ],
+        "size": [
+          17,
+          0.51,
+          1.39
+        ],
+        "color": "#ff5a1a",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Factory Transfer Skywalk",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#14344d",
+      "#495970",
+      "#ffb02a"
+    ]
+  }
+}

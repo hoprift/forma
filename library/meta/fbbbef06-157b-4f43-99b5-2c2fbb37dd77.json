@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "fbbbef06-157b-4f43-99b5-2c2fbb37dd77",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-frostwerk"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-frost-case",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.837Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-15T22:17:38.497Z",
-  "updatedAt": "2026-12-15T22:17:38.539Z"
+  "updatedAt": "2026-12-18T20:58:39.848Z"
 }

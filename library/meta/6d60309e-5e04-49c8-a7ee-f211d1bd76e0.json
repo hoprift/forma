@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6d60309e-5e04-49c8-a7ee-f211d1bd76e0",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sockel auf Gelände gekürzt",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:39.942Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:06.735Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.151Z",
-  "updatedAt": "2026-12-15T00:18:39.980Z"
+  "updatedAt": "2026-12-18T20:40:06.743Z"
 }

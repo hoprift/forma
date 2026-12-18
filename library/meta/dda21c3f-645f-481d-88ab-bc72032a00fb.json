@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "dda21c3f-645f-481d-88ab-bc72032a00fb",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Sechs Meter langes Seitenfeld",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:50:51.217Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:03.038Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:40.293Z",
-  "updatedAt": "2026-12-15T07:50:51.302Z"
+  "updatedAt": "2026-12-18T20:40:03.044Z"
 }

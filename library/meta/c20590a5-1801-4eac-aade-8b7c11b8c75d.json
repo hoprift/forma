@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c20590a5-1801-4eac-aade-8b7c11b8c75d",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Freistehendes Messesymbol mit zwei übereinanderliegenden M.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:57:42.287Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:13.133Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:20.233Z",
-  "updatedAt": "2026-12-15T09:57:42.408Z"
+  "updatedAt": "2026-12-18T20:40:13.139Z"
 }

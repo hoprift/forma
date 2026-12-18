@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "139bd936-3e75-4ded-9e3e-296241822725",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Reling mit goldener Abschlussleiste",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:36.494Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:10.229Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:07.261Z",
-  "updatedAt": "2026-12-15T00:18:36.531Z"
+  "updatedAt": "2026-12-18T20:40:10.235Z"
 }

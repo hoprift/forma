@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9793b554-2dcc-4997-81c5-a8ad6cc5c391",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-momiji"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-momiji-lantern",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.593Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:20.807Z",
-  "updatedAt": "2026-12-15T23:22:20.955Z"
+  "updatedAt": "2026-12-18T20:58:39.600Z"
 }

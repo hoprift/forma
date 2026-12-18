@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d7bbbce3-c404-4156-893f-41e1c1fa8954",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Platz 2 in Endhöhe ohne Fahrzeug",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:17.471Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.965Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:03.566Z",
-  "updatedAt": "2026-12-15T08:19:17.552Z"
+  "updatedAt": "2026-12-18T20:40:15.972Z"
 }

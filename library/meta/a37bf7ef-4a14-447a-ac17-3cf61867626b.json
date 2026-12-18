@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a37bf7ef-4a14-447a-ac17-3cf61867626b",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelner stapelbarer Transportbehälter",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:23:36.247Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:11.157Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:18.719Z",
-  "updatedAt": "2026-12-15T07:23:36.333Z"
+  "updatedAt": "2026-12-18T20:40:11.164Z"
 }

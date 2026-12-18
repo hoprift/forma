@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "198721aa-8bb9-498e-8df7-8a3a2341cf57",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelner Uferfels bei einer Ausgangsgröße von vier Metern.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:57:50.676Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:14.792Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:21.418Z",
-  "updatedAt": "2026-12-15T09:57:50.784Z"
+  "updatedAt": "2026-12-18T20:40:14.798Z"
 }

@@ -1,0 +1,201 @@
+{
+  "id": "dd0a8e74-335b-40fd-b4c5-966b82759ee5",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          3.1,
+          0
+        ],
+        "at": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          12.4,
+          0.72,
+          1.1
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.65931,
+        "at": [
+          -4,
+          1.91,
+          0
+        ],
+        "size": [
+          5.06063,
+          0.46,
+          0.474
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.65931,
+        "at": [
+          -4,
+          1.91,
+          -0.246
+        ],
+        "size": [
+          5.06063,
+          0.258,
+          0.224
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.65931,
+        "at": [
+          0,
+          1.91,
+          0
+        ],
+        "size": [
+          5.06063,
+          0.46,
+          0.474
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.65931,
+        "at": [
+          0,
+          1.91,
+          -0.246
+        ],
+        "size": [
+          5.06063,
+          0.258,
+          0.224
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.65931,
+        "at": [
+          4,
+          1.91,
+          0
+        ],
+        "size": [
+          5.06063,
+          0.46,
+          0.474
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": -0.65931,
+        "at": [
+          4,
+          1.91,
+          -0.246
+        ],
+        "size": [
+          5.06063,
+          0.258,
+          0.224
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          12,
+          0,
+          0
+        ],
+        "at": [
+          -6,
+          1.91,
+          0
+        ],
+        "size": [
+          0.376,
+          3.821,
+          1.16
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          3.953,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -5.93,
+          0.36,
+          0.606
+        ],
+        "size": [
+          0.329,
+          0.128,
+          0.329
+        ],
+        "color": "#869ba5"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          3.953,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -5.93,
+          3.46,
+          0.606
+        ],
+        "size": [
+          0.329,
+          0.128,
+          0.329
+        ],
+        "color": "#869ba5"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Dock Lattice Girder",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#14344d",
+      "#ffb02a",
+      "#87fbff"
+    ]
+  }
+}

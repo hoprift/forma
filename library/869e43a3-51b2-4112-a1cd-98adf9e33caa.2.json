@@ -1,0 +1,159 @@
+{
+  "id": "869e43a3-51b2-4112-a1cd-98adf9e33caa",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.75,
+          0
+        ],
+        "size": [
+          5,
+          1.5,
+          8
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.3,
+          0
+        ],
+        "size": [
+          3.1,
+          10.6,
+          3.1
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          10.7,
+          0
+        ],
+        "size": [
+          5,
+          1.9,
+          8
+        ],
+        "color": "#589734",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.603,
+          0
+        ],
+        "size": [
+          5.25,
+          0.573,
+          6.996
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.46,
+          0
+        ],
+        "size": [
+          4.6,
+          0.66,
+          4.6
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          8.2,
+          0
+        ],
+        "size": [
+          4.6,
+          0.66,
+          4.6
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          9.2,
+          0
+        ],
+        "size": [
+          4.6,
+          0.66,
+          4.6
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          4.78,
+          1.55
+        ],
+        "size": [
+          1.719,
+          5.651,
+          0.227
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "roll": 0.7854,
+        "at": [
+          0,
+          5.04,
+          1.69
+        ],
+        "size": [
+          1.17,
+          1.17,
+          0.216
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Angkor Processional Pier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#7a6045",
+      "#b68554",
+      "#ffb63d"
+    ]
+  }
+}

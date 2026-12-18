@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "88b20e9a-8274-4125-8b5d-7ce6b9945209",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Momentaufnahme mit erhobener Hand und Schirmmütze.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:11:15.512Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.370Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:03.341Z",
-  "updatedAt": "2026-12-15T09:11:15.637Z"
+  "updatedAt": "2026-12-18T20:40:12.377Z"
 }

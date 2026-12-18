@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7db257fc-bf03-4bcb-b541-d5e5449fbc76",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vierseitige Laterne mit rotem Gitter",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:08:46.045Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:05.449Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:23.113Z",
-  "updatedAt": "2026-12-15T08:08:46.165Z"
+  "updatedAt": "2026-12-18T20:40:05.457Z"
 }

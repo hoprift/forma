@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "58f4e48b-c6a4-486d-943b-7b312086e8fc",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-22",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Statisches Bonus-Symbol mit Bullauge und Schubschweif, ohne Sprite-Effekt.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T10:10:02.875Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.580Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:09:35.353Z",
-  "updatedAt": "2026-12-15T10:10:02.988Z"
+  "updatedAt": "2026-12-18T20:40:15.588Z"
 }

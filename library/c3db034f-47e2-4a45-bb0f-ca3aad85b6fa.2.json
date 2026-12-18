@@ -1,0 +1,396 @@
+{
+  "id": "c3db034f-47e2-4a45-bb0f-ca3aad85b6fa",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.64,
+          0
+        ],
+        "size": [
+          0.84,
+          1.28,
+          0.84
+        ],
+        "color": "#c5793f",
+        "name": "Socket"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          4.17,
+          0
+        ],
+        "size": [
+          0.16,
+          8.34,
+          0.16
+        ],
+        "color": "#794634",
+        "name": "Staff",
+        "finish": "collar"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          8.36,
+          0
+        ],
+        "size": [
+          0.36,
+          0.42,
+          0.36
+        ],
+        "color": "#ffbe3b",
+        "name": "Top"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.9,
+          0
+        ],
+        "size": [
+          2.18,
+          0.15,
+          0.15
+        ],
+        "color": "#ffbe3b",
+        "name": "Crossbar"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.24,
+          0.14
+        ],
+        "size": [
+          1.68,
+          5.28,
+          0.17
+        ],
+        "color": "#0ea5a4",
+        "name": "Cloth",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.79,
+          5.24,
+          0.14
+        ],
+        "size": [
+          0.11,
+          5.28,
+          0.17
+        ],
+        "color": "#ffbe3b",
+        "name": "Edging"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3,
+          0.14
+        ],
+        "size": [
+          1.59,
+          0.48,
+          0.18
+        ],
+        "color": "#dd4a38",
+        "name": "Braid"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          6.37,
+          0.024
+        ],
+        "size": [
+          1.09,
+          0.12,
+          1.09
+        ],
+        "color": "#fff5da",
+        "name": "Sun",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "roll": 0.785,
+        "at": [
+          0,
+          4.45,
+          0.024
+        ],
+        "size": [
+          0.76,
+          0.76,
+          0.1
+        ],
+        "color": "#ffbe3b",
+        "name": "Diamond"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          6.37,
+          0.255
+        ],
+        "size": [
+          1.09,
+          0.12,
+          1.09
+        ],
+        "color": "#fff5da",
+        "name": "Sun",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "roll": 0.785,
+        "at": [
+          0,
+          4.45,
+          0.255
+        ],
+        "size": [
+          0.76,
+          0.76,
+          0.1
+        ],
+        "color": "#ffbe3b",
+        "name": "Diamond"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.7255800000000003,
+          0
+        ],
+        "size": [
+          0.18239999999999998,
+          0.11359999999999999,
+          0.18239999999999998
+        ],
+        "color": "#623829",
+        "name": "Base casting"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Desert Standard",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ],
+    "distanceModel": {
+      "parts": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.64,
+            0
+          ],
+          "size": [
+            0.84,
+            1.28,
+            0.84
+          ],
+          "color": "#c5793f",
+          "name": "Socket"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            4.17,
+            0
+          ],
+          "size": [
+            0.16,
+            8.34,
+            0.16
+          ],
+          "color": "#794634",
+          "name": "Staff"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            8.36,
+            0
+          ],
+          "size": [
+            0.36,
+            0.42,
+            0.36
+          ],
+          "color": "#ffbe3b",
+          "name": "Top"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            7.9,
+            0
+          ],
+          "size": [
+            2.18,
+            0.15,
+            0.15
+          ],
+          "color": "#ffbe3b",
+          "name": "Crossbar"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            5.24,
+            0.14
+          ],
+          "size": [
+            1.68,
+            5.28,
+            0.17
+          ],
+          "color": "#0ea5a4",
+          "name": "Cloth"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0.79,
+            5.24,
+            0.14
+          ],
+          "size": [
+            0.11,
+            5.28,
+            0.17
+          ],
+          "color": "#ffbe3b",
+          "name": "Edging"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            3,
+            0.14
+          ],
+          "size": [
+            1.59,
+            0.48,
+            0.18
+          ],
+          "color": "#dd4a38",
+          "name": "Braid"
+        },
+        {
+          "type": "cylinder",
+          "pitch": 1.5707963267948966,
+          "at": [
+            0,
+            6.37,
+            0.024
+          ],
+          "size": [
+            1.09,
+            0.12,
+            1.09
+          ],
+          "color": "#fff5da",
+          "name": "Sun"
+        },
+        {
+          "type": "box",
+          "roll": 0.785,
+          "at": [
+            0,
+            4.45,
+            0.024
+          ],
+          "size": [
+            0.76,
+            0.76,
+            0.1
+          ],
+          "color": "#ffbe3b",
+          "name": "Diamond"
+        },
+        {
+          "type": "cylinder",
+          "pitch": 1.5707963267948966,
+          "at": [
+            0,
+            6.37,
+            0.255
+          ],
+          "size": [
+            1.09,
+            0.12,
+            1.09
+          ],
+          "color": "#fff5da",
+          "name": "Sun"
+        },
+        {
+          "type": "box",
+          "roll": 0.785,
+          "at": [
+            0,
+            4.45,
+            0.255
+          ],
+          "size": [
+            0.76,
+            0.76,
+            0.1
+          ],
+          "color": "#ffbe3b",
+          "name": "Diamond"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Cairo Desert Standard",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#e9b36c",
+        "#fbd593",
+        "#c5793f"
+      ]
+    }
+  }
+}

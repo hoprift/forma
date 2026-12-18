@@ -1,0 +1,248 @@
+{
+  "id": "1d71c17c-4335-41de-94c9-68b1787c2e08",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.48,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.075,
+          0
+        ],
+        "size": [
+          0.446,
+          0.15,
+          0.446
+        ],
+        "color": 1,
+        "id": "foot",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.622,
+          0
+        ],
+        "size": [
+          0.25,
+          1.02,
+          0.25
+        ],
+        "color": "#ef5723",
+        "id": "stem",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0.225,
+          0
+        ],
+        "at": [
+          0,
+          0.77,
+          0
+        ],
+        "size": [
+          0.26,
+          0.115,
+          0.26
+        ],
+        "color": 2,
+        "id": "ring",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.135,
+          0
+        ],
+        "size": [
+          0.296,
+          0.079,
+          0.296
+        ],
+        "color": 1,
+        "id": "cap"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.234,
+          0
+        ],
+        "size": [
+          0.236,
+          0.135,
+          0.236
+        ],
+        "color": "#ffcf56",
+        "id": "lamp",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.324,
+          0
+        ],
+        "size": [
+          0.272,
+          0.052,
+          0.272
+        ],
+        "color": 1,
+        "id": "top"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.53,
+          0
+        ],
+        "size": [
+          0.271,
+          0.085,
+          0.271
+        ],
+        "color": "#fff3ce",
+        "name": "Reflector"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk marker",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffac19",
+      "#14253c",
+      "#e4f2fd"
+    ],
+    "distanceModel": {
+      "parts": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.075,
+            0
+          ],
+          "size": [
+            0.446,
+            0.15,
+            0.446
+          ],
+          "color": 1,
+          "id": "foot"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.622,
+            0
+          ],
+          "size": [
+            0.25,
+            1.02,
+            0.25
+          ],
+          "color": "#ef5723",
+          "id": "stem"
+        },
+        {
+          "type": "cylinder",
+          "repeat": 2,
+          "step": [
+            0,
+            0.225,
+            0
+          ],
+          "at": [
+            0,
+            0.77,
+            0
+          ],
+          "size": [
+            0.26,
+            0.115,
+            0.26
+          ],
+          "color": 2,
+          "id": "ring"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.135,
+            0
+          ],
+          "size": [
+            0.296,
+            0.079,
+            0.296
+          ],
+          "color": 1,
+          "id": "cap"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.234,
+            0
+          ],
+          "size": [
+            0.236,
+            0.135,
+            0.236
+          ],
+          "color": "#ffcf56",
+          "id": "lamp"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.324,
+            0
+          ],
+          "size": [
+            0.272,
+            0.052,
+            0.272
+          ],
+          "color": 1,
+          "id": "top"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk marker",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#ffac19",
+        "#14253c",
+        "#e4f2fd"
+      ]
+    }
+  }
+}

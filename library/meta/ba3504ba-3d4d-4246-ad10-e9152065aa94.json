@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ba3504ba-3d4d-4246-ad10-e9152065aa94",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ladebalken mit seitlich positionierter Laufkatze",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:15.767Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:11.031Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:53.696Z",
-  "updatedAt": "2026-12-15T08:35:15.869Z"
+  "updatedAt": "2026-12-18T20:40:11.039Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9dc7d55e-9cc1-4d42-a90f-3fd5a13500e4",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Dreistufige Böschung mit Formgehölz",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:23:30.796Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:13.206Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:17.517Z",
-  "updatedAt": "2026-12-15T07:23:30.856Z"
+  "updatedAt": "2026-12-18T20:40:13.213Z"
 }

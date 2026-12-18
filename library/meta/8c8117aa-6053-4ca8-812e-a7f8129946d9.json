@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8c8117aa-6053-4ca8-812e-a7f8129946d9",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier verzweigte Äste mit Blütenpolstern",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:41:26.820Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:05.020Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:21.846Z",
-  "updatedAt": "2026-12-15T07:41:26.889Z"
+  "updatedAt": "2026-12-18T20:40:05.034Z"
 }

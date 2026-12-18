@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "8f8a557d-dc90-414f-ac58-a91b45177796",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Weinlager mit breitem Holztor",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:50:11.335Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:36.374Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:54.684Z",
-  "updatedAt": "2026-12-15T08:50:11.495Z"
+  "updatedAt": "2026-12-18T20:58:36.384Z"
 }

@@ -1,0 +1,273 @@
+{
+  "id": "95b345d5-d75c-413b-b289-39fa79e532dd",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -4,
+          0.19,
+          0
+        ],
+        "size": [
+          0.32,
+          0.38,
+          4
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.45,
+          -1.5
+        ],
+        "size": [
+          9.42,
+          0.16,
+          0.96
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -4,
+          0.54,
+          -1.5
+        ],
+        "size": [
+          0.105,
+          0.04,
+          0.105
+        ],
+        "color": "#243049",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.45,
+          -0.5
+        ],
+        "size": [
+          9.42,
+          0.16,
+          0.96
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -4,
+          0.54,
+          -0.5
+        ],
+        "size": [
+          0.105,
+          0.04,
+          0.105
+        ],
+        "color": "#243049"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.45,
+          0.5
+        ],
+        "size": [
+          9.42,
+          0.16,
+          0.96
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -4,
+          0.54,
+          0.5
+        ],
+        "size": [
+          0.105,
+          0.04,
+          0.105
+        ],
+        "color": "#243049"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.45,
+          1.5
+        ],
+        "size": [
+          9.42,
+          0.16,
+          0.96
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -4,
+          0.54,
+          1.5
+        ],
+        "size": [
+          0.105,
+          0.04,
+          0.105
+        ],
+        "color": "#243049"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4.67,
+          0.79,
+          0
+        ],
+        "size": [
+          0.23,
+          1.41,
+          0.26
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4.67,
+          1.46,
+          0
+        ],
+        "size": [
+          0.31,
+          0.18,
+          0.32
+        ],
+        "color": "#5fffe7",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4.67,
+          1.6,
+          0
+        ],
+        "size": [
+          0.32,
+          0.11,
+          0.34
+        ],
+        "color": "#243049",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          4.67,
+          0.79,
+          0
+        ],
+        "size": [
+          0.23,
+          1.41,
+          0.26
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          4.67,
+          1.46,
+          0
+        ],
+        "size": [
+          0.31,
+          0.18,
+          0.32
+        ],
+        "color": "#5fffe7",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          4.67,
+          1.6,
+          0
+        ],
+        "size": [
+          0.32,
+          0.11,
+          0.34
+        ],
+        "color": "#243049",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Breakers Plank Deck",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#c96a36",
+      "#f0ac60",
+      "#743b26"
+    ]
+  }
+}

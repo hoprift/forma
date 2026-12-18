@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "cf6ffe2c-9a44-431e-aaa8-d2b1d89cbfc7",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Niedrige Einfassung mit zwei korallfarbenen Blütengruppen.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:26:38.086Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.098Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:04.753Z",
-  "updatedAt": "2026-12-15T09:26:38.199Z"
+  "updatedAt": "2026-12-18T20:40:15.103Z"
 }

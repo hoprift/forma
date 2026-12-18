@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gerades Brüstungsfeld",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:41:30.681Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:20:25.862Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.601Z",
-  "updatedAt": "2026-12-15T07:41:30.758Z"
+  "updatedAt": "2026-12-18T20:20:27.616Z"
 }

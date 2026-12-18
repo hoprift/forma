@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "705819bf-5b6c-47c1-b883-cd0fe7921403",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ruhige Wasserfläche ohne Shader",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:23:30.161Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:13.850Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:17.357Z",
-  "updatedAt": "2026-12-15T07:23:30.230Z"
+  "updatedAt": "2026-12-18T20:40:13.860Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "14118960-da04-489e-95ec-6e8fbd26a536",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelstaude unter dem Blätterdach",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:18.084Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:09.156Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:10.004Z",
-  "updatedAt": "2026-12-15T07:32:18.148Z"
+  "updatedAt": "2026-12-18T20:40:09.164Z"
 }

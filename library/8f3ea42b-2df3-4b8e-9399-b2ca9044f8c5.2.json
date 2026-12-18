@@ -1,0 +1,272 @@
+{
+  "id": "8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.94,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.66,
+            0
+          ],
+          [
+            0.48,
+            11.3
+          ],
+          [
+            0,
+            11.3
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.85,
+            0
+          ],
+          [
+            0.58,
+            2.35
+          ],
+          [
+            0,
+            2.35
+          ]
+        ],
+        "at": [
+          0,
+          1.74,
+          0
+        ],
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "repeat": 6,
+        "step": [
+          0,
+          1.06,
+          0
+        ],
+        "at": [
+          0,
+          2.59,
+          0
+        ],
+        "size": [
+          0.94,
+          0.17,
+          0.94
+        ],
+        "color": "#72321d"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          1.29,
+          0
+        ],
+        "size": [
+          6,
+          4.12,
+          6
+        ],
+        "color": "#589d37",
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "repeat": 5,
+        "radial": true,
+        "at": [
+          0,
+          1.08,
+          1.85
+        ],
+        "size": [
+          2.93,
+          2.59,
+          3.22
+        ],
+        "color": 2,
+        "finish": "crown"
+      },
+      {
+        "type": "sphere",
+        "pitch": 1.83,
+        "at": [
+          0,
+          11.04,
+          2.55
+        ],
+        "size": [
+          2.81,
+          7.1,
+          1.52
+        ],
+        "yaw": 0,
+        "color": 1,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 1.83,
+        "at": [
+          1.99367,
+          11.04,
+          1.5899
+        ],
+        "size": [
+          2.81,
+          7.1,
+          1.52
+        ],
+        "yaw": 0.8976,
+        "color": 2,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 1.83,
+        "at": [
+          2.48607,
+          11.04,
+          -0.56743
+        ],
+        "size": [
+          2.81,
+          7.1,
+          1.52
+        ],
+        "yaw": 1.7952,
+        "color": 1,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 1.83,
+        "at": [
+          1.1064,
+          11.04,
+          -2.29747
+        ],
+        "size": [
+          2.81,
+          7.1,
+          1.52
+        ],
+        "yaw": 2.69279,
+        "color": 2,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 1.83,
+        "at": [
+          -1.1064,
+          11.04,
+          -2.29747
+        ],
+        "size": [
+          2.81,
+          7.1,
+          1.52
+        ],
+        "yaw": 3.59039,
+        "color": 1,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 1.83,
+        "at": [
+          -2.48607,
+          11.04,
+          -0.56743
+        ],
+        "size": [
+          2.81,
+          7.1,
+          1.52
+        ],
+        "yaw": 4.48799,
+        "color": 2,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "pitch": 1.83,
+        "at": [
+          -1.99367,
+          11.04,
+          1.5899
+        ],
+        "size": [
+          2.81,
+          7.1,
+          1.52
+        ],
+        "yaw": 5.38559,
+        "color": 1,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "repeat": 3,
+        "radial": true,
+        "at": [
+          0,
+          10.28,
+          0.49
+        ],
+        "size": [
+          0.79,
+          0.96,
+          0.78
+        ],
+        "color": "#f0ac60"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cove Bush Palm",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#8d522b",
+      "#4a8b2e",
+      "#1a7d56"
+    ]
+  }
+}

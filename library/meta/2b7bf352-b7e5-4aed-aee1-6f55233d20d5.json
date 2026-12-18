@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2b7bf352-b7e5-4aed-aee1-6f55233d20d5",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Rechteckiger Wohnblock mit fünf Geschossen und Dachhaus.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:58:10.366Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:33.955Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:24.223Z",
-  "updatedAt": "2026-12-15T09:58:10.472Z"
+  "updatedAt": "2026-12-18T20:58:33.964Z"
 }

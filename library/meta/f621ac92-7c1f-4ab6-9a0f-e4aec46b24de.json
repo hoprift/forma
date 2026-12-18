@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f621ac92-7c1f-4ab6-9a0f-e4aec46b24de",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelschirm am gegenüberliegenden Beckenrand.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:58:09.511Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:01.715Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:24.103Z",
-  "updatedAt": "2026-12-15T09:58:09.627Z"
+  "updatedAt": "2026-12-18T20:40:01.723Z"
 }

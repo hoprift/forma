@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "59dd0198-963d-41bf-b20a-88a4cd29c3d4",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein schwebendes Element in horizontaler Stellung",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:51:09.447Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:07.342Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:42.757Z",
-  "updatedAt": "2026-12-15T07:51:09.520Z"
+  "updatedAt": "2026-12-18T20:40:07.349Z"
 }

@@ -1,0 +1,106 @@
+{
+  "id": "cb4a6c84-9f1d-438d-baa7-c8aee3b21252",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.54,
+          0
+        ],
+        "size": [
+          3.6,
+          1.08,
+          24
+        ],
+        "color": "#c5793f",
+        "name": "Spine",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.22,
+          0
+        ],
+        "size": [
+          5.3,
+          0.55,
+          24
+        ],
+        "color": "#fbd593",
+        "name": "Deck",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          2.52,
+          1.62,
+          0
+        ],
+        "size": [
+          0.25,
+          0.4,
+          24
+        ],
+        "color": "#0ea5a4",
+        "name": "Lip"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.86,
+          1.59,
+          0
+        ],
+        "size": [
+          0.17,
+          0.2,
+          24
+        ],
+        "color": "#132e48",
+        "name": "Rail"
+      },
+      {
+        "type": "box",
+        "repeat": 24,
+        "step": [
+          0,
+          0,
+          1
+        ],
+        "at": [
+          0,
+          1.52,
+          -11.5
+        ],
+        "size": [
+          2.72,
+          0.1,
+          0.36
+        ],
+        "color": "#794634",
+        "name": "Ties"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Viaduct",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e9b36c",
+      "#fbd593",
+      "#c5793f"
+    ]
+  }
+}

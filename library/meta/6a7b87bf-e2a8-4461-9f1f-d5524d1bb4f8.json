@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6a7b87bf-e2a8-4461-9f1f-d5524d1bb4f8",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Breites Tor mit vier aufgehängten Laternen.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:57:31.702Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:05.232Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:18.765Z",
-  "updatedAt": "2026-12-15T09:57:31.824Z"
+  "updatedAt": "2026-12-18T20:40:05.239Z"
 }

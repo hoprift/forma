@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "3eb0d48e-9b38-43d7-bad0-f16f2c18bf4c",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Niedrige Sitzinsel aus Granit mit Holzauflage.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:11:45.111Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.083Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:08.035Z",
-  "updatedAt": "2026-12-15T09:11:45.237Z"
+  "updatedAt": "2026-12-18T20:40:12.091Z"
 }

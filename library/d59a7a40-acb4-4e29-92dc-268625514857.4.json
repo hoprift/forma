@@ -1,0 +1,200 @@
+{
+  "id": "d59a7a40-acb4-4e29-92dc-268625514857",
+  "revision": 4,
+  "asset": {
+    "bakedLight": 0.52,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.57,
+          0
+        ],
+        "size": [
+          0.934,
+          1.116,
+          0.934
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 6,
+        "step": [
+          0,
+          0.188,
+          0
+        ],
+        "at": [
+          0,
+          0.093,
+          0
+        ],
+        "size": [
+          0.992,
+          0.147,
+          0.992
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.093,
+          0.454
+        ],
+        "size": [
+          0.206,
+          0.158,
+          0.102
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.281,
+          0.454
+        ],
+        "size": [
+          0.206,
+          0.158,
+          0.102
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.469,
+          0.454
+        ],
+        "size": [
+          0.206,
+          0.158,
+          0.102
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.657,
+          0.454
+        ],
+        "size": [
+          0.206,
+          0.158,
+          0.102
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          0.845,
+          0.454
+        ],
+        "size": [
+          0.206,
+          0.158,
+          0.102
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "radial": true,
+        "at": [
+          0,
+          1.033,
+          0.454
+        ],
+        "size": [
+          0.206,
+          0.158,
+          0.102
+        ],
+        "color": 0
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.13,
+          0
+        ],
+        "size": [
+          0.883,
+          0.058,
+          0.883
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.16,
+          0
+        ],
+        "size": [
+          0.737,
+          0.027,
+          0.737
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.179,
+          0
+        ],
+        "size": [
+          0.324,
+          0.024,
+          0.324
+        ],
+        "yaw": 0.7854,
+        "color": "#fff2d6",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Vegas Chip Stack",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#f92161",
+      "#ffde61",
+      "#ffffff"
+    ]
+  }
+}

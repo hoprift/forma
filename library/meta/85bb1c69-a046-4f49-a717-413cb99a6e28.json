@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "85bb1c69-a046-4f49-a717-413cb99a6e28",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Überdachtes Gleisende mit Rückwand",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:07.179Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:11.139Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:52.514Z",
-  "updatedAt": "2026-12-15T08:35:07.309Z"
+  "updatedAt": "2026-12-18T20:40:11.145Z"
 }

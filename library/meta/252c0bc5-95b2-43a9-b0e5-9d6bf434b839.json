@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "252c0bc5-95b2-43a9-b0e5-9d6bf434b839",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-momiji"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-momiji-spire",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.709Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:23.908Z",
-  "updatedAt": "2026-12-15T23:22:24.054Z"
+  "updatedAt": "2026-12-18T20:58:39.717Z"
 }

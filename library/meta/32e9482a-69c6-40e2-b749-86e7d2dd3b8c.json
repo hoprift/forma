@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "32e9482a-69c6-40e2-b749-86e7d2dd3b8c",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-sirocco"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-sirocco-crate",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.287Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-18T14:39:11.982Z",
-  "updatedAt": "2026-12-18T14:39:12.024Z"
+  "updatedAt": "2026-12-18T20:58:39.296Z"
 }

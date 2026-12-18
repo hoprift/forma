@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ffae523e-f0cf-45bb-a755-88a945863885",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Drei Bretter mit Finnen und Holzauflage",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:08:44.253Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:35.909Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:22.880Z",
-  "updatedAt": "2026-12-15T08:08:44.333Z"
+  "updatedAt": "2026-12-18T20:58:35.919Z"
 }

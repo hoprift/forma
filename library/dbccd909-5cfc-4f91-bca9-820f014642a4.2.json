@@ -1,0 +1,138 @@
+{
+  "id": "dbccd909-5cfc-4f91-bca9-820f014642a4",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.38,
+          0
+        ],
+        "size": [
+          21,
+          0.076,
+          0.08
+        ],
+        "color": 2
+      },
+      {
+        "type": "sphere",
+        "repeat": 5,
+        "step": [
+          4.4,
+          0,
+          0
+        ],
+        "at": [
+          -8.8,
+          0.73,
+          0
+        ],
+        "size": [
+          0.94,
+          1.39,
+          0.94
+        ],
+        "color": 0,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "repeat": 4,
+        "step": [
+          4.4,
+          0,
+          0
+        ],
+        "at": [
+          -6.6,
+          0.73,
+          0
+        ],
+        "size": [
+          0.94,
+          1.39,
+          0.94
+        ],
+        "color": 1,
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 9,
+        "step": [
+          2.2,
+          0,
+          0
+        ],
+        "at": [
+          -8.8,
+          0.15,
+          0
+        ],
+        "size": [
+          0.43,
+          0.15,
+          0.43
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 9,
+        "step": [
+          2.2,
+          0,
+          0
+        ],
+        "at": [
+          -8.8,
+          1.29,
+          0
+        ],
+        "size": [
+          0.43,
+          0.15,
+          0.43
+        ],
+        "color": 2
+      },
+      {
+        "type": "cylinder",
+        "repeat": 9,
+        "step": [
+          2.2,
+          0,
+          0
+        ],
+        "at": [
+          -8.8,
+          0.075,
+          0
+        ],
+        "size": [
+          0.16,
+          0.15,
+          0.16
+        ],
+        "color": "#ffb63d"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sakura Festival Lantern Cable",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#f4432b",
+      "#ffc06e",
+      "#243049"
+    ]
+  }
+}

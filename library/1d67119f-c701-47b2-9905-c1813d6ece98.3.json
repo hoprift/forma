@@ -1,0 +1,769 @@
+{
+  "id": "1d67119f-c701-47b2-9905-c1813d6ece98",
+  "revision": 3,
+  "asset": {
+    "bakedLight": 0.52,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.4,
+          0
+        ],
+        "size": [
+          24,
+          10.8,
+          21
+        ],
+        "color": 0,
+        "name": "Prayer hall",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          10.74,
+          0
+        ],
+        "size": [
+          25,
+          0.65,
+          22
+        ],
+        "color": 2,
+        "name": "Cornice",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          12,
+          0
+        ],
+        "size": [
+          15,
+          3.6,
+          15
+        ],
+        "color": 2,
+        "name": "Drum",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          13,
+          0
+        ],
+        "size": [
+          15.4,
+          15.4,
+          15.4
+        ],
+        "color": 1,
+        "name": "Central dome",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          21,
+          0
+        ],
+        "size": [
+          0.31,
+          3.8,
+          0.31
+        ],
+        "color": "#ffbe3b",
+        "name": "Finial"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          21.6,
+          0
+        ],
+        "size": [
+          1.31,
+          1.31,
+          1.31
+        ],
+        "color": "#ffbe3b",
+        "name": "Orb",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          8.6,
+          11.36,
+          -7
+        ],
+        "size": [
+          6,
+          1.2,
+          6
+        ],
+        "color": 0,
+        "name": "Corner drum",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          8.6,
+          11.89,
+          -7
+        ],
+        "size": [
+          6.13,
+          5.94,
+          6.13
+        ],
+        "color": 1,
+        "name": "Corner dome",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          8.6,
+          11.36,
+          7
+        ],
+        "size": [
+          6,
+          1.2,
+          6
+        ],
+        "color": 0,
+        "name": "Corner drum",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          8.6,
+          11.89,
+          7
+        ],
+        "size": [
+          6.13,
+          5.94,
+          6.13
+        ],
+        "color": 1,
+        "name": "Corner dome",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          13.12,
+          14,
+          -8
+        ],
+        "size": [
+          2.65,
+          28,
+          2.65
+        ],
+        "color": 0,
+        "name": "Minaret",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          0,
+          5.3,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          13.12,
+          16,
+          -8
+        ],
+        "size": [
+          4,
+          0.96,
+          4
+        ],
+        "color": 2,
+        "name": "Minaret balcony"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "at": [
+          13.12,
+          28.27,
+          -8
+        ],
+        "size": [
+          1.96,
+          4,
+          1.96
+        ],
+        "color": 2,
+        "name": "Minaret lantern",
+        "finish": "rim"
+      },
+      {
+        "type": "cone",
+        "mirror": true,
+        "at": [
+          13.12,
+          33.3,
+          -8
+        ],
+        "size": [
+          2.33,
+          6.93,
+          2.33
+        ],
+        "color": 1,
+        "name": "Needle"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          13.12,
+          36.64,
+          -8
+        ],
+        "size": [
+          0.6,
+          0.6,
+          0.6
+        ],
+        "color": "#ffbe3b",
+        "name": "Tip"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -10,
+          3.6,
+          10.55
+        ],
+        "size": [
+          2.86,
+          6.6,
+          0.3
+        ],
+        "color": "#1f576a",
+        "name": "Arcade",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 6,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "pitch": 1.5707963267948966,
+        "at": [
+          -10,
+          6.88,
+          10.55
+        ],
+        "size": [
+          2.86,
+          0.3,
+          2.86
+        ],
+        "color": "#1f576a",
+        "name": "Arched lintel"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0,
+          0,
+          3.06
+        ],
+        "mirror": true,
+        "at": [
+          12,
+          4,
+          -7.65
+        ],
+        "size": [
+          0.28,
+          5.72,
+          1.94
+        ],
+        "color": "#1f576a",
+        "name": "Side niches"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5,
+          11
+        ],
+        "size": [
+          5.81,
+          10,
+          2.31
+        ],
+        "color": 2,
+        "name": "Entrance",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3,
+          12.16
+        ],
+        "size": [
+          3.73,
+          6,
+          0.22
+        ],
+        "color": "#794634",
+        "name": "Door",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          6,
+          12.16
+        ],
+        "size": [
+          3.73,
+          0.22,
+          3.73
+        ],
+        "color": "#794634",
+        "name": "Portal",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          19.4306,
+          0
+        ],
+        "size": [
+          0.3534,
+          0.2201,
+          0.3534
+        ],
+        "color": "#d19b2f",
+        "name": "Base casting"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Citadel Mosque",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fff6d8",
+      "#0ea5a4",
+      "#e9b36c"
+    ],
+    "distanceModel": {
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            5.4,
+            0
+          ],
+          "size": [
+            24,
+            10.8,
+            21
+          ],
+          "color": 0,
+          "name": "Prayer hall"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            10.74,
+            0
+          ],
+          "size": [
+            25,
+            0.65,
+            22
+          ],
+          "color": 2,
+          "name": "Cornice"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            12,
+            0
+          ],
+          "size": [
+            15,
+            3.6,
+            15
+          ],
+          "color": 2,
+          "name": "Drum"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            13,
+            0
+          ],
+          "size": [
+            15.4,
+            15.4,
+            15.4
+          ],
+          "color": 1,
+          "name": "Central dome"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            21,
+            0
+          ],
+          "size": [
+            0.31,
+            3.8,
+            0.31
+          ],
+          "color": "#ffbe3b",
+          "name": "Finial"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            21.6,
+            0
+          ],
+          "size": [
+            1.31,
+            1.31,
+            1.31
+          ],
+          "color": "#ffbe3b",
+          "name": "Orb"
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "at": [
+            8.6,
+            11.36,
+            -7
+          ],
+          "size": [
+            6,
+            1.2,
+            6
+          ],
+          "color": 0,
+          "name": "Corner drum"
+        },
+        {
+          "type": "sphere",
+          "mirror": true,
+          "at": [
+            8.6,
+            11.89,
+            -7
+          ],
+          "size": [
+            6.13,
+            5.94,
+            6.13
+          ],
+          "color": 1,
+          "name": "Corner dome"
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "at": [
+            8.6,
+            11.36,
+            7
+          ],
+          "size": [
+            6,
+            1.2,
+            6
+          ],
+          "color": 0,
+          "name": "Corner drum"
+        },
+        {
+          "type": "sphere",
+          "mirror": true,
+          "at": [
+            8.6,
+            11.89,
+            7
+          ],
+          "size": [
+            6.13,
+            5.94,
+            6.13
+          ],
+          "color": 1,
+          "name": "Corner dome"
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "at": [
+            13.12,
+            14,
+            -8
+          ],
+          "size": [
+            2.65,
+            28,
+            2.65
+          ],
+          "color": 0,
+          "name": "Minaret"
+        },
+        {
+          "type": "cylinder",
+          "repeat": 3,
+          "step": [
+            0,
+            5.3,
+            0
+          ],
+          "mirror": true,
+          "at": [
+            13.12,
+            16,
+            -8
+          ],
+          "size": [
+            4,
+            0.96,
+            4
+          ],
+          "color": 2,
+          "name": "Minaret balcony"
+        },
+        {
+          "type": "cylinder",
+          "mirror": true,
+          "at": [
+            13.12,
+            28.27,
+            -8
+          ],
+          "size": [
+            1.96,
+            4,
+            1.96
+          ],
+          "color": 2,
+          "name": "Minaret lantern"
+        },
+        {
+          "type": "cone",
+          "mirror": true,
+          "at": [
+            13.12,
+            33.3,
+            -8
+          ],
+          "size": [
+            2.33,
+            6.93,
+            2.33
+          ],
+          "color": 1,
+          "name": "Needle"
+        },
+        {
+          "type": "sphere",
+          "mirror": true,
+          "at": [
+            13.12,
+            36.64,
+            -8
+          ],
+          "size": [
+            0.6,
+            0.6,
+            0.6
+          ],
+          "color": "#ffbe3b",
+          "name": "Tip"
+        },
+        {
+          "type": "box",
+          "repeat": 6,
+          "step": [
+            4,
+            0,
+            0
+          ],
+          "at": [
+            -10,
+            3.6,
+            10.55
+          ],
+          "size": [
+            2.86,
+            6.6,
+            0.3
+          ],
+          "color": "#1f576a",
+          "name": "Arcade"
+        },
+        {
+          "type": "cylinder",
+          "repeat": 6,
+          "step": [
+            4,
+            0,
+            0
+          ],
+          "pitch": 1.5707963267948966,
+          "at": [
+            -10,
+            6.88,
+            10.55
+          ],
+          "size": [
+            2.86,
+            0.3,
+            2.86
+          ],
+          "color": "#1f576a",
+          "name": "Arched lintel"
+        },
+        {
+          "type": "box",
+          "repeat": 6,
+          "step": [
+            0,
+            0,
+            3.06
+          ],
+          "mirror": true,
+          "at": [
+            12,
+            4,
+            -7.65
+          ],
+          "size": [
+            0.28,
+            5.72,
+            1.94
+          ],
+          "color": "#1f576a",
+          "name": "Side niches"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            5,
+            11
+          ],
+          "size": [
+            5.81,
+            10,
+            2.31
+          ],
+          "color": 2,
+          "name": "Entrance"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            3,
+            12.16
+          ],
+          "size": [
+            3.73,
+            6,
+            0.22
+          ],
+          "color": "#794634",
+          "name": "Door"
+        },
+        {
+          "type": "cylinder",
+          "pitch": 1.5707963267948966,
+          "at": [
+            0,
+            6,
+            12.16
+          ],
+          "size": [
+            3.73,
+            0.22,
+            3.73
+          ],
+          "color": "#794634",
+          "name": "Portal"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Cairo Citadel Mosque",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#fff6d8",
+        "#0ea5a4",
+        "#e9b36c"
+      ]
+    }
+  }
+}

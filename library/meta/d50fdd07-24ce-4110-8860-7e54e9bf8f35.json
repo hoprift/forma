@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d50fdd07-24ce-4110-8860-7e54e9bf8f35",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Straßenbaum der Stadionterrassen mit versetzter Doppelkrone.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:26:36.368Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:14.544Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:04.465Z",
-  "updatedAt": "2026-12-15T09:26:36.477Z"
+  "updatedAt": "2026-12-18T20:40:14.550Z"
 }

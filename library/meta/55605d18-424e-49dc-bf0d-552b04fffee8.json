@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "55605d18-424e-49dc-bf0d-552b04fffee8",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein 40-m-Seitenholm mit dreizehn Stoßblöcken.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:44:18.040Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:03.553Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:27.868Z",
-  "updatedAt": "2026-12-15T09:44:18.193Z"
+  "updatedAt": "2026-12-18T20:40:03.560Z"
 }

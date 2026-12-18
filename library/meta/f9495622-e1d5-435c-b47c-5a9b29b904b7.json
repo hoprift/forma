@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "f9495622-e1d5-435c-b47c-5a9b29b904b7",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Blühender Formschnitt der Ufergärten.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:11:19.133Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.628Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:03.890Z",
-  "updatedAt": "2026-12-15T09:11:19.251Z"
+  "updatedAt": "2026-12-18T20:40:12.634Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "65bd5f66-1a70-472d-b775-0912e62d6c78",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelner Stuhl mit blauer Lattenlehne.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T10:20:56.101Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:08.020Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:06.262Z",
-  "updatedAt": "2026-12-15T10:20:56.287Z"
+  "updatedAt": "2026-12-18T20:40:08.027Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "0cb42462-ee26-47ac-8bce-21bf1fea2fc6",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Über die Fahrbahn gespannt, in voller Streckenbreite.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:58:05.763Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:08.588Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:23.575Z",
-  "updatedAt": "2026-12-15T09:58:05.893Z"
+  "updatedAt": "2026-12-18T20:40:08.596Z"
 }

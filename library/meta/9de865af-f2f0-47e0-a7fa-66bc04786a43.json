@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9de865af-f2f0-47e0-a7fa-66bc04786a43",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ausleger mit schrägen Zugstreben",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:23:24.042Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:34.799Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:15.929Z",
-  "updatedAt": "2026-12-15T07:23:24.095Z"
+  "updatedAt": "2026-12-18T20:58:34.809Z"
 }

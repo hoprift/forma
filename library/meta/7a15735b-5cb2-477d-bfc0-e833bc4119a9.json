@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7a15735b-5cb2-477d-bfc0-e833bc4119a9",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Mehrteilige Krone mit vorgelagertem Ast",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:37.369Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.567Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:07.288Z",
-  "updatedAt": "2026-12-15T08:19:37.450Z"
+  "updatedAt": "2026-12-18T20:40:12.573Z"
 }

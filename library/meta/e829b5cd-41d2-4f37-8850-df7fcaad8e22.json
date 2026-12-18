@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e829b5cd-41d2-4f37-8850-df7fcaad8e22",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier begrünte Terrassen",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:41.619Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.040Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:08.604Z",
-  "updatedAt": "2026-12-15T00:18:41.654Z"
+  "updatedAt": "2026-12-18T20:40:15.046Z"
 }

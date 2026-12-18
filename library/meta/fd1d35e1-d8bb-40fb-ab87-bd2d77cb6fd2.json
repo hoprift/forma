@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "fd1d35e1-d8bb-40fb-ab87-bd2d77cb6fd2",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "56 m hoch, mit Technikaufbau und unregelmäßig beleuchteten Stockwerken.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:11:43.211Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:03.950Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:07.715Z",
-  "updatedAt": "2026-12-15T09:11:43.328Z"
+  "updatedAt": "2026-12-18T20:40:03.957Z"
 }

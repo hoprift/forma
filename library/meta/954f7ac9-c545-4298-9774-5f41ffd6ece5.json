@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "954f7ac9-c545-4298-9774-5f41ffd6ece5",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier Horste mit schrägen Blattspitzen.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:11:20.005Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.272Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:04.015Z",
-  "updatedAt": "2026-12-15T09:11:20.123Z"
+  "updatedAt": "2026-12-18T20:40:12.279Z"
 }

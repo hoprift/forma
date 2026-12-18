@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ce15ec6c-0305-40eb-976b-e6215cd95135",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "24 m breites Eingangsbrett mit erhabener Schrift und Wandbeschlag.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:43:52.825Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:18:24.813Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:23.637Z",
-  "updatedAt": "2026-12-15T09:43:53.050Z"
+  "updatedAt": "2026-12-18T20:18:25.468Z"
 }

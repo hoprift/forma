@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7fd2f106-f094-4d62-8077-3617224c4543",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-10",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Offenes Gerüst für den vorhandenen Förderkorb",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:23:23.457Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:02.441Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:23:15.785Z",
-  "updatedAt": "2026-12-15T07:23:23.516Z"
+  "updatedAt": "2026-12-18T20:40:02.447Z"
 }

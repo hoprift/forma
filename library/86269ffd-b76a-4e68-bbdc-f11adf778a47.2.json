@@ -1,0 +1,115 @@
+{
+  "id": "86269ffd-b76a-4e68-bbdc-f11adf778a47",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "sphere",
+        "roll": 0,
+        "at": [
+          0,
+          1.93,
+          0
+        ],
+        "size": [
+          4.786,
+          4.49,
+          4.31
+        ],
+        "yaw": 0,
+        "color": 0,
+        "finish": "rock"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          1.699,
+          0.811,
+          2.153
+        ],
+        "size": [
+          2.236,
+          2.209,
+          1.976
+        ],
+        "color": 0,
+        "finish": "rock"
+      },
+      {
+        "type": "sphere",
+        "roll": 0.163,
+        "at": [
+          0,
+          2.83,
+          0.89
+        ],
+        "size": [
+          4.264,
+          4.75,
+          4.31
+        ],
+        "yaw": 0.33,
+        "color": 1,
+        "finish": "rock"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0.029,
+          0.811,
+          2.153
+        ],
+        "size": [
+          2.236,
+          2.209,
+          1.976
+        ],
+        "color": 1
+      },
+      {
+        "type": "sphere",
+        "roll": 0.326,
+        "at": [
+          0,
+          3.73,
+          1.78
+        ],
+        "size": [
+          3.742,
+          5.01,
+          4.31
+        ],
+        "yaw": 0.66,
+        "color": 2,
+        "finish": "rock"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          -1.641,
+          0.811,
+          2.153
+        ],
+        "size": [
+          2.236,
+          2.209,
+          1.976
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Mesa Red Scree",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ad4131",
+      "#ce5e38",
+      "#e27949"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1a793d46-8446-42bc-abde-9724a9537103",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Emailletafel des mittleren Speicherhauses, ohne Mauerwerk.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:44:09.603Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.932Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:26.286Z",
-  "updatedAt": "2026-12-15T09:44:09.758Z"
+  "updatedAt": "2026-12-18T20:40:12.940Z"
 }

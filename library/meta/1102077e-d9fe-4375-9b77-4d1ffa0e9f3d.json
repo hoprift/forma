@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1102077e-d9fe-4375-9b77-4d1ffa0e9f3d",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelnes Bullauge mit Nietenring",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:20.962Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:09.762Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:10.555Z",
-  "updatedAt": "2026-12-15T07:32:21.028Z"
+  "updatedAt": "2026-12-18T20:40:09.770Z"
 }

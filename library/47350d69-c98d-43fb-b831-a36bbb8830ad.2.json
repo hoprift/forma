@@ -1,0 +1,137 @@
+{
+  "id": "47350d69-c98d-43fb-b831-a36bbb8830ad",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "sphere",
+        "pitch": -0.37,
+        "at": [
+          0,
+          1.76,
+          0.08
+        ],
+        "size": [
+          0.92,
+          1.25,
+          0.78
+        ],
+        "color": 0,
+        "name": "Vest",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.46,
+          -0.22
+        ],
+        "size": [
+          0.84,
+          0.83,
+          0.82
+        ],
+        "color": 2,
+        "name": "Helmet",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.49,
+          -0.43
+        ],
+        "size": [
+          0.79,
+          0.38,
+          0.48
+        ],
+        "color": 1,
+        "name": "Visor"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": 0.45,
+        "at": [
+          0.35,
+          1.08,
+          0.27
+        ],
+        "size": [
+          0.46,
+          1.38,
+          0.54
+        ],
+        "color": 1,
+        "name": "Leg",
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "pitch": -0.43,
+        "at": [
+          0.38,
+          1.82,
+          -0.42
+        ],
+        "size": [
+          0.33,
+          0.31,
+          1.39
+        ],
+        "color": 0,
+        "name": "Arm"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0.36,
+          1.58,
+          -0.91
+        ],
+        "size": [
+          0.33,
+          0.34,
+          0.34
+        ],
+        "color": 1,
+        "name": "Glove"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.49,
+          0.18
+        ],
+        "size": [
+          0.72,
+          0.15,
+          0.55
+        ],
+        "color": 1,
+        "name": "Vest belt",
+        "finish": "chamfer"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Jet Rider",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffffff",
+      "#1f2149",
+      "#fff7eb"
+    ]
+  }
+}

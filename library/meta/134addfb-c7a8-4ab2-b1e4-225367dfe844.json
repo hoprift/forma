@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "134addfb-c7a8-4ab2-b1e4-225367dfe844",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein Geschoss mit Schiebetüren",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:24.720Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:35.618Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.310Z",
-  "updatedAt": "2026-12-15T07:32:24.792Z"
+  "updatedAt": "2026-12-18T20:58:35.629Z"
 }

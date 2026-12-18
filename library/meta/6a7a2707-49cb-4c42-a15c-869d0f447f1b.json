@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6a7a2707-49cb-4c42-a15c-869d0f447f1b",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-momiji"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-momiji-runner",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.485Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:23.075Z",
-  "updatedAt": "2026-12-15T23:22:23.202Z"
+  "updatedAt": "2026-12-18T20:58:39.493Z"
 }

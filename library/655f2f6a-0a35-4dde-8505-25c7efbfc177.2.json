@@ -1,0 +1,245 @@
+{
+  "id": "655f2f6a-0a35-4dde-8505-25c7efbfc177",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.94,
+    "parts": [
+      {
+        "type": "cylinder",
+        "roll": 0.092,
+        "at": [
+          -0.479,
+          3.43,
+          0
+        ],
+        "size": [
+          0.344,
+          6.86,
+          0.344
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 5,
+        "step": [
+          -0.11,
+          1.197,
+          0
+        ],
+        "roll": 0.092,
+        "at": [
+          -0.25544,
+          1,
+          0
+        ],
+        "size": [
+          0.391,
+          0.109,
+          0.391
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "roll": 0.895,
+        "at": [
+          -1.25812,
+          6.288,
+          -0.151
+        ],
+        "size": [
+          0.414,
+          1.618,
+          0.478
+        ],
+        "color": 0,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "roll": -0.895,
+        "at": [
+          -0.27612,
+          6.288,
+          0.151
+        ],
+        "size": [
+          0.414,
+          1.618,
+          0.478
+        ],
+        "color": 1,
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "roll": 0,
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "size": [
+          0.344,
+          8,
+          0.344
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 5,
+        "step": [
+          0,
+          1.197,
+          0
+        ],
+        "roll": 0,
+        "at": [
+          0,
+          1,
+          0
+        ],
+        "size": [
+          0.391,
+          0.109,
+          0.391
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "roll": 0.895,
+        "at": [
+          -0.491,
+          7.428,
+          -0.151
+        ],
+        "size": [
+          0.414,
+          1.618,
+          0.478
+        ],
+        "color": 0,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "roll": -0.895,
+        "at": [
+          0.491,
+          7.428,
+          0.151
+        ],
+        "size": [
+          0.414,
+          1.618,
+          0.478
+        ],
+        "color": 1,
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "roll": -0.092,
+        "at": [
+          0.479,
+          4.57,
+          0
+        ],
+        "size": [
+          0.344,
+          9.14,
+          0.344
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 5,
+        "step": [
+          0.11,
+          1.197,
+          0
+        ],
+        "roll": -0.092,
+        "at": [
+          0.15056,
+          1,
+          0
+        ],
+        "size": [
+          0.391,
+          0.109,
+          0.391
+        ],
+        "color": 2
+      },
+      {
+        "type": "sphere",
+        "roll": 0.895,
+        "at": [
+          0.37188,
+          8.568,
+          -0.151
+        ],
+        "size": [
+          0.414,
+          1.618,
+          0.478
+        ],
+        "color": 0,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "roll": -0.895,
+        "at": [
+          1.35388,
+          8.568,
+          0.151
+        ],
+        "size": [
+          0.414,
+          1.618,
+          0.478
+        ],
+        "color": 1,
+        "finish": "round"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          0.273,
+          0
+        ],
+        "size": [
+          1.913,
+          0.72,
+          1.454
+        ],
+        "color": 2,
+        "finish": "crown"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sakura Bamboo Grove",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#388045",
+      "#9bb54b",
+      "#25422f"
+    ]
+  }
+}

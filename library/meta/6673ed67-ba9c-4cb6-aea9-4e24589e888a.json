@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6673ed67-ba9c-4cb6-aea9-4e24589e888a",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Wegweiser für das zweite Gleis mit M-Signet.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T10:20:27.750Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:04.125Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:03.678Z",
-  "updatedAt": "2026-12-15T10:20:27.924Z"
+  "updatedAt": "2026-12-18T20:40:04.133Z"
 }

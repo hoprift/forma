@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7652b1d7-0f84-41ec-bab6-f02b836a88ac",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-sirocco"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-sirocco-fountain",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.367Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-18T14:39:12.405Z",
-  "updatedAt": "2026-12-18T14:39:12.444Z"
+  "updatedAt": "2026-12-18T20:58:39.376Z"
 }

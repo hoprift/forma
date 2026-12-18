@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ba041424-5d1d-4660-9e47-1d7384c4cdf8",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Hoher Ausleger für die Hafenabzweigung",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:08:37.786Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:03.344Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:21.965Z",
-  "updatedAt": "2026-12-15T08:08:37.863Z"
+  "updatedAt": "2026-12-18T20:40:03.352Z"
 }

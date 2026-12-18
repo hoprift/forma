@@ -1,0 +1,54 @@
+{
+  "id": "4d311269-2b9f-4f28-b692-62cef753f774",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.89,
+          0
+        ],
+        "size": [
+          19.5,
+          7.78,
+          11
+        ],
+        "color": "#35334b",
+        "name": "Skirt",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.86,
+          0
+        ],
+        "size": [
+          19.51,
+          0.28,
+          11.14
+        ],
+        "color": 0,
+        "name": "LED strip",
+        "finish": "chamfer"
+      }
+    ],
+    "groups": [],
+    "kind": "assembly",
+    "name": "Coast Festival Deck",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fff7eb",
+      "#fff7eb",
+      "#1f2149"
+    ]
+  }
+}

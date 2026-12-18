@@ -1,0 +1,126 @@
+{
+  "id": "78ba5e08-dd71-4439-8bfa-5bd7807fb8be",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "cylinder",
+        "repeat": 3,
+        "step": [
+          3,
+          0,
+          0
+        ],
+        "at": [
+          -3,
+          0.71,
+          0
+        ],
+        "size": [
+          0.17,
+          1.42,
+          0.17
+        ],
+        "color": "#724535",
+        "name": "Stanchions"
+      },
+      {
+        "type": "sphere",
+        "repeat": 3,
+        "step": [
+          3,
+          0,
+          0
+        ],
+        "at": [
+          -3,
+          1.43,
+          0
+        ],
+        "size": [
+          0.28,
+          0.28,
+          0.28
+        ],
+        "color": "#FFBA30",
+        "name": "Finials"
+      },
+      {
+        "type": "box",
+        "roll": -0.28,
+        "at": [
+          -2.25,
+          1,
+          0
+        ],
+        "size": [
+          1.57,
+          0.1,
+          0.1
+        ],
+        "color": "#A4313A",
+        "name": "Cord"
+      },
+      {
+        "type": "box",
+        "roll": 0.28,
+        "at": [
+          -0.75,
+          1,
+          0
+        ],
+        "size": [
+          1.57,
+          0.1,
+          0.1
+        ],
+        "color": "#A4313A",
+        "name": "Cord"
+      },
+      {
+        "type": "box",
+        "roll": -0.28,
+        "at": [
+          0.75,
+          1,
+          0
+        ],
+        "size": [
+          1.57,
+          0.1,
+          0.1
+        ],
+        "color": "#A4313A",
+        "name": "Cord"
+      },
+      {
+        "type": "box",
+        "roll": 0.28,
+        "at": [
+          2.25,
+          1,
+          0
+        ],
+        "size": [
+          1.57,
+          0.1,
+          0.1
+        ],
+        "color": "#A4313A",
+        "name": "Cord"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Rope Barrier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#E1AD68",
+      "#F5CE8B",
+      "#BA7541"
+    ]
+  }
+}

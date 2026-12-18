@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "77ebd0ec-b5bb-4558-9b19-2e5ddadfbfb9",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Optischer Rahmen ohne bewegliche Sensorschiene",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:13.125Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:10.839Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:53.274Z",
-  "updatedAt": "2026-12-15T08:35:13.262Z"
+  "updatedAt": "2026-12-18T20:40:10.845Z"
 }

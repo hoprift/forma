@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c81a1b21-dc2f-4ffb-bdd7-77ca5020d33f",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Mauerfenster mit tiefen Laibungen",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:34.831Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:11.661Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:06.874Z",
-  "updatedAt": "2026-12-15T00:18:34.868Z"
+  "updatedAt": "2026-12-18T20:40:11.669Z"
 }

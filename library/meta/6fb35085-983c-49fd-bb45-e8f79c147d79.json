@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "6fb35085-983c-49fd-bb45-e8f79c147d79",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Wandhalter mit stilisierter Flamme",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:17.760Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:09.266Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:09.944Z",
-  "updatedAt": "2026-12-15T07:32:17.822Z"
+  "updatedAt": "2026-12-18T20:40:09.274Z"
 }

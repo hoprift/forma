@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "34fdbcb1-1949-4ab3-b1ca-e2c25b91eac2",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Neonschrift am Eingang des überdachten Markts.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:58:04.708Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:08.699Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:23.427Z",
-  "updatedAt": "2026-12-15T09:58:04.832Z"
+  "updatedAt": "2026-12-18T20:40:08.706Z"
 }

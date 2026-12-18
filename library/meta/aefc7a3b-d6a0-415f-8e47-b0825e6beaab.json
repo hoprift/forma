@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "aefc7a3b-d6a0-415f-8e47-b0825e6beaab",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-momiji"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-momiji-step",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.614Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:24.171Z",
-  "updatedAt": "2026-12-15T23:22:24.308Z"
+  "updatedAt": "2026-12-18T20:58:39.622Z"
 }

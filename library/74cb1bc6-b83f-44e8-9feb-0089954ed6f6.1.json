@@ -1,0 +1,312 @@
+{
+  "id": "74cb1bc6-b83f-44e8-9feb-0089954ed6f6",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -5.5,
+          0.57,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#E1AD68",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -3.3,
+          0.57,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#BA7541",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -1.0999999999999996,
+          0.57,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#F5CE8B",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          1.1000000000000005,
+          0.57,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#E1AD68",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          3.3000000000000007,
+          0.57,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#BA7541",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          5.5,
+          0.57,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#F5CE8B",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -5.14,
+          1.71,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#F5CE8B",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -2.94,
+          1.71,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#E1AD68",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -0.7399999999999997,
+          1.71,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#BA7541",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          1.4600000000000004,
+          1.71,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#F5CE8B",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          3.6600000000000006,
+          1.71,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#E1AD68",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -4.78,
+          2.8499999999999996,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#BA7541",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -2.58,
+          2.8499999999999996,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#F5CE8B",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -0.37999999999999967,
+          2.8499999999999996,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#E1AD68",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.13,
+        "at": [
+          -4.42,
+          3.9899999999999998,
+          0
+        ],
+        "size": [
+          2.21,
+          1.15,
+          2.02
+        ],
+        "color": "#E1AD68",
+        "name": "Weathered block",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.14,
+        "roll": 0.16,
+        "at": [
+          3.2,
+          0.72,
+          1.97
+        ],
+        "size": [
+          2.3,
+          1.4,
+          1.94
+        ],
+        "yaw": 0.41,
+        "color": "#E1AD68",
+        "name": "Fallen slab",
+        "segments": 1
+      },
+      {
+        "type": "bevel",
+        "radius": 0.12,
+        "at": [
+          5.2,
+          0.31,
+          2.51
+        ],
+        "size": [
+          1.52,
+          0.68,
+          1.11
+        ],
+        "yaw": -0.64,
+        "color": "#F5CE8B",
+        "name": "Fragment",
+        "segments": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Ruined Wall",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#E1AD68",
+      "#F5CE8B",
+      "#BA7541"
+    ]
+  }
+}

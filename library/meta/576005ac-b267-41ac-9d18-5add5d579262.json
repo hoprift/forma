@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "576005ac-b267-41ac-9d18-5add5d579262",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-18",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "14 Stufen bis zum blau gerahmten Obergeschoss, Achse −Z.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:11:55.381Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:07.792Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:11:09.769Z",
-  "updatedAt": "2026-12-15T09:11:55.514Z"
+  "updatedAt": "2026-12-18T20:40:07.800Z"
 }

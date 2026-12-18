@@ -1,0 +1,83 @@
+{
+  "id": "affd3410-4151-4950-8cd6-f00b14c9f818",
+  "revision": 1,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          9,
+          0
+        ],
+        "size": [
+          1.68,
+          18,
+          1.72
+        ],
+        "color": "#E1AD68",
+        "name": "Column"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.84,
+          9,
+          0
+        ],
+        "size": [
+          0.1,
+          16,
+          0.91
+        ],
+        "color": "#BA7541",
+        "name": "Recess"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": -0.65,
+        "at": [
+          1.01,
+          17.35,
+          0
+        ],
+        "size": [
+          0.68,
+          3.15,
+          1.75
+        ],
+        "color": "#F5CE8B",
+        "name": "Brace"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          19,
+          0
+        ],
+        "size": [
+          4.4,
+          2,
+          2.12
+        ],
+        "color": "#149897",
+        "name": "Capital"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cairo Metro Pier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#E1AD68",
+      "#F5CE8B",
+      "#BA7541"
+    ]
+  }
+}

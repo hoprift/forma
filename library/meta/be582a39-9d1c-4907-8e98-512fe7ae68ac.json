@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "be582a39-9d1c-4907-8e98-512fe7ae68ac",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Hochstation mit offenem Bahnsteig",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:24.895Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:36.880Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:55.437Z",
-  "updatedAt": "2026-12-15T08:35:25.008Z"
+  "updatedAt": "2026-12-18T20:58:36.888Z"
 }

@@ -1,0 +1,418 @@
+{
+  "id": "ebcdf215-b86e-4f27-aa83-b7886499daf9",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          3,
+          0
+        ],
+        "size": [
+          20,
+          6,
+          19
+        ],
+        "color": "#14344d",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          5.699,
+          0
+        ],
+        "size": [
+          21,
+          0.799,
+          20
+        ],
+        "color": "#fff9ec",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          3.863,
+          9.5
+        ],
+        "size": [
+          8.243,
+          0.432,
+          4.117
+        ],
+        "color": "#ffb63d",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          6.388,
+          0,
+          0
+        ],
+        "at": [
+          -3.194,
+          1.911,
+          11.043
+        ],
+        "size": [
+          0.401,
+          3.822,
+          0.411
+        ],
+        "color": "#cfdbd8",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.818,
+          9.5
+        ],
+        "size": [
+          5.821,
+          3.636,
+          0.474
+        ],
+        "color": "#2f7ba3",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.812,
+          9.741
+        ],
+        "size": [
+          0.174,
+          3.624,
+          0.112
+        ],
+        "color": "#fffaee",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          22,
+          0
+        ],
+        "size": [
+          19,
+          32,
+          18
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          0,
+          4,
+          0
+        ],
+        "at": [
+          0,
+          8,
+          0
+        ],
+        "size": [
+          19.22,
+          2.48,
+          18.22
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          0,
+          4,
+          0
+        ],
+        "at": [
+          -10.31,
+          6.8,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          6.6
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          0,
+          4,
+          0
+        ],
+        "at": [
+          -11.21,
+          7.39,
+          0
+        ],
+        "size": [
+          0.17,
+          0.97,
+          6.6
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -8,
+          22,
+          -9
+        ],
+        "size": [
+          0.95,
+          32,
+          0.7
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          0,
+          4
+        ],
+        "at": [
+          -9.5,
+          22,
+          -8
+        ],
+        "size": [
+          0.7,
+          32,
+          0.95
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          5,
+          41.2,
+          -5
+        ],
+        "size": [
+          1.2,
+          7,
+          1.4
+        ],
+        "color": "#b1321c",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          5,
+          44.66,
+          -5
+        ],
+        "size": [
+          1.68,
+          0.56,
+          1.89
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          0,
+          4,
+          0
+        ],
+        "at": [
+          10.31,
+          6.8,
+          0
+        ],
+        "size": [
+          2,
+          0.22,
+          6.6
+        ],
+        "color": 2
+      },
+      {
+        "type": "box",
+        "repeat": 8,
+        "step": [
+          0,
+          4,
+          0
+        ],
+        "at": [
+          11.21,
+          7.39,
+          0
+        ],
+        "size": [
+          0.17,
+          0.97,
+          6.6
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          4,
+          0,
+          0
+        ],
+        "at": [
+          -8,
+          22,
+          9
+        ],
+        "size": [
+          0.95,
+          32,
+          0.7
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          0,
+          4
+        ],
+        "at": [
+          9.5,
+          22,
+          -8
+        ],
+        "size": [
+          0.7,
+          32,
+          0.95
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "at": [
+          5,
+          41.2,
+          5
+        ],
+        "size": [
+          1.2,
+          7,
+          1.4
+        ],
+        "color": "#b1321c",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          5,
+          44.66,
+          5
+        ],
+        "size": [
+          1.68,
+          0.56,
+          1.89
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          38,
+          0
+        ],
+        "size": [
+          21,
+          0.82,
+          20
+        ],
+        "color": 1,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4,
+          40,
+          0
+        ],
+        "size": [
+          8,
+          4,
+          12
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -4,
+          42,
+          0
+        ],
+        "size": [
+          8.74,
+          0.51,
+          12.79
+        ],
+        "color": 2,
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Rio Brick Lofts",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b74f34",
+      "#243049",
+      "#fff9ec"
+    ]
+  }
+}

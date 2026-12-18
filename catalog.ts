@@ -93,6 +93,8 @@ const primitive = z.strictObject({
         .optional(),
     // Pivot in metres in the part frame. The part rotates around at, the geometry is shifted by -pivot.
     pivot: z.tuple([axis, axis, axis]).optional(),
+    // Near-view profiles keep the primitive's local frame and editable dimensions.
+    finish: z.enum(["chamfer", "panel", "glass", "rim", "collar", "round", "leaf", "crown", "rock"]).optional(),
     // Bevel segments for the rounded box.
     segments: z.number().int().min(1).max(6).optional(),
     // Mirror plane: axis and position in the model frame. Default x / 0 (YZ plane).
@@ -121,6 +123,9 @@ export const groupSchema = z.strictObject({
 })
 export type Group = z.infer<typeof groupSchema>
 const recipe = z.strictObject({
+    bakedLight: z.number().min(0).max(1).optional(),
+    // Relative error cap for thin silhouettes, lettering and striped surfaces.
+    lodError: z.number().min(0).max(0.1).optional(),
     style: z.enum(["Riviera", "Alpine", "Safari", "Neon"]).optional(),
     surface: z.enum(["Matte", "Polished", "Metal", "Grain"]).optional(),
     edits: z
@@ -140,7 +145,11 @@ const recipe = z.strictObject({
     colors: z.array(z.string().regex(/^#[0-9a-f]{6}$/i)).length(3),
 })
 export const part = primitive.extend({ snapshot: recipe.optional(), origin: z.string().max(80).optional() })
-export const schema = recipe.extend({ parts: z.array(part).min(1).max(48).optional() })
+export const schema = recipe.extend({
+    parts: z.array(part).min(1).max(48).optional(),
+    // Self-contained, non-recursive source for both simplified levels.
+    distanceModel: recipe.optional(),
+})
 export type Asset = z.infer<typeof schema>
 export function workload(a: Asset): number {
     const cost: Partial<Record<Kind, number>> = { stall: 8, stand: 20, fountain: 9, house: 4, promenade: 60 }
@@ -160,7 +169,9 @@ function kernelCost(p: z.infer<typeof primitive>) {
     return Math.ceil(c)
 }
 export function component(e: Entry) {
-    return part.parse({ type: e.asset.kind === "assembly" ? "box" : e.asset.kind, at: [0, 0, 0], snapshot: e.asset, origin: e.id + "@" + e.revision })
+    // Components contribute their full geometry to the parent's distance policy.
+    const { distanceModel: _distanceModel, ...snapshot } = e.asset
+    return part.parse({ type: e.asset.kind === "assembly" ? "box" : e.asset.kind, at: [0, 0, 0], snapshot, origin: e.id + "@" + e.revision })
 }
 export const kinds = Object.keys(families) as Kind[]
 export function preset(kind: Kind): Asset {

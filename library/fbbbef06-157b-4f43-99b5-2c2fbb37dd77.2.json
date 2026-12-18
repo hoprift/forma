@@ -1,0 +1,382 @@
+{
+  "id": "fbbbef06-157b-4f43-99b5-2c2fbb37dd77",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.48,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.36,
+          0
+        ],
+        "size": [
+          1.28,
+          0.6,
+          0.81
+        ],
+        "color": 0,
+        "id": "body"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.06,
+          0
+        ],
+        "size": [
+          1.34,
+          0.12,
+          0.87
+        ],
+        "color": 1,
+        "id": "boot",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.658,
+          0
+        ],
+        "size": [
+          1.35,
+          0.105,
+          0.87
+        ],
+        "color": 1,
+        "id": "lid",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.726,
+          0
+        ],
+        "size": [
+          1.28,
+          0.035,
+          0.8
+        ],
+        "color": 2,
+        "id": "snow"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.47,
+          0.36,
+          0
+        ],
+        "size": [
+          0.125,
+          0.565,
+          0.868
+        ],
+        "color": "#374f68",
+        "id": "strap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.47,
+          0.52,
+          0
+        ],
+        "size": [
+          0.075,
+          0.155,
+          0.895
+        ],
+        "color": 2,
+        "id": "catch"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.48,
+          0
+        ],
+        "size": [
+          0.52,
+          0.22,
+          0.85
+        ],
+        "color": 1,
+        "id": "recess",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.495,
+          0
+        ],
+        "size": [
+          0.39,
+          0.062,
+          0.91
+        ],
+        "color": "#8e9ba8",
+        "id": "grip"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.23,
+          0
+        ],
+        "size": [
+          0.33,
+          0.11,
+          0.825
+        ],
+        "color": 2,
+        "id": "label",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -0.772
+        ],
+        "mirror": true,
+        "at": [
+          0.625,
+          0.35,
+          0.386
+        ],
+        "size": [
+          0.077,
+          0.55,
+          0.09
+        ],
+        "color": 1,
+        "id": "guard"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0,
+          -0.862
+        ],
+        "mirror": true,
+        "at": [
+          0.47,
+          0.54,
+          0.431
+        ],
+        "size": [
+          0.069,
+          0.048,
+          0.045
+        ],
+        "color": "#9db9ca",
+        "name": "Latch pin"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk case",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffac19",
+      "#14253c",
+      "#e4f2fd"
+    ],
+    "distanceModel": {
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.36,
+            0
+          ],
+          "size": [
+            1.28,
+            0.6,
+            0.81
+          ],
+          "color": 0,
+          "id": "body"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.06,
+            0
+          ],
+          "size": [
+            1.34,
+            0.12,
+            0.87
+          ],
+          "color": 1,
+          "id": "boot"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.658,
+            0
+          ],
+          "size": [
+            1.35,
+            0.105,
+            0.87
+          ],
+          "color": 1,
+          "id": "lid"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.726,
+            0
+          ],
+          "size": [
+            1.28,
+            0.035,
+            0.8
+          ],
+          "color": 2,
+          "id": "snow"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0.47,
+            0.36,
+            0
+          ],
+          "size": [
+            0.125,
+            0.565,
+            0.868
+          ],
+          "color": "#374f68",
+          "id": "strap"
+        },
+        {
+          "type": "box",
+          "mirror": true,
+          "at": [
+            0.47,
+            0.52,
+            0
+          ],
+          "size": [
+            0.075,
+            0.155,
+            0.895
+          ],
+          "color": 2,
+          "id": "catch"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.48,
+            0
+          ],
+          "size": [
+            0.52,
+            0.22,
+            0.85
+          ],
+          "color": 1,
+          "id": "recess"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.495,
+            0
+          ],
+          "size": [
+            0.39,
+            0.062,
+            0.91
+          ],
+          "color": "#8e9ba8",
+          "id": "grip"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.23,
+            0
+          ],
+          "size": [
+            0.33,
+            0.11,
+            0.825
+          ],
+          "color": 2,
+          "id": "label"
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            0,
+            0,
+            -0.772
+          ],
+          "mirror": true,
+          "at": [
+            0.625,
+            0.35,
+            0.386
+          ],
+          "size": [
+            0.077,
+            0.55,
+            0.09
+          ],
+          "color": 1,
+          "id": "guard"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk case",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#ffac19",
+        "#14253c",
+        "#e4f2fd"
+      ]
+    }
+  }
+}

@@ -50,6 +50,10 @@ function sandbox(ids = [SCOOTER, CRATE, LAMP, RIO_BENCH], full = false) {
     return {
         dir,
         lib,
+        latest(id: string) {
+            const versions = fs.readdirSync(lib).filter((f) => f.startsWith(id + ".") && f.endsWith(".json"))
+            return Math.max(...versions.map((f) => Number(f.split(".")[1])))
+        },
         racing,
         out: path.join(dir, "output"),
         revisions: () =>
@@ -81,7 +85,9 @@ const nodeLoader = (dir: string, counter: { n: number; fail?: Set<string> }) => 
 test("assets_outline: compact part runs, part and field selection, full recipe only on request", async () => {
     const box = sandbox()
     try {
-        const o = (await call("assets_outline", { ids: [SCOOTER] })) as Any
+        // Revision 2 has individual wheel cylinders. Later revisions group the wheels.
+        const ids = [SCOOTER + "@2"]
+        const o = (await call("assets_outline", { ids })) as Any
         assert.equal(o.rev, 2)
         assert.equal(o.asset, undefined)
         assert.deepEqual(o.dims.length, 5)
@@ -90,7 +96,7 @@ test("assets_outline: compact part runs, part and field selection, full recipe o
             o.parts.some((p: string) => /^p0-\d+ cylinder$/.test(p)),
             "implicit IDs collapse into runs"
         )
-        const sel = (await call("assets_outline", { ids: [SCOOTER], parts: ["p8", "nope"], partFields: ["at"], fields: ["tris"] })) as Any
+        const sel = (await call("assets_outline", { ids, parts: ["p8", "nope"], partFields: ["at"], fields: ["tris"] })) as Any
         assert.deepEqual(Object.keys(sel).sort(), ["id", "missingParts", "partDetail", "rev", "tris"])
         assert.deepEqual(Object.keys(sel.partDetail.p8), ["at"])
         assert.deepEqual(sel.missingParts, ["nope"])
@@ -141,7 +147,7 @@ test("assets_family: shared + variant deltas, axes with name template and alias 
         )
         const made = (await call("assets_family", {
             base: CRATE,
-            baseRevision: 2,
+            baseRevision: box.latest(CRATE),
             shared: { colors: { 2: "#6b4a2b" }, seed: 7 },
             variants: [{ name: "Explicit Crate", patch: { width: 1.3 } }],
             axes: { width: [0.8, 1] },
@@ -416,6 +422,8 @@ test("mapping registry: rules, etag conflicts, one asset on several tracks, repo
 test("readiness: missing references, invalid revisions, duplicate aliases, approvals, missing GLBs", async () => {
     const box = sandbox()
     try {
+        // The fixture needs an unapproved lamp regardless of the live library's release state.
+        fs.writeFileSync(path.join(box.lib, "meta", LAMP + ".json"), JSON.stringify({ id: LAMP, status: "Draft" }))
         await call("racing_mapping_save", {
             items: [
                 { key: "crate", sourceFile: "breakables.js", track: "Rio", asset: CRATE, revision: 9, classes: ["static"], confidence: "high" },
@@ -464,6 +472,8 @@ test("readiness: missing references, invalid revisions, duplicate aliases, appro
 test("track packs: shared GLBs once, per-track manifests, deterministic, production pins approved revisions", async () => {
     const box = sandbox()
     try {
+        const crateRef = CRATE + "@" + box.latest(CRATE)
+        fs.writeFileSync(path.join(box.lib, "meta", CRATE + ".json"), JSON.stringify({ id: CRATE, status: "Draft" }))
         await call("cluster_save", {
             id: "rio-corner",
             expectedRevision: 0,
@@ -496,10 +506,10 @@ test("track packs: shared GLBs once, per-track manifests, deterministic, product
         const forma = JSON.parse(fs.readFileSync(path.join(dir, "forma.json"), "utf8"))
         assert.equal(forma.createdAt, undefined)
         assert.deepEqual(Object.keys(forma.tracks), ["Hawaii", "Monte Sole", "Rio"])
-        assert.equal(forma.tracks.Rio.props["fruit-crate"].asset, CRATE + "@2")
+        assert.equal(forma.tracks.Rio.props["fruit-crate"].asset, crateRef)
         assert.deepEqual(forma.tracks.Rio.props["fruit-crate"].transform.position, [0, 0.1, 0])
         const rio = JSON.parse(fs.readFileSync(path.join(dir, "track-rio.json"), "utf8"))
-        assert.deepEqual(Object.keys(rio.assets).sort(), ["bench", CRATE + "@2"])
+        assert.deepEqual(Object.keys(rio.assets).sort(), ["bench", crateRef])
         assert.ok(rio.props.corner.cluster === "rio-corner" && rio.clusters["rio-corner"])
         const glbs = fs.readdirSync(path.join(dir, "assets"))
         assert.equal(glbs.length, 3)
@@ -536,6 +546,7 @@ test("incremental export: changed, unchanged, obsolete; prune deletes only files
         fs.mkdirSync(path.join(dir, "assets", "custom"), { recursive: true })
         fs.writeFileSync(path.join(dir, "assets", "custom", "mine.glb"), "keep me too")
         // New revision of the bench: its three GLBs and the manifests change, the crate stays.
+        const previousRevision = box.latest(RIO_BENCH)
         await call("assets_batch", { update: [{ id: RIO_BENCH, patch: { width: 1.2 } }] })
         const second = (await call("runtime_track_pack", { tracks: ["Rio"], dir: "inc", detail: true })) as Any
         assert.equal(second.changes.added, 3, "new bench revision")
@@ -545,7 +556,7 @@ test("incremental export: changed, unchanged, obsolete; prune deletes only files
         assert.equal(second.changes.changed, 2, "forma.json + track-rio.json")
         assert.equal(second.changes.obsolete, 3, "old bench revision")
         assert.ok(
-            second.report.obsolete.every((f: string) => f.includes(RIO_BENCH + "-v2")),
+            second.report.obsolete.every((f: string) => f.includes(RIO_BENCH + "-v" + previousRevision + "/")),
             "files of the previous bench revision"
         )
         assert.equal(fs.existsSync(path.join(dir, second.report.obsolete[0])), true, "reported, not deleted")

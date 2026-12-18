@@ -1,0 +1,747 @@
+{
+  "id": "4447a18a-8428-4357-a215-e9945fb13022",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          -34,
+          5,
+          0
+        ],
+        "size": [
+          16,
+          10,
+          16
+        ],
+        "color": 2,
+        "name": "Pier foundation",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -34,
+          10,
+          0
+        ],
+        "size": [
+          15,
+          1,
+          15
+        ],
+        "color": 1,
+        "name": "Reflecting rim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -34,
+          12,
+          0
+        ],
+        "size": [
+          13,
+          3,
+          13
+        ],
+        "color": "#1d5671",
+        "name": "Lift lobby",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -34,
+          14,
+          0
+        ],
+        "size": [
+          14,
+          1.3,
+          14
+        ],
+        "color": 0,
+        "name": "Entrance cornice",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -34,
+          59,
+          0
+        ],
+        "size": [
+          9,
+          90,
+          9
+        ],
+        "color": 0,
+        "name": "Gilded pillar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -34,
+          59,
+          -4.52
+        ],
+        "size": [
+          7.8,
+          89,
+          0.2
+        ],
+        "color": 2,
+        "name": "Dark bronze reveal"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          -34,
+          17,
+          -4.66
+        ],
+        "size": [
+          4.4,
+          4.4,
+          0.29
+        ],
+        "color": 1,
+        "name": "Diamond lattice",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          -34,
+          17,
+          -4.82
+        ],
+        "size": [
+          3.3,
+          3.3,
+          0.15
+        ],
+        "color": 0,
+        "name": "Amber inlay"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          -34,
+          17,
+          -4.9
+        ],
+        "size": [
+          1.68,
+          1.68,
+          0.11
+        ],
+        "color": 2,
+        "name": "Rhombus centre"
+      },
+      {
+        "type": "box",
+        "at": [
+          -38.230000000000004,
+          59,
+          0
+        ],
+        "size": [
+          0.6,
+          90,
+          9.45
+        ],
+        "color": 1,
+        "name": "Champagne trim"
+      },
+      {
+        "type": "box",
+        "at": [
+          -38.51,
+          59,
+          0
+        ],
+        "size": [
+          0.22,
+          89,
+          4.2
+        ],
+        "color": "#346777",
+        "name": "Lift glazing"
+      },
+      {
+        "type": "box",
+        "at": [
+          -34,
+          59,
+          4.52
+        ],
+        "size": [
+          7.8,
+          89,
+          0.2
+        ],
+        "color": 2,
+        "name": "Dark bronze reveal"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          -34,
+          17,
+          4.66
+        ],
+        "size": [
+          4.4,
+          4.4,
+          0.29
+        ],
+        "color": 1,
+        "name": "Diamond lattice",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          -34,
+          17,
+          4.82
+        ],
+        "size": [
+          3.3,
+          3.3,
+          0.15
+        ],
+        "color": 0,
+        "name": "Amber inlay"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          -34,
+          17,
+          4.9
+        ],
+        "size": [
+          1.68,
+          1.68,
+          0.11
+        ],
+        "color": 2,
+        "name": "Rhombus centre"
+      },
+      {
+        "type": "box",
+        "at": [
+          -29.77,
+          59,
+          0
+        ],
+        "size": [
+          0.6,
+          90,
+          9.45
+        ],
+        "color": 1,
+        "name": "Champagne trim"
+      },
+      {
+        "type": "box",
+        "at": [
+          -29.490000000000002,
+          59,
+          0
+        ],
+        "size": [
+          0.22,
+          89,
+          4.2
+        ],
+        "color": "#346777",
+        "name": "Lift glazing"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          103,
+          -4.4
+        ],
+        "size": [
+          59,
+          3.9,
+          0.45
+        ],
+        "color": "#20668f",
+        "name": "Observation glazing"
+      },
+      {
+        "type": "box",
+        "repeat": 20,
+        "step": [
+          3,
+          0,
+          0
+        ],
+        "at": [
+          -28.5,
+          103,
+          -4.64
+        ],
+        "size": [
+          0.32,
+          4,
+          0.26
+        ],
+        "color": 1,
+        "name": "Mullions"
+      },
+      {
+        "type": "box",
+        "at": [
+          34,
+          5,
+          0
+        ],
+        "size": [
+          16,
+          10,
+          16
+        ],
+        "color": 2,
+        "name": "Pier foundation",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          34,
+          10,
+          0
+        ],
+        "size": [
+          15,
+          1,
+          15
+        ],
+        "color": 1,
+        "name": "Reflecting rim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          34,
+          12,
+          0
+        ],
+        "size": [
+          13,
+          3,
+          13
+        ],
+        "color": "#1d5671",
+        "name": "Lift lobby",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          34,
+          14,
+          0
+        ],
+        "size": [
+          14,
+          1.3,
+          14
+        ],
+        "color": 0,
+        "name": "Entrance cornice",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          34,
+          59,
+          0
+        ],
+        "size": [
+          9,
+          90,
+          9
+        ],
+        "color": 0,
+        "name": "Gilded pillar",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          34,
+          59,
+          -4.52
+        ],
+        "size": [
+          7.8,
+          89,
+          0.2
+        ],
+        "color": 2,
+        "name": "Dark bronze reveal"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          34,
+          17,
+          -4.66
+        ],
+        "size": [
+          4.4,
+          4.4,
+          0.29
+        ],
+        "color": 1,
+        "name": "Diamond lattice"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          34,
+          17,
+          -4.82
+        ],
+        "size": [
+          3.3,
+          3.3,
+          0.15
+        ],
+        "color": 0,
+        "name": "Amber inlay"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          34,
+          17,
+          -4.9
+        ],
+        "size": [
+          1.68,
+          1.68,
+          0.11
+        ],
+        "color": 2,
+        "name": "Rhombus centre"
+      },
+      {
+        "type": "box",
+        "at": [
+          29.77,
+          59,
+          0
+        ],
+        "size": [
+          0.6,
+          90,
+          9.45
+        ],
+        "color": 1,
+        "name": "Champagne trim"
+      },
+      {
+        "type": "box",
+        "at": [
+          29.490000000000002,
+          59,
+          0
+        ],
+        "size": [
+          0.22,
+          89,
+          4.2
+        ],
+        "color": "#346777",
+        "name": "Lift glazing"
+      },
+      {
+        "type": "box",
+        "at": [
+          34,
+          59,
+          4.52
+        ],
+        "size": [
+          7.8,
+          89,
+          0.2
+        ],
+        "color": 2,
+        "name": "Dark bronze reveal"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          34,
+          17,
+          4.66
+        ],
+        "size": [
+          4.4,
+          4.4,
+          0.29
+        ],
+        "color": 1,
+        "name": "Diamond lattice"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          34,
+          17,
+          4.82
+        ],
+        "size": [
+          3.3,
+          3.3,
+          0.15
+        ],
+        "color": 0,
+        "name": "Amber inlay"
+      },
+      {
+        "type": "box",
+        "repeat": 15,
+        "step": [
+          0,
+          6,
+          0
+        ],
+        "roll": 0.7854,
+        "at": [
+          34,
+          17,
+          4.9
+        ],
+        "size": [
+          1.68,
+          1.68,
+          0.11
+        ],
+        "color": 2,
+        "name": "Rhombus centre"
+      },
+      {
+        "type": "box",
+        "at": [
+          38.230000000000004,
+          59,
+          0
+        ],
+        "size": [
+          0.6,
+          90,
+          9.45
+        ],
+        "color": 1,
+        "name": "Champagne trim"
+      },
+      {
+        "type": "box",
+        "at": [
+          38.51,
+          59,
+          0
+        ],
+        "size": [
+          0.22,
+          89,
+          4.2
+        ],
+        "color": "#346777",
+        "name": "Lift glazing"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          103,
+          4.4
+        ],
+        "size": [
+          59,
+          3.9,
+          0.45
+        ],
+        "color": "#20668f",
+        "name": "Observation glazing"
+      },
+      {
+        "type": "box",
+        "repeat": 20,
+        "step": [
+          3,
+          0,
+          0
+        ],
+        "at": [
+          -28.5,
+          103,
+          4.64
+        ],
+        "size": [
+          0.32,
+          4,
+          0.26
+        ],
+        "color": 1,
+        "name": "Mullions"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          103,
+          0
+        ],
+        "size": [
+          77,
+          8.5,
+          9
+        ],
+        "color": 0,
+        "name": "Sky bridge",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          107.5,
+          0
+        ],
+        "size": [
+          77.4,
+          0.86,
+          9.5
+        ],
+        "color": 1,
+        "name": "Crown",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          98.9,
+          0
+        ],
+        "size": [
+          59,
+          0.8,
+          9.4
+        ],
+        "color": 1,
+        "name": "Soffit",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Dubai Frame",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#eb9b2c",
+      "#ffe286",
+      "#82401d"
+    ]
+  }
+}

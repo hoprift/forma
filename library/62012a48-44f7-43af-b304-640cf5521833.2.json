@@ -1,0 +1,141 @@
+{
+  "id": "62012a48-44f7-43af-b304-640cf5521833",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.561,
+          -0.718
+        ],
+        "size": [
+          0.24,
+          0.991,
+          0.216
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.692,
+          0
+        ],
+        "size": [
+          0.191,
+          0.19,
+          1.8
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.796,
+          0
+        ],
+        "size": [
+          0.82,
+          1.484,
+          0.82
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.786,
+          0
+        ],
+        "size": [
+          0.91,
+          0.95,
+          0.91
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.163,
+          0
+        ],
+        "size": [
+          0.963,
+          0.158,
+          0.963
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.396,
+          0
+        ],
+        "size": [
+          1.061,
+          0.132,
+          1.061
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.561,
+          0
+        ],
+        "size": [
+          0.37,
+          0.277,
+          0.37
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "radial": true,
+        "at": [
+          0,
+          0.801,
+          0.43
+        ],
+        "size": [
+          0.062,
+          1.113,
+          0.065
+        ],
+        "color": 0
+      }
+    ],
+    "kind": "assembly",
+    "name": "Passage Wall Lantern",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#243049",
+      "#ffc341",
+      "#fff5e0"
+    ]
+  }
+}

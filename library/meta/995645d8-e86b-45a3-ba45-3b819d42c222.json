@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "995645d8-e86b-45a3-ba45-3b819d42c222",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Unterbauleuchte mit seitlichen Haltern",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:15.083Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:16.186Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:03.237Z",
-  "updatedAt": "2026-12-15T08:19:15.164Z"
+  "updatedAt": "2026-12-18T20:40:16.193Z"
 }

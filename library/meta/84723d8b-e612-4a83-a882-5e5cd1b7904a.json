@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "84723d8b-e612-4a83-a882-5e5cd1b7904a",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Felskante mit offener Glutspalte",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:08:36.168Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:05.763Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:21.745Z",
-  "updatedAt": "2026-12-15T08:08:36.245Z"
+  "updatedAt": "2026-12-18T20:40:05.770Z"
 }

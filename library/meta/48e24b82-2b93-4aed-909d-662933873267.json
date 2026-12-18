@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "48e24b82-2b93-4aed-909d-662933873267",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Mittlere Bahnsteighöhe 14 m.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:50:29.287Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:03.722Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:49:57.696Z",
-  "updatedAt": "2026-12-15T08:50:29.399Z"
+  "updatedAt": "2026-12-18T20:40:03.730Z"
 }

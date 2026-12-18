@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "837edbb0-f7ad-401f-9a52-902be8723ccf",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Verkleinerte Flugpose mit ausgebreiteten Flügeln",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:35.036Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:11.931Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:06.925Z",
-  "updatedAt": "2026-12-15T00:18:35.080Z"
+  "updatedAt": "2026-12-18T20:40:11.938Z"
 }

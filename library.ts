@@ -6,11 +6,18 @@ export const libraryDir = () => process.env.FORMA_LIBRARY ?? "library"
 // Parsed revision files, keyed by path. Revisions are immutable, mtime and size guard against external edits.
 const cache = new Map<string, { stamp: string; entry: Entry }>()
 export function list() {
+    return readEntries()
+}
+/** Limit revision checks to one ID when saving or approving large imports. */
+export function entriesForId(id: string) {
+    return readEntries(id)
+}
+function readEntries(id?: string) {
     const dir = libraryDir()
     fs.mkdirSync(dir, { recursive: true })
     return fs
         .readdirSync(dir)
-        .filter((f) => f.endsWith(".json"))
+        .filter((f) => f.endsWith(".json") && (id === undefined || f.startsWith(id + ".")))
         .map((f) => {
             const file = dir + "/" + f,
                 st = fs.statSync(file),
@@ -34,7 +41,7 @@ export function revisionTime(id: string, revision: number) {
 export function save(asset: Asset, id = crypto.randomUUID() as string, base = 0) {
     const dir = libraryDir()
     const data = entry.parse({ id, asset: schema.parse(asset), revision: z.number().int().nonnegative().parse(base) + 1 })
-    const prev = list().find((e) => e.id === id)
+    const prev = entriesForId(id).find((e) => e.id === id)
     if ((prev?.revision ?? 0) !== base) throw Error("Version conflict. Reload the library.")
     fs.writeFileSync(dir + "/" + id + "." + data.revision + ".json", JSON.stringify(data, null, 2), { flag: "wx" })
     return data

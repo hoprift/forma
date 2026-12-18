@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "29c4652a-9261-480d-ae09-7615a691e736",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vollständiger Pavillon mit offener Bühne",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:37.979Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.545Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:07.411Z",
-  "updatedAt": "2026-12-15T08:19:38.062Z"
+  "updatedAt": "2026-12-18T20:40:12.553Z"
 }

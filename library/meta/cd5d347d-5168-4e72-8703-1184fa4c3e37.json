@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "cd5d347d-5168-4e72-8703-1184fa4c3e37",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kabine mit Laufrollen",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:41:29.280Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.428Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:22.326Z",
-  "updatedAt": "2026-12-15T07:41:29.345Z"
+  "updatedAt": "2026-12-18T20:40:15.436Z"
 }

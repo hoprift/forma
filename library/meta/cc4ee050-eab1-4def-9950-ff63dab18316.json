@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "cc4ee050-eab1-4def-9950-ff63dab18316",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Brückenelement mit Handläufen",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:33.817Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:11.352Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:06.630Z",
-  "updatedAt": "2026-12-15T00:18:33.871Z"
+  "updatedAt": "2026-12-18T20:40:11.359Z"
 }

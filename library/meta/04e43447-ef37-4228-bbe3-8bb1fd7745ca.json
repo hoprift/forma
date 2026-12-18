@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "04e43447-ef37-4228-bbe3-8bb1fd7745ca",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Leerer Doppelstockwagen für vier separat platzierbare Autos",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:14.950Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:10.755Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:53.555Z",
-  "updatedAt": "2026-12-15T08:35:15.062Z"
+  "updatedAt": "2026-12-18T20:40:10.763Z"
 }

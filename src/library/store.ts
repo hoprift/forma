@@ -4,7 +4,7 @@
  */
 import fs from "node:fs"
 import path from "node:path"
-import { list, libraryDir, revisionTime } from "../../library"
+import { entriesForId, list, libraryDir, revisionTime } from "../../library"
 import type { Entry } from "../../catalog"
 import {
     assetMeta,
@@ -44,10 +44,10 @@ function writeAtomic(file: string, data: unknown) {
 export function latestEntries(entries = list()) {
     return entries.filter((e, i) => entries.findIndex((o) => o.id === e.id) === i)
 }
-export function revisionsOf(id: string, entries = list()) {
+export function revisionsOf(id: string, entries = entriesForId(id)) {
     return entries.filter((e) => e.id === id).sort((a, b) => a.revision - b.revision)
 }
-function requireAsset(id: string, entries = list()) {
+function requireAsset(id: string, entries = entriesForId(id)) {
     if (!entries.some((e) => e.id === id)) throw new FormaError("NOT_FOUND", "Unknown asset ID " + id + ". Use assets_search.")
 }
 

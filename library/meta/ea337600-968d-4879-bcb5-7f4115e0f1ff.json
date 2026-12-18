@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "ea337600-968d-4879-bcb5-7f4115e0f1ff",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Feld der unteren Zufahrt",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:26.440Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:05.783Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:11.638Z",
-  "updatedAt": "2026-12-15T07:32:26.531Z"
+  "updatedAt": "2026-12-18T20:40:05.790Z"
 }

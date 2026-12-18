@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a1442754-eb0f-461c-96f8-51e8035ac22f",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "20 Meter langer Bahnsteig mit Dach",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:41:44.917Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:04.188Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:24.973Z",
-  "updatedAt": "2026-12-15T07:41:45.001Z"
+  "updatedAt": "2026-12-18T20:40:04.195Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "0c313a79-0995-4515-b737-0d16f89a8f0c",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Überdachte Tribüne ohne Zuschauer",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:50:48.217Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:39.235Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:39.859Z",
-  "updatedAt": "2026-12-15T07:50:48.288Z"
+  "updatedAt": "2026-12-18T20:58:39.245Z"
 }

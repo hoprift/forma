@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "7899b284-06de-49ab-85d9-cc5904d388ac",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kristall auf bronzenem Säulenkopf",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:27.442Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:09.582Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:55.932Z",
-  "updatedAt": "2026-12-15T08:35:27.571Z"
+  "updatedAt": "2026-12-18T20:40:09.589Z"
 }

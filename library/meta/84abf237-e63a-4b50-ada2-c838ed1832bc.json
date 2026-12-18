@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "84abf237-e63a-4b50-ada2-c838ed1832bc",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-17",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Aufhängung am oberen Ende der Stange.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:50:44.145Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:18:29.405Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:50:00.284Z",
-  "updatedAt": "2026-12-15T08:50:44.270Z"
+  "updatedAt": "2026-12-18T20:18:30.882Z"
 }

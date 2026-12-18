@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4de6e8e7-ffec-432e-9aa3-a6083a3c1d85",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-22",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Einzelner markierter Reifen aus dem Viererstapel.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T10:10:01.994Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:16.305Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:09:35.243Z",
-  "updatedAt": "2026-12-15T10:10:02.103Z"
+  "updatedAt": "2026-12-18T20:40:16.311Z"
 }

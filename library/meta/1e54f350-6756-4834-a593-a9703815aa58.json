@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1e54f350-6756-4834-a593-a9703815aa58",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Gerades Tunneljoch mit Deckenleuchten",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:50:47.712Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:15.810Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:39.785Z",
-  "updatedAt": "2026-12-15T07:50:47.789Z"
+  "updatedAt": "2026-12-18T20:40:15.819Z"
 }

@@ -1,0 +1,142 @@
+{
+  "id": "e3d4ba90-8db5-4ec4-828a-603518e541fe",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.48,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          3,
+          1,
+          0.95
+        ],
+        "color": "#696071",
+        "id": "plinth",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          3.08,
+          0.14,
+          1.04
+        ],
+        "color": 1,
+        "id": "band",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          1.05,
+          0,
+          0
+        ],
+        "at": [
+          -1.05,
+          1,
+          0
+        ],
+        "size": [
+          1,
+          0.21,
+          1.13
+        ],
+        "color": "#a4938a",
+        "id": "flag",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji stone",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b72f25",
+      "#1c253a",
+      "#efa949"
+    ],
+    "distanceModel": {
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.5,
+            0
+          ],
+          "size": [
+            3,
+            1,
+            0.95
+          ],
+          "color": "#696071",
+          "id": "plinth"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.21,
+            0
+          ],
+          "size": [
+            3.08,
+            0.14,
+            1.04
+          ],
+          "color": 1,
+          "id": "band"
+        },
+        {
+          "type": "box",
+          "repeat": 3,
+          "step": [
+            1.05,
+            0,
+            0
+          ],
+          "at": [
+            -1.05,
+            1,
+            0
+          ],
+          "size": [
+            1,
+            0.21,
+            1.13
+          ],
+          "color": "#a4938a",
+          "id": "flag"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Momiji stone",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#b72f25",
+        "#1c253a",
+        "#efa949"
+      ]
+    }
+  }
+}

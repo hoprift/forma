@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d483e0ea-5ced-4e5f-b6d0-f0f7bc156b92",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-13",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Uhr in fester Stellung",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:51:03.953Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:37.896Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:50:41.981Z",
-  "updatedAt": "2026-12-15T07:51:04.031Z"
+  "updatedAt": "2026-12-18T20:58:37.906Z"
 }

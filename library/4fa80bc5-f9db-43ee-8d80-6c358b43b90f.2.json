@@ -1,0 +1,112 @@
+{
+  "id": "4fa80bc5-f9db-43ee-8d80-6c358b43b90f",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.027,
+          0
+        ],
+        "size": [
+          0.539,
+          0.054,
+          0.539
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.224,
+          0
+        ],
+        "size": [
+          0.487,
+          0.39,
+          0.487
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.442,
+          0
+        ],
+        "size": [
+          0.583,
+          0.066,
+          0.583
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.492,
+          0
+        ],
+        "size": [
+          0.729,
+          0.059,
+          0.729
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.529,
+          0
+        ],
+        "size": [
+          0.672,
+          0.032,
+          0.672
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 18,
+        "radial": true,
+        "at": [
+          0,
+          0.231,
+          0.239
+        ],
+        "size": [
+          0.027,
+          0.326,
+          0.029
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Brass Lounge Table",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffb63d",
+      "#172531",
+      "#ffe4a6"
+    ]
+  }
+}

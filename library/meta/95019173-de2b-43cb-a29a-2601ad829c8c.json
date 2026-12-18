@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "95019173-de2b-43cb-a29a-2601ad829c8c",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Viergeschossiger Wohnblock am Stadtrand, ohne Balkone.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:43:47.501Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:20:39.708Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:22.107Z",
-  "updatedAt": "2026-12-15T09:43:47.619Z"
+  "updatedAt": "2026-12-18T20:20:41.233Z"
 }

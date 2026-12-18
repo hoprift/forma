@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "df5f0fa6-ab39-409f-8746-2999a6e26f97",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Stationskuppel mit Antennenmast",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:08:41.546Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:36.230Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:22.500Z",
-  "updatedAt": "2026-12-15T08:08:41.620Z"
+  "updatedAt": "2026-12-18T20:58:36.240Z"
 }

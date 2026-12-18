@@ -30,6 +30,8 @@ export const assetMeta = z.strictObject({
     /** Unique human-readable name, usable wherever an asset UUID is accepted. See src/core/alias.ts. */
     alias: aliasSchema.optional(),
     approvedRevision: z.number().int().positive().optional(),
+    /** A course can opt into a revision without moving the default used by shared assets. */
+    courseApprovals: z.record(z.string().regex(/^[a-z0-9-]{1,48}$/), z.number().int().positive()).optional(),
     approvedAt: z.string().optional(),
     approvedBy: z.string().max(80).optional(),
     /** Manual visual review, kept separate from measurable quality. */

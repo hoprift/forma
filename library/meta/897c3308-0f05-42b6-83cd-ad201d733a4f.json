@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "897c3308-0f05-42b6-83cd-ad201d733a4f",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-23",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Stempel mit ausgefahrenem Schaft bei mittlerem Hub. Werkzeugfläche unten.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T10:21:06.600Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:11.314Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T10:20:07.367Z",
-  "updatedAt": "2026-12-15T10:21:06.783Z"
+  "updatedAt": "2026-12-18T20:40:11.320Z"
 }

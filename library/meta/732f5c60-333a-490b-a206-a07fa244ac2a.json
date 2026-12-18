@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "732f5c60-333a-490b-a206-a07fa244ac2a",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Verschneiter Fels am Abzweig",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:08:35.628Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:02.219Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:21.670Z",
-  "updatedAt": "2026-12-15T08:08:35.705Z"
+  "updatedAt": "2026-12-18T20:40:02.225Z"
 }

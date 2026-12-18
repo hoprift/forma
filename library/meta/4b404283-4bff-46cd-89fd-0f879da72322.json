@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "4b404283-4bff-46cd-89fd-0f879da72322",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Segelförmiges Inselhotel mit goldener Plattform",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:08:42.625Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:35.259Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:22.654Z",
-  "updatedAt": "2026-12-15T08:08:42.702Z"
+  "updatedAt": "2026-12-18T20:58:35.275Z"
 }

@@ -1,0 +1,190 @@
+{
+  "id": "6a7a2707-49cb-4c42-a15c-869d0f447f1b",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.48,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.0425,
+          0
+        ],
+        "size": [
+          1.94,
+          0.085,
+          1.94
+        ],
+        "color": "#967566",
+        "id": "tile"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.085,
+          0
+        ],
+        "size": [
+          1.83,
+          0.02,
+          1.83
+        ],
+        "color": "#d6b49b",
+        "id": "inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.8,
+          0.098,
+          0
+        ],
+        "size": [
+          0.085,
+          0.03,
+          1.94
+        ],
+        "color": "#a35a3d",
+        "id": "side"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.7,
+          0.098,
+          0
+        ],
+        "size": [
+          0.025,
+          0.03,
+          1.94
+        ],
+        "color": 2,
+        "id": "gold"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.8,
+          0.099,
+          0
+        ],
+        "size": [
+          0.17,
+          0.03,
+          0.17
+        ],
+        "yaw": 0.785398,
+        "color": "#a35a3d",
+        "id": "diamond"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji runner",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#b72f25",
+      "#1c253a",
+      "#efa949"
+    ],
+    "distanceModel": {
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.0425,
+            0
+          ],
+          "size": [
+            1.94,
+            0.085,
+            1.94
+          ],
+          "color": "#967566",
+          "id": "tile"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.085,
+            0
+          ],
+          "size": [
+            1.83,
+            0.02,
+            1.83
+          ],
+          "color": "#d6b49b",
+          "id": "inset"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.8,
+            0.098,
+            0
+          ],
+          "size": [
+            0.085,
+            0.03,
+            1.94
+          ],
+          "color": "#a35a3d",
+          "id": "side"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.7,
+            0.098,
+            0
+          ],
+          "size": [
+            0.025,
+            0.03,
+            1.94
+          ],
+          "color": 2,
+          "id": "gold"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.8,
+            0.099,
+            0
+          ],
+          "size": [
+            0.17,
+            0.03,
+            0.17
+          ],
+          "yaw": 0.785398,
+          "color": "#a35a3d",
+          "id": "diamond"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Momiji runner",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#b72f25",
+        "#1c253a",
+        "#efa949"
+      ]
+    }
+  }
+}

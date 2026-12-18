@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "655f2f6a-0a35-4dde-8505-25c7efbfc177",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-12",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Drei Halme mit Knoten und Blattbüscheln",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:41:41.123Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:04.992Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:41:24.344Z",
-  "updatedAt": "2026-12-15T07:41:41.191Z"
+  "updatedAt": "2026-12-18T20:40:05.000Z"
 }

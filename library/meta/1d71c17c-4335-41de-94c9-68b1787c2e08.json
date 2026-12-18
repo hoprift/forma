@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1d71c17c-4335-41de-94c9-68b1787c2e08",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-frostwerk"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-frost-marker",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.864Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-15T22:17:49.165Z",
-  "updatedAt": "2026-12-15T22:17:49.201Z"
+  "updatedAt": "2026-12-18T20:58:39.872Z"
 }

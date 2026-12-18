@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "2fae17c9-238c-4e76-b2f9-86d214c0f025",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Ein Treppenlauf mit 44 Stufen und elf Wangenblöcken pro Seite.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:26:39.869Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:13.800Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:05.006Z",
-  "updatedAt": "2026-12-15T09:26:39.994Z"
+  "updatedAt": "2026-12-18T20:40:13.806Z"
 }

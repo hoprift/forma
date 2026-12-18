@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e3d4ba90-8db5-4ec4-828a-603518e541fe",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "sh-momiji"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-momiji-stone",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:58:39.639Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:24.452Z",
-  "updatedAt": "2026-12-15T23:22:24.624Z"
+  "updatedAt": "2026-12-18T20:58:39.646Z"
 }

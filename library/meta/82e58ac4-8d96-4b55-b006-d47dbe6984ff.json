@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "82e58ac4-8d96-4b55-b006-d47dbe6984ff",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Pendelleuchte mit Bambusrippen",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:44:30.925Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:05.320Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:30.167Z",
-  "updatedAt": "2026-12-15T09:44:30.960Z"
+  "updatedAt": "2026-12-18T20:40:05.327Z"
 }

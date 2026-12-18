@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9d504842-a0a0-4118-b476-c32cba0147ca",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Forschungslabor mit Doppelfühlern",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:22.414Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:09.933Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:10.853Z",
-  "updatedAt": "2026-12-15T07:32:22.479Z"
+  "updatedAt": "2026-12-18T20:40:09.940Z"
 }

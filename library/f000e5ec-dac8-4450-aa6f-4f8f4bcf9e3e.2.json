@@ -1,0 +1,153 @@
+{
+  "id": "f000e5ec-dac8-4450-aa6f-4f8f4bcf9e3e",
+  "revision": 2,
+  "asset": {
+    "bakedLight": 0.78,
+    "parts": [
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          16,
+          0,
+          0
+        ],
+        "at": [
+          -8,
+          4,
+          0
+        ],
+        "size": [
+          1,
+          8,
+          1
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          16,
+          0,
+          0
+        ],
+        "at": [
+          -8,
+          0.451,
+          0
+        ],
+        "size": [
+          1.925,
+          0.902,
+          2.77
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          8,
+          0
+        ],
+        "size": [
+          19,
+          1.1,
+          1.1
+        ],
+        "color": 0,
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "roll": 1.5708,
+        "at": [
+          0,
+          9.11,
+          0
+        ],
+        "size": [
+          1.23,
+          19.36,
+          1.23
+        ],
+        "color": 2,
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "roll": 1.5708,
+        "at": [
+          -8,
+          9.11,
+          0
+        ],
+        "size": [
+          1.53,
+          0.527,
+          1.53
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "roll": -0.793,
+        "at": [
+          -6.81,
+          6.69,
+          0
+        ],
+        "size": [
+          0.59,
+          3.83,
+          0.572
+        ],
+        "color": 1
+      },
+      {
+        "type": "cylinder",
+        "roll": 1.5708,
+        "at": [
+          8,
+          9.11,
+          0
+        ],
+        "size": [
+          1.53,
+          0.527,
+          1.53
+        ],
+        "color": 1
+      },
+      {
+        "type": "box",
+        "roll": 0.793,
+        "at": [
+          6.81,
+          6.69,
+          0
+        ],
+        "size": [
+          0.59,
+          3.83,
+          0.572
+        ],
+        "color": 1
+      }
+    ],
+    "kind": "assembly",
+    "name": "Dock Pipe Trestle",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#ffb02a",
+      "#554544",
+      "#cfdbd8"
+    ]
+  }
+}

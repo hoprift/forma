@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "25faf544-f2a3-4998-8f8a-b6b534aecaad",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Besucher in Abendkleidung",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:25.778Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:08.788Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:55.582Z",
-  "updatedAt": "2026-12-15T08:35:25.878Z"
+  "updatedAt": "2026-12-18T20:40:08.794Z"
 }

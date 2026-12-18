@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "762dec2b-aecc-47c8-984f-d577fdc20d71",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-09",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kompaktes Fachwerkhaus",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T00:18:34.451Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:37.922Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T00:18:06.774Z",
-  "updatedAt": "2026-12-15T00:18:34.490Z"
+  "updatedAt": "2026-12-18T20:58:37.933Z"
 }

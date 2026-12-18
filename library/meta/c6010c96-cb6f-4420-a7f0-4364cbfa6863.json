@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "c6010c96-cb6f-4420-a7f0-4364cbfa6863",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-16",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Deckensegment mit dreistufigem Leuchter",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:35:19.497Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:36.704Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:34:54.442Z",
-  "updatedAt": "2026-12-15T08:35:19.607Z"
+  "updatedAt": "2026-12-18T20:58:36.713Z"
 }

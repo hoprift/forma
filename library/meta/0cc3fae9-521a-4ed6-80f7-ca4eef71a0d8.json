@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "0cc3fae9-521a-4ed6-80f7-ca4eef71a0d8",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-14",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zwei Schwimmer und ungleich hohe Segel",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:08:44.840Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:06.206Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:08:22.957Z",
-  "updatedAt": "2026-12-15T08:08:44.925Z"
+  "updatedAt": "2026-12-18T20:40:06.212Z"
 }

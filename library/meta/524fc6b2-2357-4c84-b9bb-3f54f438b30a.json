@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "524fc6b2-2357-4c84-b9bb-3f54f438b30a",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Zweifarbige Straßenbaumkrone",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:28.804Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:13.457Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:12.117Z",
-  "updatedAt": "2026-12-15T07:32:28.885Z"
+  "updatedAt": "2026-12-18T20:40:13.463Z"
 }

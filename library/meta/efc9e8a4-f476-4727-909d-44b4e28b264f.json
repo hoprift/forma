@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "efc9e8a4-f476-4727-909d-44b4e28b264f",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-20",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Neun Meter langes Anlegemodul für den separaten Poller.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:44:20.805Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.911Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:43:28.257Z",
-  "updatedAt": "2026-12-15T09:44:21.049Z"
+  "updatedAt": "2026-12-18T20:40:12.918Z"
 }

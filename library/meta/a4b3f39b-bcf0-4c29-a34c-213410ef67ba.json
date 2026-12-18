@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "a4b3f39b-bcf0-4c29-a34c-213410ef67ba",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "racing-11",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Vier Parkebenen ohne Fahrzeuge",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T07:32:17.105Z",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T20:58:36.903Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T07:32:09.825Z",
-  "updatedAt": "2026-12-15T07:32:17.169Z"
+  "updatedAt": "2026-12-18T20:58:36.911Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "20ac558a-1ebb-4afc-8624-9630cb98128d",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-19",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Flache Blütenreihe an der Innenkurve.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:26:45.209Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.254Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:26:05.848Z",
-  "updatedAt": "2026-12-15T09:26:45.322Z"
+  "updatedAt": "2026-12-18T20:40:12.260Z"
 }

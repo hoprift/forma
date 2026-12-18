@@ -2,14 +2,17 @@
   "format": "forma.meta",
   "version": 1,
   "id": "1f4da6f2-19ae-4c76-8418-3aeba7257be6",
-  "etag": 2,
+  "etag": 4,
   "tags": [
     "sh-momiji"
   ],
   "collections": [],
   "favorite": false,
-  "status": "Draft",
+  "status": "Approved",
   "alias": "sh-momiji-maple",
+  "approvedRevision": 3,
+  "approvedAt": "2026-12-18T21:01:54.902Z",
+  "approvedBy": "Codex",
   "createdAt": "2026-12-15T23:22:21.604Z",
-  "updatedAt": "2026-12-15T23:22:21.757Z"
+  "updatedAt": "2026-12-18T21:01:54.913Z"
 }

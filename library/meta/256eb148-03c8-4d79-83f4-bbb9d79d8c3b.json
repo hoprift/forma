@@ -1,0 +1,21 @@
+{
+  "format": "forma.meta",
+  "version": 1,
+  "id": "256eb148-03c8-4d79-83f4-bbb9d79d8c3b",
+  "etag": 2,
+  "tags": [
+    "Racing",
+    "Cairo",
+    "Nile"
+  ],
+  "collections": [],
+  "source": "Forma",
+  "track": "Cairo",
+  "favorite": false,
+  "status": "Approved",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:39:59.809Z",
+  "approvedBy": "Codex",
+  "createdAt": "2026-12-18T17:43:10.765Z",
+  "updatedAt": "2026-12-18T20:39:59.815Z"
+}

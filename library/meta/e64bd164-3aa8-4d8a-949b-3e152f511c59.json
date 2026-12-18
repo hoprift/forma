@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "e64bd164-3aa8-4d8a-949b-3e152f511c59",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-21",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Kompaktes Randlicht der Abkürzungen.",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T09:57:35.960Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:16.068Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T09:57:19.271Z",
-  "updatedAt": "2026-12-15T09:57:36.091Z"
+  "updatedAt": "2026-12-18T20:40:16.088Z"
 }

@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "d4e5fb5c-0af2-40a8-a274-1f249b34f728",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Jubelnder Besucher mit Kappe",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:39.200Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:12.153Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:07.661Z",
-  "updatedAt": "2026-12-15T08:19:39.281Z"
+  "updatedAt": "2026-12-18T20:40:12.160Z"
 }

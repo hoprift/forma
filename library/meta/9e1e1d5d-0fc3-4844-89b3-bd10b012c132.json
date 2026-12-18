@@ -2,7 +2,7 @@
   "format": "forma.meta",
   "version": 1,
   "id": "9e1e1d5d-0fc3-4844-89b3-bd10b012c132",
-  "etag": 2,
+  "etag": 3,
   "tags": [
     "racing-15",
     "racing",
@@ -16,9 +16,9 @@
   "favorite": false,
   "status": "Approved",
   "description": "Fünf korallfarbene Rippen quer zum Gebäude",
-  "approvedRevision": 1,
-  "approvedAt": "2026-12-15T08:19:23.401Z",
+  "approvedRevision": 2,
+  "approvedAt": "2026-12-18T20:40:00.947Z",
   "approvedBy": "Codex",
   "createdAt": "2026-12-15T08:19:04.498Z",
-  "updatedAt": "2026-12-15T08:19:23.483Z"
+  "updatedAt": "2026-12-18T20:40:00.953Z"
 }
