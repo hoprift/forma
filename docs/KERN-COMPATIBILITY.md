@@ -4,6 +4,8 @@ Stand 16.12.2026. **Forma liefert statische Weltinhalte.** Kern entscheidet übe
 
 ## Einstieg
 
+[Reproduzierbares Studio-Beispiel mit einem Spawn, drei Zielen und zwei gepinnten Props](STUDIO-PROPS.md)
+
 1. Mit `world_validate` die Quellwelt prüfen. Für einen Spiel-Sync zusätzlich `world_performance` mit `measure:true` verwenden.
 2. `world_export` mit folgenden MCP-Argumenten aufrufen. Ohne `out` entsteht ein eigener Ordner unter `output/`.
 

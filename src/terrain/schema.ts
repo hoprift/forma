@@ -358,21 +358,21 @@ export const terrainSchema = z
         style: z.enum(["lowpoly", "smooth"]).default("lowpoly"),
         lod: z
             .object({ distances: z.array(num.min(0.2).max(1000)).min(1).max(6).default([1.6, 3.2, 6.4, 12.8]), view: num.min(50).max(100000).default(6000) })
-            .default({ distances: [1.6, 3.2, 6.4, 12.8], view: 6000 }),
+            .default(() => ({ distances: [1.6, 3.2, 6.4, 12.8], view: 6000 })),
         layers: z.array(layer).max(64).default([]),
         materials: z
             .array(slot)
             .min(1)
             .max(32)
             .refine((a) => a.filter((m) => m.texture).length <= 4, "Use at most four terrain textures")
-            .default(DEFAULT_SLOTS),
+            .default(() => DEFAULT_SLOTS.map((slot) => ({ ...slot }))),
         auto: z.array(autoRule).max(32).default([]),
         /** Protection mask (brush "Mask"): painted vertices ignore sculpting. */
         protect: tiles.default({}),
         /** Painted terrain openings (cells). */
         holes: tiles.default({}),
         roads: z.array(road).max(512).default([]),
-        water: water.default({
+        water: water.default(() => ({
             sea: { enabled: false, level: 0 },
             shallow: "#4fb3bf",
             deep: "#1d5a7a",
@@ -381,9 +381,9 @@ export const terrainSchema = z
             waves: 0.25,
             speed: 1,
             reflect: false,
-            style: "lowpoly",
+            style: "lowpoly" as const,
             bodies: [],
-        }),
+        })),
         foliage: z.array(foliageLayer).max(64).default([]),
         biomes: z.array(biome).max(64).default([]),
         regions: z.array(region).max(512).default([]),

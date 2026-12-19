@@ -1,0 +1,281 @@
+{
+  "name": "Frostpine Pass",
+  "ground": "Snow",
+  "road": true,
+  "markers": [
+    {
+      "x": -24,
+      "z": 0
+    },
+    {
+      "x": -11,
+      "z": 0
+    },
+    {
+      "x": 1,
+      "z": 0
+    },
+    {
+      "x": 20,
+      "z": 0
+    }
+  ],
+  "items": [
+    {
+      "x": -26,
+      "z": -9,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -22,
+      "z": -14,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -16,
+      "z": -12,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -10,
+      "z": -14,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -4,
+      "z": -9,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 1,
+      "z": -14,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 7,
+      "z": -10,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 16,
+      "z": -13,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 21,
+      "z": -8,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 26,
+      "z": -12,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -27,
+      "z": 13,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -23,
+      "z": 9,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -16,
+      "z": 11,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -12,
+      "z": 14,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -5,
+      "z": 10,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 2,
+      "z": 14,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 9,
+      "z": 9,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 13,
+      "z": 13,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 20,
+      "z": 12,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 26,
+      "z": 8,
+      "kind": "fir",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -19,
+      "z": -7,
+      "kind": "house",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -11,
+      "z": -8,
+      "kind": "house",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 2,
+      "z": -8,
+      "kind": "house",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 13,
+      "z": -7,
+      "kind": "house",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -24,
+      "z": -5,
+      "kind": "lamp",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -8,
+      "z": 5,
+      "kind": "lamp",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 6,
+      "z": -5,
+      "kind": "lamp",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 18,
+      "z": 5,
+      "kind": "lamp",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -19,
+      "z": 6,
+      "kind": "fence",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": -14,
+      "z": 6,
+      "kind": "fence",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 1,
+      "z": 6,
+      "kind": "fence",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    },
+    {
+      "x": 6,
+      "z": 6,
+      "kind": "fence",
+      "angle": 0,
+      "scale": 1,
+      "solid": true
+    }
+  ]
+}

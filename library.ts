@@ -12,9 +12,12 @@ export function list() {
 export function entriesForId(id: string) {
     return readEntries(id)
 }
-function readEntries(id?: string) {
-    const dir = libraryDir()
+function readEntries(id?: string, dir = libraryDir()) {
     fs.mkdirSync(dir, { recursive: true })
+    return listAt(dir, id)
+}
+/** Explicit libraries must exist. An unavailable directory is not an empty catalog. */
+export function listAt(dir: string, id?: string) {
     return fs
         .readdirSync(dir)
         .filter((f) => f.endsWith(".json") && (id === undefined || f.startsWith(id + ".")))
@@ -38,10 +41,9 @@ export function revisionTime(id: string, revision: number) {
         return undefined
     }
 }
-export function save(asset: Asset, id = crypto.randomUUID() as string, base = 0) {
-    const dir = libraryDir()
+export function save(asset: Asset, id = crypto.randomUUID() as string, base = 0, dir = libraryDir()) {
     const data = entry.parse({ id, asset: schema.parse(asset), revision: z.number().int().nonnegative().parse(base) + 1 })
-    const prev = entriesForId(id).find((e) => e.id === id)
+    const prev = readEntries(id, dir).find((e) => e.id === id)
     if ((prev?.revision ?? 0) !== base) throw Error("Version conflict. Reload the library.")
     fs.writeFileSync(dir + "/" + id + "." + data.revision + ".json", JSON.stringify(data, null, 2), { flag: "wx" })
     return data

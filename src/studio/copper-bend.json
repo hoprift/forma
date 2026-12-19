@@ -1,0 +1,241 @@
+{
+  "name": "Copper Bend",
+  "ground": "Sand",
+  "road": false,
+  "markers": [
+    {
+      "x": -23,
+      "z": 0
+    },
+    {
+      "x": -13,
+      "z": 0
+    },
+    {
+      "x": 1,
+      "z": 0
+    },
+    {
+      "x": 20,
+      "z": 0
+    },
+    {
+      "x": -7,
+      "z": 0
+    }
+  ],
+  "items": [
+    {
+      "x": 11,
+      "z": 6,
+      "kind": "asset",
+      "asset": {
+        "id": "ec7986ad-4c1a-4f39-a760-da53560ce167",
+        "name": "Mesa Flowering Cactus",
+        "revision": 4
+      },
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": -13,
+      "z": -6,
+      "kind": "asset",
+      "asset": {
+        "id": "ec7986ad-4c1a-4f39-a760-da53560ce167",
+        "name": "Mesa Flowering Cactus",
+        "revision": 4
+      },
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": 19,
+      "z": -8,
+      "kind": "asset",
+      "asset": {
+        "id": "ec7986ad-4c1a-4f39-a760-da53560ce167",
+        "name": "Mesa Flowering Cactus",
+        "revision": 4
+      },
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": 25,
+      "z": 6,
+      "kind": "asset",
+      "asset": {
+        "id": "ec7986ad-4c1a-4f39-a760-da53560ce167",
+        "name": "Mesa Flowering Cactus",
+        "revision": 4
+      },
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": -23,
+      "z": 12,
+      "kind": "house",
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": -15,
+      "z": 12,
+      "kind": "house",
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": -6,
+      "z": -9,
+      "kind": "palm",
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": 12,
+      "z": -10,
+      "kind": "palm",
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": 13,
+      "z": -16,
+      "kind": "palm",
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": -30,
+      "z": 8,
+      "kind": "palm",
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": -2,
+      "z": 11,
+      "kind": "palm",
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    },
+    {
+      "x": 15,
+      "z": -7,
+      "kind": "palm",
+      "scale": 1,
+      "angle": 0,
+      "solid": true
+    }
+  ],
+  "width": 80,
+  "depth": 48,
+  "water": -1,
+  "ordered": false,
+  "strokes": [
+    {
+      "x": -25,
+      "z": -13,
+      "height": 4,
+      "radius": 8
+    },
+    {
+      "x": -18,
+      "z": -14,
+      "height": 4,
+      "radius": 8
+    },
+    {
+      "x": 17,
+      "z": 14,
+      "height": 4,
+      "radius": 8
+    },
+    {
+      "x": 26,
+      "z": 12,
+      "height": 4,
+      "radius": 8
+    },
+    {
+      "x": 32,
+      "z": 16,
+      "height": 4,
+      "radius": 8
+    },
+    {
+      "x": -6,
+      "z": 16,
+      "height": 4,
+      "radius": 8
+    },
+    {
+      "x": 0,
+      "z": -12,
+      "height": -4,
+      "radius": 8
+    },
+    {
+      "x": 6,
+      "z": -14,
+      "height": -4,
+      "radius": 8
+    }
+  ],
+  "paths": [
+    {
+      "kind": "asphalt",
+      "width": 6,
+      "points": [
+        {
+          "x": -36,
+          "z": 0
+        },
+        {
+          "x": 22,
+          "z": 0
+        },
+        {
+          "x": 32,
+          "z": -9
+        },
+        {
+          "x": 32,
+          "z": -18
+        }
+      ]
+    },
+    {
+      "kind": "footpath",
+      "width": 6,
+      "points": [
+        {
+          "x": -26,
+          "z": 9
+        },
+        {
+          "x": -8,
+          "z": 6
+        },
+        {
+          "x": 9,
+          "z": 9
+        }
+      ]
+    }
+  ]
+}

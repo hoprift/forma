@@ -210,7 +210,7 @@ function cosine(a: Map<string, number>, b: Map<string, number>) {
     for (const v of b.values()) nb += v * v
     return na && nb ? dot / Math.sqrt(na * nb) : 0
 }
-const sizeScore = (a: number[], b: number[]) => {
+export const sizeScore = (a: number[], b: number[]) => {
     const d = a.reduce((n, v, i) => n + Math.abs(Math.log(Math.max(v, 0.01) / Math.max(b[i], 0.01))), 0) / 3
     return Math.exp(-d * 1.5)
 }

@@ -56,17 +56,18 @@ const approvedOf = (id: string) => {
     }
 }
 /** Bounds and triangles of the library assets a world uses. */
-export async function libraryProps(w: World) {
+export async function libraryProps(w: World, scope?: WorldLibrary) {
+    const approval = scope ? scope.approved : approvedOf
     // Library props plus terrain vegetation and road props.
     const refs = worldRefs(w)
-    const entries = refs.length ? libraryList() : []
-    const resolved = resolveAll(refs, entries, approvedOf)
+    const entries = refs.length ? (scope ? scope.entries : libraryList()) : []
+    const resolved = resolveAll(refs, entries, approval)
     const metrics = new Map<string, AssetMetrics>()
-    for (const r of resolved.values()) if (r.ok && !metrics.has(r.ref)) metrics.set(r.ref, await assetMetrics(r.key, r.asset))
+    for (const r of resolved.values()) if (r.ok && !metrics.has(r.ref)) metrics.set(r.ref, await assetMetrics(scope ? JSON.stringify(r.asset) : r.key, r.asset))
     const ids = new Set(refs.map((r) => r.asset))
     const approvals: Record<string, number> = {}
     for (const id of ids) {
-        const n = approvedOf(id)
+        const n = approval(id)
         if (n) approvals[id] = n
     }
     const byKey = new Map<string, AssetMetrics>()
@@ -92,7 +93,11 @@ export async function libraryProps(w: World) {
     }
 }
 /** The files of a forma.world.pack in memory (world_export, game_sync, live sync). */
-export async function buildWorldPack(w: World, i: { preview?: boolean; base?: string; kern?: boolean; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string }; batching?: "auto" | "off" }) {
+export async function buildWorldPack(w: World, i: { preview?: boolean; base?: string; kern?: boolean; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string }; batching?: "auto" | "off" }, scope?: WorldLibrary, media?: {textures: typeof getTexture; terrain?: ReturnType<typeof terrainState>}) {
+    // Scoped calls must never silently consult the global texture directory or terrain cache.
+    if (scope && !media && (w.terrain || Object.values(w.materials).some(m => m.texture))) throw Error("Project media required")
+    const textures = media ? media.textures : getTexture
+    if (w.terrain && media && !media.terrain) throw Error("Missing project terrain")
     if (i.kern) i = { ...i, reproducible: true }
     let previousChunks: Record<string, string> | undefined
     if (i.base) {
@@ -100,9 +105,9 @@ export async function buildWorldPack(w: World, i: { preview?: boolean; base?: st
         if (!fs.existsSync(mf)) throw new FormaError("NOT_FOUND", "No terrain/manifest.json in " + i.base)
         previousChunks = JSON.parse(fs.readFileSync(mf, "utf8")).chunks
     }
-    const lib = await libraryProps(w)
+    const lib = await libraryProps(w, scope)
     const notes = [...lib.missing.map((m) => "Missing asset skipped: " + m)]
-    for (const [n, m] of Object.entries(w.materials)) if (m.texture && !getTexture(m.texture.id)) notes.push("Material " + n + ": texture " + m.texture.id.slice(0, 12) + " missing, exported untextured")
+    for (const [n, m] of Object.entries(w.materials)) if (m.texture && !textures(m.texture.id)) notes.push("Material " + n + ": texture " + m.texture.id.slice(0, 12) + " missing, exported untextured")
     if (i.kern && notes.length) throw new FormaError("INVALID", notes.join(", "))
     let preview: string | undefined
     if (i.preview !== false && !i.reproducible)
@@ -111,7 +116,7 @@ export async function buildWorldPack(w: World, i: { preview?: boolean; base?: st
         } catch (e) {
             notes.push("preview.png omitted: " + String((e as Error).message ?? e))
         }
-    const pack = await worldPack(w, { kern: i.kern, entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, batching: i.batching, textures: getTexture, runtime: w.terrain || (i.runtime ?? !!(w.streaming||w.audioZones||w.bodies||w.atmosphere)) ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
+    const pack = await worldPack(w, { kern: i.kern, entries: lib.entries, approved: (id) => lib.approvals[id], boundsOf: lib.boundsOf, propTriangles: lib.propTriangles, lodTriangles: lib.lodTriangles, reproducible: i.reproducible, preview, terrain: media ? media.terrain : w.terrain ? terrainState(w) : undefined, previousChunks, target: i.target, batching: i.batching, textures, runtime: w.terrain || (i.runtime ?? !!(w.streaming||w.audioZones||w.bodies||w.atmosphere)) ? { "forma-terrain.js": fs.readFileSync(new URL("../../forma-terrain.js", import.meta.url), "utf8"), "forma-world.js": fs.readFileSync(new URL("../../forma-world.js", import.meta.url), "utf8") } : undefined })
     notes.push(...(pack.warnings ?? []))
     return { pack, notes, missing: lib.missing }
 }
@@ -207,6 +212,75 @@ export function prepareOut(dir: string, next: string[]) {
         if (fs.existsSync(file)) fs.rmSync(file)
     }
 }
+export type WorldLibrary = { entries: ReturnType<typeof libraryList>; approved: (id: string) => number | undefined }
+export const worldReadOps = (scope?: WorldLibrary) => ({
+    world_validate: {
+        description: "Check collisions (rooms, props in walls, blocked markers), reachability from the spawn (doors, stairs), scale against the player reference (doors, headroom, risers, slopes), floating pieces, library references and the performance budget.",
+        input: z.object({ id: sid, revision: z.number().int().positive().optional(), mode: z.enum(["summary", "detail"]).optional() }),
+        mcp: true,
+        browser: true,
+        run: async (i: { id: string; revision?: number; mode?: "summary" | "detail" }) => {
+            const w = load(i.id, i.revision)
+            const lib = await libraryProps(w, scope)
+            const v = validateWorld(w, { boundsOf: lib.boundsOf, propTriangles: lib.propTriangles })
+            for (const m of lib.missing) v.errors.push({ code: "MISSING_ASSET", message: m })
+            const limit = i.mode === "detail" ? 500 : 12
+            const compact = (l: typeof v.errors) => l.slice(0, limit).map((x) => (x.id ? [x.code, x.message, x.id] : [x.code, x.message]))
+            return {
+                id: w.id,
+                revision: w.revision,
+                ok: !v.errors.length,
+                errors: compact(v.errors),
+                warnings: compact(v.warnings),
+                ...(v.errors.length + v.warnings.length > 2 * limit ? { errorCount: v.errors.length, warningCount: v.warnings.length } : {}),
+                stats: v.stats,
+            }
+        },
+    },
+    world_export: {
+        description:
+            "Game-ready package in output/world-<id>-r<rev>-<time>/: world.glb (geometry per level+material, lights, marker nodes), props.glb, colliders.json, markers.json, lights.json, nav.json, world.json, manifest.json, preview.png; with terrain also terrain/ (heights, materials, chunks, terrain.glb, vegetation, roads, water, heightfield colliders). base: earlier export folder for an incremental terrain export. zip:true adds a .zip.",
+        input: z.object({
+            id: sid,
+            revision: z.number().int().positive().optional(),
+            zip: z.boolean().optional(),
+            preview: z.boolean().optional(),
+            base: z.string().max(400).optional().describe("Earlier export folder: terrain chunks that did not change are skipped (incremental)"),
+            out: z.string().max(400).optional().describe("Target folder (game project). Must be empty or hold an earlier forma.world.pack; files of the old pack that are gone are removed"),
+            kern: z.boolean().optional().describe("Kern profile v1: reproducible full pack with one global heightfield and hole mask"),
+            reproducible: z.boolean().optional().describe("No timestamp and no preview: the same revision gives identical bytes"),
+            runtime: z.boolean().optional().describe("Ship the Three.js runtime (forma-world.js, forma-terrain.js) in the pack; always on for terrain worlds"),
+            target: z.object({ project: z.string().max(80), map: z.string().max(80) }).optional().describe("Game map the pack is for (manifest.target), e.g. {project:'riptide-shooter', map:'momiji'}"),
+            batching: z.enum(["auto", "off"]).optional().describe("Override settings.export.batching for this export (off = one node per block bucket and per mesh, for comparisons)"),
+        }),
+        mcp: true,
+        run: async (i: { id: string; revision?: number; zip?: boolean; preview?: boolean; base?: string; out?: string; kern?: boolean; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string }; batching?: "auto" | "off" }) => {
+            const w = load(i.id, i.revision)
+            if (i.reproducible) i.preview = false
+            const { pack, notes } = await buildWorldPack(w, scope ? { ...i, preview: false } : i, scope)
+            const dir = i.out ? path.resolve(i.out) : path.join(outDir(), "world-" + w.id + "-r" + w.revision + "-" + stamp())
+            if (i.out) prepareOut(dir, pack.files.map((f) => f.name).concat("manifest.json"))
+            fs.mkdirSync(dir, { recursive: true })
+            for (const f of pack.files) {
+                fs.mkdirSync(path.dirname(path.join(dir, f.name)), { recursive: true })
+                fs.writeFileSync(path.join(dir, f.name), f.data)
+            }
+            // Compact list: chunk and trimesh files are counted, not listed.
+            const many = (re: RegExp, label: string) => {
+                const n = pack.files.filter((f) => re.test(f.name)).length
+                return n ? [label + " x" + n] : []
+            }
+            const files = [...pack.files.map((f) => f.name).filter((n) => !/^terrain\/(chunks\/|trimesh_)/.test(n)), ...many(/^terrain\/chunks\//, "terrain/chunks/*.bin"), ...many(/^terrain\/trimesh_/, "terrain/trimesh_*.bin")]
+            let zip: string | undefined
+            if (i.zip) {
+                zip = dir + ".zip"
+                fs.writeFileSync(zip, packZip(pack.files))
+            }
+            return { dir: dir.replaceAll("\\", "/"), files, ...(zip ? { zip: zip.replaceAll("\\", "/") } : {}), stats: pack.manifest.stats, ...(notes.length ? { notes } : {}) }
+        },
+    },
+})
+
 export const worldOps: Record<string, Op> = {
     world_create: {
         description:
@@ -445,29 +519,7 @@ export const worldOps: Record<string, Op> = {
             return outline(w, { region: i.region, detail: i.detail, limit: i.limit, boundsOf: lib?.boundsOf })
         },
     },
-    world_validate: {
-        description: "Check collisions (rooms, props in walls, blocked markers), reachability from the spawn (doors, stairs), scale against the player reference (doors, headroom, risers, slopes), floating pieces, library references and the performance budget.",
-        input: z.object({ id: sid, revision: z.number().int().positive().optional(), mode: z.enum(["summary", "detail"]).optional() }),
-        mcp: true,
-        browser: true,
-        run: async (i: { id: string; revision?: number; mode?: "summary" | "detail" }) => {
-            const w = load(i.id, i.revision)
-            const lib = await libraryProps(w)
-            const v = validateWorld(w, { boundsOf: lib.boundsOf, propTriangles: lib.propTriangles })
-            for (const m of lib.missing) v.errors.push({ code: "MISSING_ASSET", message: m })
-            const limit = i.mode === "detail" ? 500 : 12
-            const compact = (l: typeof v.errors) => l.slice(0, limit).map((x) => (x.id ? [x.code, x.message, x.id] : [x.code, x.message]))
-            return {
-                id: w.id,
-                revision: w.revision,
-                ok: !v.errors.length,
-                errors: compact(v.errors),
-                warnings: compact(v.warnings),
-                ...(v.errors.length + v.warnings.length > 2 * limit ? { errorCount: v.errors.length, warningCount: v.warnings.length } : {}),
-                stats: v.stats,
-            }
-        },
-    },
+    ...worldReadOps(),
     world_performance: {
         description:
             "Export performance of a world: draw calls (world.glb after batching + props.glb), triangles, materials, instances, textures, estimated GPU memory, the biggest offenders and concrete suggestions. estimate = from the batch plan (no geometry built); measure:true adds measured = counts parsed from a real export in memory. detail:true lists everything.",
@@ -532,48 +584,6 @@ export const worldOps: Record<string, Op> = {
             const file = path.join(outDir(), "world-" + w.id + "-r" + w.revision + "-" + stamp() + ".png")
             fs.writeFileSync(file, dataUrlToBuffer(png))
             return { file: file.replaceAll("\\", "/") }
-        },
-    },
-    world_export: {
-        description:
-            "Game-ready package in output/world-<id>-r<rev>-<time>/: world.glb (geometry per level+material, lights, marker nodes), props.glb, colliders.json, markers.json, lights.json, nav.json, world.json, manifest.json, preview.png; with terrain also terrain/ (heights, materials, chunks, terrain.glb, vegetation, roads, water, heightfield colliders). base: earlier export folder for an incremental terrain export. zip:true adds a .zip.",
-        input: z.object({
-            id: sid,
-            revision: z.number().int().positive().optional(),
-            zip: z.boolean().optional(),
-            preview: z.boolean().optional(),
-            base: z.string().max(400).optional().describe("Earlier export folder: terrain chunks that did not change are skipped (incremental)"),
-            out: z.string().max(400).optional().describe("Target folder (game project). Must be empty or hold an earlier forma.world.pack; files of the old pack that are gone are removed"),
-            kern: z.boolean().optional().describe("Kern profile v1: reproducible full pack with one global heightfield and hole mask"),
-            reproducible: z.boolean().optional().describe("No timestamp and no preview: the same revision gives identical bytes"),
-            runtime: z.boolean().optional().describe("Ship the Three.js runtime (forma-world.js, forma-terrain.js) in the pack; always on for terrain worlds"),
-            target: z.object({ project: z.string().max(80), map: z.string().max(80) }).optional().describe("Game map the pack is for (manifest.target), e.g. {project:'riptide-shooter', map:'momiji'}"),
-            batching: z.enum(["auto", "off"]).optional().describe("Override settings.export.batching for this export (off = one node per block bucket and per mesh, for comparisons)"),
-        }),
-        mcp: true,
-        run: async (i: { id: string; revision?: number; zip?: boolean; preview?: boolean; base?: string; out?: string; kern?: boolean; reproducible?: boolean; runtime?: boolean; target?: { project: string; map: string }; batching?: "auto" | "off" }) => {
-            const w = load(i.id, i.revision)
-            if (i.reproducible) i.preview = false
-            const { pack, notes } = await buildWorldPack(w, i)
-            const dir = i.out ? path.resolve(i.out) : path.join(outDir(), "world-" + w.id + "-r" + w.revision + "-" + stamp())
-            if (i.out) prepareOut(dir, pack.files.map((f) => f.name).concat("manifest.json"))
-            fs.mkdirSync(dir, { recursive: true })
-            for (const f of pack.files) {
-                fs.mkdirSync(path.dirname(path.join(dir, f.name)), { recursive: true })
-                fs.writeFileSync(path.join(dir, f.name), f.data)
-            }
-            // Compact list: chunk and trimesh files are counted, not listed.
-            const many = (re: RegExp, label: string) => {
-                const n = pack.files.filter((f) => re.test(f.name)).length
-                return n ? [label + " x" + n] : []
-            }
-            const files = [...pack.files.map((f) => f.name).filter((n) => !/^terrain\/(chunks\/|trimesh_)/.test(n)), ...many(/^terrain\/chunks\//, "terrain/chunks/*.bin"), ...many(/^terrain\/trimesh_/, "terrain/trimesh_*.bin")]
-            let zip: string | undefined
-            if (i.zip) {
-                zip = dir + ".zip"
-                fs.writeFileSync(zip, packZip(pack.files))
-            }
-            return { dir: dir.replaceAll("\\", "/"), files, ...(zip ? { zip: zip.replaceAll("\\", "/") } : {}), stats: pack.manifest.stats, ...(notes.length ? { notes } : {}) }
         },
     },
 }
