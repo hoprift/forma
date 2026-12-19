@@ -2,6 +2,8 @@
 
 # Forma
 
+[Reusable character motion and sound](docs/MEDIA.md) · `npm run studio -- media_list` · `run@1` includes footstep cues.
+
 [Quick start](#quick-start) · [Studio guide](docs/STUDIO.md) · [World Workshop & Kern Play](docs/STUDIO-TOOLS.md) · [Three.js](#use-a-prop-in-threejs) · [CLI & MCP](#cli-and-mcp) · [Changelog](CHANGELOG.md)
 
 Forma is Hoprift’s local 3D editor for Three.js games. Model a prop, check its silhouette at different distances and place it in a world. Use the World Workshop to lay out streets and buildings, then walk or drive through the draft with Kern Play. The editor, CLI and MCP server share one versioned library.
