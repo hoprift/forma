@@ -3,6 +3,7 @@
  * Every op validates its input with Zod, returns compact JSON and throws FormaError for structured failures.
  * Writing ops accept dryRun and an expected revision or etag for conflict detection.
  */
+import { dispatch } from "./telemetry"
 import fs from "node:fs"
 import path from "node:path"
 import { z } from "zod"
@@ -572,10 +573,12 @@ Object.assign(ops,studioOps,mediaOps)
  * Aliases are expanded to UUIDs before validation, in the declared Op.refs fields and in every {ref: {asset}} object
  * (scene instances, path and scatter assets, cluster members), so stored documents always keep UUIDs.
  */
-export async function call(name: string, input: unknown) {
-    const op = ops[name]
-    if (!op) throw new FormaError("NOT_FOUND", "Unknown operation " + name + ". Known: " + Object.keys(ops).join(", "))
-    return op.run(op.input.parse(expandInput(input ?? {}, op.refs ?? [])) as never)
+export async function call(name: string, input: unknown, traceparent?: string) {
+    return dispatch(ops, name, () => {
+        const op = ops[name]
+        if (!Object.hasOwn(ops, name)) throw new FormaError("NOT_FOUND", "Unknown operation " + name + ". Known: " + Object.keys(ops).join(", "))
+        return op.run(op.input.parse(expandInput(input ?? {}, op.refs ?? [])) as never)
+    }, traceparent)
 }
 export function expandInput(input: unknown, paths: string[]): unknown {
     let cache: ReturnType<typeof aliasIndex> | undefined

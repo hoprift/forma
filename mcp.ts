@@ -1,3 +1,4 @@
+import { mcpTool } from "./src/agents/telemetry"
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { args, run, tools } from "./agent"
@@ -70,7 +71,7 @@ if (filter === "ultra") {
             description: ultraDescription(names),
             inputSchema: { op: z.string(), a: z.record(z.string(), z.unknown()).optional(), max: z.number().int().min(32).optional() },
         },
-        async ({ op, a = {}, max = MAX_TOKENS }) => {
+        async ({ op, a = {}, max = MAX_TOKENS }, extra) => mcpTool("forma", extra._meta, async () => {
             try {
                 if (op === "help") {
                     // help {op} or {ops:[...]}; "script" gives the Forma Script reference. Docs already sent on this
@@ -107,7 +108,7 @@ if (filter === "ultra") {
             } catch (e) {
                 return text(minify(toErrorPayload(e)), true)
             }
-        }
+        })
     )
     await server.connect(new StdioServerTransport())
 } else {
@@ -121,16 +122,16 @@ if (filter === "ultra") {
         registered.add(name)
         if (!wanted(name, true)) continue
         const schema = op === "search" || op === "describe" ? args.pick({ id: true }) : compact
-        server.registerTool(name, { description, inputSchema: compactMode ? schema.extend(detailFlag) : schema }, async (input) => {
+        server.registerTool(name, { description, inputSchema: compactMode ? schema.extend(detailFlag) : schema }, async (input, extra) => mcpTool(name, extra._meta, async () => {
             try {
                 const result = await run(op, args.parse(input))
                 if (op === "preview" && "file" in result)
-                    return { content: [{ type: "image", mimeType: "image/png", data: fs.readFileSync(result.file).toString("base64") }] }
+                    return { content: [{ type: "image" as const, mimeType: "image/png", data: fs.readFileSync(result.file).toString("base64") }] }
                 return text(compactMode && !(input as { detail?: boolean }).detail ? compactOriginal(op, result) : result)
             } catch (e) {
                 return text(toErrorPayload(e), true)
             }
-        })
+        }))
     }
     // Shared business layer: the same ops serve the editor (dev server API), the CLI and MCP.
     for (const [name, op] of Object.entries(ops)) {
@@ -140,7 +141,7 @@ if (filter === "ultra") {
         const hasMode = "mode" in op.input.shape
         const hasDetail = "detail" in op.input.shape
         const inputSchema = compactMode && !hasDetail ? op.input.extend(detailFlag) : op.input
-        server.registerTool(name, { description: op.description, inputSchema }, async (input) => {
+        server.registerTool(name, { description: op.description, inputSchema }, async (input, extra) => mcpTool(name, extra._meta, async () => {
             try {
                 const { detail, ...rest } = input as { detail?: boolean }
                 const args = hasDetail ? input : compactMode && detail && hasMode && !("mode" in rest) ? { ...rest, mode: "detail" } : rest
@@ -148,7 +149,7 @@ if (filter === "ultra") {
             } catch (e) {
                 return text(toErrorPayload(e), true)
             }
-        })
+        }))
     }
     await server.connect(new StdioServerTransport())
 }

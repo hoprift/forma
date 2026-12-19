@@ -9,7 +9,7 @@ import * as store from "../worlds/store"
 import { activateProject, mapOf, openProject, registerProject } from "../game/projects"
 import { assetDeps, diffMap, listBackups, listProjects, mapStatus, projectStatus, readLog, rollbackMap, syncMap, upgradeAssets, validateMap } from "../game/bridge"
 import { readWatch, setWatch } from "../game/live"
-import { ops } from "./ops"
+import { call } from "./ops"
 
 const project = z.string().max(64).optional().describe("Project ID from game_list; default: the active project")
 const map = z.string().max(64)
@@ -55,10 +55,10 @@ export const gameOps: Record<string, Op> = {
         input: z.object({ project, map: map.optional(), asset: z.string().max(80).optional(), head: z.boolean().optional().describe("Use the newest world revision instead of the pinned one") }),
         mcp: true,
         browser: true,
-        run: (i: { project?: string; map?: string; asset?: string; head?: boolean }) => {
+        run: async (i: { project?: string; map?: string; asset?: string; head?: boolean }) => {
             if (i.asset) {
                 const users: { project: string; map: string; pinned?: number; instances: number }[] = []
-                for (const pr of (ops.game_list.run as () => ReturnType<typeof listProjects>)().projects) {
+                for (const pr of (await call("game_list", {}) as ReturnType<typeof listProjects>).projects) {
                     if (!pr.connected) continue
                     const p = openProject(pr.id)
                     for (const m of p.config.maps) {
@@ -139,7 +139,7 @@ export const gameOps: Record<string, Op> = {
             const m = mapOf(p, i.map)
             if (!m.world) throw new FormaError("INVALID", "Map " + i.map + " has no Forma world")
             const revision = i.head ? store.latestRevision(m.world.id)! : m.world.revision
-            const r = (await ops.world_preview.run({ id: m.world.id, revision, views: i.views ?? ["top", "iso_se"] } as never)) as { file: string }
+            const r = (await call("world_preview", { id: m.world.id, revision, views: i.views ?? ["top", "iso_se"] })) as { file: string }
             return { map: m.id, world: m.world.id + "@" + revision, file: r.file, ...(p.config.dev?.url ? { dev: p.config.dev.url } : {}) }
         },
     },

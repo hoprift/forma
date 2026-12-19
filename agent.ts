@@ -1,3 +1,4 @@
+import { dispatch } from "./src/agents/telemetry"
 import fs from "node:fs"
 import { z } from "zod"
 import { families, kinds, preset, schema, adjustable, type Asset, component } from "./catalog"
@@ -52,6 +53,10 @@ export async function render(a: Asset, view: string, lod = 0) {
     }
 }
 export async function run(op: string, input: z.input<typeof args>) {
+    return dispatch(tools, op, () => runAssetTool(op, input))
+}
+
+async function runAssetTool(op: string, input: z.input<typeof args>) {
     const { id: given = "", patch, lod = 0, view = "angle", budget } = args.parse(input)
     const saved = list()
     const catalog = [...kinds.map((k) => ({ id: k, asset: preset(k) })), ...saved.filter((e, i) => saved.findIndex((other) => other.id === e.id) === i)]

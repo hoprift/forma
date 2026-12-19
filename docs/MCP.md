@@ -20,6 +20,14 @@ npm run --silent studio -- help
 | `FORMA_MCP_TOOLS` | `core` meldet nur die sechs ursprünglichen Tools. `compact` meldet diese plus `assets_batch`, `cluster_save` und `runtime_export` und schaltet minimale Antworten ein. Alternativ eine kommagetrennte Liste von Toolnamen. Ohne Angabe alle 27 Tools. |
 | `FORMA_MCP_COMPACT` | `1` schaltet minimale Antworten bei jeder Tool-Auswahl ein |
 
+## Optionale Ops-Telemetrie
+
+Setze im Forma-Prozess `OPS_INGEST_URL` auf die vollständige HTTPS-Adresse von `/api/ops/ingest` (lokal auch HTTP auf Loopback) und `OPS_INGEST_TOKEN` auf das zugehörige Bearer-Token. Ohne diese Konfiguration bleibt der Versand aus. Das Token gehört nur in den Serverprozess, nie in Tool-Argumente oder `VITE_*`-Variablen.
+
+Für einen Erstellungsauftrag einen eigenen Prozess mit den undurchsichtigen IDs `OPS_GAME_ID`, `OPS_PLAYER_ID` und `OPS_SESSION_ID` starten. Den W3C-Kontext als HTTP-Header `traceparent` oder bei MCP in `params._meta.traceparent` übergeben. CLI und Aufrufe ohne eigenen Kontext verwenden `OPS_TRACEPARENT` oder `TRACEPARENT`. Ohne gültigen Kontext beginnt ein neuer Trace.
+
+Die Spans `http.*` und `mcp.*` erfassen die API-Routen bzw. registrierten Tool-Handler. Darunter erscheinen `function.*` für die aufgerufenen Operationen einschließlich Validierung und verschachtelter Aufrufe. Vom SDK vor dem Handler abgewiesene MCP-Anfragen erzeugen keinen Forma-Span. Forma überträgt Dauer, Ergebnis und IDs, keine Argumente, Antworten, URLs oder Fehlermeldungen. Der Versand läuft gepuffert ohne Ausgabe auf stdout oder stderr. Bei Überlast, Verbindungsfehlern oder abruptem Prozessende können Einträge verloren gehen.
+
 ## CLI
 
 Die ursprünglichen Befehle sind unverändert: `search`, `describe`, `validate`, `variant`, `export`, `preview` in der Form `<befehl> <id> [json|@datei]`. Ohne Argumente gibt die CLI wie bisher die Tool-Liste aus.
