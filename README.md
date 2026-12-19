@@ -1,8 +1,10 @@
 ![Forma Studio — low-poly props and worlds for Three.js](docs/images/forma.svg)
 
+# Forma
+
 [Quick start](#quick-start) · [Studio guide](docs/STUDIO.md) · [World Workshop & Kern Play](docs/STUDIO-TOOLS.md) · [Three.js](#use-a-prop-in-threejs) · [CLI & MCP](#cli-and-mcp) · [Changelog](CHANGELOG.md)
 
-Forma is a local 3D editor for Three.js games. Build a prop from editable parts, test its silhouette at a distance, then place it in a scene or a playable environment. The editor, CLI and MCP server share one versioned library.
+Forma is Hoprift’s local 3D editor for Three.js games. Model a prop, check its silhouette at different distances and place it in a world. Use the World Workshop to lay out streets and buildings, then walk or drive through the draft with Kern Play. The editor, CLI and MCP server share one versioned library.
 
 [![Forma’s Model workspace with the red Sole Scooter, asset thumbnails, transform tools and paint slots](docs/images/studio.png)](docs/images/studio.png)
 
@@ -21,12 +23,12 @@ Open [Forma Studio](http://127.0.0.1:5181/). Keep the dev server running to save
 
 1. Search for **Sole Scooter** in **Library** and open it in **Model**.
 2. Pick a paint slot under **Appearance** and try a new color. Use **Ctrl+Shift+S** to save an independent copy.
-3. Open **Quality** and move the distance slider. Watch the mirrors and wheel rims as the level of detail changes.
+3. Open **Quality → LOD Inspector** and move the distance slider. Watch the mirrors and wheel rims as the level of detail changes.
 4. Press **Ctrl+E** to export a GLB or a ZIP with all three levels of detail.
 
-![Sole Scooter revision 2 at equal scale. LOD 0 has 1,276 triangles, LOD 1 has 689 and LOD 2 has 279.](docs/images/scooter-lods.png)
+![Sole Scooter revision 4 at equal scale. LOD 0 has 4,242 triangles, LOD 1 has 689 and LOD 2 has 279.](docs/images/scooter-lods.png)
 
-The far mesh uses **78% fewer triangles** than the close-up model. The comparison above keeps the scooter the same size so you can see which details disappear.
+The far mesh uses **93% fewer triangles** than the close-up model. At the same scale, you can see the mirrors and luggage rack disappear. Revision 4 is a draft that exceeds the 2,000-triangle vehicle budget at LOD 0.
 
 ## Explore the studio
 
@@ -38,7 +40,7 @@ The far mesh uses **78% fewer triangles** than the close-up model. The compariso
 | **4 · Quality** | Check geometry budgets, reimport a GLB and compare up to four revisions. |
 | **5 · Scene** | Line a path with lamps, scatter trees or save a café terrace as a reusable cluster. |
 | **6 · Generators** | Connect procedural nodes to build a vehicle, a tree or an entire building. |
-| **7 · World** | Open **Terrain → Forma – Mediterranean Valley** to explore a 512 × 512 m landscape. |
+| **7 · World** | Open **Workshop** to compose a district, furnish rooms and check routes between spawn points. |
 
 Use **Alt+1** through **Alt+7** to switch workspaces and **Ctrl+K** to find commands. See the [studio guide](docs/STUDIO.md) for modeling tools, revision control and shortcuts.
 
@@ -63,13 +65,21 @@ npm run demo
 
 Open [the demo](http://localhost:5196/). Its build uses a temporary library copy.
 
+### Build and test a world
+
+Open **World → Workshop** and use **Compose** to generate a district from a seed. In **Gameplay**, pick a start and end point to check the route. Use **Include navigation in export** to generate a walkable grid in `navmesh.json` alongside the navigation graph. See the [map production guide](docs/PRODUCTION.md) for terrain, surfaces and streaming.
+
+**Kern Play** is optional. Before starting the dev server, point `FORMA_KERN_SDK` at the pinned `kern-runtime-0.11.0.tgz` archive or place it in `../gameengine/.engine/sdk/`. The startup script verifies and extracts the SDK.
+
+Select a spawn marker, choose **Walk** or **Drive** and start **Kern Play**. Move with WASD, use Space to jump or brake and press Escape to return to the editor. The preview runs against draft geometry and colliders. Game scripts and multiplayer run in the game itself.
+
 ### Ship a whole world
 
 The [map importer](docs/IMPORT.md) captures existing Three.js scenes in an isolated process. Recognized assets keep their IDs and pinned revisions. Resolve ambiguous matches in **World → Import**.
 
 [World exports](docs/WORLDS.md) include geometry, colliders, markers and a navigation graph. Forma batches static geometry during export. Mark moving elements with `dynamic: true` to keep them separate.
 
-For a connected game, measure the exported GLB with `world_performance` and `measure: true`. Review `game_diff` before running `game_sync` with `expectedPinned`. The [Game Bridge](docs/GAME-BRIDGE.md) covers reproducible exports, rollback and local live sync.
+Save the world as a revision before syncing it. For a connected game, measure the exported GLB with `world_performance` and `measure: true`. Review `game_diff` before running `game_sync` with `expectedPinned`. The [Game Bridge](docs/GAME-BRIDGE.md) covers reproducible exports, rollback and local live sync.
 
 ## CLI and MCP
 
@@ -92,5 +102,5 @@ The [studio guide](docs/STUDIO.md) is in English. Most detailed references are i
 | --- | --- |
 | Authoring | [Shortcuts](docs/SHORTCUTS.md) · [Generators](docs/GENERATORS.md) · [Quality](docs/QUALITY.md) · [Asset standards](AGENTS.md) |
 | Environments | [Worlds](docs/WORLDS.md) · [Terrain](docs/TERRAIN.md) · [Map import](docs/IMPORT.md) · [Game Bridge](docs/GAME-BRIDGE.md) |
-| Integration | [Runtime](docs/RUNTIME.md) · [Data formats](docs/DATA-FORMATS.md) · [Racing integration](docs/RACING-INTEGRATION.md) · [Migration status](docs/MIGRATION-READINESS.md) |
+| Integration | [Runtime](docs/RUNTIME.md) · [Kern compatibility](docs/KERN-COMPATIBILITY.md) · [Data formats](docs/DATA-FORMATS.md) · [Racing integration](docs/RACING-INTEGRATION.md) · [Migration status](docs/MIGRATION-READINESS.md) |
 | Development | [Tests and benchmarks](docs/STUDIO.md#verification) · [Performance](docs/PERFORMANCE.md) · [Known limits](docs/STUDIO.md#known-limits) |
