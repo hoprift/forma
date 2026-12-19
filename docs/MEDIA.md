@@ -8,7 +8,7 @@ Die Quellen liegen in `library/media-packs/<id>@<revision>/`. Die Spiele importi
 |---|---|---|
 | `riptide@1` | `../shooter/forma-media` | 6 WAVs, Schuss- und Nachladegeräusche, Schritte, Umgebung, Treffer, Avatar mit Fußpfaden und Gelenklöser, Tanz, Waffengesten, Bajonett, Kamera und Partikeleffekte |
 | `riptide-motion@1` | `../shooter/forma-motion` | Lobby-Ruhepose, Trainingsmarke, Waffen-, Treffer-, Punkte- und Gruppenanzeigen |
-| `apex-rush@1` | `../racing/forma-media` | 17 WAVs, 12 FLACs, 6 OGGs, Motorprofile, Synthese, Musik, Fahrzeug, Lobby, Shows, Podium, Gegenstände, Rauch, Kamera und bewegte Streckenszenen |
+| `apex-rush@4` | `../racing/forma-media` | 17 WAVs, 12 FLACs, 6 OGGs, Motorprofile, Synthese, Fahrtwind, Fahrbahnbeläge, Überholgeräusche, Driftstufen, Tribünenjubel, Kettenreaktionen, Rennmomente, Medaillen, Musik, Fahrzeug, Lobby, Shows, Podium, Gegenstände, Rauch, Kamera und bewegte Streckenszenen |
 | `apex-motion@1` | `../racing/forma-motion` | Strecken- und Stadtteilanimationen, Tiere, Verkehr, Wasser, Brücken, Bruchstücke und Bonusanzeige |
 
 Die beiden Motion-Pakete erhalten ihre Objekte und Zustände als Argumente. Sie können ohne Spielmodule importiert werden. Die Hauptpakete enthalten auch Adapter, die auf die jeweiligen Modelle, das Waffensystem oder Streckendaten zugreifen. Relative Importe mit `../` zeigen dabei in die Spielwurzel. Bei diesen Modulen muss die Integration des Zielspiels passen. Die ursprüngliche Riptide-Bewegung nutzt `bindAvatar(root)` mit der benannten Riptide-Hierarchie. Für anders aufgebaute Skelette gibt es den separaten allgemeinen Clip `run@1`.
@@ -32,7 +32,7 @@ Die folgenden Befehle laufen aus der Forma-Wurzel. Die Paketverwaltung kopiert g
 ```powershell
 node --import tsx tools/media-pack.ts check riptide@1 ../shooter/forma-media
 node --import tsx tools/media-pack.ts check riptide-motion@1 ../shooter/forma-motion
-node --import tsx tools/media-pack.ts check apex-rush@1 ../racing/forma-media
+node --import tsx tools/media-pack.ts check apex-rush@4 ../racing/forma-media
 node --import tsx tools/media-pack.ts check apex-motion@1 ../racing/forma-motion
 ```
 
