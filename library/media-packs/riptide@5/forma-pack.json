@@ -1,0 +1,30 @@
+{
+  "format": "forma.media-pack/1",
+  "key": "riptide@5",
+  "source": "Riptide tactical and empty reload sounds with visual kill notifications",
+  "files": {
+    "audio.js": "3bb24ea8e5744201ff297595cc67d5be2c534017a51f6da4ee334c1896039929",
+    "avatar-motion.js": "53b42d55d9ac956ca52b095cf4d6339440eb2bb5894b9e50d880e63ec6183608",
+    "bayonet-animation.js": "a9ea32c60499e87da53ac96cde2b5c9da74eb97f3fb1c2dd260334dc2c963a5d",
+    "bayonet.js": "ced2d47bcdf55da1dfb4461f2c9f1653f197ddb40ca4fb03f22896ce28f7a7af",
+    "camera-motion.js": "8e1a6ed4b9405deb00ba0fd8a897bce1979bfc5bbe412d035cedaa7778fea454",
+    "contact-sounds.js": "353d9577c9b55abf0ff864fbb8707b2ff5d602c3b60476858d57d6752ba54ac0",
+    "emote.js": "53188ae07a20d3fad62847745f62d1a5abb8afc3834dc23f2a289fded861007b",
+    "fall.js": "03a54d64668abee299eeaba6e2422fafff156718704fc2cee1a94e1f6ce3f324",
+    "feedback-sounds.js": "41d063477948b3e46be1c2b09b859046e6ee3b1016d0a09f6e3a83fd9ea285ab",
+    "feedback.js": "624b532c645f14077f12ef89639da030f92f3746dd273138359dc84949fc9244",
+    "handling-sounds.js": "2818b100c920267a7be12e9a1bfb7a412ac0de29c1c279ca5a9ed595f583e9ce",
+    "hit-effects.js": "c984b1bc1741c97083adb7c89e74c1fa925e63747f1661803e3df275e6ed0491",
+    "reload.js": "06863779b900365695d6e07ff0d7a811f25eb72f800141f971fda21e2f653325",
+    "sounds/ak-47.wav": "ec833b7d8098ae099b332beb0486258bdc48083dff3615066cfa7b950ce620c6",
+    "sounds/deagle.wav": "d006828da7f31e2ada8485feea009162c95f1fa02d85399ab1017975a5a87cdd",
+    "sounds/headshot.wav": "675ddb0910b75c5a555acb9d2b35d7d3a3fec31bf20000f1b4403f2d5505665a",
+    "sounds/kill.wav": "1a3c6e6647f34bb101affdeeb6c59775f881fe8e9a1bd6424977cf42234ab386",
+    "sounds/mk14.wav": "fee23c0cc7a914f665a6894bb63780a8deb5eb18ac73af8ef097ad96196df7b9",
+    "sounds/pump-v5.wav": "65f2ceae6376841541ef29d2f0ef8f1b7ff34a7f4136e061811827c8f36ac062",
+    "sounds/scar.wav": "8d040cee92f28f9d3859ebc0cc1479f0af77440e504d6b4a69b8293759c1c50f",
+    "sounds/sniper.wav": "2fd407874e40c3430ddddb0d38c3fabeaa88a7f879c51402cd94ceabd45ddb57",
+    "weapon-motion.js": "08fcaa7b680d3443468eba5fdab1dc3bef438b1acac899ab8cea4c10459544ac",
+    "weapon-sounds.js": "ca2a5acb76fdab54c5aa217bfe89b9632b46e01467634b8995276e8b429cb69e"
+  }
+}
