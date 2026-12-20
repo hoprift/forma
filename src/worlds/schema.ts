@@ -324,10 +324,26 @@ export const FURNITURE = [
 ] as const
 export type Furniture = (typeof FURNITURE)[number]
 /** Placed object: built-in kit furniture (kit) or a library asset / preset (ref). position = bottom centre. */
+const componentKey = sid.refine(key => /^[A-Za-z0-9]/.test(key) && !Object.hasOwn(Object.prototype,key), "Invalid component key")
+export const smartAsset = z.strictObject({
+    sockets: z.array(z.strictObject({ id: componentKey, at: vec3 })).min(1).max(32),
+    anchor: componentKey,
+    interaction: z.strictObject({ action: componentKey, range: num.positive().max(1000) }).optional(),
+    slots: z.number().int().positive().max(256).optional(),
+    inventory: z.record(componentKey, z.number().int().positive().max(1000000)).optional(),
+    attributes: z.record(componentKey, num.int().nonnegative()).optional(),
+}).superRefine((s, ctx) => {
+    const names = new Set(s.sockets.map(v => v.id))
+    if (names.size !== s.sockets.length || !names.has(s.anchor))
+        ctx.addIssue({code:"custom",message:"Sockets must be unique and include the anchor"})
+    if (s.inventory && (!s.slots || Object.keys(s.inventory).length > s.slots))
+        ctx.addIssue({code:"custom",message:"Inventory needs enough slots"})
+})
 export const prop = z.object({
     id: sid,
     kit: z.enum(FURNITURE).optional(),
     ref: assetRef.optional(),
+    smart: smartAsset.optional(),
     name: z.string().trim().max(64).optional(),
     position: vec3,
     yaw: num.min(-20).max(20).default(0),
@@ -598,7 +614,7 @@ const recipePart = z.object({
         z.object({type:z.literal("member"),coll:z.enum(["groups","props","blocks","colliders","meshes"]),parentKey:sid.optional(),item:z.record(z.string(),z.unknown())}),
         z.object({type:z.literal("recipe"),name:sid}),
         z.object({type:z.literal("kit"),kit:z.enum(FURNITURE),material:matName.optional()}),
-        z.object({type:z.literal("asset"),asset:z.string().min(1).max(80),revision:z.number().int().positive()}),
+        z.object({type:z.literal("asset"),asset:z.string().min(1).max(80),revision:z.number().int().positive(),smart:smartAsset.optional()}),
         z.object({type:z.literal("block"),shape:z.enum(BLOCK_SHAPES).default("box"),size:size3,material:matName.default("wood")})
     ])
 })
@@ -614,7 +630,7 @@ export const audioSettings=z.object({
  position:vec3,size:size3,kind:z.enum(["source","room","outside"]),clip:z.string().regex(/^[\w/-]+\.(wav|mp3|ogg)$/i).optional(),
  volume:num.min(0).max(2).default(.6),reverb:num.min(0).max(1).default(.2),loop:z.boolean().default(true)
 })
-export const streamingSettings=z.object({budgetMB:num.min(1).max(4096).optional(),parallel:num.int().min(1).max(16).optional(),tile:num.min(8).max(256).default(32),radius:num.min(12).max(2000).default(120),near:num.positive().default(24),far:num.positive().default(65),occlusion:z.boolean().default(true)}).refine(v=>v.near<v.far,"Require near < far")
+export const streamingSettings=z.object({adaptive:z.boolean().optional(),budgetMB:num.min(1).max(4096).optional(),parallel:num.int().min(1).max(16).optional(),tile:num.min(8).max(256).default(32),radius:num.min(12).max(2000).default(120),near:num.positive().default(24),far:num.positive().default(65),occlusion:z.boolean().default(true)}).refine(v=>v.near<v.far,"Require near < far")
 export const worldSchema = z.object({
  navigation:navArea.optional(),
  bodies:z.record(sid,bodySettings).optional(),
@@ -676,6 +692,11 @@ export function parseWorld(input: unknown): World {
     const w = worldSchema.parse(input)
     for (const p of w.props)
         if (!p.kit === !p.ref) throw new FormaError("INVALID", "Prop " + p.id + " needs exactly one of kit or ref")
+    for (const p of w.props) if (p.smart) {
+        componentKey.parse(p.id)
+        if (p.ref?.mode !== "pinned" || !p.ref.revision) throw new FormaError("INVALID", "Smart prop " + p.id + " requires a pinned asset")
+        z.uuid().parse(p.ref.asset)
+    }
     const cycle = hierarchyIssues(w.groups, []).find((x) => x.code === "PARENT_CYCLE")
     if (cycle) throw new FormaError("INVALID", cycle.message)
     return w

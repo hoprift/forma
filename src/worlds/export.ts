@@ -41,6 +41,7 @@ import { embedTextures } from "./glb"
 import { mat as materialOf, worldRefs } from "./schema"
 import { optimized } from "../../quality"
 import { resolveAll, type ResolvedAsset } from "../scenes/validate"
+import { interactions } from "./interactions"
 import { refString } from "../scenes/schema"
 import { TransformResolver, decompose, SHEAR_TOLERANCE } from "./transform"
 import type { World } from "./schema"
@@ -382,6 +383,12 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
     let propGroups: PropGroupInfo[] = []
     if (w.props.some((p) => p.ref)) {
         const pg = await worldPropsGlb(w, opts.entries, opts.approved)
+        const instances = interactions(w)
+        if (instances.length) {
+            const missing = new Map(pg.skipped.map(item => [item.id, item.message]))
+            for (const instance of instances) if (missing.has(instance.id)) throw Error(missing.get(instance.id))
+            json("interactions.json", { version: 1, instances })
+        }
         propGroups = pg.groups
         files.push({ name: "props.glb", data: new Uint8Array(pg.glb) })
     }
@@ -405,7 +412,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
         if(!source.includes('glb("world.glb")')||!source.includes('if (has("props.glb"))'))throw Error("Streaming requires the Forma runtime")
         runtime[name]=source.replace('glb("world.glb")','glb(options.streaming?"resident.glb":"world.glb")').replace('if (has("props.glb"))','if (!options.streaming && has("props.glb"))')
        }
-       runtime["forma-world.js"]=runtimeExtension
+       runtime["forma-world.js"]=runtimeExtension(w.streaming?.adaptive === true)
        opts={...opts,runtime}
      }
     }

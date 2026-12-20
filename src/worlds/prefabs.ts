@@ -154,7 +154,7 @@ function rebuild(w: World, root: string, link: Link, ids: Set<string>, reset = f
                 append(path, c.coll, item)
             } else if (c.type === "block") append(path, "blocks", { ...common, ...c })
             else if (c.type === "kit") append(path, "props", { ...common, kit: c.kit, material: c.material })
-            else append(path, "props", { ...common, ref: { asset: c.asset, revision: c.revision, mode: "pinned" } })
+            else append(path, "props", { ...common, ref: { asset: c.asset, revision: c.revision, mode: "pinned" }, ...(c.smart && {smart:c.smart}) })
         }
     }
     expand(link.recipe, root, "")

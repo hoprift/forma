@@ -1,4 +1,7 @@
+import { generationOps } from "./generation-ops"
 import { productionOps } from "./production-ops"
+import { interactions } from "../worlds/interactions"
+import { smartAsset } from "../worlds/schema"
 import fs from "node:fs"
 import path from "node:path"
 import { z } from "zod"
@@ -144,6 +147,17 @@ const match = z.object({ query: z.string().min(1).max(80), limit: take, size: z.
 const shared = { mcp: true, browser: true }
 export const studioOps: Record<string, Op> = {
     ...productionOps,
+    ...generationOps,
+    world_interactions: {
+        ...shared,
+        description: "Read world-space sockets and Kern entities for smart props. Without id, return the smart schema for pinned props and world_macro define asset parts.",
+        input: z.object({ id: sid.optional(), revision: rev.optional(), prop: sid.optional() }),
+        run: ({ id, revision, prop }: { id?: string; revision?: number; prop?: string }) => {
+            if (!id) return z.toJSONSchema(smartAsset)
+            const world = store.get(id, revision)
+            return { revision: world.revision, instances: interactions(world).filter(item => !prop || item.id === prop) }
+        },
+    },
     prefab_library: prefabLibrary,
     world_context: {
         ...shared,
