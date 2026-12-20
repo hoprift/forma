@@ -1,3 +1,4 @@
+import { gameModule } from "./game-module"
 /**
  * Game-ready world package ("forma.world.pack"). Works in Node (world_export op) and in the browser (editor export).
  *
@@ -388,6 +389,7 @@ export async function worldPack(w: World, opts: PackOptions): Promise<{ files: P
             const missing = new Map(pg.skipped.map(item => [item.id, item.message]))
             for (const instance of instances) if (missing.has(instance.id)) throw Error(missing.get(instance.id))
             json("interactions.json", { version: 1, instances })
+            if (opts.runtime) files.push({ name: "forma-game.js", data: strToU8(gameModule) })
         }
         propGroups = pg.groups
         files.push({ name: "props.glb", data: new Uint8Array(pg.glb) })

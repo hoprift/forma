@@ -35,3 +35,26 @@ if (world.manifest.files.includes("interactions.json")) {
 ```
 
 Die Datei beschreibt den Ausgangszustand. Spieler, Bedienoberfläche, autorisierte Befehle und gespeicherte Laufzeitänderungen verwaltet das Spiel. Die Props bleiben statisch gebündelt. Die Positionen verfolgen keine bewegten Objekte zur Laufzeit.
+
+## Gemeinsame Spieldefinition ab Kern 0.40.0
+
+Mit aktivierter Laufzeit enthält ein Paket mit Smart Props auch `forma-game.js`. Die Funktion `defineGame` führt Platzierungen, Inventare, Interaktionspunkte, Spieler, Rezepte und optional das Navigationsnetz zusammen. Die Spiel-ID enthält die Regelrevision. Das Modul ergänzt den Hash der Welt. Ältere Spielstände mit abweichender Welt oder Regelrevision werden dadurch abgewiesen.
+
+```js
+import * as Kern from "@kern/runtime"
+import { defineGame } from "./world/forma-game.js"
+
+const game = await defineGame(Kern, {
+    manifest, read: readPackJson, id: "harbor.v1",
+    entities: { hero: { position: spawn, slots: 8 } },
+})
+game.advance(1)
+game.dispatch({ type: "interact", actor: "hero", target: crateId, take: { apple: 1 } })
+const save = game.save()
+```
+
+`readPackJson(name)` liest eine JSON-Datei aus demselben geprüften Paket. Übergebe `save` beim nächsten Aufruf für die Wiederherstellung. Bei vorhandenem Navigationsnetz akzeptiert `game.planNpc` die Zellindizes aus `game.navigation.nearest(position)`. Die Simulation führt den nächsten Schritt aus.
+
+Auf einem autoritativen Server erzeugt `game.publisher(streamId, fields)` einen Sender pro Sichtbarkeitsgruppe. `publish(tick)` liefert zuerst einen vollständigen Stand, danach Änderungen. `snapshot()` liefert den letzten Stand zum Wiedereinstieg. Positionen aller Entitäten werden übertragen. Weitere Felder müssen explizit freigegeben werden. Für vertrauliche Positionen ist dieser Sender ungeeignet. Der Client nutzt `Kern.createReplicaClient` und `bindReplica` aus Game SDK 1.7.0. Authentifizierung, Berechtigungsprüfung für Befehle und Netzwerktransport bleiben beim Spiel.
+
+Der Integrationstest `node --import tsx tools/framework-check.ts` verwendet die installierte Kern-Version von Studio und den unveränderten SDK-Export von Apex Rush. Alternativ akzeptiert er zwei Pfade zu `index.js` des Kern-Pakets und `replica.js` des Game SDK. Er prüft Parcours, Patrouille, Inventarübertragung, verlorene Änderungen, Wiederaufnahme und Spielstand ohne Bibliotheksschreibzugriff.
