@@ -1,0 +1,1 @@
+Revision 4 im Live-Match geprüft. 160 Client-Tests, 35 Server-Tests und Produktionsbuild erfolgreich. Die Auswahl zeigt den neuen Blick aufs Panoramafenster.

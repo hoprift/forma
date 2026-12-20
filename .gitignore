@@ -14,3 +14,17 @@ Thumbs.db
 .DS_Store
 /public/kern-sdk/
 /worlds/.context/
+
+# Local archives, documents and test logs
+*.[zZ][iI][pP]
+*.[pP][dD][fF]
+*.log.[0-9]*
+[Tt]est[-_][Ll]ogs/
+[Tt]est[Ll]ogs/
+*[Gg]eschäftskonzept*
+*[Gg]eschaeftskonzept*
+*[Bb]usiness[Pp]lan*
+*[Bb]usiness[-_ ][Pp]lan*
+/progress/atelier/report.json
+/progress/duel/perf.json
+/progress/team/perf.json

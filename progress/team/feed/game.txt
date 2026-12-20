@@ -1,0 +1,1 @@
+Zephyr 7 im 2v2 getestet. Die Lobby zeigt das neue Panorama. Alle 164 Clienttests, 36 Servertests und der Build sind grün. Sieben Karten byteidentisch bestätigt.

@@ -1,0 +1,1 @@
+Der Feed aktualisiert sich alle zwei Sekunden. Mit ← und → kannst du durch die Aufnahmen blättern. „Live folgen“ wechselt zur neuesten Ansicht.
