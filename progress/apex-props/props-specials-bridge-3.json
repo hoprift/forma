@@ -1,0 +1,117 @@
+{
+  "perf": {
+    "id": "apex-props-specials",
+    "revision": 3,
+    "estimate": {
+      "drawCalls": 29,
+      "world": 0,
+      "props": 29,
+      "triangles": 41908,
+      "materials": 29,
+      "instances": 29,
+      "textures": 0,
+      "gpuMB": 3.8
+    },
+    "measured": {
+      "drawCalls": 29,
+      "triangles": 41908,
+      "materials": 29,
+      "instances": 29,
+      "textures": 0,
+      "gpuMB": 4.3
+    },
+    "budget": [
+      "29/400",
+      "41908/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Express Rail Coach@6",
+        1,
+        3840,
+        1
+      ],
+      [
+        "prop",
+        "Circuit Marshal@5",
+        1,
+        2684,
+        1
+      ],
+      [
+        "prop",
+        "Grandstand Fan@5",
+        1,
+        2608,
+        1
+      ],
+      [
+        "prop",
+        "Circuit Finish Gantry@4",
+        1,
+        2200,
+        1
+      ],
+      [
+        "prop",
+        "Arcade Mystery Cube@5",
+        1,
+        2052,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 24,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-specials",
+    "world": "apex-props-specials",
+    "from": 2,
+    "to": 3,
+    "head": 3,
+    "collections": {
+      "props": {
+        "added": [
+          "model-0d129f8a-a214-4cb4-8d4e-b123049309a7",
+          "model-198721aa-8bb9-498e-8df7-8a3a2341cf57"
+        ],
+        "removed": [],
+        "changed": []
+      }
+    },
+    "assets": [
+      "0d129f8a-a214-4cb4-8d4e-b123049309a7: new → 4",
+      "198721aa-8bb9-498e-8df7-8a3a2341cf57: new → 5"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "props.glb",
+        "manifest.json"
+      ],
+      "skipped": 7,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-specials",
+    "world": "apex-props-specials",
+    "from": 2,
+    "revision": 3,
+    "changed": 3,
+    "skipped": 7,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "props.glb",
+      "manifest.json"
+    ],
+    "backup": "2026-12-20T08-19-18-590Z-r2",
+    "swap": "rename"
+  }
+}

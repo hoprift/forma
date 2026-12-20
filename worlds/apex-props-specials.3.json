@@ -1,0 +1,596 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-specials",
+ "name": "Apex Rush / specials / Props",
+ "revision": 3,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-b6025ce6-49b3-4132-ba99-007dd81d0d7c",
+   "ref": {
+    "asset": "b6025ce6-49b3-4132-ba99-007dd81d0d7c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Arcade Bonus Star",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0fa1fb76-10a2-4114-b486-92db0380fb68",
+   "ref": {
+    "asset": "0fa1fb76-10a2-4114-b486-92db0380fb68",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Arcade Bounce Ball",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-58f4e48b-c6a4-486d-943b-7b312086e8fc",
+   "ref": {
+    "asset": "58f4e48b-c6a4-486d-943b-7b312086e8fc",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Arcade Comet Pickup",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7e4917b8-8c67-40ca-8149-8859308fe799",
+   "ref": {
+    "asset": "7e4917b8-8c67-40ca-8149-8859308fe799",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Arcade Mystery Cube",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e1a955ab-77f5-451f-a1a0-260e3dad5277",
+   "ref": {
+    "asset": "e1a955ab-77f5-451f-a1a0-260e3dad5277",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Arcade Paint Splash",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9cb4cf8c-7cb5-4222-a175-99bb6fe3f95d",
+   "ref": {
+    "asset": "9cb4cf8c-7cb5-4222-a175-99bb6fe3f95d",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Arcade Time Bubble",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b995ef53-6a8b-4b4c-8f23-29a0ebbf87ef",
+   "ref": {
+    "asset": "b995ef53-6a8b-4b4c-8f23-29a0ebbf87ef",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Circuit Boost Pad",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-62ec27ef-3521-421a-9419-c429d9e2efb6",
+   "ref": {
+    "asset": "62ec27ef-3521-421a-9419-c429d9e2efb6",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Circuit Finish Gantry",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.43878894251864853,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ea72f61e-eb8b-4954-b34d-415c39012940",
+   "ref": {
+    "asset": "ea72f61e-eb8b-4954-b34d-415c39012940",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Circuit Marshal",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b5b01ada-7dae-42c2-b1a1-91af7d93658b",
+   "ref": {
+    "asset": "b5b01ada-7dae-42c2-b1a1-91af7d93658b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Circuit Pickup Crystal",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f7b5202f-4779-4c19-88ea-b6af61ff0d66",
+   "ref": {
+    "asset": "f7b5202f-4779-4c19-88ea-b6af61ff0d66",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Circuit Pickup Halo",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-57f4fc55-0416-493d-bf62-4d6d4cab5462",
+   "ref": {
+    "asset": "57f4fc55-0416-493d-bf62-4d6d4cab5462",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Circuit Sector Portal",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.45475216007276037,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7b58687d-6c81-4d3a-bbb1-14460202c8f8",
+   "ref": {
+    "asset": "7b58687d-6c81-4d3a-bbb1-14460202c8f8",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Circuit Slow Pad",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1e54f350-6756-4834-a593-a9703815aa58",
+   "ref": {
+    "asset": "1e54f350-6756-4834-a593-a9703815aa58",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Circuit Tunnel Section",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.4488330341113106,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f39ceb6a-6197-41b7-bdf1-e56a0f1c347a",
+   "ref": {
+    "asset": "f39ceb6a-6197-41b7-bdf1-e56a0f1c347a",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Express Lane Gate",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c2bc2102-aa78-4d99-a92c-b21c122af658",
+   "ref": {
+    "asset": "c2bc2102-aa78-4d99-a92c-b21c122af658",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Express Mint Divider",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ca12a2be-9935-4f98-9982-400fe8b83639",
+   "ref": {
+    "asset": "ca12a2be-9935-4f98-9982-400fe8b83639",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Express Rail Coach",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-244ad2ff-31e8-46f8-8b3b-d73ef14786d4",
+   "ref": {
+    "asset": "244ad2ff-31e8-46f8-8b3b-d73ef14786d4",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Fork Direction Arrow",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f47173b6-3c3c-438d-beb6-4e903d808f7f",
+   "ref": {
+    "asset": "f47173b6-3c3c-438d-beb6-4e903d808f7f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Grandstand Fan",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0c313a79-0995-4515-b737-0d16f89a8f0c",
+   "ref": {
+    "asset": "0c313a79-0995-4515-b737-0d16f89a8f0c",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Home Straight Bleachers",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.390625,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d7bbbce3-c404-4156-893f-41e1c1fa8954",
+   "ref": {
+    "asset": "d7bbbce3-c404-4156-893f-41e1c1fa8954",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Podium Runner Up",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7a3ee7a1-9159-4468-8926-ecca878b3dd1",
+   "ref": {
+    "asset": "7a3ee7a1-9159-4468-8926-ecca878b3dd1",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Podium Third Place",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f555e777-5f5b-4602-80ed-365630d7fb63",
+   "ref": {
+    "asset": "f555e777-5f5b-4602-80ed-365630d7fb63",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Podium Winner",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-db03b3c8-0578-410d-aa1e-28c6ab1d037a",
+   "ref": {
+    "asset": "db03b3c8-0578-410d-aa1e-28c6ab1d037a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Race Barricade",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-887ea0b5-804c-4c9a-826b-c32cbe7c48ad",
+   "ref": {
+    "asset": "887ea0b5-804c-4c9a-826b-c32cbe7c48ad",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Riviera Balloon",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e64bd164-3aa8-4d8a-949b-3e152f511c59",
+   "ref": {
+    "asset": "e64bd164-3aa8-4d8a-949b-3e152f511c59",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Shortcut Edge Beacon",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cadcce7e-5f07-48fd-a2dd-4e61bac965b1",
+   "ref": {
+    "asset": "cadcce7e-5f07-48fd-a2dd-4e61bac965b1",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Trackside Camera",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0d129f8a-a214-4cb4-8d4e-b123049309a7",
+   "ref": {
+    "asset": "0d129f8a-a214-4cb4-8d4e-b123049309a7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Desert Grass",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-198721aa-8bb9-498e-8df7-8a3a2341cf57",
+   "ref": {
+    "asset": "198721aa-8bb9-498e-8df7-8a3a2341cf57",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Channel Boulder",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

@@ -1,0 +1,10 @@
+{
+  "coupe":    {"name":"Sportcoupe", "ratio":1.04, "cutoff":6100, "drive":1.25, "gain":1.22489, "order":4, "body":0.13},
+  "muscle":   {"name":"Muscle-Car", "ratio":0.83, "cutoff":2850, "drive":1.80, "gain":0.52809, "order":4, "body":0.52},
+  "rally":    {"name":"Rallye",     "ratio":1.09, "cutoff":5500, "drive":1.45, "gain":1.11930, "band":[330,920,0.42]},
+  "roadster": {"name":"Roadster",   "ratio":1.24, "cutoff":5800, "drive":1.10, "gain":1.34265, "order":2, "body":0.18},
+  "pickup":   {"name":"Pickup",     "ratio":0.77, "cutoff":2000, "drive":1.30, "gain":0.87021, "order":3, "body":0.36},
+  "hyper":    {"name":"Hypercar",   "ratio":1.27, "cutoff":6800, "drive":1.08, "gain":1.58973, "band":[470,1380,0.25]},
+  "safari":   {"name":"Safari",     "ratio":0.89, "cutoff":3050, "drive":1.22, "gain":1.22978, "band":[95,320,0.47]},
+  "surf":     {"name":"Surfbus",    "ratio":0.86, "cutoff":2400, "drive":1.05, "gain":0.91826, "order":2, "body":0.46}
+}
