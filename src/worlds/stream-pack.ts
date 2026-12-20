@@ -16,7 +16,7 @@ export async function streamPack(
     props: (w: World, lod: number) => Promise<ArrayBuffer>
 ) {
     const stream = w.streaming,
-        tiles: { center: number[]; corners: number[][]; r: number; files: string[]; bytes: number[]; triangles: number[]; draws: number[] }[] = []
+        tiles: { center: number[]; corners: number[][]; r: number; files: string[]; bytes: number[]; triangles?: number[]; draws?: number[] }[] = []
     const walls: { min: number[]; max: number[] }[] = []
     if (!stream) return { tiles, walls }
     const buckets = new Map<string, { box: Box3; solids: Solid[]; refs: Prop[] }>()
@@ -95,10 +95,15 @@ export async function streamPack(
                 )
             )
         const levels = files.slice(-item.files.length)
+        const bytes = levels.map((f) => f.data.byteLength)
+        if (!stream.adaptive) {
+            tiles.push({ ...item, bytes })
+            continue
+        }
         const cost = measureGlbs(levels).files
         tiles.push({
             ...item,
-            bytes: levels.map((f) => f.data.byteLength),
+            bytes,
             triangles: levels.map((f) => cost[f.name].triangles),
             draws: levels.map((f) => cost[f.name].drawCalls),
         })

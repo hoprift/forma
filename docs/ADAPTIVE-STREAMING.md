@@ -1,6 +1,6 @@
 # Adaptive Qualität für gestreamte Welten
 
-Im Workshop das Streaming aktivieren und das Paket mit `runtime: true` und `reproducible: true` exportieren. Die folgenden Optionen gelten für den mitgelieferten Loader. Die Voreinstellung behält die im Workshop festgelegten Werte bei.
+Im Workshop **Adaptive streaming** auswählen und das Streaming aktivieren (oder per Makro `{ "op": "optimize", "settings": { "adaptive": true } }` setzen) und das Paket mit `runtime: true` und `reproducible: true` exportieren. Die folgenden Optionen gelten für den mitgelieferten Loader. Bei diesen Paketen aktiviert `streaming: true` die Anpassung automatisch. Mit `adaptiveStreaming: false` bleibt das statische Budget erhalten. Ohne die Exportoption bleibt der bisherige Loader bytegleich.
 
 ```js
 import { loadWorld } from "./world/forma-world.js"

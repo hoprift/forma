@@ -282,6 +282,7 @@ export function ProductionPanel({ w, view, sel, tab, apply, commit, options, pic
                 {(["tile", "radius", "near", "far"] as const).map((k) => (
                     <div key={k}>{number(k, stream[k], (n) => setStream({ ...stream, [k]: n }), 1, 1000, 1)}</div>
                 ))}
+                <Check label="Adaptive streaming" value={stream.adaptive ?? false} onChange={(adaptive) => setStream({ ...stream, adaptive: adaptive || undefined })} />
                 <Check label="Occlusion culling" value={stream.occlusion} onChange={(occlusion) => setStream({ ...stream, occlusion })} />
                 {number("Tile budget MB", stream.budgetMB ?? 0, (v) => setStream({ ...stream, budgetMB: v || undefined }), 0, 4096, 1)}
                 <small>0 = unlimited GLB bytes</small>

@@ -56,7 +56,7 @@ export function interactiveData(w: World, c: Compiled) {
 
 // Shipped only with opted-in packs. The core loader remains available for legacy projects.
 import {particleShader,precipitation} from "./weather"
-export const runtimeExtension = String.raw`
+export const runtimeExtension = (adaptive = false) => String.raw`
 import * as T from "three"
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js"
 import { loadWorld as load } from "./forma-base.js"
@@ -259,10 +259,12 @@ export async function loadWorld(scene, base, options = {}) {
             fog.push(m)
         }
     }
-    const tiles = options.streaming ? data.tiles : [],
+${adaptive ? `    const tiles = options.streaming ? data.tiles : [],
         policy = data.streaming,
         stream = { ...policy }
-    const loaded = new Map(),
+` : `    const tiles = options.streaming ? data.tiles : [],
+        stream = data.streaming
+`}    const loaded = new Map(),
         prop = world.prop.bind(world)
     world.prop = (id) => {
         const item = loaded.get(id)
@@ -282,10 +284,10 @@ export async function loadWorld(scene, base, options = {}) {
     let disposed = false
     const queue=[]
     const priority=new Map()
-    const streamingStats={plannedBytes:0,plannedTriangles:0,plannedDraws:0,skipped:0,plans:0}
+${adaptive ? `    const streamingStats={plannedBytes:0,plannedTriangles:0,plannedDraws:0,skipped:0,plans:0}
     const localCamera=new T.Vector3(), plannedCamera=new T.Vector3(NaN,NaN,NaN)
     // Only the optional tile layer adapts. Simulation, resident geometry and colliders stay intact.
-    const adaptive = options.streaming && policy && options.adaptiveStreaming
+    const adaptive = options.streaming && policy && (options.adaptiveStreaming ?? true)
     const tiers = [
         {radius:.55, lod:.45, parallel:1, mb:12, triangles:90000, draws:90},
         {radius:.8, lod:.75, parallel:2, mb:32, triangles:240000, draws:180},
@@ -332,7 +334,9 @@ export async function loadWorld(scene, base, options = {}) {
             pressure = 0
         }
     }
-    const ordered=tiles.map((tile,index)=>({tile,index,center:vec(tile.center),corners:tile.corners.map(vec),range:0,d:0}))
+` : `    const streamingStats={plannedBytes:0,skipped:0,plans:0}
+    const localCamera=new T.Vector3(), plannedCamera=new T.Vector3(NaN,NaN,NaN)
+`}    const ordered=tiles.map((tile,index)=>({tile,index,center:vec(tile.center),corners:tile.corners.map(vec),range:0,d:0}))
     const walls=stream?.occlusion?data.walls.map(b=>new T.Box3(vec(b.min),vec(b.max))):[]
     const ray=new T.Ray(),hit=new T.Vector3()
     function obstructed(box,target,limit){
@@ -412,10 +416,12 @@ export async function loadWorld(scene, base, options = {}) {
     const update = world.update.bind(world),
         dispose = world.dispose.bind(world)
     let last
-    world.update = (camera, time = performance.now() / 1000) => {
+${adaptive ? `    world.update = (camera, time = performance.now() / 1000) => {
         if (disposed) return
         if (adaptive) sample(time - last)
-        const dt = Math.max(0, Math.min(0.1, time - (last ?? time)))
+` : `    world.update = (camera, time = performance.now() / 1000) => {
+        if (disposed) return
+`}        const dt = Math.max(0, Math.min(0.1, time - (last ?? time)))
         last = time
         const p = world.root.worldToLocal(camera.getWorldPosition(localCamera))
         if(rain){rain.position.copy(p);rain.material.uniforms.t.value=time}
@@ -485,8 +491,9 @@ export async function loadWorld(scene, base, options = {}) {
         plannedCamera.copy(p)
         streamingStats.plans++
         queue.length=0
-        streamingStats.plannedBytes=streamingStats.plannedTriangles=streamingStats.plannedDraws=streamingStats.skipped=0
-        const budget=(stream?.budgetMB ?? Infinity)*1048576
+${adaptive ? `        streamingStats.plannedBytes=streamingStats.plannedTriangles=streamingStats.plannedDraws=streamingStats.skipped=0
+` : `        streamingStats.plannedBytes=streamingStats.skipped=0
+`}        const budget=(stream?.budgetMB ?? Infinity)*1048576
         for(const item of ordered){
             item.d=p.distanceTo(item.center)
             item.range=item.d-item.tile.r
@@ -498,7 +505,7 @@ export async function loadWorld(scene, base, options = {}) {
             let hidden=item.range>stream.radius || (stream.occlusion && d>tile.r*2 && occluded(item))
             let level=Math.min(tile.files.length-1,d>stream.far?2:d>stream.near?1:0)
             if(!hidden && tile.bytes){
-                while(level<tile.files.length && (
+${adaptive ? `                while(level<tile.files.length && (
                     streamingStats.plannedBytes+tile.bytes[level]>budget ||
                     (adaptive && (streamingStats.plannedTriangles+(tile.triangles?.[level] ?? 0)>streamingStats.maxTriangles ||
                         streamingStats.plannedDraws+(tile.draws?.[level] ?? 0)>streamingStats.maxDraws))
@@ -509,7 +516,10 @@ export async function loadWorld(scene, base, options = {}) {
                     streamingStats.plannedTriangles+=tile.triangles?.[level] ?? 0
                     streamingStats.plannedDraws+=tile.draws?.[level] ?? 0
                 }
-            }
+` : `                while(level<tile.files.length && streamingStats.plannedBytes+tile.bytes[level]>budget)level++
+                if(level===tile.files.length){hidden=true;streamingStats.skipped++}
+                else streamingStats.plannedBytes+=tile.bytes[level]
+`}            }
             if(hidden)request(tile,-1)
             else{
                 tile.wanted=level

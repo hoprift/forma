@@ -63,7 +63,7 @@ test("Interactive pack contains reproducible nav, runtime bodies, fragments, zon
                 { op: "body", id: "switch", item: { kind: "switch", target: "door" } },
                 { op: "audio", name: "hall", item: { position: [0, 1, 0], size: [8, 4, 8], kind: "room" } },
                 { op: "navmesh", area },
-                { op: "optimize", settings: { radius: 95, parallel:1, budgetMB:8 } },
+                { op: "optimize", settings: { radius: 95, parallel:1, budgetMB:8, adaptive:true } },
                 { op: "sky", hour: 14, bake: true },
                 {op:"particles",kind:"embers"},
                 { op: "decal", design: "warning" },
@@ -85,6 +85,7 @@ test("Interactive pack contains reproducible nav, runtime bodies, fragments, zon
         const { loadWorld } = await import(pathToFileURL(path.join(dir, "forma-world.js")).href)
         const world = await loadWorld(new Scene(), "/world/", {
             streaming: true,
+            adaptiveStreaming: false,
             fetch: async (url: string) => new Response(Uint8Array.from(map.get(url.slice(7))!)),
         })
         const camera = new PerspectiveCamera(),
