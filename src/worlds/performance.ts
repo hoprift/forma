@@ -178,9 +178,10 @@ export function measureGlbs(files: { name: string; data: Uint8Array }[]): NonNul
         tex = 0
     for (const f of files) {
         if (!f.name.endsWith(".glb")) continue
-        const b = Buffer.from(f.data)
-        const j = JSON.parse(b.subarray(20, 20 + b.readUInt32LE(12)).toString("utf8")) as Gltf
-        const binBytes = b.length - 20 - b.readUInt32LE(12) - 8
+        const b = f.data
+        const jsonLength = new DataView(b.buffer, b.byteOffset, b.byteLength).getUint32(12, true)
+        const j = JSON.parse(new TextDecoder().decode(b.subarray(20, 20 + jsonLength))) as Gltf
+        const binBytes = b.length - 20 - jsonLength - 8
         let dc = 0,
             tris = 0
         for (const n of j.nodes ?? []) {

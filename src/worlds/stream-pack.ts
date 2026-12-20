@@ -4,6 +4,7 @@ import { elementBounds } from "./analyze"
 import type { World, Prop } from "./schema"
 import type { PackOptions, PackFile } from "./export"
 import type { BatchPlan } from "./batch"
+import { measureGlbs } from "./performance"
 export async function streamPack(
     w: World,
     c: Compiled,
@@ -15,7 +16,7 @@ export async function streamPack(
     props: (w: World, lod: number) => Promise<ArrayBuffer>
 ) {
     const stream = w.streaming,
-        tiles: { center: number[]; corners: number[][]; r: number; files: string[]; bytes: number[] }[] = []
+        tiles: { center: number[]; corners: number[][]; r: number; files: string[]; bytes: number[]; triangles: number[]; draws: number[] }[] = []
     const walls: { min: number[]; max: number[] }[] = []
     if (!stream) return { tiles, walls }
     const buckets = new Map<string, { box: Box3; solids: Solid[]; refs: Prop[] }>()
@@ -93,7 +94,14 @@ export async function streamPack(
                     geometry({ ...w, props: [], meshes: [], markers: [], lights: [] }, { ...c, solids: b.solids, lights: [], colliders: [] })
                 )
             )
-        tiles.push({ ...item, bytes: files.slice(-item.files.length).map((f) => f.data.byteLength) })
+        const levels = files.slice(-item.files.length)
+        const cost = measureGlbs(levels).files
+        tiles.push({
+            ...item,
+            bytes: levels.map((f) => f.data.byteLength),
+            triangles: levels.map((f) => cost[f.name].triangles),
+            draws: levels.map((f) => cost[f.name].drawCalls),
+        })
     }
     return { tiles, walls }
 }

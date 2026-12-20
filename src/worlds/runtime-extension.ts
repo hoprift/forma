@@ -260,7 +260,8 @@ export async function loadWorld(scene, base, options = {}) {
         }
     }
     const tiles = options.streaming ? data.tiles : [],
-        stream = data.streaming
+        policy = data.streaming,
+        stream = { ...policy }
     const loaded = new Map(),
         prop = world.prop.bind(world)
     world.prop = (id) => {
@@ -281,8 +282,56 @@ export async function loadWorld(scene, base, options = {}) {
     let disposed = false
     const queue=[]
     const priority=new Map()
-    const streamingStats={plannedBytes:0,skipped:0,plans:0}
+    const streamingStats={plannedBytes:0,plannedTriangles:0,plannedDraws:0,skipped:0,plans:0}
     const localCamera=new T.Vector3(), plannedCamera=new T.Vector3(NaN,NaN,NaN)
+    // Only the optional tile layer adapts. Simulation, resident geometry and colliders stay intact.
+    const adaptive = options.streaming && policy && options.adaptiveStreaming
+    const tiers = [
+        {radius:.55, lod:.45, parallel:1, mb:12, triangles:90000, draws:90},
+        {radius:.8, lod:.75, parallel:2, mb:32, triangles:240000, draws:180},
+        {radius:1, lod:1, parallel:4, mb:80, triangles:600000, draws:360},
+    ]
+    const positive = (v, fallback) => Number.isFinite(v) && v > 0 ? v : fallback
+    const device = globalThis.navigator
+    const cores = positive(device?.hardwareConcurrency, 6)
+    const memory = positive(device?.deviceMemory, 6)
+    const detected = device?.connection?.saveData || cores <= 4 || memory <= 4 ? 0 : cores >= 8 && memory >= 8 ? 2 : 1
+    const ceiling = [0,1,2].includes(adaptive?.tier) ? adaptive.tier : detected
+    const target = 1 / T.MathUtils.clamp(positive(adaptive?.targetFPS,60), 15, 144)
+    let elapsed = 0, samples = 0, pressure = 0
+    function setTier(index) {
+        const tier = tiers[index]
+        stream.radius = policy.radius * tier.radius
+        stream.near = policy.near * tier.lod
+        stream.far = policy.far * tier.lod
+        stream.parallel = Math.min(policy.parallel ?? 4, tier.parallel)
+        stream.budgetMB = Math.min(policy.budgetMB ?? Infinity, tier.mb)
+        Object.assign(streamingStats, {
+            tier:index, parallel:stream.parallel, radius:stream.radius,
+            maxBytes:stream.budgetMB * 1048576,
+            maxTriangles:Math.min(positive(adaptive.triangles,Infinity),tier.triangles),
+            maxDraws:Math.min(positive(adaptive.drawCalls,Infinity),tier.draws)
+        })
+        plannedCamera.set(NaN,NaN,NaN)
+    }
+    if (adaptive) setTier(ceiling)
+    function sample(seconds) {
+        // Ignore pauses, identical timestamps and clock resets.
+        if (!(seconds > 0 && seconds <= .25)) return
+        elapsed += seconds
+        samples++
+        if (elapsed < 1) return
+        const average = elapsed / samples
+        streamingStats.frameMs = average * 1000
+        elapsed = samples = 0
+        pressure = average > target * 1.2 ? Math.max(0,pressure)+1 :
+            average <= target * 1.04 ? Math.min(0,pressure)-1 : 0
+        if (pressure >= 2 || pressure <= -6) {
+            const next = T.MathUtils.clamp(streamingStats.tier - Math.sign(pressure),0,ceiling)
+            if (next !== streamingStats.tier) setTier(next)
+            pressure = 0
+        }
+    }
     const ordered=tiles.map((tile,index)=>({tile,index,center:vec(tile.center),corners:tile.corners.map(vec),range:0,d:0}))
     const walls=stream?.occlusion?data.walls.map(b=>new T.Box3(vec(b.min),vec(b.max))):[]
     const ray=new T.Ray(),hit=new T.Vector3()
@@ -365,6 +414,7 @@ export async function loadWorld(scene, base, options = {}) {
     let last
     world.update = (camera, time = performance.now() / 1000) => {
         if (disposed) return
+        if (adaptive) sample(time - last)
         const dt = Math.max(0, Math.min(0.1, time - (last ?? time)))
         last = time
         const p = world.root.worldToLocal(camera.getWorldPosition(localCamera))
@@ -435,7 +485,7 @@ export async function loadWorld(scene, base, options = {}) {
         plannedCamera.copy(p)
         streamingStats.plans++
         queue.length=0
-        streamingStats.plannedBytes=streamingStats.skipped=0
+        streamingStats.plannedBytes=streamingStats.plannedTriangles=streamingStats.plannedDraws=streamingStats.skipped=0
         const budget=(stream?.budgetMB ?? Infinity)*1048576
         for(const item of ordered){
             item.d=p.distanceTo(item.center)
@@ -448,9 +498,17 @@ export async function loadWorld(scene, base, options = {}) {
             let hidden=item.range>stream.radius || (stream.occlusion && d>tile.r*2 && occluded(item))
             let level=Math.min(tile.files.length-1,d>stream.far?2:d>stream.near?1:0)
             if(!hidden && tile.bytes){
-                while(level<tile.files.length && streamingStats.plannedBytes+tile.bytes[level]>budget)level++
+                while(level<tile.files.length && (
+                    streamingStats.plannedBytes+tile.bytes[level]>budget ||
+                    (adaptive && (streamingStats.plannedTriangles+(tile.triangles?.[level] ?? 0)>streamingStats.maxTriangles ||
+                        streamingStats.plannedDraws+(tile.draws?.[level] ?? 0)>streamingStats.maxDraws))
+                )) level++
                 if(level===tile.files.length){hidden=true;streamingStats.skipped++}
-                else streamingStats.plannedBytes+=tile.bytes[level]
+                else {
+                    streamingStats.plannedBytes+=tile.bytes[level]
+                    streamingStats.plannedTriangles+=tile.triangles?.[level] ?? 0
+                    streamingStats.plannedDraws+=tile.draws?.[level] ?? 0
+                }
             }
             if(hidden)request(tile,-1)
             else{

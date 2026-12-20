@@ -129,6 +129,50 @@ test("Interactive pack contains reproducible nav, runtime bodies, fragments, zon
         assert.ok(s.tiles.every((t: any) => !t.root))
         assert.equal(world.prop("seat"), null)
         world.dispose()
+
+        const adaptive = await loadWorld(new Scene(), "/world/", {
+            streaming: true,
+            adaptiveStreaming: { tier: 2 },
+            fetch: async (url: string) => new Response(Uint8Array.from(map.get(url.slice(7))!)),
+        })
+        camera.position.set(0, 0, 21)
+        const { streamingStats: stats, tiles, ready } = adaptive.studio
+        let time = 0
+        adaptive.update(camera, time)
+        await ready()
+        assert.equal(stats.tier, 2)
+        assert.equal(stats.maxBytes, 8 * 1048576)
+        assert.equal(stats.parallel, 1)
+        assert.ok(stats.plannedTriangles > 0 && stats.plannedDraws > 0)
+        const chair = tiles.find((t: any) => t.files[0].startsWith("tiles/kit"))
+        assert.equal(chair.level, 0)
+        // A slow frame and a long tab suspension must not change quality.
+        adaptive.update(camera, (time += .08))
+        adaptive.update(camera, (time += 12))
+        assert.equal(stats.tier, 2)
+        for (let i = 0; i < 50; i++) adaptive.update(camera, (time += .05))
+        await ready()
+        assert.equal(stats.tier, 1)
+        assert.equal(chair.level, 1)
+        assert.ok(adaptive.prop("seat"))
+        for (let i = 0; i < 490; i++) adaptive.update(camera, (time += 1/60))
+        await ready()
+        assert.equal(stats.tier, 2)
+        assert.equal(chair.level, 0)
+        adaptive.dispose()
+
+        const limited = await loadWorld(new Scene(), "/world/", {
+            streaming: true,
+            adaptiveStreaming: { tier: 0, triangles: 1, drawCalls: 1 },
+            fetch: async (url: string) => new Response(Uint8Array.from(map.get(url.slice(7))!)),
+        })
+        limited.update(camera, 0)
+        await limited.studio.ready()
+        assert.ok(limited.studio.streamingStats.skipped > 0)
+        assert.ok(limited.studio.streamingStats.plannedTriangles <= 1)
+        assert.ok(limited.studio.streamingStats.plannedDraws <= 1)
+        assert.ok(limited.studio.states.get("door"))
+        limited.dispose()
     } finally {
         GLTFLoader.prototype.loadAsync = load
         fs.rmSync(dir, { recursive: true, force: true })
