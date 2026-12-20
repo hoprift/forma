@@ -1,3 +1,5 @@
+import { natureGenerationOps } from "./nature-generation-ops"
+import { raceGenerationOps } from "./race-generation-ops"
 import { generationOps } from "./generation-ops"
 import { productionOps } from "./production-ops"
 import { interactions } from "../worlds/interactions"
@@ -148,6 +150,8 @@ const shared = { mcp: true, browser: true }
 export const studioOps: Record<string, Op> = {
     ...productionOps,
     ...generationOps,
+    ...raceGenerationOps,
+    ...natureGenerationOps,
     world_interactions: {
         ...shared,
         description: "Read world-space sockets and Kern entities for smart props. Without id, return the smart schema for pinned props and world_macro define asset parts.",

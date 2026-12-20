@@ -26,6 +26,7 @@ function runner(path: Vec3[]) {
 export function playtest(w: World, nav: Nav, goal: Vec3, speed = 5) {
     if (!Number.isFinite(speed) || speed <= 0) throw Error("Invalid speed")
     const eye = ([x, y, z]: Vec3): Vec3 => [x, y + w.settings.player.eye, z]
+    const team = new Map(w.markers.map(m => [m.id, m.data?.team]))
     const bots = nav.summary.spawns.slice(0, 8).map((s) => {
         const start = w.markers.find((m) => m.id === s.id)!.position
         const route = nav.route(start, goal)
@@ -48,7 +49,7 @@ export function playtest(w: World, nav: Nav, goal: Vec3, speed = 5) {
         const seen = new Set<number>()
         for (let j = 0; j < active.length; j++)
             for (let k = j + 1; k < active.length; k++)
-                if (nav.sight(positions[j], positions[k])) {
+                if ((team.get(active[j].id) === undefined || team.get(active[j].id) !== team.get(active[k].id)) && nav.sight(positions[j], positions[k])) {
                     seen.add(j)
                     seen.add(k)
                 }
