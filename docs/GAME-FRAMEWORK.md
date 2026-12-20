@@ -73,3 +73,45 @@ Apex und Riptide umfassen die geänderten Dateien für Eingabe, Kamera, Einstell
 | Studio | dc6835a | player | 0 |
 
 In diesen Bereichen kamen netto 1.445 gemeinsame Zeilen hinzu. Nach Abzug der 275 eingesparten Spielzeilen sind das 1.170 zusätzliche Zeilen. Der Vergleich schließt generierte Kopien, Archive, Typdeklarationen, Build-Werkzeuge, Tests und Dokumentation aus. Er misst die aktuelle Wartungsfläche. Die Einsparung für zukünftige Spiele und der Tokenverbrauch sind noch nicht gemessen.
+
+## Dritte Migration mit Kern 0.42 und Game SDK 1.9
+
+Der Auftrag umfasst 13, 14 und 16 bis 30. Die folgende Übersicht beschreibt den tatsächlichen Umfang. Phase 15 war ausgenommen.
+
+| Phase | Ergebnis und Grenzen |
+| --- | --- |
+| 13 | Kern bündelt Geländeübergänge, Klettern, Anbau, Ernte, Produktion, Geräte und weitere Mechaniken. Die Spiele übernehmen passende Teile. |
+| 14 | [world_compose](WORLD-COMPOSITION.md) verbindet Insel, Stadt, Bergdorf, Hafen, Brücke und Strecke aus einem Seed. |
+| 16–18 | Kern liefert Bewegungsüberblendungen, Gelenkziele und Materialreaktionen. SDK-Effekte verbinden Ereignisse mit Ton und Partikeln. Renderer und Physikadapter setzen die Werte im jeweiligen Spiel um. |
+| 19–20 | NPCs erhalten Gedächtnis, Wahrnehmung, Bedürfnisse und Fraktionen. Missionszustände unterstützen Verzweigungen und gemeinsame Fortschritte. |
+| 21–22 | Exporte verbinden Interaktionspunkte mit Kern und dem HUD. Die Spiele teilen unter anderem Bewegungslogik, Wiedergabe und Distanzsteuerung. |
+| 23 | Die Sandbox kann fehlende HUD-Objektlisten, Farbwerte und bestimmte schwer spielbare Arena-Pläne korrigieren. Sie prüft Änderungen erneut in einem frischen Container. |
+| 24 | world_wire verbindet gepinnte Props anhand einer Revision oder eines game-Tags mit orchard, spring, timber, quarry, chest oder forge. Zuerst mit expectedRevision und dryRun prüfen. Vorhandene Bindungen bleiben erhalten. |
+| 25 | componentStore speichert Änderungen verzögert, migriert Versionen, erkennt Konflikte und unterstützt externe Synchronisation. |
+| 26 | Studio führt Collect und Dodge lokal mit zwei Browsern und serverseitiger Simulation aus. Freie Skripte und öffentliche Räume sind ausgenommen. |
+| 27 | world_vision liefert Bilder, Messwerte und optional erneut geprüfte Entwürfe für Höhenkorrekturen. [HUD-Prüfung](UI-READABILITY.md) verwendet feste Beispielzustände. |
+| 28 | Automatische Spielversuche nutzen verschiedene Strategien und Seeds. Die automatische Zeitkorrektur gilt für Arena-Ziele. |
+| 29 | Die Sandbox verwendet bis zu sechs frühere Versuche als Kontext unter Berücksichtigung von Projekt und Spieler. Das Modell erhält kein Training. |
+| 30 | Der Quellcodevergleich prüft Versionen und findet ähnliche Funktionen. Die Übernahme erfordert eine Prüfung der Spielregeln. |
+
+### Nachprüfen
+
+- Mit installierten Geschwisterprojekten prüft `node --import tsx tools/framework-check.ts` den Export, NPC-Pfade, Beute, automatisches Speichern und Wiederherstellung nach Paketverlust.
+- `node --import tsx tools/check-laps.ts` fährt die Strecke in beiden Richtungen ab.
+- `node tools/framework-audit.mjs` schreibt Vorschläge nach `output/framework-audit.json`. Das Werkzeug verwendet die TypeScript-Compiler-API aus Castaway. Der erste Lauf fand unter 625 Dateien eine gemeinsame Funktion boxDimensions in Apex und Riptide. Solche Treffer zählen erst nach einer Migration zur Einsparung.
+- `node tools/framework-diff.mjs` vergleicht die acht Git-Stände ab den im Skript hinterlegten Basen. Es zählt physische Zeilen einschließlich Kommentaren und Leerzeilen. Tests, Werkzeugcode, SDK-Kopien und Archive sind ausgeklammert. Die Messung erfasst jetzt auch den MCP-Einstieg, den lokalen Raumserver und die neuen Sandbox-Quellen. Frühere Tabellen verwenden einen engeren Umfang.
+
+| Bereich | Diese Runde | Seit Start |
+| --- | ---: | ---: |
+| Apex | −387 | −682 |
+| Riptide | −370 | −778 |
+| Castaway | −417 | −983 |
+| Spiele zusammen | −1.174 | −2.443 |
+| Forma | +466 | +1.447 |
+| Kern | +1.527 | +3.044 |
+| SDK | +754 | +1.896 |
+| Studio | +206 | +177 |
+| Sandbox | +215 | +510 |
+| Gesamt | +1.994 | +4.631 |
+
+Die Bilanz umfasst auch entfernten ungenutzten Code. Sie misst weder die Kosten einer zukünftigen Generierung noch deren Erfolgsquote.
