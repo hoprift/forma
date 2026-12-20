@@ -1,5 +1,47 @@
 # Forma, Kern und Game SDK im Zusammenspiel
 
+## Zweite Migration mit Kern 0.41.0 und Game SDK 1.8.0
+
+Im Studio verwenden generierte Spiele jetzt Kern 0.41.0. Die bisherigen Marker-Runden und das Creator SDK bleiben gepinnt. Der 2D- und Marker-Player beziehen die gemeinsame Steuerung aus dem separaten SDK-Export. Für den lokalen Vergleich der beiden Migrationen in acht benachbarten Checkouts dient `node tools/framework-diff.mjs`. Es liest ausschließlich eingecheckte Änderungen bis HEAD. Die Zahlen umfassen auch Leerzeilen und Kommentare.
+
+| Produktionscode | Stand vor der zweiten Migration | Änderung im zweiten Durchgang | Änderung seit Beginn |
+| --- | --- | ---: | ---: |
+| Apex Rush | fd9f528 | −257 | −295 |
+| Castaway | 2bf9cdf | −369 | −566 |
+| Riptide | 1c7d8aa | −368 | −408 |
+| Spiele gesamt | | −994 | −1.269 |
+| Studio | 604ea2c | −29 | −29 |
+| Forma | 95a6204 | +678 | +981 |
+| Kern | 59d8742 | +842 | +1.517 |
+| Game SDK | 9b34fda | +869 | +1.142 |
+| Sandbox | b8aa7bf | +99 | +293 |
+| Gesamt | | +1.465 | +2.635 |
+
+Apex nutzt die gemeinsamen Regeln für Drift, Rennereignisse und Rivalen. Riptide verwendet Waffenlogik, Rückstoß, Ausrüstungswahl und Vorhersage aus Kern. Castaway verwendet die gemeinsamen Bau- und Zielprüfungen. Das SDK übernimmt Menü-, Eingabe- und HUD-Funktionen und transportiert in Castaway Spielstände samt Wiederaufnahme. Apex und Riptide nutzen die gemeinsame Paketverarbeitung mit ihren bestehenden autoritativen Serverprotokollen. Das optionale deklarative UI ist für neue Spiele vorgesehen.
+
+Die Arena-Prüfung prüft Eingaben, Pause, Speicherung, Wiederherstellung, Neustart, deterministische Wiederholung und Bot-Ergebnis. Beliebige Skripte können Ziele und Eingaben über einen `// @playtest`-Plan angeben. Ohne Plan bleibt der Starttest. Der lokale Worker v8 wird über den Sandbox-Builder erstellt. Der neu gebaute Rust-Dienst und das Image gehören zusammen. Die Vorschau generierter Multiplayer-Projekte läuft weiterhin mit einem lokalen Spieler.
+
+### Sechs weitere Weltgeneratoren
+
+Alle Befehle akzeptieren eine neue `id`, `name`, `seed` und optional `dryRun: true`. Das Beispiel prüft nur einen Entwurf.
+
+```powershell
+npm run studio -- world_parkour '{"id":"demo","name":"Demo","seed":42,"jumps":12,"difficulty":"hard","dryRun":true}'
+```
+
+| Operation | Einsatz und Prüfung |
+| --- | --- |
+| `world_district` | Straßen, Gehwege und zugängliche Gebäude mit bis zu vier Etagen. Prüft den Weg vom Start zu den Zielen vor den Gebäuden. |
+| `world_vault` | Dungeon mit Räumen, Einrichtung, Korridoren und erreichbarem Ausgang. |
+| `world_arena` | Drei oder fünf Bahnen und bis zu vier Spieler pro Team. Prüft gegnerische Sichtlinien am Start und maximal eine Sekunde Ankunftsunterschied beim Ziel. |
+| `world_parkour` | Zwei bis 32 Sprünge. Vor dem Speichern muss die Kern-Figur durchgehend alle Plattformen erreichen. Die Sprungkanten sind markiert. |
+| [world_race](RACE-GENERATION.md) | Rundkurs mit Kontrollpunkten und verbundenem Straßennetz. `node --import tsx tools/check-laps.ts` fährt den Referenzkurs mit dem Kern-Fahrzeug in beiden Richtungen. |
+| [world_island](ISLAND-GENERATION.md) | Inseln mit vier Biomen, Meer, erreichbaren Zielen und optionalen gepinnten Pflanzen. |
+
+Die Generatoren laufen über die Forma-Operationen in CLI und MCP. Sie verändern keine bestehende Map. Ein produktives Spiel erhält eine Welt erst über die Game Bridge.
+
+## Erste Migration mit Kern 0.40.0 und Game SDK 1.7.0
+
 Auf dem Branch `codex/game-framework` arbeiten Forma, Kern 0.40.0 und Game SDK 1.7.0 zusammen. Die bestehenden Spiele behalten ihre gespeicherten Weltrevisionen. Studio verwendet für generierte Spiele Kern 0.40.0 und für frühere Marker-Runden die bisherige Runtime. Die Studio-Vorschau behält ihr Creator SDK 1.6.0.
 
 ## Einstieg
