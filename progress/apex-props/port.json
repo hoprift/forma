@@ -1,0 +1,4461 @@
+[
+  {
+    "id": "2dbb0234-8e4e-4419-93e7-e206560090f0",
+    "revision": 4,
+    "name": "Dock 07 Lift Header",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1904,
+      "size": [
+        27,
+        3.16,
+        2.6
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.5800000429153442,
+        -0.0473099946975708
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2112,
+        "size": [
+          27,
+          3.16,
+          2.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          27,
+          3.16,
+          2.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          27,
+          3.16,
+          2.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        42,
+        "Light rim",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        36,
+        "Rail",
+        "beam"
+      ],
+      [
+        39,
+        "Rail",
+        "beam"
+      ],
+      [
+        28,
+        "panel",
+        "panel"
+      ],
+      [
+        32,
+        "panel",
+        "panel"
+      ],
+      [
+        30,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
+    "revision": 5,
+    "name": "Dock Banded Freight",
+    "course": "port",
+    "courses": [
+      "port",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2648,
+      "size": [
+        2.46,
+        2.36,
+        2.63
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.014999961480498314,
+        -0.013199985027313232
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2744,
+        "size": [
+          2.46,
+          2.36,
+          2.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 488,
+        "size": [
+          2.46,
+          2.36,
+          2.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 198,
+        "size": [
+          2.4,
+          2.36,
+          2.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        21,
+        "Timber panel",
+        "panel"
+      ],
+      [
+        26,
+        "Skid",
+        "beam"
+      ],
+      [
+        27,
+        "Steel strap",
+        "beam"
+      ],
+      [
+        17,
+        "Steel rail",
+        "beam"
+      ],
+      [
+        19,
+        "Steel rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "b8eebe22-e110-46e4-a85a-009debfc5ab6",
+    "revision": 4,
+    "name": "Dock Breakaway Stack",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3788,
+      "size": [
+        6.01,
+        1.98,
+        0.87
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.3841856267026174e-10,
+        -0.01449999213218689
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3644,
+        "size": [
+          6.01,
+          1.98,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 222,
+        "size": [
+          6.01,
+          1.98,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 90,
+        "size": [
+          6.01,
+          1.98,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        24,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ],
+      [
+        14,
+        "panel",
+        "panel"
+      ],
+      [
+        18,
+        "panel",
+        "panel"
+      ],
+      [
+        22,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "1a41efc0-6f79-4559-8071-11751ef9eb53",
+    "revision": 4,
+    "name": "Dock Bypass Cargo Pier",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3244,
+      "size": [
+        9.6,
+        6.12,
+        4.74
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02500000409781933,
+        -0.0017924308776855469
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3692,
+        "size": [
+          9.6,
+          6.12,
+          4.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 810,
+        "size": [
+          9.6,
+          6.12,
+          4.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 684,
+        "size": [
+          9.6,
+          6.12,
+          4.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        22,
+        "glass",
+        "glass"
+      ],
+      [
+        1,
+        "glass",
+        "glass"
+      ],
+      [
+        5,
+        "glass",
+        "glass"
+      ],
+      [
+        12,
+        "glass",
+        "glass"
+      ],
+      [
+        16,
+        "glass",
+        "glass"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        11,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "ba041424-5d1d-4660-9e47-1d7384c4cdf8",
+    "revision": 4,
+    "name": "Dock Cantilever Crane",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 952,
+      "size": [
+        32.2,
+        71.21,
+        3.43
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        10.964474439620972,
+        0,
+        -0.2174999713897705
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1256,
+        "size": [
+          32.2,
+          71.21,
+          3.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 288,
+        "size": [
+          32.27,
+          71.21,
+          3.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          32,
+          68.7,
+          3.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        31,
+        "Rib",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        27,
+        "Boot",
+        "cushion"
+      ],
+      [
+        29,
+        "Boot",
+        "cushion"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        26,
+        "Spine",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "15f691fa-e8d5-48f9-953a-5b0d18a58139",
+    "revision": 5,
+    "name": "Dock Cargo Forklift",
+    "course": "port",
+    "courses": [
+      "port",
+      "dubai"
+    ],
+    "rig": true,
+    "next": 6,
+    "before": {
+      "triangles": 2412,
+      "size": [
+        3.71,
+        5.01,
+        7.51
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.029999999329447746,
+        -1.372499942779541
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2780,
+        "size": [
+          3.71,
+          5.01,
+          7.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 620,
+        "size": [
+          3.71,
+          5.01,
+          7.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 624,
+        "size": [
+          3.71,
+          5.01,
+          7.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        22,
+        "glass",
+        "glass"
+      ],
+      [
+        23,
+        "moulding",
+        "moulding"
+      ],
+      [
+        26,
+        "moulding",
+        "moulding"
+      ],
+      [
+        28,
+        "glass",
+        "glass"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        12,
+        "round",
+        "round"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "984e8c64-32d4-41de-8369-acb4d63e76e2",
+    "revision": 5,
+    "name": "Dock Cold Store",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1824,
+      "size": [
+        29,
+        13.55,
+        27.16
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2616,
+        "size": [
+          29,
+          13.55,
+          27.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          29,
+          13.55,
+          27.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          29,
+          13.55,
+          27.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        23,
+        "Glazing",
+        "glass"
+      ],
+      [
+        30,
+        "Glazing",
+        "glass"
+      ],
+      [
+        22,
+        "Recess",
+        "beam"
+      ],
+      [
+        29,
+        "Recess",
+        "beam"
+      ],
+      [
+        24,
+        "Balcony",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "1ca4e47d-915b-4c3f-a708-2ff640366829",
+    "revision": 4,
+    "name": "Dock Crane Pier",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2560,
+      "size": [
+        26.26,
+        10.51,
+        15.08
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.9073486612342094e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2840,
+        "size": [
+          26.26,
+          10.51,
+          15.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 298,
+        "size": [
+          26.26,
+          9.99,
+          14.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          26.26,
+          9.85,
+          14.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        14,
+        "Rail",
+        "beam"
+      ],
+      [
+        18,
+        "Rail",
+        "beam"
+      ],
+      [
+        17,
+        "Skirt",
+        "moulding"
+      ],
+      [
+        21,
+        "Skirt",
+        "moulding"
+      ],
+      [
+        24,
+        "Toe plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "d18ea266-ba44-4ce8-a5be-66b03262fa9d",
+    "revision": 4,
+    "name": "Dock Customs Bay",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2048,
+      "size": [
+        30.92,
+        29.29,
+        8.78
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.26000022888183594,
+        0,
+        -0.03390002250671387
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2176,
+        "size": [
+          30.92,
+          29.29,
+          8.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 612,
+        "size": [
+          30.92,
+          29.29,
+          8.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 348,
+        "size": [
+          30.92,
+          29.29,
+          8.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "body",
+        "body"
+      ],
+      [
+        30,
+        "Toe plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "88890bf0-19ae-4394-b720-1594f0be3d5e",
+    "revision": 4,
+    "name": "Dock Express Viaduct",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1752,
+      "size": [
+        36,
+        14.85,
+        7.07
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.9073486612342094e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1880,
+        "size": [
+          36,
+          14.85,
+          7.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          36,
+          14.85,
+          7.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          36,
+          14.73,
+          6.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        6,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        14,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "3a652a20-a08d-4724-a6f8-53f23138ef02",
+    "revision": 4,
+    "name": "Dock Floating Crane",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1940,
+      "size": [
+        18,
+        22.77,
+        26.29
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -1,
+        0,
+        -0.08250045776367188
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2284,
+        "size": [
+          18,
+          22.77,
+          26.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 692,
+        "size": [
+          18,
+          22.77,
+          26.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 328,
+        "size": [
+          18,
+          22.23,
+          26.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        35,
+        "Wraparound glass",
+        "glass"
+      ],
+      [
+        36,
+        "Cover",
+        "moulding"
+      ],
+      [
+        37,
+        "Locker",
+        "panel"
+      ],
+      [
+        34,
+        "Deck office",
+        "body"
+      ],
+      [
+        39,
+        "Crossbeam",
+        "beam"
+      ],
+      [
+        26,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "a9e06e1d-170d-41fe-9511-a2f8d0daa8d0",
+    "revision": 4,
+    "name": "Dock Freight Container",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2908,
+      "size": [
+        4.46,
+        1.95,
+        2.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.001999999862164259,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2876,
+        "size": [
+          4.46,
+          1.95,
+          2.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 584,
+        "size": [
+          4.46,
+          1.95,
+          2.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 388,
+        "size": [
+          4.38,
+          1.95,
+          2.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        13,
+        "column",
+        "column"
+      ],
+      [
+        16,
+        "column",
+        "column"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        12,
+        "panel",
+        "panel"
+      ],
+      [
+        26,
+        "Lift mark",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "143176fb-d651-42ea-9737-f5667e582e51",
+    "revision": 4,
+    "name": "Dock Lane Stop",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1720,
+      "size": [
+        4.58,
+        2.98,
+        1.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.06500005722045898,
+        3.814697180359872e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2160,
+        "size": [
+          4.58,
+          2.98,
+          1.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 564,
+        "size": [
+          4.58,
+          2.98,
+          1.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 230,
+        "size": [
+          4.58,
+          2.98,
+          1.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "Rail",
+        "beam"
+      ],
+      [
+        10,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "dd0a8e74-335b-40fd-b4c5-966b82759ee5",
+    "revision": 4,
+    "name": "Dock Lattice Girder",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1576,
+      "size": [
+        12.4,
+        3.82,
+        1.27
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.0005000496166758239,
+        -0.03544279932975769
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1864,
+        "size": [
+          12.4,
+          3.82,
+          1.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 626,
+        "size": [
+          12.4,
+          3.82,
+          1.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 254,
+        "size": [
+          12.4,
+          3.82,
+          1.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        25,
+        "Rib",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "Rail",
+        "beam"
+      ],
+      [
+        13,
+        "Rail",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "55605d18-424e-49dc-bf0d-552b04fffee8",
+    "revision": 4,
+    "name": "Dock Lift Crash Rail",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2100,
+      "size": [
+        40.11,
+        1.9,
+        1.33
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.006999994162470102,
+        -0.011335194110870361
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2340,
+        "size": [
+          40.11,
+          1.9,
+          1.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 908,
+        "size": [
+          40.11,
+          1.9,
+          1.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 392,
+        "size": [
+          40.11,
+          1.9,
+          1.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "Rail",
+        "beam"
+      ],
+      [
+        8,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ab6ff1e5-a0fb-4fcc-a798-d909f6a68a01",
+    "revision": 5,
+    "name": "Dock Lift Operator Cab",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1600,
+      "size": [
+        4.91,
+        4.16,
+        6.46
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1832,
+        "size": [
+          4.91,
+          4.16,
+          6.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 318,
+        "size": [
+          4.91,
+          4.16,
+          6.45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          4.91,
+          4.16,
+          6.45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        12,
+        "Window frame",
+        "glass"
+      ],
+      [
+        15,
+        "Cab sunhood",
+        "cushion"
+      ],
+      [
+        14,
+        "Cantrail",
+        "beam"
+      ],
+      [
+        9,
+        "Shadow line",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "9a86122f-01a2-44f9-b724-c11fd8b87e95",
+    "revision": 5,
+    "name": "Dock Lift Tower",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 724,
+      "size": [
+        8.09,
+        28.94,
+        5.62
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -2.021250009536743,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 804,
+        "size": [
+          8.09,
+          28.94,
+          5.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          8.09,
+          28.94,
+          5.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 54,
+        "size": [
+          8.09,
+          27.77,
+          5.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        18,
+        "Plate",
+        "panel"
+      ],
+      [
+        14,
+        "Frame",
+        "beam"
+      ],
+      [
+        16,
+        "Frame",
+        "beam"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "20fe63c0-0f23-4399-b3b7-b56800d385f3",
+    "revision": 5,
+    "name": "Dock Night Offices",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2476,
+      "size": [
+        13.81,
+        30,
+        17.63
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.23656606674194336
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3316,
+        "size": [
+          13.81,
+          30,
+          17.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 974,
+        "size": [
+          13.81,
+          30,
+          17.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 396,
+        "size": [
+          13.81,
+          30,
+          17.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        20,
+        "Glazing",
+        "glass"
+      ],
+      [
+        24,
+        "Cornice",
+        "moulding"
+      ],
+      [
+        25,
+        "Cornice",
+        "moulding"
+      ],
+      [
+        31,
+        "Cornice",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "d9734fcc-2b3b-443f-9dd8-ae9e695263b2",
+    "revision": 4,
+    "name": "Dock Overhead Crane Beam",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 928,
+      "size": [
+        30.06,
+        6.65,
+        2.81
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.028319358825683594,
+        -5.364418242947977e-9,
+        -0.10255026817321777
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1360,
+        "size": [
+          30.06,
+          6.65,
+          2.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 328,
+        "size": [
+          30.06,
+          6.65,
+          2.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 324,
+        "size": [
+          30.06,
+          6.65,
+          2.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        9,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "56bfc106-d411-45a4-8867-adca29387b4c",
+    "revision": 4,
+    "name": "Dock Parcel Conveyor",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3724,
+      "size": [
+        2.42,
+        2.07,
+        17.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4305114426349519e-8,
+        -0.06000041961669922
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3932,
+        "size": [
+          2.42,
+          2.07,
+          17.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1184,
+        "size": [
+          2.42,
+          2.07,
+          17.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 482,
+        "size": [
+          2.33,
+          2.07,
+          17.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        15,
+        "Rail",
+        "beam"
+      ],
+      [
+        18,
+        "Rail",
+        "beam"
+      ],
+      [
+        23,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        26,
+        "Toe plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "7ca05782-6095-4f74-b96f-ef5565784c52",
+    "revision": 4,
+    "name": "Dock Parcel Picker",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1976,
+      "size": [
+        6.18,
+        5.69,
+        2.28
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.005397796630859375,
+        -1.19209286886246e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2688,
+        "size": [
+          6.18,
+          5.69,
+          2.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 390,
+        "size": [
+          6.18,
+          5.69,
+          2.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 390,
+        "size": [
+          6.18,
+          5.69,
+          2.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        25,
+        "Trim",
+        "round"
+      ],
+      [
+        27,
+        "Trim",
+        "round"
+      ],
+      [
+        24,
+        "Boot",
+        "round"
+      ],
+      [
+        26,
+        "Boot",
+        "round"
+      ],
+      [
+        21,
+        "Gilt seam",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "f000e5ec-dac8-4450-aa6f-4f8f4bcf9e3e",
+    "revision": 5,
+    "name": "Dock Pipe Trestle",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1652,
+      "size": [
+        19.36,
+        9.84,
+        2.77
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.006790093631253e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1984,
+        "size": [
+          19.36,
+          9.84,
+          2.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 576,
+        "size": [
+          19.36,
+          9.84,
+          2.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 234,
+        "size": [
+          19.36,
+          9.84,
+          2.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "post",
+        "post"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "Rail",
+        "beam"
+      ],
+      [
+        11,
+        "Rail",
+        "beam"
+      ],
+      [
+        16,
+        "Toe plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "48e24b82-2b93-4aed-909d-662933873267",
+    "revision": 4,
+    "name": "Dock Rail Terminal",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2276,
+      "size": [
+        44,
+        22.5,
+        27
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.814697322468419e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2484,
+        "size": [
+          44,
+          22.5,
+          27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 692,
+        "size": [
+          44,
+          22.5,
+          27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 282,
+        "size": [
+          44,
+          22.5,
+          27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        23,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "body",
+        "body"
+      ],
+      [
+        25,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "100071be-817e-4e09-8cdb-e4398d51ec2d",
+    "revision": 3,
+    "name": "Dock Tank Farm",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1080,
+      "size": [
+        27.04,
+        23.28,
+        28.43
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.1198731537406275e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1496,
+        "size": [
+          27.32,
+          23.28,
+          28.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 152,
+        "size": [
+          26.48,
+          23.28,
+          27.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 61,
+        "size": [
+          26.48,
+          22.5,
+          27.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.28,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "cc655635-7cb9-4475-820b-7dd2d0bdac24",
+    "revision": 4,
+    "name": "Dock Transfer Crane",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1776,
+      "size": [
+        87,
+        35.75,
+        19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1888,
+        "size": [
+          87,
+          35.75,
+          19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 596,
+        "size": [
+          87,
+          35.75,
+          19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 242,
+        "size": [
+          87,
+          35.75,
+          19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "panel",
+        "panel"
+      ],
+      [
+        18,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "36893036-12c2-4644-a320-bea187c956fc",
+    "revision": 4,
+    "name": "Dock Warning Deck",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2768,
+      "size": [
+        21.96,
+        1.47,
+        38.65
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.06199999526143074,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2984,
+        "size": [
+          21.96,
+          1.47,
+          38.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 958,
+        "size": [
+          21.96,
+          1.47,
+          38.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 480,
+        "size": [
+          21.57,
+          1.45,
+          38.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        21,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        10,
+        "Rail",
+        "beam"
+      ],
+      [
+        13,
+        "Rail",
+        "beam"
+      ],
+      [
+        16,
+        "Panels",
+        "panel"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "3cffcc40-0727-48f4-949d-61c246f31f11",
+    "revision": 5,
+    "name": "Dock Yard Freight Block",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 4080,
+      "size": [
+        19.59,
+        9.02,
+        13.69
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.009999990463256836,
+        -0.03474998474121094
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4144,
+        "size": [
+          19.59,
+          9.02,
+          13.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 932,
+        "size": [
+          19.59,
+          9.02,
+          13.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          19.46,
+          9.02,
+          13.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "moulding",
+        "moulding"
+      ],
+      [
+        24,
+        "Rails",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "92c9a10a-7e97-408c-9af3-5c5e6cd5f101",
+    "revision": 5,
+    "name": "Docklands Cargo Overpass",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2736,
+      "size": [
+        44,
+        4.97,
+        12.31
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.03875017166137695
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2992,
+        "size": [
+          44,
+          4.97,
+          12.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 812,
+        "size": [
+          44,
+          4.97,
+          12.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 352,
+        "size": [
+          44,
+          4.97,
+          12.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        5,
+        "body",
+        "body"
+      ],
+      [
+        9,
+        "body",
+        "body"
+      ],
+      [
+        13,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ffb18c44-dc47-477e-bbbd-7afe90af710c",
+    "revision": 4,
+    "name": "Docklands Elevated Commuter",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2312,
+      "size": [
+        17.78,
+        4.7,
+        4.72
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.16270790235285e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2472,
+        "size": [
+          17.78,
+          4.7,
+          4.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 660,
+        "size": [
+          17.78,
+          4.7,
+          4.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 276,
+        "size": [
+          17.78,
+          4.7,
+          4.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        20,
+        "Duct",
+        "moulding"
+      ],
+      [
+        19,
+        "column",
+        "column"
+      ],
+      [
+        24,
+        "Toe plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "b0b24aad-9cbd-4c75-b3db-54081d55c6ae",
+    "revision": 4,
+    "name": "Docklands Metro Coach",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3136,
+      "size": [
+        4.21,
+        4.61,
+        10.99
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.021534167230129242,
+        -0.13607501983642578
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4016,
+        "size": [
+          4.21,
+          4.61,
+          10.99
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 588,
+        "size": [
+          4.19,
+          4.38,
+          10.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 588,
+        "size": [
+          4.19,
+          4.38,
+          10.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "glass",
+        "glass"
+      ],
+      [
+        19,
+        "glass",
+        "glass"
+      ],
+      [
+        31,
+        "Window frame",
+        "glass"
+      ],
+      [
+        10,
+        "glass",
+        "glass"
+      ],
+      [
+        30,
+        "Cab visor",
+        "glass"
+      ],
+      [
+        34,
+        "Cab sunhood",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "52bff7c8-9ee8-4e5f-b7ef-7cda94899727",
+    "revision": 4,
+    "name": "Docklands Platform Edge",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1836,
+      "size": [
+        19,
+        0.95,
+        0.98
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.4305114426349519e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2108,
+        "size": [
+          19,
+          0.95,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 122,
+        "size": [
+          19,
+          0.93,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 72,
+        "size": [
+          19,
+          0.93,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "Rail",
+        "beam"
+      ],
+      [
+        8,
+        "Rail",
+        "beam"
+      ],
+      [
+        13,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        16,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "1ae2869f-994b-490d-acd1-a01453ae0067",
+    "revision": 5,
+    "name": "Harbour Container Ship",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2496,
+      "size": [
+        2.72,
+        3.69,
+        10.01
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.003000016789883375,
+        -0.002750396728515625
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2712,
+        "size": [
+          2.72,
+          3.69,
+          10.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 488,
+        "size": [
+          2.66,
+          3.69,
+          10.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 488,
+        "size": [
+          2.66,
+          3.69,
+          10.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        46,
+        "Waterline",
+        "beam"
+      ],
+      [
+        34,
+        "beam",
+        "beam"
+      ],
+      [
+        37,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "bd297aca-29e5-41ed-ae60-1700ee285ab9",
+    "revision": 5,
+    "name": "Metro Cut Retaining Wall",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1504,
+      "size": [
+        12.33,
+        14.1,
+        4.19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.035989973694086075,
+        -0.15777409076690674
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2024,
+        "size": [
+          12.33,
+          14.1,
+          4.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 478,
+        "size": [
+          12.1,
+          14.09,
+          4.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 324,
+        "size": [
+          12.1,
+          14.09,
+          4.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "glass",
+        "glass"
+      ],
+      [
+        17,
+        "Glazing",
+        "glass"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "fd1d35e1-d8bb-40fb-ab87-bd2d77cb6fd2",
+    "revision": 4,
+    "name": "Midnight Harbour Highrise",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1460,
+      "size": [
+        19.19,
+        60.76,
+        18.31
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1740,
+        "size": [
+          19.19,
+          60.76,
+          18.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 470,
+        "size": [
+          19.19,
+          60.66,
+          18.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          19.19,
+          58.65,
+          18.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        30,
+        "Rib",
+        "column"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        27,
+        "Trim",
+        "moulding"
+      ],
+      [
+        29,
+        "Trim",
+        "moulding"
+      ],
+      [
+        26,
+        "Boot",
+        "cushion"
+      ],
+      [
+        28,
+        "Boot",
+        "cushion"
+      ],
+      [
+        17,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "dc400498-766c-4616-8128-cc202fd77004",
+    "revision": 4,
+    "name": "Port Cargo Box",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1508,
+      "size": [
+        1.77,
+        1.14,
+        1.26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.003999999258667231,
+        -0.027750015258789062
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1732,
+        "size": [
+          1.77,
+          1.14,
+          1.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 400,
+        "size": [
+          1.77,
+          1.14,
+          1.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 400,
+        "size": [
+          1.77,
+          1.14,
+          1.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        14,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "glass",
+        "glass"
+      ],
+      [
+        19,
+        "glass",
+        "glass"
+      ],
+      [
+        28,
+        "Cross strap",
+        "beam"
+      ],
+      [
+        29,
+        "Cross strap",
+        "beam"
+      ],
+      [
+        11,
+        "glass",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "92177571-98de-41e2-95d0-8c104b03b39c",
+    "revision": 4,
+    "name": "Port Crane Trolley",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2120,
+      "size": [
+        2.19,
+        1.3,
+        2.37
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.09189209342002869,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2780,
+        "size": [
+          2.19,
+          1.3,
+          2.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 816,
+        "size": [
+          2.19,
+          1.3,
+          2.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 816,
+        "size": [
+          2.19,
+          1.3,
+          2.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Skid",
+        "moulding"
+      ],
+      [
+        12,
+        "Hood",
+        "cushion"
+      ],
+      [
+        15,
+        "Side bearing",
+        "round"
+      ],
+      [
+        1,
+        "post",
+        "post"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ],
+      [
+        16,
+        "Cover",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "9983cbc1-bbe2-491e-a212-e9cfd657c4e9",
+    "revision": 5,
+    "name": "Port Cut Gallery",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1152,
+      "size": [
+        22,
+        11.56,
+        9
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.9073486612342094e-7,
+        -0.023698091506958008
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1464,
+        "size": [
+          22,
+          11.56,
+          9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 396,
+        "size": [
+          22,
+          11.56,
+          8.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 176,
+        "size": [
+          22,
+          11.5,
+          8.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        28,
+        "Plate",
+        "panel"
+      ],
+      [
+        18,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "1db8c382-0742-4a92-acc1-7e48b4d0338e",
+    "revision": 4,
+    "name": "Port Inspection Arm",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1656,
+      "size": [
+        8.85,
+        7.34,
+        1.34
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.1992499828338623,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1880,
+        "size": [
+          8.85,
+          7.34,
+          1.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          8.85,
+          7.34,
+          1.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 68,
+        "size": [
+          8.85,
+          7.34,
+          1.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        5,
+        "body",
+        "body"
+      ],
+      [
+        8,
+        "Rail",
+        "beam"
+      ],
+      [
+        11,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "55a359ce-2787-454d-9920-e226fda020d7",
+    "revision": 4,
+    "name": "Port Mast Light",
+    "course": "port",
+    "courses": [
+      "port",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1852,
+      "size": [
+        2.86,
+        7.07,
+        0.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -1.0940826833248138,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2424,
+        "size": [
+          2.86,
+          7.07,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 726,
+        "size": [
+          2.86,
+          7.07,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 296,
+        "size": [
+          2.86,
+          7.07,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        20,
+        "Shade",
+        "moulding"
+      ],
+      [
+        18,
+        "Band",
+        "post"
+      ],
+      [
+        21,
+        "Glow",
+        "body"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        19,
+        "Band",
+        "round"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "e09eab0b-f25e-447a-a3fe-7bd1a747a798",
+    "revision": 5,
+    "name": "Port Pilot Launch",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2580,
+      "size": [
+        2.13,
+        2.59,
+        5.09
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.000008786306352703832,
+        2.384185791015625e-7
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3676,
+        "size": [
+          2.14,
+          2.59,
+          5.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 887,
+        "size": [
+          2.13,
+          2.59,
+          5.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 879,
+        "size": [
+          2.13,
+          2.59,
+          5.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        24,
+        "Roof",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        27,
+        "Rail",
+        "beam"
+      ],
+      [
+        23,
+        "Fender",
+        "post"
+      ],
+      [
+        28,
+        "Nav light",
+        "body"
+      ],
+      [
+        11,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "109aaa83-2134-4d18-a49a-ca71baee0814",
+    "revision": 4,
+    "name": "Quay Rubber Fender",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 896,
+      "size": [
+        0.94,
+        1.73,
+        0.43
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.003500026650726795,
+        -0.16049999929964542
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1032,
+        "size": [
+          0.94,
+          1.73,
+          0.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          0.94,
+          1.73,
+          0.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 60,
+        "size": [
+          0.94,
+          1.73,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "Spine",
+        "column"
+      ],
+      [
+        8,
+        "Gilt seam",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "6673ed67-ba9c-4cb6-aea9-4e24589e888a",
+    "revision": 4,
+    "name": "Quay Two Platform Marker",
+    "course": "port",
+    "courses": [
+      "port"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1312,
+      "size": [
+        7,
+        1.97,
+        0.36
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.014999978244304657,
+        -0.05170249938964844
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1584,
+        "size": [
+          7,
+          1.97,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 518,
+        "size": [
+          7,
+          1.97,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 216,
+        "size": [
+          7,
+          1.97,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        38,
+        "Light rim",
+        "beam"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        23,
+        "column",
+        "column"
+      ],
+      [
+        25,
+        "column",
+        "column"
+      ],
+      [
+        27,
+        "column",
+        "column"
+      ]
+    ]
+  }
+]

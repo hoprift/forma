@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-moon",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 21,
+      "world": 0,
+      "props": 21,
+      "triangles": 39312,
+      "materials": 21,
+      "instances": 21,
+      "textures": 0,
+      "gpuMB": 3.6
+    },
+    "measured": {
+      "drawCalls": 21,
+      "triangles": 39312,
+      "materials": 21,
+      "instances": 21,
+      "textures": 0,
+      "gpuMB": 4
+    },
+    "budget": [
+      "21/400",
+      "39312/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Lunar Surface Rover@6",
+        1,
+        3928,
+        1
+      ],
+      [
+        "prop",
+        "Orbit Signal Dome@6",
+        1,
+        3860,
+        1
+      ],
+      [
+        "prop",
+        "Orbit Launch Vehicle@5",
+        1,
+        3508,
+        1
+      ],
+      [
+        "prop",
+        "Moon Landing Pod@5",
+        1,
+        3016,
+        1
+      ],
+      [
+        "prop",
+        "Lunar Tank Station@5",
+        1,
+        2528,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 16,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-moon",
+    "world": "apex-props-moon",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-67650d29-8dff-4e83-92fb-c75a442e84c5",
+          "model-b621d842-a14b-45ab-af06-8fad1eca9845",
+          "model-ff40e54f-7f59-4309-ad15-81f109446237",
+          "model-2360a319-02d3-4b86-9454-77de81b86956",
+          "model-376e1542-6386-4402-92f9-67146d928928",
+          "model-6a56242f-a71e-49cc-96d5-9b8f6e653bca",
+          "+15"
+        ]
+      }
+    },
+    "assets": [
+      "67650d29-8dff-4e83-92fb-c75a442e84c5: 4 → 5",
+      "b621d842-a14b-45ab-af06-8fad1eca9845: 4 → 5",
+      "ff40e54f-7f59-4309-ad15-81f109446237: 5 → 6",
+      "2360a319-02d3-4b86-9454-77de81b86956: 4 → 5",
+      "376e1542-6386-4402-92f9-67146d928928: 4 → 5",
+      "6a56242f-a71e-49cc-96d5-9b8f6e653bca: 4 → 5",
+      "+15"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-moon",
+    "world": "apex-props-moon",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

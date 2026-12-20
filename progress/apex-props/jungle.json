@@ -1,0 +1,2675 @@
+[
+  {
+    "id": "869e43a3-51b2-4112-a1cd-98adf9e33caa",
+    "revision": 4,
+    "name": "Angkor Processional Pier",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 756,
+      "size": [
+        5.25,
+        11.65,
+        8.16
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.9073486612342094e-7,
+        -0.07979178428649902
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 844,
+        "size": [
+          5.25,
+          11.65,
+          8.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          5.25,
+          11.65,
+          8.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          5.25,
+          11.65,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Binding",
+        "column"
+      ],
+      [
+        13,
+        "Binding",
+        "column"
+      ],
+      [
+        14,
+        "Binding",
+        "column"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "b52ffd09-b3cc-487e-b479-a99ca46bdf6e",
+    "revision": 4,
+    "name": "Angkor Sanctuary",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2536,
+      "size": [
+        18,
+        32.92,
+        18.57
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.2872500419616699
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2592,
+        "size": [
+          18,
+          32.92,
+          18.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 132,
+        "size": [
+          18,
+          32.18,
+          18.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 132,
+        "size": [
+          18,
+          32.18,
+          18.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "fcd4b744-a100-4a0f-a943-967617a7e8f4",
+    "revision": 4,
+    "name": "Angkor Vine Lintel",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2080,
+      "size": [
+        29,
+        6.7,
+        8.78
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.04499997943639755,
+        -0.2525010108947754
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2208,
+        "size": [
+          29,
+          6.7,
+          8.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 306,
+        "size": [
+          29,
+          6.7,
+          8.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 306,
+        "size": [
+          29,
+          6.7,
+          8.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        22,
+        "Apron",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        23,
+        "Rail",
+        "beam"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "c656d40a-f25f-44fd-9a09-596721d6339c",
+    "revision": 4,
+    "name": "Bamboo Bridge Post",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2152,
+      "size": [
+        0.63,
+        2.12,
+        0.27
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.768371253405235e-10,
+        -0.010749999433755875
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2764,
+        "size": [
+          0.63,
+          2.12,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 502,
+        "size": [
+          0.63,
+          2.12,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 468,
+        "size": [
+          0.63,
+          2.12,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        3,
+        "post",
+        "post"
+      ],
+      [
+        6,
+        "post",
+        "post"
+      ],
+      [
+        16,
+        "Cross beam",
+        "beam"
+      ],
+      [
+        18,
+        "Cross beam",
+        "beam"
+      ],
+      [
+        17,
+        "Lashing",
+        "column"
+      ],
+      [
+        19,
+        "Lashing",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "9f9a3600-7f15-46b5-bda8-87ef7b33cc64",
+    "revision": 4,
+    "name": "Banyan Living Arch",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3720,
+      "size": [
+        37.75,
+        18.33,
+        11.6
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.8370866775512695,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4008,
+        "size": [
+          37.75,
+          18.33,
+          11.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 594,
+        "size": [
+          37.75,
+          18.28,
+          11.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 594,
+        "size": [
+          37.75,
+          18.28,
+          11.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        44,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        43,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        45,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        1,
+        "post",
+        "post"
+      ],
+      [
+        3,
+        "post",
+        "post"
+      ],
+      [
+        21,
+        "column",
+        "column"
+      ],
+      [
+        9,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "a0217195-7d9e-4aba-92ad-fa5a9ed2ffdc",
+    "revision": 4,
+    "name": "Canal Bamboo Wheel",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3000,
+      "size": [
+        7.13,
+        8.23,
+        6
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -8.344650268554688e-7,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2944,
+        "size": [
+          7.15,
+          8.23,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 548,
+        "size": [
+          7.17,
+          8.23,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 222,
+        "size": [
+          7.17,
+          8.23,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        16,
+        "moulding",
+        "moulding"
+      ],
+      [
+        19,
+        "moulding",
+        "moulding"
+      ],
+      [
+        22,
+        "moulding",
+        "moulding"
+      ],
+      [
+        25,
+        "moulding",
+        "moulding"
+      ],
+      [
+        28,
+        "moulding",
+        "moulding"
+      ],
+      [
+        31,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "cc53362d-1671-4482-9801-b761f281ad25",
+    "revision": 5,
+    "name": "Canal Fruit Display",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2024,
+      "size": [
+        10.18,
+        1.92,
+        2.08
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.05050003528594971
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2392,
+        "size": [
+          10.18,
+          1.92,
+          2.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          10.18,
+          1.84,
+          2.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          10.18,
+          1.84,
+          2.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        17,
+        "Apron",
+        "beam"
+      ],
+      [
+        34,
+        "Binding",
+        "beam"
+      ],
+      [
+        18,
+        "Rail",
+        "beam"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        36,
+        "Woven bands",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "3febc524-a472-4cdb-a953-3b82e73a9266",
+    "revision": 5,
+    "name": "Canal Lime Cargo",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3876,
+      "size": [
+        2.08,
+        1.04,
+        3.92
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.38418573772492e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4340,
+        "size": [
+          2.08,
+          1.04,
+          3.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 852,
+        "size": [
+          2.05,
+          1.04,
+          3.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 852,
+        "size": [
+          2.05,
+          1.04,
+          3.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Gunwale",
+        "beam"
+      ],
+      [
+        15,
+        "Card stock",
+        "panel"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "14118960-da04-489e-95ec-6e8fbd26a536",
+    "revision": 4,
+    "name": "Canal Lobster Claw Plant",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2080,
+      "size": [
+        4.39,
+        3.71,
+        4.28
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        5.960464477539062e-7,
+        0.194870725274086,
+        -0.11142575740814209
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2332,
+        "size": [
+          4.39,
+          3.71,
+          4.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          4.55,
+          3.73,
+          4.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          4.55,
+          3.73,
+          4.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "post",
+        "post"
+      ],
+      [
+        19,
+        "Base casting",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "a83a053b-7d99-4e51-8c09-f749823e0d4f",
+    "revision": 4,
+    "name": "Canal Mill Spillway",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1008,
+      "size": [
+        20.1,
+        4.99,
+        8.57
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.1919170618057251,
+        -0.4012182950973511
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1128,
+        "size": [
+          20.1,
+          4.99,
+          8.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 324,
+        "size": [
+          20.1,
+          4.99,
+          8.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 202,
+        "size": [
+          20.1,
+          4.99,
+          8.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        14,
+        "Apron",
+        "beam"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        17,
+        "Binding",
+        "beam"
+      ],
+      [
+        19,
+        "Binding",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ca8b8335-d123-433c-8403-e451f0323312",
+    "revision": 5,
+    "name": "Canal Produce Canoe",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1324,
+      "size": [
+        1.1,
+        0.63,
+        4.62
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0034999956842511892,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1468,
+        "size": [
+          1.1,
+          0.66,
+          4.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 264,
+        "size": [
+          1.1,
+          0.66,
+          4.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 172,
+        "size": [
+          1,
+          0.66,
+          4.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.03,
+      -0.03
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        19,
+        "Painted hull",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        21,
+        "Gunwale",
+        "beam"
+      ],
+      [
+        17,
+        "Gunwale",
+        "beam"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "0029352b-3dd1-4080-8439-f0ea533c3507",
+    "revision": 3,
+    "name": "Canal Scarlet Macaw",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1840,
+      "size": [
+        1.56,
+        0.34,
+        1.05
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.0024574100971221924,
+        -0.20000989735126495,
+        0.05678491294384003
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2380,
+        "size": [
+          1.56,
+          0.34,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 472,
+        "size": [
+          1.56,
+          0.34,
+          1.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 472,
+        "size": [
+          1.56,
+          0.34,
+          1.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.01
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "486311be-f93e-4529-afd9-1e01e242979e",
+    "revision": 4,
+    "name": "Canal Stilt House",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1440,
+      "size": [
+        16,
+        15.12,
+        16.24
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.7683716530855236e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1728,
+        "size": [
+          16,
+          15.12,
+          16.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          16,
+          15.12,
+          16.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 56,
+        "size": [
+          16,
+          11.69,
+          16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "glass",
+        "glass"
+      ],
+      [
+        7,
+        "glass",
+        "glass"
+      ],
+      [
+        18,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "6fb35085-983c-49fd-bb45-e8f79c147d79",
+    "revision": 4,
+    "name": "Canal Torch",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 796,
+      "size": [
+        1.03,
+        3.99,
+        1.13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.015389978885650635,
+        0,
+        -0.06195148825645447
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1124,
+        "size": [
+          1.03,
+          3.99,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 210,
+        "size": [
+          1.01,
+          3.99,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 206,
+        "size": [
+          1.01,
+          3.99,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        9,
+        "Wrap",
+        "moulding"
+      ],
+      [
+        8,
+        "Joint",
+        "moulding"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "3ad7b38a-20d9-4a32-85e4-8c023c772766",
+    "revision": 5,
+    "name": "Exchange Store Hut",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2736,
+      "size": [
+        16,
+        9.58,
+        16.11
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4305114426349519e-8,
+        -0.05749988555908203
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3600,
+        "size": [
+          16,
+          9.58,
+          16.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 384,
+        "size": [
+          16,
+          9.58,
+          16.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          16,
+          9.5,
+          16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        41,
+        "Glazing",
+        "glass"
+      ],
+      [
+        14,
+        "glass",
+        "glass"
+      ],
+      [
+        21,
+        "glass",
+        "glass"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "804b11e8-69aa-46b4-99ed-fcaf5c0afa2a",
+    "revision": 5,
+    "name": "Floating Market Canopy",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1876,
+      "size": [
+        14.4,
+        6.92,
+        10.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.120567283408036e-8,
+        -0.10895371437072754
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2404,
+        "size": [
+          14.4,
+          6.92,
+          10.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 126,
+        "size": [
+          14.4,
+          6.92,
+          10.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          14.4,
+          6.82,
+          10.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        22,
+        "Rail",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "beam",
+        "beam"
+      ],
+      [
+        18,
+        "Canvas",
+        "moulding"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "ead3f57b-8352-4956-9301-203faa1bf67f",
+    "revision": 4,
+    "name": "Floating Market Vendor",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1816,
+      "size": [
+        1.71,
+        2.73,
+        1.8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.38418573772492e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1824,
+        "size": [
+          1.71,
+          2.73,
+          1.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 286,
+        "size": [
+          1.71,
+          2.73,
+          1.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 286,
+        "size": [
+          1.71,
+          2.73,
+          1.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        29,
+        "Contrast hem",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "3cb0ee4d-271d-4790-b12a-56b328e35fbf",
+    "revision": 5,
+    "name": "Fruit Exchange Lamp",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1720,
+      "size": [
+        0.5,
+        1.02,
+        0.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.281499906191641e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2360,
+        "size": [
+          0.5,
+          1.02,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 787,
+        "size": [
+          0.5,
+          1.02,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 302,
+        "size": [
+          0.5,
+          1.02,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        17,
+        "Collar",
+        "round"
+      ],
+      [
+        18,
+        "Collar",
+        "round"
+      ],
+      [
+        15,
+        "Banded rim",
+        "round"
+      ],
+      [
+        14,
+        "Banded rim",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "814245ca-3430-42f4-bc05-f5b0daca9d41",
+    "revision": 5,
+    "name": "Hanging Jungle Vines",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2192,
+      "size": [
+        1.24,
+        2.03,
+        0.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.028265684843063354,
+        -0.012629333883523941
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2268,
+        "size": [
+          1.24,
+          2.03,
+          0.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 254,
+        "size": [
+          1.24,
+          2.03,
+          0.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 103,
+        "size": [
+          1.24,
+          2.03,
+          0.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "50d2668b-2744-4a2d-b523-e7d1bd7b39f9",
+    "revision": 4,
+    "name": "Jungle Elephant",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4232,
+      "size": [
+        2.32,
+        2.16,
+        3.4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.44741296768188477
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4712,
+        "size": [
+          2.32,
+          2.16,
+          3.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 606,
+        "size": [
+          2.32,
+          2.03,
+          3.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 242,
+        "size": [
+          2.32,
+          2.03,
+          3.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "Forelock",
+        "organic"
+      ],
+      [
+        4,
+        "Festival cap",
+        "organic"
+      ],
+      [
+        5,
+        "Head trim",
+        "organic"
+      ],
+      [
+        6,
+        "Head trim",
+        "organic"
+      ],
+      [
+        7,
+        "Head trim",
+        "organic"
+      ],
+      [
+        8,
+        "Golden disk",
+        "organic"
+      ],
+      [
+        9,
+        "Jewel",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "a31a445e-929e-48b0-b4b9-30fddb799ab7",
+    "revision": 5,
+    "name": "Jungle Fruit Crate",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3776,
+      "size": [
+        1.58,
+        1.04,
+        1.13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.76837147544984e-9,
+        -0.011752933263778687
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4032,
+        "size": [
+          1.58,
+          1.04,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 688,
+        "size": [
+          1.49,
+          1.04,
+          1.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 688,
+        "size": [
+          1.49,
+          1.04,
+          1.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        32,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        33,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        16,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "8f336bbe-6b60-44d3-9a65-6239c0c109ba",
+    "revision": 5,
+    "name": "Jungle Fruit Exchange",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2944,
+      "size": [
+        21.05,
+        12.2,
+        13.03
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.9073486612342094e-7,
+        -0.5167393684387207
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3016,
+        "size": [
+          21.05,
+          12.2,
+          13.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          21,
+          12.1,
+          12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          21,
+          12.1,
+          12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        20,
+        "moulding",
+        "moulding"
+      ],
+      [
+        33,
+        "Binding",
+        "beam"
+      ],
+      [
+        35,
+        "Binding",
+        "beam"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        23,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "b6d7ca1f-3e0f-4c7a-ad9a-b21ac9b2dae0",
+    "revision": 3,
+    "name": "Karst Moss Spire",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 992,
+      "size": [
+        2.1,
+        2.8,
+        1.38
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.028549015522003174,
+        -0.004962996579706669,
+        -0.17255330085754395
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1352,
+        "size": [
+          2.1,
+          2.8,
+          1.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 426,
+        "size": [
+          2.1,
+          2.8,
+          1.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 374,
+        "size": [
+          2.1,
+          2.8,
+          1.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        24,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        13,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "f8e686cf-15c5-4a56-852a-a20b4fc9c8fb",
+    "revision": 3,
+    "name": "River Banyan",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 3988,
+      "size": [
+        4.11,
+        4.04,
+        3.72
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.003988027572631836,
+        -1.907348590179936e-8,
+        -0.06958198547363281
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4064,
+        "size": [
+          4.11,
+          4.04,
+          3.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 878,
+        "size": [
+          3.97,
+          4.01,
+          3.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 586,
+        "size": [
+          3.97,
+          4,
+          3.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        30,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        32,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        34,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        31,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        33,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        35,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "ae48e45d-86f8-4dbb-a718-9f558cf9cd6a",
+    "revision": 4,
+    "name": "Temple Guardian Mask",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1120,
+      "size": [
+        1.43,
+        1.48,
+        0.84
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.4318694613612024e-8,
+        -0.22874999046325684
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1680,
+        "size": [
+          1.43,
+          1.48,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 252,
+        "size": [
+          1.43,
+          1.48,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 252,
+        "size": [
+          1.43,
+          1.48,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        25,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        27,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        26,
+        "Gem",
+        "panel"
+      ],
+      [
+        14,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "c78fb473-fe65-4b11-94fb-246dce0f873b",
+    "revision": 3,
+    "name": "Tropical Spring Falls",
+    "course": "jungle",
+    "courses": [
+      "jungle"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2356,
+      "size": [
+        31.36,
+        36.39,
+        22.4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.44446563720703125,
+        0.4610633850097656,
+        0.03026580810546875
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2452,
+        "size": [
+          31.36,
+          36.39,
+          22.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 308,
+        "size": [
+          31.36,
+          36.09,
+          22.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 308,
+        "size": [
+          31.36,
+          36.09,
+          22.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "beam",
+        "beam"
+      ],
+      [
+        25,
+        "beam",
+        "beam"
+      ],
+      [
+        33,
+        "beam",
+        "beam"
+      ]
+    ]
+  }
+]

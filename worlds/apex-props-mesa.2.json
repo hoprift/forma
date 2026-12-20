@@ -1,0 +1,812 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-mesa",
+ "name": "Apex Rush / mesa / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-71cbb80e-face-4d99-b56a-b5714190f2f1",
+   "ref": {
+    "asset": "71cbb80e-face-4d99-b56a-b5714190f2f1",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Copper Mine Cage",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7fd2f106-f094-4d62-8077-3617224c4543",
+   "ref": {
+    "asset": "7fd2f106-f094-4d62-8077-3617224c4543",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Copper Mine Headframe",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.31776294884016526,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7b95607b-d914-4f8f-af31-f81904a9945b",
+   "ref": {
+    "asset": "7b95607b-d914-4f8f-af31-f81904a9945b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Express Y Viaduct",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.2777777777777778,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-80aa98fc-393b-4aeb-9f42-7587bdc927b4",
+   "ref": {
+    "asset": "80aa98fc-393b-4aeb-9f42-7587bdc927b4",
+    "mode": "pinned",
+    "revision": 7
+   },
+   "name": "Mesa Barrel",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-252ad6b9-9ceb-4cd8-ad2d-5121b4bb6a7c",
+   "ref": {
+    "asset": "252ad6b9-9ceb-4cd8-ad2d-5121b4bb6a7c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Boxcar",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8b4dabbd-17f3-4e1a-98c7-e0c385a24c55",
+   "ref": {
+    "asset": "8b4dabbd-17f3-4e1a-98c7-e0c385a24c55",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Breakaway Fence",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ec88bee4-d6f9-495a-8c69-40623884a569",
+   "ref": {
+    "asset": "ec88bee4-d6f9-495a-8c69-40623884a569",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Bypass Timber Truss",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a004fbf8-09e2-4ad6-a505-d4417b5ec074",
+   "ref": {
+    "asset": "a004fbf8-09e2-4ad6-a505-d4417b5ec074",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mesa Canyon Bridge Bluff",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.3417634996582365,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e2763096-3643-4af5-8b33-4864e01bceea",
+   "ref": {
+    "asset": "e2763096-3643-4af5-8b33-4864e01bceea",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Chestnut Horse",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d49999ed-e9e8-4936-8218-f10e78685993",
+   "ref": {
+    "asset": "d49999ed-e9e8-4936-8218-f10e78685993",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Copper Saloon",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.522466039707419,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b904e3a7-cbab-47bc-a28b-e9442d0290ab",
+   "ref": {
+    "asset": "b904e3a7-cbab-47bc-a28b-e9442d0290ab",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Crossing Signal",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-36fc25e3-d59e-40a0-a789-cf439b0134c9",
+   "ref": {
+    "asset": "36fc25e3-d59e-40a0-a789-cf439b0134c9",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Mesa Diesel Engine",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ec7986ad-4c1a-4f39-a760-da53560ce167",
+   "ref": {
+    "asset": "ec7986ad-4c1a-4f39-a760-da53560ce167",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Flowering Cactus",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-da6bd4fc-8e36-45ff-896e-af97ed808f88",
+   "ref": {
+    "asset": "da6bd4fc-8e36-45ff-896e-af97ed808f88",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Frontier Bank",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5955926146515783,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-08dd650e-aae2-422f-af61-e1b3acfa7d25",
+   "ref": {
+    "asset": "08dd650e-aae2-422f-af61-e1b3acfa7d25",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Mesa General Store",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5564830272676684,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0b7e4336-3ebb-4baa-a9fe-f5846ec9fa7c",
+   "ref": {
+    "asset": "0b7e4336-3ebb-4baa-a9fe-f5846ec9fa7c",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Mesa Highline Freight Van",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.562429696287964,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3b32736a-249e-438c-ac65-8a2d6ee7edb8",
+   "ref": {
+    "asset": "3b32736a-249e-438c-ac65-8a2d6ee7edb8",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mesa Highline Lead Car",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.562429696287964,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3ae938b1-98b2-4472-819d-5fa91087346c",
+   "ref": {
+    "asset": "3ae938b1-98b2-4472-819d-5fa91087346c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Hitching Rail",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f2fb05ba-caf9-4717-945d-62d85acd5b8e",
+   "ref": {
+    "asset": "f2fb05ba-caf9-4717-945d-62d85acd5b8e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Layered Bluff",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.45599635202918376,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a36a585c-9008-4c89-a7a2-6035ebd2cabe",
+   "ref": {
+    "asset": "a36a585c-9008-4c89-a7a2-6035ebd2cabe",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Mesa Miners Cottage",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.7751937984496123,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b5c3dc6b-d1dd-4351-ba8d-d9fb2e9ca7ce",
+   "ref": {
+    "asset": "b5c3dc6b-d1dd-4351-ba8d-d9fb2e9ca7ce",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mesa Ore Bunker",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.6086427267194157,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fddf0bdd-ddd0-4950-90d9-de7cb18d4fcc",
+   "ref": {
+    "asset": "fddf0bdd-ddd0-4950-90d9-de7cb18d4fcc",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mesa Ore Silo",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.34831069313827934,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-880e1948-1c0c-47ad-9676-b1b55e7a57e7",
+   "ref": {
+    "asset": "880e1948-1c0c-47ad-9676-b1b55e7a57e7",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Ore Trolley",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cb3ab65a-c803-4f5e-ac9f-0d4daef0fce0",
+   "ref": {
+    "asset": "cb3ab65a-c803-4f5e-ac9f-0d4daef0fce0",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Painted Escarpment",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.1385809312638581,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-50394533-e740-4f0f-a34e-82739ab0e973",
+   "ref": {
+    "asset": "50394533-e740-4f0f-a34e-82739ab0e973",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Mesa Post House",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5564830272676684,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c12c78f4-a8f0-4482-91bc-d6014490ae60",
+   "ref": {
+    "asset": "c12c78f4-a8f0-4482-91bc-d6014490ae60",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Mesa Prairie Water Tower",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.43478260869565216,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bcd1a913-47ee-4f3f-b26e-39dacbb5ff53",
+   "ref": {
+    "asset": "bcd1a913-47ee-4f3f-b26e-39dacbb5ff53",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Rail Gantry",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.4166666666666667,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-056a0a48-5f76-4401-9c37-e18d348d1cc0",
+   "ref": {
+    "asset": "056a0a48-5f76-4401-9c37-e18d348d1cc0",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Rain Drum",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-86269ffd-b76a-4e68-bbdc-f11adf778a47",
+   "ref": {
+    "asset": "86269ffd-b76a-4e68-bbdc-f11adf778a47",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mesa Red Scree",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0b9f421e-6ec9-42c9-93ea-4ef8236a0df6",
+   "ref": {
+    "asset": "0b9f421e-6ec9-42c9-93ea-4ef8236a0df6",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Rope Bridge Beacon",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dda21c3f-645f-481d-88ab-bc72032a00fb",
+   "ref": {
+    "asset": "dda21c3f-645f-481d-88ab-bc72032a00fb",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Rope Truss",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fad5f253-d916-49b2-8811-70b945347983",
+   "ref": {
+    "asset": "fad5f253-d916-49b2-8811-70b945347983",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Sandstone Hoodoo",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.8673026886383348,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0da2f15b-194f-42c2-b284-d75dd147f6d1",
+   "ref": {
+    "asset": "0da2f15b-194f-42c2-b284-d75dd147f6d1",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Mesa Sheriff Office",
+   "position": [
+    -30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.5564830272676684,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ccf06510-2efe-4e05-90ee-73fa3a613443",
+   "ref": {
+    "asset": "ccf06510-2efe-4e05-90ee-73fa3a613443",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Soaring Vulture",
+   "position": [
+    -18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b025d668-9e92-4989-adf8-47761b3eee52",
+   "ref": {
+    "asset": "b025d668-9e92-4989-adf8-47761b3eee52",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Split Plank",
+   "position": [
+    -6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.9615384615384615,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fe9c9117-0997-4d72-b949-0f516e68c752",
+   "ref": {
+    "asset": "fe9c9117-0997-4d72-b949-0f516e68c752",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Split Rock",
+   "position": [
+    6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.11425959780621572,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-63fe9fbb-c923-47ba-8cb0-d6259e201dd9",
+   "ref": {
+    "asset": "63fe9fbb-c923-47ba-8cb0-d6259e201dd9",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Mesa Sunset Hotel",
+   "position": [
+    18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.522466039707419,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ff41655e-d3f1-4413-aef0-97772593cd41",
+   "ref": {
+    "asset": "ff41655e-d3f1-4413-aef0-97772593cd41",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Track Panel",
+   "position": [
+    30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-07870853-e5f4-4377-9d69-e617e06ae61b",
+   "ref": {
+    "asset": "07870853-e5f4-4377-9d69-e617e06ae61b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Mesa Tumbleweed",
+   "position": [
+    42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9de865af-f2f0-47e0-a7fa-66bc04786a43",
+   "ref": {
+    "asset": "9de865af-f2f0-47e0-a7fa-66bc04786a43",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Mesa Unloading Shelter",
+   "position": [
+    54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.639386189258312,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c9a8e18a-99e1-4287-b6a0-697d2adb2b1c",
+   "ref": {
+    "asset": "c9a8e18a-99e1-4287-b6a0-697d2adb2b1c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Red Mesa Table Butte",
+   "position": [
+    -54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.37835792659856227,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

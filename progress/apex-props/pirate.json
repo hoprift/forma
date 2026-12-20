@@ -1,0 +1,2680 @@
+[
+  {
+    "id": "8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5",
+    "revision": 3,
+    "name": "Cove Bush Palm",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1372,
+      "size": [
+        10.46,
+        12.83,
+        10.4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.03656482696533203,
+        0.46234068274497986,
+        -0.2780122756958008
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1372,
+        "size": [
+          10.46,
+          12.83,
+          10.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 394,
+        "size": [
+          9.95,
+          12.83,
+          9.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 394,
+        "size": [
+          9.95,
+          12.83,
+          9.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        6,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        7,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        8,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        9,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        10,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        11,
+        "Outer frond",
+        "leaf"
+      ]
+    ]
+  },
+  {
+    "id": "0231952b-3f36-4efc-829f-0f2b0864a1ad",
+    "revision": 4,
+    "name": "Cove Prism Cluster",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1836,
+      "size": [
+        1.54,
+        1.77,
+        1.06
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.038078516721725464,
+        0.08036000281572342,
+        -0.0009548068046569824
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2196,
+        "size": [
+          1.54,
+          1.77,
+          1.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 666,
+        "size": [
+          1.51,
+          1.77,
+          1.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 458,
+        "size": [
+          1.51,
+          1.77,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        29,
+        "Coral branch",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "d29769a0-e41e-4994-9a7b-45a69bd9d46c",
+    "revision": 3,
+    "name": "Dockside Sling Load",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1680,
+      "size": [
+        1.2,
+        2.04,
+        1.06
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        8.344650304081824e-9,
+        -0.00875002145767212
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1888,
+        "size": [
+          1.2,
+          2.04,
+          1.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 522,
+        "size": [
+          1.2,
+          2.04,
+          1.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          1.2,
+          2.04,
+          1.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        18,
+        "Apron",
+        "beam"
+      ],
+      [
+        21,
+        "Cross brace",
+        "beam"
+      ],
+      [
+        22,
+        "Cross brace",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "1192039b-ccbb-4efd-915d-995a19e62886",
+    "revision": 5,
+    "name": "Fort Sea Wall",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1468,
+      "size": [
+        4.65,
+        11.13,
+        4.77
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.005000004544854164,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2196,
+        "size": [
+          4.65,
+          11.13,
+          4.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 572,
+        "size": [
+          4.65,
+          11.13,
+          4.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 233,
+        "size": [
+          4.65,
+          11.13,
+          4.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "Glazing",
+        "glass"
+      ],
+      [
+        19,
+        "Cornice",
+        "moulding"
+      ],
+      [
+        20,
+        "Cornice",
+        "moulding"
+      ],
+      [
+        26,
+        "Cornice",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "139bd936-3e75-4ded-9e3e-296241822725",
+    "revision": 3,
+    "name": "Galleon Bulwark",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1484,
+      "size": [
+        3.25,
+        1.16,
+        0.41
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.7656554379973386e-8,
+        -0.0442504957318306
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1788,
+        "size": [
+          3.25,
+          1.16,
+          0.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 296,
+        "size": [
+          3.25,
+          1.16,
+          0.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 296,
+        "size": [
+          3.25,
+          1.16,
+          0.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "Apron",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "Rail",
+        "beam"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        8,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "91bef49e-417f-4b30-8e49-4b4e187116c9",
+    "revision": 4,
+    "name": "Galleon Keel Section",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 768,
+      "size": [
+        12.06,
+        9.05,
+        4.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.12765002250671387
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 912,
+        "size": [
+          12.06,
+          9.05,
+          4.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 258,
+        "size": [
+          12.06,
+          9.05,
+          4.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          11.96,
+          9.05,
+          4.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Wrap",
+        "moulding"
+      ],
+      [
+        9,
+        "Joint",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        12,
+        "Binding",
+        "beam"
+      ],
+      [
+        13,
+        "Binding",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "961d90e8-f35d-4f0d-b267-23206a01070f",
+    "revision": 3,
+    "name": "Galleon Lookout Basket",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1656,
+      "size": [
+        4.18,
+        2.11,
+        4.29
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1792,
+        "size": [
+          4.21,
+          2.11,
+          4.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 548,
+        "size": [
+          4.18,
+          2.11,
+          4.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 311,
+        "size": [
+          4.18,
+          2.11,
+          4.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.03,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "Banded rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "7bd5c223-9c31-496f-9e73-9baeb940957e",
+    "revision": 3,
+    "name": "Grotto Crystal Outcrop",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 576,
+      "size": [
+        3.14,
+        7.08,
+        3.12
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.1942775845527649,
+        0.24778997898101807,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 896,
+        "size": [
+          3.14,
+          7.08,
+          3.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 206,
+        "size": [
+          3.14,
+          7.08,
+          3.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 94,
+        "size": [
+          3.14,
+          7.08,
+          3.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.01
+    ],
+    "done": [
+      [
+        10,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        11,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "c426964c-f024-40d4-97a6-c4792d289142",
+    "revision": 4,
+    "name": "Grotto Doubloon Chest",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4868,
+      "size": [
+        1.34,
+        1.15,
+        0.93
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.009999998845160007,
+        -0.026250004768371582
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4988,
+        "size": [
+          1.34,
+          1.15,
+          0.93
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1476,
+        "size": [
+          1.34,
+          1.15,
+          0.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1160,
+        "size": [
+          1.34,
+          1.15,
+          0.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ],
+      [
+        32,
+        "Inlay",
+        "panel"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        11,
+        "column",
+        "column"
+      ],
+      [
+        33,
+        "Inlay",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "1c362237-92bc-4f20-8632-5e90009a192c",
+    "revision": 3,
+    "name": "Grotto Stalactites",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 912,
+      "size": [
+        1.9,
+        1.8,
+        1.11
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.004903018474578857,
+        0.0437999963760376,
+        -0.00476798415184021
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1272,
+        "size": [
+          1.9,
+          1.8,
+          1.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 478,
+        "size": [
+          1.9,
+          1.8,
+          1.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 478,
+        "size": [
+          1.9,
+          1.8,
+          1.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        19,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        26,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        21,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "628c8811-c2a8-4e14-b4b5-a57b8369e51a",
+    "revision": 4,
+    "name": "Headland Court Gate",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 940,
+      "size": [
+        30.8,
+        19.49,
+        11.16
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.907348590179936e-8,
+        -0.480149507522583
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1236,
+        "size": [
+          30.8,
+          19.49,
+          11.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 208,
+        "size": [
+          30.23,
+          19.49,
+          10.95
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 208,
+        "size": [
+          30.23,
+          19.49,
+          10.95
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        16,
+        "Mount",
+        "column"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        14,
+        "Front lip",
+        "beam"
+      ],
+      [
+        15,
+        "Bright inlay",
+        "beam"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "1993eff5-0960-4835-afee-8b609595d5b8",
+    "revision": 3,
+    "name": "Headland Lighthouse",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2000,
+      "size": [
+        2.11,
+        6.93,
+        2.22
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.4570692974966732e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2096,
+        "size": [
+          2.11,
+          6.93,
+          2.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 608,
+        "size": [
+          2.11,
+          6.82,
+          2.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 608,
+        "size": [
+          2.11,
+          6.82,
+          2.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "7c809be1-13e2-4213-9b6a-944ef48ba2ef",
+    "revision": 5,
+    "name": "Headland Round Tower",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1480,
+      "size": [
+        18.37,
+        33.27,
+        18.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.01500000711530447,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2160,
+        "size": [
+          18.37,
+          33.27,
+          18.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 584,
+        "size": [
+          18.37,
+          32.51,
+          18.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 364,
+        "size": [
+          18.37,
+          32.51,
+          18.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Rim",
+        "round"
+      ],
+      [
+        17,
+        "Rim",
+        "round"
+      ],
+      [
+        19,
+        "Rim",
+        "round"
+      ],
+      [
+        14,
+        "Rim",
+        "round"
+      ],
+      [
+        16,
+        "Rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "accbe669-0f5f-4995-abd7-b4341b06ea7b",
+    "revision": 5,
+    "name": "Lagoon Merchant Ship",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3636,
+      "size": [
+        2.9,
+        4.27,
+        5.39
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.00999999139457941,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3700,
+        "size": [
+          2.9,
+          4.27,
+          5.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 542,
+        "size": [
+          2.9,
+          4.19,
+          5.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 304,
+        "size": [
+          2.9,
+          4.19,
+          5.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ],
+      [
+        16,
+        "panel",
+        "panel"
+      ],
+      [
+        31,
+        "Wind belly",
+        "column"
+      ],
+      [
+        35,
+        "Wind belly",
+        "column"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "df00b994-3ed4-47e6-95c4-6b80ec40244d",
+    "revision": 5,
+    "name": "Muster Court Wall",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1468,
+      "size": [
+        4.69,
+        12.28,
+        10.23
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.668930060816365e-8,
+        -0.11249995231628418
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1772,
+        "size": [
+          4.69,
+          12.28,
+          10.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 628,
+        "size": [
+          4.69,
+          12.28,
+          10.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 256,
+        "size": [
+          4.69,
+          12.28,
+          10.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "body",
+        "body"
+      ],
+      [
+        6,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "a515ca7e-7137-449a-aa0f-0273a33b2224",
+    "revision": 5,
+    "name": "Pirate Barrel",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2376,
+      "size": [
+        1.05,
+        1.14,
+        1.09
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.022453665733337402
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2736,
+        "size": [
+          1.05,
+          1.14,
+          1.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 702,
+        "size": [
+          1.02,
+          1.14,
+          1.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 285,
+        "size": [
+          0.99,
+          1.14,
+          1.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        22,
+        "Banded rim",
+        "round"
+      ],
+      [
+        9,
+        "round",
+        "round"
+      ],
+      [
+        12,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        16,
+        "round",
+        "round"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "3c9c5284-fab8-491c-8b9c-86f1ec40bf13",
+    "revision": 4,
+    "name": "Quay Fruit Counter",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2588,
+      "size": [
+        8,
+        5.6,
+        7.31
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.3841858265427618e-8,
+        -0.18619167804718018
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2748,
+        "size": [
+          8,
+          5.6,
+          7.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 408,
+        "size": [
+          8,
+          5.6,
+          7.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 148,
+        "size": [
+          8,
+          5.6,
+          7.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "beam",
+        "beam"
+      ],
+      [
+        17,
+        "beam",
+        "beam"
+      ],
+      [
+        21,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "b78ae8cc-716d-4fb8-9cdf-87aaeba36fb6",
+    "revision": 5,
+    "name": "Quay Hoist Carriage",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1844,
+      "size": [
+        3.21,
+        2.74,
+        3.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.668930060816365e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2268,
+        "size": [
+          3.21,
+          2.74,
+          3.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          3.21,
+          2.74,
+          3.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 370,
+        "size": [
+          3.21,
+          2.74,
+          3.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        7,
+        "panel",
+        "panel"
+      ],
+      [
+        16,
+        "Apron",
+        "beam"
+      ],
+      [
+        22,
+        "Crosshead",
+        "beam"
+      ],
+      [
+        19,
+        "Bearing cap",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "53788eae-6c58-4568-bf58-0da0db5d071a",
+    "revision": 4,
+    "name": "Quay Merchant House",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1412,
+      "size": [
+        15.15,
+        15.44,
+        15.98
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.0049999975599348545,
+        -0.990452766418457
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1636,
+        "size": [
+          15.15,
+          15.44,
+          15.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          15.15,
+          15.44,
+          15.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          15,
+          15.32,
+          15.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        16,
+        "glass",
+        "glass"
+      ],
+      [
+        18,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "3e33d42d-f3ef-40de-8f5c-3451fb800ff7",
+    "revision": 4,
+    "name": "Quay Timber Hoist",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 796,
+      "size": [
+        4.49,
+        4.19,
+        2.28
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.433227391269611e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 948,
+        "size": [
+          4.49,
+          4.19,
+          2.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 108,
+        "size": [
+          4.49,
+          4.19,
+          2.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          4.49,
+          4.19,
+          2.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        20,
+        "Binding",
+        "beam"
+      ],
+      [
+        22,
+        "Binding",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "830cfd95-98da-4006-8ec2-538558f7ca4c",
+    "revision": 4,
+    "name": "Quay Trader",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2112,
+      "size": [
+        1.63,
+        2.71,
+        1.51
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.9604645663569045e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2464,
+        "size": [
+          1.63,
+          2.71,
+          1.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 347,
+        "size": [
+          1.65,
+          2.71,
+          1.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          1.65,
+          2.71,
+          1.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.05
+    ],
+    "done": [
+      [
+        20,
+        "Belt",
+        "moulding"
+      ],
+      [
+        8,
+        "round",
+        "round"
+      ],
+      [
+        22,
+        "Scarf",
+        "moulding"
+      ],
+      [
+        24,
+        "Hat trim",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        23,
+        "Sash",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "740bd3f8-cc84-45b7-93bd-b6ff220f8ec8",
+    "revision": 5,
+    "name": "Red Stripe Topsail",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 928,
+      "size": [
+        4.24,
+        2.75,
+        0.52
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.008911969140172005,
+        -0.13471348211169243
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1056,
+        "size": [
+          4.24,
+          2.75,
+          0.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          4.24,
+          2.71,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          4.24,
+          2.71,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        23,
+        "Binding",
+        "panel"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "18c6d52d-667b-4749-ac19-4ff3a64b2471",
+    "revision": 4,
+    "name": "Shipwreck Rib Hull",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2256,
+      "size": [
+        13.87,
+        22.06,
+        33.26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.3519020080566406,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2560,
+        "size": [
+          13.87,
+          22.14,
+          33.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 370,
+        "size": [
+          14.02,
+          22.17,
+          33.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 150,
+        "size": [
+          12.4,
+          22.17,
+          33.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.08,
+      0
+    ],
+    "done": [
+      [
+        34,
+        "beam",
+        "beam"
+      ],
+      [
+        37,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "body",
+        "body"
+      ],
+      [
+        47,
+        "Keel cap",
+        "moulding"
+      ],
+      [
+        13,
+        "body",
+        "body"
+      ],
+      [
+        19,
+        "body",
+        "body"
+      ],
+      [
+        10,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "970d0f87-b38d-4bb4-a238-ab49472b5e3a",
+    "revision": 5,
+    "name": "Shipyard Keel Cradle",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1076,
+      "size": [
+        3.38,
+        2.05,
+        1.84
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.152557435219364e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1108,
+        "size": [
+          3.38,
+          2.05,
+          1.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          3.38,
+          2.05,
+          1.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          3.38,
+          2.05,
+          1.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        7,
+        "panel",
+        "panel"
+      ],
+      [
+        17,
+        "Cribbing",
+        "beam"
+      ],
+      [
+        14,
+        "Shadow line",
+        "moulding"
+      ],
+      [
+        16,
+        "Shadow line",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "52447b6d-7974-4ede-ba14-c0e02ddbde20",
+    "revision": 4,
+    "name": "Warehouse Wharf Steps",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 984,
+      "size": [
+        2.1,
+        2.36,
+        2.66
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.08659735321998596,
+        -0.009459733963012695
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1096,
+        "size": [
+          2.1,
+          2.36,
+          2.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 324,
+        "size": [
+          2.1,
+          2.37,
+          2.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 132,
+        "size": [
+          2.1,
+          1.39,
+          2.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.02
+    ],
+    "done": [
+      [
+        12,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "body",
+        "body"
+      ],
+      [
+        24,
+        "Cheek",
+        "beam"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "30c12004-6f4b-4b93-a4a0-463cd2c80fb0",
+    "revision": 5,
+    "name": "Wharf Goods Warehouse",
+    "course": "pirate",
+    "courses": [
+      "pirate"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2056,
+      "size": [
+        26.13,
+        19.91,
+        25.09
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.014999971725046635,
+        -0.13988637924194336
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2712,
+        "size": [
+          26.13,
+          19.91,
+          25.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 752,
+        "size": [
+          26.13,
+          19.91,
+          25.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 752,
+        "size": [
+          26.13,
+          19.91,
+          25.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        32,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        35,
+        "Glazing",
+        "glass"
+      ],
+      [
+        42,
+        "Glazing",
+        "glass"
+      ],
+      [
+        34,
+        "Recess",
+        "panel"
+      ],
+      [
+        41,
+        "Recess",
+        "panel"
+      ]
+    ]
+  }
+]

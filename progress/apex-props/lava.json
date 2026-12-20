@@ -1,0 +1,1937 @@
+[
+  {
+    "id": "69556560-0e89-493e-9cbc-81fe7c029b5d",
+    "revision": 4,
+    "name": "Caldera Basalt Chimneys",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1264,
+      "size": [
+        8.03,
+        9.32,
+        7.6
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.21388597786426544,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1856,
+        "size": [
+          8.03,
+          9.32,
+          7.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 367,
+        "size": [
+          7.95,
+          9.32,
+          7.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 147,
+        "size": [
+          7.82,
+          9.32,
+          7.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Basalt buttress",
+        "column"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        9,
+        "Vent cap",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "e7eedce1-902f-403d-b767-f3ac91870c41",
+    "revision": 4,
+    "name": "Caldera Cave Light Rib",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 760,
+      "size": [
+        21.92,
+        11.69,
+        1.33
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.03334062173962593,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 936,
+        "size": [
+          21.92,
+          11.71,
+          1.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          21.92,
+          11.71,
+          1.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 74,
+        "size": [
+          21.92,
+          11.71,
+          1.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.02,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "Binding",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Binding",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "98725606-c744-4b00-be89-8c2c5929153f",
+    "revision": 4,
+    "name": "Caldera Drop Piston",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1104,
+      "size": [
+        6.46,
+        8.03,
+        3.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -7.1525572131747595e-9,
+        -0.03675001859664917
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1248,
+        "size": [
+          6.46,
+          8.03,
+          3.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 318,
+        "size": [
+          6.46,
+          8.03,
+          3.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          6.46,
+          8.03,
+          3.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Binding",
+        "body"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        12,
+        "Binding",
+        "panel"
+      ],
+      [
+        13,
+        "Binding",
+        "panel"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "447031fa-cd2b-40e2-81b9-b4ea25f06513",
+    "revision": 4,
+    "name": "Caldera Ember Monolith",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1376,
+      "size": [
+        11.7,
+        20.86,
+        11.71
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.12488007545471191
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1512,
+        "size": [
+          11.7,
+          20.86,
+          11.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 698,
+        "size": [
+          11.7,
+          20.86,
+          11.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 285,
+        "size": [
+          11.49,
+          20.86,
+          11.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        17,
+        "Collar",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "689576dc-05be-42e2-851d-cb7ce4e2d643",
+    "revision": 3,
+    "name": "Caldera Ember Rock",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1224,
+      "size": [
+        1.52,
+        1.23,
+        1.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.0591849684715271,
+        0.042872004210948944,
+        0.010834753513336182
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1824,
+        "size": [
+          1.52,
+          1.23,
+          1.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 616,
+        "size": [
+          1.52,
+          1.23,
+          1.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 460,
+        "size": [
+          1.47,
+          1.23,
+          1.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        20,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        24,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        19,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        23,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        21,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "cb446e3c-9c70-4266-b017-c53fea58596e",
+    "revision": 4,
+    "name": "Caldera Fracture Screen",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1080,
+      "size": [
+        4.97,
+        2.35,
+        1.79
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.32973146438598633,
+        -4.76837147544984e-9,
+        0.20809423923492432
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1080,
+        "size": [
+          4.97,
+          2.35,
+          1.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 324,
+        "size": [
+          4.97,
+          2.3,
+          1.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 288,
+        "size": [
+          4.97,
+          2.3,
+          1.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        15,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        19,
+        "column",
+        "column"
+      ],
+      [
+        18,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "df1d513c-301e-44d3-bd06-b4ac99e0ba16",
+    "revision": 4,
+    "name": "Caldera Junction Elbow",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 744,
+      "size": [
+        8.84,
+        8.37,
+        2.79
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.6306890249252319,
+        0.07500004768371582,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1112,
+        "size": [
+          8.84,
+          8.37,
+          2.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          8.84,
+          8.37,
+          2.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 150,
+        "size": [
+          8.84,
+          8.37,
+          2.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Banded rim",
+        "round"
+      ],
+      [
+        6,
+        "Banded rim",
+        "round"
+      ],
+      [
+        8,
+        "Collar",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "5bdca0b5-1ed7-40ec-8d53-ea084c6578f9",
+    "revision": 4,
+    "name": "Caldera Lava Vent",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2380,
+      "size": [
+        2.38,
+        1.82,
+        2.42
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.031024450436234474,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2476,
+        "size": [
+          2.38,
+          1.82,
+          2.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 624,
+        "size": [
+          2.38,
+          1.82,
+          2.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 624,
+        "size": [
+          2.38,
+          1.82,
+          2.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "09bdf2cd-c55e-4b4b-9ad6-b9137b342516",
+    "revision": 4,
+    "name": "Caldera Pipe Saddle",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 580,
+      "size": [
+        4.08,
+        10.6,
+        4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.034009456634521484,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 700,
+        "size": [
+          4.08,
+          10.6,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 122,
+        "size": [
+          4.15,
+          10.6,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 50,
+        "size": [
+          4,
+          10.22,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Binding",
+        "column"
+      ],
+      [
+        11,
+        "Binding",
+        "column"
+      ],
+      [
+        12,
+        "Binding",
+        "column"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "Wrap",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "84723d8b-e612-4a83-a882-5e5cd1b7904a",
+    "revision": 3,
+    "name": "Caldera Rift Edge",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 492,
+      "size": [
+        2.42,
+        3.1,
+        4.57
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.14180654287338257,
+        0.3750341832637787,
+        0.05316448211669922
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 492,
+        "size": [
+          2.39,
+          3.1,
+          4.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          2.41,
+          3.1,
+          4.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          2.41,
+          3.1,
+          4.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      -0.03,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Lava shelf",
+        "taper"
+      ],
+      [
+        2,
+        "Basalt",
+        "narrow fracture"
+      ]
+    ]
+  },
+  {
+    "id": "ea337600-968d-4879-bcb5-7f4115e0f1ff",
+    "revision": 4,
+    "name": "Caldera Service Viaduct",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 776,
+      "size": [
+        13.43,
+        9.07,
+        7.46
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.2174999713897705,
+        2.3841856267026174e-10,
+        -0.07947123050689697
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1168,
+        "size": [
+          13.43,
+          9.07,
+          7.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          13.43,
+          9.07,
+          7.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 130,
+        "size": [
+          13.43,
+          9.07,
+          7.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "Binding",
+        "beam"
+      ],
+      [
+        14,
+        "Binding",
+        "beam"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        13,
+        "Binding",
+        "column"
+      ],
+      [
+        15,
+        "Binding",
+        "column"
+      ],
+      [
+        9,
+        "Apron",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ad08c949-7fdb-4cb0-97b7-7c76746dff52",
+    "revision": 4,
+    "name": "Caldera Summit Volcano",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2756,
+      "size": [
+        66.97,
+        62.05,
+        68.9
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.9091110229492188,
+        -0.4489555358886719
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2988,
+        "size": [
+          66.97,
+          62.05,
+          68.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 850,
+        "size": [
+          66.97,
+          62.05,
+          68.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 639,
+        "size": [
+          66.97,
+          62.05,
+          68.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Banded rim",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "ade450f4-619b-424b-9dc0-e24bc4b108b6",
+    "revision": 5,
+    "name": "Caldera Turbine Hall",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2072,
+      "size": [
+        29,
+        16.27,
+        48.46
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2816,
+        "size": [
+          29,
+          16.27,
+          48.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 332,
+        "size": [
+          29,
+          16.27,
+          45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 164,
+        "size": [
+          29,
+          16.27,
+          45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        27,
+        "Glazing",
+        "glass"
+      ],
+      [
+        34,
+        "Glazing",
+        "glass"
+      ],
+      [
+        5,
+        "glass",
+        "glass"
+      ],
+      [
+        10,
+        "glass",
+        "glass"
+      ],
+      [
+        26,
+        "Recess",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "0be49a17-eccb-4bf1-ad3f-d0f0bfb40df2",
+    "revision": 4,
+    "name": "Geothermal Condenser",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1800,
+      "size": [
+        2.95,
+        4.67,
+        3.03
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.02402999997138977,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1936,
+        "size": [
+          2.97,
+          4.67,
+          3.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 470,
+        "size": [
+          2.95,
+          4.67,
+          3.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 191,
+        "size": [
+          2.88,
+          4.65,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Banded rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "a594c0c3-8768-4a68-8c3c-c0ac47f7440d",
+    "revision": 4,
+    "name": "Geothermal Surge Tank",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1468,
+      "size": [
+        2.45,
+        3.22,
+        1.98
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.2421814501285553,
+        1.788139358804841e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2108,
+        "size": [
+          2.46,
+          3.22,
+          1.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 416,
+        "size": [
+          2.35,
+          3.16,
+          1.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 416,
+        "size": [
+          2.35,
+          3.16,
+          1.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      -0.04
+    ],
+    "done": [
+      [
+        15,
+        "Collar",
+        "round"
+      ],
+      [
+        16,
+        "Collar",
+        "round"
+      ],
+      [
+        11,
+        "Banded rim",
+        "round"
+      ],
+      [
+        10,
+        "Banded rim",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "cd8b1c8b-d75c-49e4-8e36-fbf3b196baa8",
+    "revision": 4,
+    "name": "Geothermal Twin Pipe",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1712,
+      "size": [
+        1.6,
+        1.17,
+        4.02
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        6.854534162492598e-10,
+        -0.009249567985534668
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2072,
+        "size": [
+          1.6,
+          1.17,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 266,
+        "size": [
+          1.6,
+          1.17,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 108,
+        "size": [
+          1.6,
+          1.17,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        12,
+        "post",
+        "post"
+      ],
+      [
+        24,
+        "Pipe clamp",
+        "panel"
+      ],
+      [
+        25,
+        "Pipe clamp",
+        "panel"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "c8bf6b62-47a8-410b-aaf4-051a178f8b65",
+    "revision": 5,
+    "name": "Lava Ore Crate",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2584,
+      "size": [
+        1.58,
+        1.09,
+        1.15
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.76837147544984e-9,
+        -0.003252953290939331
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2840,
+        "size": [
+          1.58,
+          1.09,
+          1.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 478,
+        "size": [
+          1.49,
+          1.09,
+          1.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 194,
+        "size": [
+          1.46,
+          1.08,
+          1.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        28,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        29,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        16,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "4bdd9bd7-dda9-42be-b228-5fb256fc060e",
+    "revision": 5,
+    "name": "Smelter Chimney",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1740,
+      "size": [
+        1.01,
+        4.89,
+        1.07
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.4570692974966732e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2088,
+        "size": [
+          1.01,
+          4.89,
+          1.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 382,
+        "size": [
+          1.01,
+          4.89,
+          1.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          1.01,
+          4.89,
+          1.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        18,
+        "Collar",
+        "round"
+      ],
+      [
+        19,
+        "Collar",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "763e3063-f050-4dab-9e43-fdcebb209276",
+    "revision": 5,
+    "name": "Smelter Return Pipe",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 916,
+      "size": [
+        1.65,
+        6.44,
+        8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.3351440841802287e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1396,
+        "size": [
+          1.65,
+          6.44,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          1.65,
+          6.32,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 152,
+        "size": [
+          1.65,
+          6.32,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "post",
+        "post"
+      ],
+      [
+        1,
+        "post",
+        "post"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        13,
+        "Collar",
+        "round"
+      ],
+      [
+        14,
+        "Collar",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "99f86ffa-516d-4fa9-ab37-8cdf37731c80",
+    "revision": 4,
+    "name": "Smelter Thermal Stanchion",
+    "course": "lava",
+    "courses": [
+      "lava"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 640,
+      "size": [
+        1.65,
+        10,
+        1.84
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.02020016312599182
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 816,
+        "size": [
+          1.65,
+          10,
+          1.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 44,
+        "size": [
+          1.65,
+          10,
+          1.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 40,
+        "size": [
+          1.65,
+          10,
+          1.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Binding",
+        "column"
+      ],
+      [
+        12,
+        "Binding",
+        "column"
+      ],
+      [
+        10,
+        "Binding",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "Wrap",
+        "moulding"
+      ],
+      [
+        7,
+        "Joint",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ]
+    ]
+  }
+]

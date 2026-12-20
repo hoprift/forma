@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-hawaii",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 22,
+      "world": 0,
+      "props": 22,
+      "triangles": 43516,
+      "materials": 22,
+      "instances": 22,
+      "textures": 0,
+      "gpuMB": 4
+    },
+    "measured": {
+      "drawCalls": 22,
+      "triangles": 43516,
+      "materials": 22,
+      "instances": 22,
+      "textures": 0,
+      "gpuMB": 4.5
+    },
+    "budget": [
+      "22/400",
+      "43516/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Breakers Cliff Falls@4",
+        1,
+        4812,
+        1
+      ],
+      [
+        "prop",
+        "Hawaii Fruit Crate@6",
+        1,
+        4016,
+        1
+      ],
+      [
+        "prop",
+        "Breakers Beach Veranda@5",
+        1,
+        2820,
+        1
+      ],
+      [
+        "prop",
+        "Breakers Dolphin@5",
+        1,
+        2772,
+        1
+      ],
+      [
+        "prop",
+        "Breakers Canoe Shed@6",
+        1,
+        2588,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 17,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-hawaii",
+    "world": "apex-props-hawaii",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-5cee9d0c-40e1-4998-9ec4-03851441abbe",
+          "model-2c38c118-15ae-44bb-b667-a64e84c185af",
+          "model-ffae523e-f0cf-45bb-a755-88a945863885",
+          "model-ae8f5623-2be0-4f21-bd6f-b77bd26cd96d",
+          "model-b20e0aa6-fd56-4187-a8ac-220483955ac7",
+          "model-a66f898b-ea38-4c16-a2a7-8de139cc515d",
+          "+16"
+        ]
+      }
+    },
+    "assets": [
+      "5cee9d0c-40e1-4998-9ec4-03851441abbe: 4 → 5",
+      "2c38c118-15ae-44bb-b667-a64e84c185af: 3 → 4",
+      "ffae523e-f0cf-45bb-a755-88a945863885: 4 → 5",
+      "ae8f5623-2be0-4f21-bd6f-b77bd26cd96d: 4 → 5",
+      "b20e0aa6-fd56-4187-a8ac-220483955ac7: 5 → 6",
+      "a66f898b-ea38-4c16-a2a7-8de139cc515d: 3 → 4",
+      "+16"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-hawaii",
+    "world": "apex-props-hawaii",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

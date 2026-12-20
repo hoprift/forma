@@ -1,0 +1,1388 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-dubai",
+ "name": "Apex Rush / dubai / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-536948c7-856e-41f9-b789-64f67b78bfe9",
+   "ref": {
+    "asset": "536948c7-856e-41f9-b789-64f67b78bfe9",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Banner Plane",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.42319085907744397,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-efab4a2d-c4cd-46b0-82cf-e90781021ce0",
+   "ref": {
+    "asset": "efab4a2d-c4cd-46b0-82cf-e90781021ce0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Bougainvillea Apricot",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-42d9becf-8c8d-4b82-a265-1e2f339cbe68",
+   "ref": {
+    "asset": "42d9becf-8c8d-4b82-a265-1e2f339cbe68",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Bougainvillea Rosa",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1658aeda-3822-46a1-99e6-a1e388b2a4c7",
+   "ref": {
+    "asset": "1658aeda-3822-46a1-99e6-a1e388b2a4c7",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Cafe Set",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e",
+   "ref": {
+    "asset": "a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Dancer Azure",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c21cd7d7-6266-402a-aedf-6e170df50012",
+   "ref": {
+    "asset": "c21cd7d7-6266-402a-aedf-6e170df50012",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Dancer Berry",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0224144f-5440-43b8-b9fc-22f18eab8109",
+   "ref": {
+    "asset": "0224144f-5440-43b8-b9fc-22f18eab8109",
+    "mode": "pinned",
+    "revision": 7
+   },
+   "name": "Coast Day Sailer",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4d311269-2b9f-4f28-b692-62cef753f774",
+   "ref": {
+    "asset": "4d311269-2b9f-4f28-b692-62cef753f774",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Festival Deck",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.5055611729019212,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-841d9176-bf6e-4b61-9ff0-e45979cf8295",
+   "ref": {
+    "asset": "841d9176-bf6e-4b61-9ff0-e45979cf8295",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Festival Lights",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.35174111853675694,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5af32c03-86dd-4d25-932b-d811ab8cd26b",
+   "ref": {
+    "asset": "5af32c03-86dd-4d25-932b-d811ab8cd26b",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Party Yacht",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c",
+   "ref": {
+    "asset": "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Promenade Light",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-99e1dbdd-70ee-42cf-8211-ba9053dd39e6",
+   "ref": {
+    "asset": "99e1dbdd-70ee-42cf-8211-ba9053dd39e6",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Speaker Stack",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c1125963-b75e-4153-b914-b3f2dfab44ac",
+   "ref": {
+    "asset": "c1125963-b75e-4153-b914-b3f2dfab44ac",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Twin Motorboat",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ea216eb5-4bc1-44d2-bee5-c8c468e42dcb",
+   "ref": {
+    "asset": "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Water Jet",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
+   "ref": {
+    "asset": "2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Dock Banded Freight",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-15f691fa-e8d5-48f9-953a-5b0d18a58139",
+   "ref": {
+    "asset": "15f691fa-e8d5-48f9-953a-5b0d18a58139",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Dock Cargo Forklift",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-55a359ce-2787-454d-9920-e226fda020d7",
+   "ref": {
+    "asset": "55a359ce-2787-454d-9920-e226fda020d7",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Port Mast Light",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fb9d5c4e-9392-4110-a471-9acd8aac699d",
+   "ref": {
+    "asset": "fb9d5c4e-9392-4110-a471-9acd8aac699d",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Bunting",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3714710252600297,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-066ef299-0702-49f2-a8c5-35d0c25670e7",
+   "ref": {
+    "asset": "066ef299-0702-49f2-a8c5-35d0c25670e7",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Cairo Cafe",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a36d3d9c-b129-4002-8077-3c6c0715bac1",
+   "ref": {
+    "asset": "a36d3d9c-b129-4002-8077-3c6c0715bac1",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Cairo Carpet Shop",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-256eb148-03c8-4d79-83f4-bbb9d79d8c3b",
+   "ref": {
+    "asset": "256eb148-03c8-4d79-83f4-bbb9d79d8c3b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Clay Jars",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6b348fd2-1dff-4dc4-b09c-12c2982a083f",
+   "ref": {
+    "asset": "6b348fd2-1dff-4dc4-b09c-12c2982a083f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Date Palm",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.9960159362549802,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c3db034f-47e2-4a45-bb0f-ca3aad85b6fa",
+   "ref": {
+    "asset": "c3db034f-47e2-4a45-bb0f-ca3aad85b6fa",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Cairo Desert Standard",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e2338573-617e-4430-961f-7c0944d38b9f",
+   "ref": {
+    "asset": "e2338573-617e-4430-961f-7c0944d38b9f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Dromedary",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-61ba39a7-3430-4731-82b1-f6889d6e67e7",
+   "ref": {
+    "asset": "61ba39a7-3430-4731-82b1-f6889d6e67e7",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Lantern",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-983e1530-1f81-4fd6-be6e-cfc22c02399b",
+   "ref": {
+    "asset": "983e1530-1f81-4fd6-be6e-cfc22c02399b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Palm Planter",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2b6666f0-cb33-4b5f-a45c-380dfa2ab398",
+   "ref": {
+    "asset": "2b6666f0-cb33-4b5f-a45c-380dfa2ab398",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Pigeon",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-78ba5e08-dd71-4439-8bfa-5bd7807fb8be",
+   "ref": {
+    "asset": "78ba5e08-dd71-4439-8bfa-5bd7807fb8be",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Rope Barrier",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-33b683d5-8164-407c-99bc-3d9cdd10b2da",
+   "ref": {
+    "asset": "33b683d5-8164-407c-99bc-3d9cdd10b2da",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Spectator",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b4845e4a-1ade-4623-9c2d-f305a45590fb",
+   "ref": {
+    "asset": "b4845e4a-1ade-4623-9c2d-f305a45590fb",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Cairo Spice Stall",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-96ea2f5d-5e71-4599-aeb3-da611ed82d9f",
+   "ref": {
+    "asset": "96ea2f5d-5e71-4599-aeb3-da611ed82d9f",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Cairo Sunrise Balloon",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.3838771593090211,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bf3be074-5156-447a-b607-98fd3df0f080",
+   "ref": {
+    "asset": "bf3be074-5156-447a-b607-98fd3df0f080",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Taxi",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-383700d4-1356-4249-937b-4d25fa982a1c",
+   "ref": {
+    "asset": "383700d4-1356-4249-937b-4d25fa982a1c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Vendor",
+   "position": [
+    -30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6397387a-8162-48a8-83f6-f4ad412ad99f",
+   "ref": {
+    "asset": "6397387a-8162-48a8-83f6-f4ad412ad99f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Visitors",
+   "position": [
+    -18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6b6f735b-9e5f-4db3-bc15-34c516075007",
+   "ref": {
+    "asset": "6b6f735b-9e5f-4db3-bc15-34c516075007",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Clara Regatta Buoy",
+   "position": [
+    -6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9187ce23-c43d-45ef-b6ca-3480692aad9f",
+   "ref": {
+    "asset": "9187ce23-c43d-45ef-b6ca-3480692aad9f",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Creek Courtyard Villa",
+   "position": [
+    6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.38461538461538464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a1442754-eb0f-461c-96f8-51e8035ac22f",
+   "ref": {
+    "asset": "a1442754-eb0f-461c-96f8-51e8035ac22f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Creek Island Platform",
+   "position": [
+    18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.4899559039686428,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-52f08b0e-77a0-4470-88fc-02f6ed383e4b",
+   "ref": {
+    "asset": "52f08b0e-77a0-4470-88fc-02f6ed383e4b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dubai Arrivals Concourse",
+   "position": [
+    30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.3448275862068966,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-af298628-2d6e-4e2e-930a-5c6d5aaa7c05",
+   "ref": {
+    "asset": "af298628-2d6e-4e2e-930a-5c6d5aaa7c05",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dubai Avenue Palm",
+   "position": [
+    42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-29b73b95-36a7-4723-a30d-26d208256985",
+   "ref": {
+    "asset": "29b73b95-36a7-4723-a30d-26d208256985",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dubai Boarding Bridge",
+   "position": [
+    54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6e2312ea-d9d4-47b7-9657-d19bc876bafc",
+   "ref": {
+    "asset": "6e2312ea-d9d4-47b7-9657-d19bc876bafc",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dubai Boulevard Shade",
+   "position": [
+    -54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-70eb06ea-4dfa-4662-a2aa-69fe83af03dd",
+   "ref": {
+    "asset": "70eb06ea-4dfa-4662-a2aa-69fe83af03dd",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dubai Broadcast Spire",
+   "position": [
+    -42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.1513317191283293,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1e14ca76-2641-453b-a2a4-f75c1414f3ee",
+   "ref": {
+    "asset": "1e14ca76-2641-453b-a2a4-f75c1414f3ee",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Dubai Case",
+   "position": [
+    -30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c93e78e8-6e58-4c56-8b10-462c0c15e21a",
+   "ref": {
+    "asset": "c93e78e8-6e58-4c56-8b10-462c0c15e21a",
+    "mode": "pinned",
+    "revision": 7
+   },
+   "name": "Dubai Creek Ferry",
+   "position": [
+    -18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4447a18a-8428-4357-a215-e9945fb13022",
+   "ref": {
+    "asset": "4447a18a-8428-4357-a215-e9945fb13022",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dubai Frame",
+   "position": [
+    -6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.0926526452330214,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3c2d74f5-d4bb-4b4d-9dbb-6f49e984794e",
+   "ref": {
+    "asset": "3c2d74f5-d4bb-4b4d-9dbb-6f49e984794e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dubai Museum of the Future",
+   "position": [
+    6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.08928571428571429,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-434c415e-4ced-4782-bb7e-383e1d65199c",
+   "ref": {
+    "asset": "434c415e-4ced-4782-bb7e-383e1d65199c",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Dubai Office Crown",
+   "position": [
+    18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.1343544269783689,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ccdbc1d0-6355-4540-a598-1cd8811b09d1",
+   "ref": {
+    "asset": "ccdbc1d0-6355-4540-a598-1cd8811b09d1",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Dubai Palm Jumeirah",
+   "position": [
+    30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.04219409282700422,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7ea1e920-7bf8-47db-abec-adc7a6b819c1",
+   "ref": {
+    "asset": "7ea1e920-7bf8-47db-abec-adc7a6b819c1",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dubai Passenger Jet",
+   "position": [
+    42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f1a30ef9-cd5a-4af1-b582-b18a4ba56b2e",
+   "ref": {
+    "asset": "f1a30ef9-cd5a-4af1-b582-b18a4ba56b2e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dubai Runway Bent",
+   "position": [
+    54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.12708095056551022,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4b404283-4bff-46cd-89fd-0f879da72322",
+   "ref": {
+    "asset": "4b404283-4bff-46cd-89fd-0f879da72322",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Dubai Sail Resort",
+   "position": [
+    -54,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.17412502176562772,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-de6f3c96-3972-4e3c-b91d-e3b0dafce81b",
+   "ref": {
+    "asset": "de6f3c96-3972-4e3c-b91d-e3b0dafce81b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dubai Sky Lobby",
+   "position": [
+    -42,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.308641975308642,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9581dde3-5076-4c33-8d10-21686e371a4c",
+   "ref": {
+    "asset": "9581dde3-5076-4c33-8d10-21686e371a4c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dubai Spiral Pinnacle",
+   "position": [
+    -30,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.09286775631500742,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2158d107-fe2c-4cd4-81ae-cce4144f0cac",
+   "ref": {
+    "asset": "2158d107-fe2c-4cd4-81ae-cce4144f0cac",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dune Souk Canvas Roof",
+   "position": [
+    -18,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8ec415ed-30ea-448b-b01c-55ca527b13ba",
+   "ref": {
+    "asset": "8ec415ed-30ea-448b-b01c-55ca527b13ba",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Dune Souk Spice Counter",
+   "position": [
+    -6,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-37f6a9e7-4aab-4091-8f8b-f1bba5fd2e2a",
+   "ref": {
+    "asset": "37f6a9e7-4aab-4091-8f8b-f1bba5fd2e2a",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Harbour Gull",
+   "position": [
+    6,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-64f52bfe-09fc-4ede-8185-b26c5bcb67a5",
+   "ref": {
+    "asset": "64f52bfe-09fc-4ede-8185-b26c5bcb67a5",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Leipzig Boulevard Compact",
+   "position": [
+    18,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4a2cec22-cd30-4d3e-8074-568cb93f44e1",
+   "ref": {
+    "asset": "4a2cec22-cd30-4d3e-8074-568cb93f44e1",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Leipzig Traffic Cone",
+   "position": [
+    30,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-faac9b36-d0c9-40d5-acf8-19fb54f368fb",
+   "ref": {
+    "asset": "faac9b36-d0c9-40d5-acf8-19fb54f368fb",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Messe Cheering Visitor",
+   "position": [
+    42,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7e01d9b1-cf7c-43b5-87cd-9216f93e23ce",
+   "ref": {
+    "asset": "7e01d9b1-cf7c-43b5-87cd-9216f93e23ce",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Bus Passenger",
+   "position": [
+    54,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-71a8b922-33eb-42f0-853a-973f062a1974",
+   "ref": {
+    "asset": "71a8b922-33eb-42f0-853a-973f062a1974",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Rio Flower Bed",
+   "position": [
+    -54,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e41b94f0-2ce3-4325-8015-3a781d64c895",
+   "ref": {
+    "asset": "e41b94f0-2ce3-4325-8015-3a781d64c895",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Rio Fruit Crate",
+   "position": [
+    -42,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ae7ce9b1-6f5d-4885-839e-2b66a57aea4e",
+   "ref": {
+    "asset": "ae7ce9b1-6f5d-4885-839e-2b66a57aea4e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Juice Kiosk",
+   "position": [
+    -30,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dc34905f-60a7-4d95-b877-1b790a64515b",
+   "ref": {
+    "asset": "dc34905f-60a7-4d95-b877-1b790a64515b",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Rio Promenade Bench",
+   "position": [
+    -18,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ead12e4d-fe16-496b-b393-f1fde9b7f5a9",
+   "ref": {
+    "asset": "ead12e4d-fe16-496b-b393-f1fde9b7f5a9",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Promenade Blossom Tree",
+   "position": [
+    -6,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-21aa8fed-9ed6-4511-bdec-a7dbd5d5583d",
+   "ref": {
+    "asset": "21aa8fed-9ed6-4511-bdec-a7dbd5d5583d",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Rio Shrub Pot",
+   "position": [
+    6,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7284dd6e-7809-44f5-8887-15ae40f6bb80",
+   "ref": {
+    "asset": "7284dd6e-7809-44f5-8887-15ae40f6bb80",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Taxi",
+   "position": [
+    18,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2e924560-ef2b-46da-96c6-bf13cc660a3a",
+   "ref": {
+    "asset": "2e924560-ef2b-46da-96c6-bf13cc660a3a",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Rio Taxi Bay",
+   "position": [
+    30,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7c2e5da8-7074-4bd7-bfc9-f3511b3dc469",
+   "ref": {
+    "asset": "7c2e5da8-7074-4bd7-bfc9-f3511b3dc469",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Ticket Queue",
+   "position": [
+    42,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6a6adeaa-098e-4c32-9d90-44db608dc3f7",
+   "ref": {
+    "asset": "6a6adeaa-098e-4c32-9d90-44db608dc3f7",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sky Lobby Approach Deck",
+   "position": [
+    54,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.36913990402362495,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c1208e3f-0af3-4c58-b45d-0e40d1cb4d75",
+   "ref": {
+    "asset": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Sole Produce Cart",
+   "position": [
+    -54,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2fe22fdf-b645-4512-8cb7-0d39be8eba21",
+   "ref": {
+    "asset": "2fe22fdf-b645-4512-8cb7-0d39be8eba21",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Scooter Courier",
+   "position": [
+    -42,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37",
+   "ref": {
+    "asset": "1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Taxi Sedan",
+   "position": [
+    -30,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

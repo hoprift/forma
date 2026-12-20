@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-vegas",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 37,
+      "world": 0,
+      "props": 37,
+      "triangles": 75788,
+      "materials": 37,
+      "instances": 37,
+      "textures": 0,
+      "gpuMB": 6.9
+    },
+    "measured": {
+      "drawCalls": 37,
+      "triangles": 75788,
+      "materials": 37,
+      "instances": 37,
+      "textures": 0,
+      "gpuMB": 7.8
+    },
+    "budget": [
+      "37/400",
+      "75788/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Emerald Gaming Table@6",
+        1,
+        4564,
+        1
+      ],
+      [
+        "prop",
+        "Vegas Chip Stack@7",
+        1,
+        3348,
+        1
+      ],
+      [
+        "prop",
+        "Strip Valet Canopy@5",
+        1,
+        3144,
+        1
+      ],
+      [
+        "prop",
+        "Strip Taxi Sedan@5",
+        1,
+        2956,
+        1
+      ],
+      [
+        "prop",
+        "Strip Valet Fascia@5",
+        1,
+        2884,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 32,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-vegas",
+    "world": "apex-props-vegas",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37",
+          "model-4fa80bc5-f9db-43ee-8d80-6c358b43b90f",
+          "model-36e1a977-56f6-4c33-a641-f1e00167c09e",
+          "model-085e3acd-cf61-4eb1-b374-087f477ee6e1",
+          "model-121a6b4f-0641-4b27-96c6-07b2e0b91b77",
+          "model-5c11679a-2ba0-4738-a507-82221cecbf13",
+          "+31"
+        ]
+      }
+    },
+    "assets": [
+      "1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37: 4 → 5",
+      "4fa80bc5-f9db-43ee-8d80-6c358b43b90f: 3 → 4",
+      "36e1a977-56f6-4c33-a641-f1e00167c09e: 5 → 6",
+      "085e3acd-cf61-4eb1-b374-087f477ee6e1: 5 → 6",
+      "121a6b4f-0641-4b27-96c6-07b2e0b91b77: 5 → 6",
+      "5c11679a-2ba0-4738-a507-82221cecbf13: 5 → 6",
+      "+31"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-vegas",
+    "world": "apex-props-vegas",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

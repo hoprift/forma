@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-dubai",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 73,
+      "world": 0,
+      "props": 73,
+      "triangles": 188648,
+      "materials": 73,
+      "instances": 73,
+      "textures": 0,
+      "gpuMB": 17.3
+    },
+    "measured": {
+      "drawCalls": 73,
+      "triangles": 188648,
+      "materials": 73,
+      "instances": 73,
+      "textures": 0,
+      "gpuMB": 19.4
+    },
+    "budget": [
+      "73/400",
+      "188648/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Cairo Carpet Shop@6",
+        1,
+        5000,
+        1
+      ],
+      [
+        "prop",
+        "Dubai Spiral Pinnacle@5",
+        1,
+        4944,
+        1
+      ],
+      [
+        "prop",
+        "Dubai Museum of the Future@5",
+        1,
+        4912,
+        1
+      ],
+      [
+        "prop",
+        "Cairo Spice Stall@6",
+        1,
+        4904,
+        1
+      ],
+      [
+        "prop",
+        "Cairo Dromedary@5",
+        1,
+        4824,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 68,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-dubai",
+    "world": "apex-props-dubai",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-536948c7-856e-41f9-b789-64f67b78bfe9",
+          "model-efab4a2d-c4cd-46b0-82cf-e90781021ce0",
+          "model-42d9becf-8c8d-4b82-a265-1e2f339cbe68",
+          "model-1658aeda-3822-46a1-99e6-a1e388b2a4c7",
+          "model-a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e",
+          "model-c21cd7d7-6266-402a-aedf-6e170df50012",
+          "+67"
+        ]
+      }
+    },
+    "assets": [
+      "536948c7-856e-41f9-b789-64f67b78bfe9: 5 → 6",
+      "efab4a2d-c4cd-46b0-82cf-e90781021ce0: 3 → 4",
+      "42d9becf-8c8d-4b82-a265-1e2f339cbe68: 3 → 4",
+      "1658aeda-3822-46a1-99e6-a1e388b2a4c7: 5 → 6",
+      "a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e: 4 → 5",
+      "c21cd7d7-6266-402a-aedf-6e170df50012: 4 → 5",
+      "+67"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-dubai",
+    "world": "apex-props-dubai",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

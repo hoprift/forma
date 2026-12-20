@@ -1,0 +1,740 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-vegas",
+ "name": "Apex Rush / vegas / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37",
+   "ref": {
+    "asset": "1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Taxi Sedan",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4fa80bc5-f9db-43ee-8d80-6c358b43b90f",
+   "ref": {
+    "asset": "4fa80bc5-f9db-43ee-8d80-6c358b43b90f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Brass Lounge Table",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-36e1a977-56f6-4c33-a641-f1e00167c09e",
+   "ref": {
+    "asset": "36e1a977-56f6-4c33-a641-f1e00167c09e",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Casino Velvet Stool",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-085e3acd-cf61-4eb1-b374-087f477ee6e1",
+   "ref": {
+    "asset": "085e3acd-cf61-4eb1-b374-087f477ee6e1",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Drive In Roof Sign",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.5743825387708213,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-121a6b4f-0641-4b27-96c6-07b2e0b91b77",
+   "ref": {
+    "asset": "121a6b4f-0641-4b27-96c6-07b2e0b91b77",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Emerald Gaming Table",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5c11679a-2ba0-4738-a507-82221cecbf13",
+   "ref": {
+    "asset": "5c11679a-2ba0-4738-a507-82221cecbf13",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Grand Hotel Pendant",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4cb6dc51-dec5-43cb-87d1-3f2164652386",
+   "ref": {
+    "asset": "4cb6dc51-dec5-43cb-87d1-3f2164652386",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Hotel Lounge Sofa",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-79014d31-a8dd-4438-bb0e-d4d66ee28cca",
+   "ref": {
+    "asset": "79014d31-a8dd-4438-bb0e-d4d66ee28cca",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Neon Supper Counter",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-79dd1810-7855-48d8-afce-57f8e21b25af",
+   "ref": {
+    "asset": "79dd1810-7855-48d8-afce-57f8e21b25af",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Amphitheatre",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.7032348804500703,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c6010c96-cb6f-4420-a7f0-4364cbfa6863",
+   "ref": {
+    "asset": "c6010c96-cb6f-4420-a7f0-4364cbfa6863",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Casino Ceiling",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.2002803925495694,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-761f060b-287f-4f85-8af0-c79793be4346",
+   "ref": {
+    "asset": "761f060b-287f-4f85-8af0-c79793be4346",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Strip Casino Column",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.8333333333333334,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bcd7395a-c5e7-4795-b806-f84230eb15e0",
+   "ref": {
+    "asset": "bcd7395a-c5e7-4795-b806-f84230eb15e0",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Check In Desk",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3265ac70-89f0-4ff2-8e7a-8bb93bfd890e",
+   "ref": {
+    "asset": "3265ac70-89f0-4ff2-8e7a-8bb93bfd890e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Strip Cinema Parking Pad",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.36656891495601174,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-92928d44-13ac-478c-864f-63edcff5e821",
+   "ref": {
+    "asset": "92928d44-13ac-478c-864f-63edcff5e821",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Fan Palm",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e766fa88-bbed-4f81-8df4-4bbeb7ca4776",
+   "ref": {
+    "asset": "e766fa88-bbed-4f81-8df4-4bbeb7ca4776",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Strip Food Market Canopy",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3803727653100038,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b948e2d3-0712-4233-a6ce-205a415d5c4b",
+   "ref": {
+    "asset": "b948e2d3-0712-4233-a6ce-205a415d5c4b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Fountain Terrace",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5773672055427251,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bccf5fd5-405f-4f88-98a2-8234d4ef06ab",
+   "ref": {
+    "asset": "bccf5fd5-405f-4f88-98a2-8234d4ef06ab",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Strip Gaming Arcade",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6622516556291391,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-34e97a05-aea0-44bf-afce-80276f046451",
+   "ref": {
+    "asset": "34e97a05-aea0-44bf-afce-80276f046451",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Grand Hotel Arcade",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.224618149146451,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0cb42462-ee26-47ac-8bce-21bf1fea2fc6",
+   "ref": {
+    "asset": "0cb42462-ee26-47ac-8bce-21bf1fea2fc6",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Jackpot Portal",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3333333333333333,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9295490e-b783-4c00-a20c-a9eaa9dafa75",
+   "ref": {
+    "asset": "9295490e-b783-4c00-a20c-a9eaa9dafa75",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Strip Monorail Coach",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6150061500615005,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-28fb0359-0181-4dc1-bc70-50f22ba70e0e",
+   "ref": {
+    "asset": "28fb0359-0181-4dc1-bc70-50f22ba70e0e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Monorail Deck",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f9ddbf93-68b5-4318-b2be-e7c291464e46",
+   "ref": {
+    "asset": "f9ddbf93-68b5-4318-b2be-e7c291464e46",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Monorail Pier",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.2857142857142857,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-be582a39-9d1c-4907-8e98-512fe7ae68ac",
+   "ref": {
+    "asset": "be582a39-9d1c-4907-8e98-512fe7ae68ac",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Strip Monorail Station",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.14291839359725597,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-34fdbcb1-1949-4ab3-b1ca-e2c25b91eac2",
+   "ref": {
+    "asset": "34fdbcb1-1949-4ab3-b1ca-e2c25b91eac2",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Night Market Sign",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.6045949214026602,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a4b3f39b-bcf0-4c29-a34c-213410ef67ba",
+   "ref": {
+    "asset": "a4b3f39b-bcf0-4c29-a34c-213410ef67ba",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Strip Parking Stack",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5249343832020997,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ca163d07-b448-4835-b7e6-7a6ed8922d5a",
+   "ref": {
+    "asset": "ca163d07-b448-4835-b7e6-7a6ed8922d5a",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Strip Pyramid Hotel",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.1348435814455232,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2d43cb04-de33-4d17-b06f-ff766c26630a",
+   "ref": {
+    "asset": "2d43cb04-de33-4d17-b06f-ff766c26630a",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Rose Needle Hotel",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.11627906976744186,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-25faf544-f2a3-4998-8f8a-b6b534aecaad",
+   "ref": {
+    "asset": "25faf544-f2a3-4998-8f8a-b6b534aecaad",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Show Guest",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a6545a80-c1d0-4205-aeb8-09d787fa1485",
+   "ref": {
+    "asset": "a6545a80-c1d0-4205-aeb8-09d787fa1485",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Sunset Cinema",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.38461538461538464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1582e377-0810-4b41-b278-9c161b66639c",
+   "ref": {
+    "asset": "1582e377-0810-4b41-b278-9c161b66639c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Sunset Sphere",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.09966115208291808,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-95674b9c-9648-4703-a33d-58964c03f7a5",
+   "ref": {
+    "asset": "95674b9c-9648-4703-a33d-58964c03f7a5",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Strip Taxi Beacon",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-113febfc-11fc-4e0b-8ee7-b3fba3112464",
+   "ref": {
+    "asset": "113febfc-11fc-4e0b-8ee7-b3fba3112464",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Strip Triple Seven",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4593df01-c969-42e7-9287-f9172d22b9a8",
+   "ref": {
+    "asset": "4593df01-c969-42e7-9287-f9172d22b9a8",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Valet Canopy",
+   "position": [
+    -30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.7077140835102618,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-536d0a9f-3372-49e7-b5af-dc4ebbc88c4f",
+   "ref": {
+    "asset": "536d0a9f-3372-49e7-b5af-dc4ebbc88c4f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Valet Coupe",
+   "position": [
+    -18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f339c640-e7c0-48c5-8b34-aae6de01bbf3",
+   "ref": {
+    "asset": "f339c640-e7c0-48c5-8b34-aae6de01bbf3",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Valet Fascia",
+   "position": [
+    -6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.8333333333333334,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e6859be5-7272-49c1-92b8-96372616faa5",
+   "ref": {
+    "asset": "e6859be5-7272-49c1-92b8-96372616faa5",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Strip Violet Rotunda",
+   "position": [
+    6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.21308331557639038,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d59a7a40-acb4-4e29-92dc-268625514857",
+   "ref": {
+    "asset": "d59a7a40-acb4-4e29-92dc-268625514857",
+    "mode": "pinned",
+    "revision": 7
+   },
+   "name": "Vegas Chip Stack",
+   "position": [
+    18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

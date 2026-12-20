@@ -1,0 +1,434 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-lava",
+ "name": "Apex Rush / lava / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-69556560-0e89-493e-9cbc-81fe7c029b5d",
+   "ref": {
+    "asset": "69556560-0e89-493e-9cbc-81fe7c029b5d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Basalt Chimneys",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e7eedce1-902f-403d-b767-f3ac91870c41",
+   "ref": {
+    "asset": "e7eedce1-902f-403d-b767-f3ac91870c41",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Cave Light Rib",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.45620437956204374,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-98725606-c744-4b00-be89-8c2c5929153f",
+   "ref": {
+    "asset": "98725606-c744-4b00-be89-8c2c5929153f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Drop Piston",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-447031fa-cd2b-40e2-81b9-b4ea25f06513",
+   "ref": {
+    "asset": "447031fa-cd2b-40e2-81b9-b4ea25f06513",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Ember Monolith",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.4793863854266539,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-689576dc-05be-42e2-851d-cb7ce4e2d643",
+   "ref": {
+    "asset": "689576dc-05be-42e2-851d-cb7ce4e2d643",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Caldera Ember Rock",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cb446e3c-9c70-4266-b017-c53fea58596e",
+   "ref": {
+    "asset": "cb446e3c-9c70-4266-b017-c53fea58596e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Fracture Screen",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-df1d513c-301e-44d3-bd06-b4ac99e0ba16",
+   "ref": {
+    "asset": "df1d513c-301e-44d3-bd06-b4ac99e0ba16",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Junction Elbow",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5bdca0b5-1ed7-40ec-8d53-ea084c6578f9",
+   "ref": {
+    "asset": "5bdca0b5-1ed7-40ec-8d53-ea084c6578f9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Lava Vent",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-09bdf2cd-c55e-4b4b-9ad6-b9137b342516",
+   "ref": {
+    "asset": "09bdf2cd-c55e-4b4b-9ad6-b9137b342516",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Pipe Saddle",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.9433962264150944,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-84723d8b-e612-4a83-a882-5e5cd1b7904a",
+   "ref": {
+    "asset": "84723d8b-e612-4a83-a882-5e5cd1b7904a",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Caldera Rift Edge",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ea337600-968d-4879-bcb5-7f4115e0f1ff",
+   "ref": {
+    "asset": "ea337600-968d-4879-bcb5-7f4115e0f1ff",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Service Viaduct",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.7446016381236039,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ad08c949-7fdb-4cb0-97b7-7c76746dff52",
+   "ref": {
+    "asset": "ad08c949-7fdb-4cb0-97b7-7c76746dff52",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Caldera Summit Volcano",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.14513788098693758,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ade450f4-619b-424b-9dc0-e24bc4b108b6",
+   "ref": {
+    "asset": "ade450f4-619b-424b-9dc0-e24bc4b108b6",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Caldera Turbine Hall",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.20635575732562939,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0be49a17-eccb-4bf1-ad3f-d0f0bfb40df2",
+   "ref": {
+    "asset": "0be49a17-eccb-4bf1-ad3f-d0f0bfb40df2",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Geothermal Condenser",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a594c0c3-8768-4a68-8c3c-c0ac47f7440d",
+   "ref": {
+    "asset": "a594c0c3-8768-4a68-8c3c-c0ac47f7440d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Geothermal Surge Tank",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cd8b1c8b-d75c-49e4-8e36-fbf3b196baa8",
+   "ref": {
+    "asset": "cd8b1c8b-d75c-49e4-8e36-fbf3b196baa8",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Geothermal Twin Pipe",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c8bf6b62-47a8-410b-aaf4-051a178f8b65",
+   "ref": {
+    "asset": "c8bf6b62-47a8-410b-aaf4-051a178f8b65",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Lava Ore Crate",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4bdd9bd7-dda9-42be-b228-5fb256fc060e",
+   "ref": {
+    "asset": "4bdd9bd7-dda9-42be-b228-5fb256fc060e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Smelter Chimney",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-763e3063-f050-4dab-9e43-fdcebb209276",
+   "ref": {
+    "asset": "763e3063-f050-4dab-9e43-fdcebb209276",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Smelter Return Pipe",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-99f86ffa-516d-4fa9-ab37-8cdf37731c80",
+   "ref": {
+    "asset": "99f86ffa-516d-4fa9-ab37-8cdf37731c80",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Smelter Thermal Stanchion",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

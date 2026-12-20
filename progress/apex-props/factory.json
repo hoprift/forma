@@ -1,0 +1,3536 @@
+[
+  {
+    "id": "5db2295e-7cd3-43a3-bc79-201397efac9d",
+    "revision": 3,
+    "name": "Assembly Line Coupe",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 3152,
+      "size": [
+        2.23,
+        1.43,
+        4.17
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.009682117961347103,
+        -0.027750015258789062
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3792,
+        "size": [
+          2.23,
+          1.45,
+          4.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 854,
+        "size": [
+          2.23,
+          1.43,
+          4.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 594,
+        "size": [
+          2.23,
+          1.43,
+          4.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.02,
+      0
+    ],
+    "done": [
+      [
+        40,
+        "Rear spoiler",
+        "beam"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        35,
+        "Splitter",
+        "beam"
+      ],
+      [
+        34,
+        "Lower intake",
+        "beam"
+      ],
+      [
+        38,
+        "Sill",
+        "moulding"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "5929a1b7-f6e1-40b7-ae15-036c4678cb26",
+    "revision": 4,
+    "name": "Carrier Line Viaduct Pier",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 648,
+      "size": [
+        7.71,
+        12.62,
+        5.02
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.8610228852699038e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 896,
+        "size": [
+          7.71,
+          12.62,
+          5.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          7.71,
+          12.62,
+          5.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          7.71,
+          12.62,
+          5.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Binding",
+        "column"
+      ],
+      [
+        11,
+        "Binding",
+        "column"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        9,
+        "Binding",
+        "body"
+      ],
+      [
+        7,
+        "Wrap",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "8e782b99-3368-4bbb-949a-7338776c8140",
+    "revision": 5,
+    "name": "Factory Assembly Hall Bay",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1236,
+      "size": [
+        48.18,
+        28.83,
+        11.02
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.3113021779531664e-8,
+        -0.061424970626831055
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1700,
+        "size": [
+          48.18,
+          28.83,
+          11.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          48,
+          28,
+          10
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          48,
+          28,
+          10
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        39,
+        "Cover",
+        "column"
+      ],
+      [
+        1,
+        "glass",
+        "glass"
+      ],
+      [
+        11,
+        "glass",
+        "glass"
+      ],
+      [
+        20,
+        "beam",
+        "beam"
+      ],
+      [
+        37,
+        "Service gantry",
+        "beam"
+      ],
+      [
+        2,
+        "glass",
+        "glass"
+      ],
+      [
+        12,
+        "glass",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "04e43447-ef37-4228-bbe3-8bb1fd7745ca",
+    "revision": 4,
+    "name": "Factory Auto Carrier",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1984,
+      "size": [
+        7.22,
+        7.67,
+        15.37
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0298547875136137,
+        -0.3300001621246338
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2112,
+        "size": [
+          7.22,
+          7.67,
+          15.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 752,
+        "size": [
+          7.22,
+          7.67,
+          15.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 752,
+        "size": [
+          7.22,
+          7.67,
+          15.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        23,
+        "panel",
+        "panel"
+      ],
+      [
+        26,
+        "Apron",
+        "beam"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "8afaf13d-3a2e-449b-8fd9-6a109066e8de",
+    "revision": 3,
+    "name": "Factory Carrier Track",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 644,
+      "size": [
+        8.73,
+        2.47,
+        18.18
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.27630138397216797,
+        -2.38418573772492e-9,
+        -0.07540750503540039
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1036,
+        "size": [
+          8.73,
+          2.47,
+          18.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 226,
+        "size": [
+          8.34,
+          2.47,
+          18.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          8.15,
+          2.47,
+          18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "Edge binding",
+        "beam"
+      ],
+      [
+        13,
+        "Edge binding",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "02546bbf-9ee7-4aa1-97ff-a14da2e03e89",
+    "revision": 4,
+    "name": "Factory Catenary Mast",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1080,
+      "size": [
+        7.13,
+        16.16,
+        1.23
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -2.935000002384186,
+        1.668930060816365e-8,
+        -0.02520015835762024
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1256,
+        "size": [
+          7.13,
+          16.16,
+          1.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 176,
+        "size": [
+          7.13,
+          16.07,
+          1.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          7.13,
+          16.07,
+          1.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        10,
+        "Joint",
+        "column"
+      ],
+      [
+        22,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        23,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "6078f14f-567e-408c-b6af-821510e0d030",
+    "revision": 4,
+    "name": "Factory Freight Terminal",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2260,
+      "size": [
+        33,
+        15.78,
+        57.18
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.5900001525878906
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2644,
+        "size": [
+          33,
+          15.78,
+          57.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 486,
+        "size": [
+          33,
+          15.78,
+          57.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 198,
+        "size": [
+          33,
+          15.78,
+          57.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ],
+      [
+        9,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "77ebd0ec-b5bb-4558-9b19-2e5ddadfbfb9",
+    "revision": 3,
+    "name": "Factory Inspection Hoop",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 888,
+      "size": [
+        16.58,
+        9.93,
+        2.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.13805001974105835
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1288,
+        "size": [
+          16.58,
+          9.93,
+          2.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 253,
+        "size": [
+          16.58,
+          9.93,
+          2.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          16.58,
+          9.93,
+          2.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "Lens",
+        "glass"
+      ],
+      [
+        10,
+        "Band",
+        "moulding"
+      ],
+      [
+        11,
+        "Band",
+        "moulding"
+      ],
+      [
+        13,
+        "Socket",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "a2387e72-47fb-4b52-9a55-0aff001de847",
+    "revision": 4,
+    "name": "Factory Lift Truck",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2972,
+      "size": [
+        1.74,
+        2.39,
+        3.82
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.011822289787232876,
+        -0.7055000066757202
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3204,
+        "size": [
+          1.74,
+          2.39,
+          3.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 418,
+        "size": [
+          1.65,
+          2.39,
+          3.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 316,
+        "size": [
+          1.65,
+          2.39,
+          3.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        39,
+        "Sun shade",
+        "moulding"
+      ],
+      [
+        13,
+        "glass",
+        "glass"
+      ],
+      [
+        10,
+        "body",
+        "body"
+      ],
+      [
+        36,
+        "Mudguard",
+        "beam"
+      ],
+      [
+        37,
+        "Reflective band",
+        "beam"
+      ],
+      [
+        18,
+        "beam",
+        "beam"
+      ],
+      [
+        24,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "6849f418-309c-42ed-bc5b-d4e6d8f5942a",
+    "revision": 3,
+    "name": "Factory Machine Room",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 932,
+      "size": [
+        19.17,
+        15.9,
+        20.76
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.29250001907348633
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1100,
+        "size": [
+          19.17,
+          15.9,
+          20.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 278,
+        "size": [
+          19.17,
+          15.9,
+          20.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 152,
+        "size": [
+          19.17,
+          15.9,
+          20.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        14,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "8f0ee883-77f5-4ff2-ab88-fea0ee0e8069",
+    "revision": 5,
+    "name": "Factory Outbound Lift Hall",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2748,
+      "size": [
+        21,
+        17.06,
+        51.23
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2972,
+        "size": [
+          21,
+          17.06,
+          51.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 138,
+        "size": [
+          21,
+          16.5,
+          50
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          21,
+          16.5,
+          50
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "glass",
+        "glass"
+      ],
+      [
+        11,
+        "glass",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "f4975e61-dafd-4383-8a1f-9788cad4e9b4",
+    "revision": 4,
+    "name": "Factory Paint Curtain Gate",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1392,
+      "size": [
+        26.49,
+        10.53,
+        7.28
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.13928735256195068
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1608,
+        "size": [
+          26.49,
+          10.53,
+          7.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 188,
+        "size": [
+          26,
+          10.5,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 188,
+        "size": [
+          26,
+          10.5,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "Front lip",
+        "beam"
+      ],
+      [
+        17,
+        "Bright inlay",
+        "beam"
+      ],
+      [
+        12,
+        "Front lip",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "6636b8c3-9575-490a-9e2f-24622df31ae8",
+    "revision": 4,
+    "name": "Factory Paint Tin",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1568,
+      "size": [
+        1.17,
+        1.15,
+        1.15
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.030499998480081558,
+        -0.020999997854232788
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2320,
+        "size": [
+          1.17,
+          1.15,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 495,
+        "size": [
+          1.16,
+          1.15,
+          1.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 491,
+        "size": [
+          1.16,
+          1.15,
+          1.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        18,
+        "Turned collar",
+        "round"
+      ],
+      [
+        19,
+        "Turned collar",
+        "round"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "841145fd-c406-44c6-aa17-8a181a3edbf7",
+    "revision": 3,
+    "name": "Factory Powder Silo",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1636,
+      "size": [
+        22.43,
+        27.05,
+        23.31
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1868,
+        "size": [
+          22.43,
+          27.05,
+          23.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 568,
+        "size": [
+          22.43,
+          27.05,
+          23.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 230,
+        "size": [
+          22.3,
+          26.7,
+          23.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "Turned collar",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "585fbe40-3588-4fde-b6d0-130a7b36de9f",
+    "revision": 4,
+    "name": "Factory Press Gallery",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 484,
+      "size": [
+        29,
+        15.6,
+        6.8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.288818308215923e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 780,
+        "size": [
+          29,
+          15.6,
+          6.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          29,
+          15.6,
+          6.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 76,
+        "size": [
+          29,
+          15.6,
+          6.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "glass",
+        "glass"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "glass",
+        "glass"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "Window rail",
+        "glass"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "3aa1bd3d-9181-4248-859c-c89b6ceda9bd",
+    "revision": 3,
+    "name": "Factory Roller Belt",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 3348,
+      "size": [
+        1.4,
+        0.84,
+        2.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -8.940696516468449e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3532,
+        "size": [
+          1.4,
+          0.84,
+          2.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 346,
+        "size": [
+          1.35,
+          0.84,
+          2.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          1.34,
+          0.84,
+          2.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        17,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        9,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "8f99e126-235e-4ff1-8f1a-406188c6fc6f",
+    "revision": 4,
+    "name": "Factory Sawtooth Works",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3376,
+      "size": [
+        59.59,
+        21.24,
+        61.51
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.019999999552965164,
+        -0.33749961853027344
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3456,
+        "size": [
+          59.59,
+          21.24,
+          61.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1122,
+        "size": [
+          59.59,
+          21.3,
+          61.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 456,
+        "size": [
+          59.59,
+          21.3,
+          61.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        39,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ],
+      [
+        13,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "ba3504ba-3d4d-4246-ad10-e9152065aa94",
+    "revision": 3,
+    "name": "Factory Siding Gantry",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 880,
+      "size": [
+        31,
+        12.8,
+        2.62
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.07555001974105835
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1312,
+        "size": [
+          31,
+          12.8,
+          2.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 250,
+        "size": [
+          31,
+          12.8,
+          2.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 172,
+        "size": [
+          31,
+          12.8,
+          2.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        17,
+        "Lens",
+        "glass"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "Band",
+        "moulding"
+      ],
+      [
+        14,
+        "Band",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "f273e680-b4f1-418c-8ab4-4519e7d0b242",
+    "revision": 4,
+    "name": "Factory Spray Booth Wall",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 932,
+      "size": [
+        8.07,
+        11.25,
+        2.87
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.03749990463256836,
+        0.625,
+        -0.8325003981590271
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1188,
+        "size": [
+          8.07,
+          11.25,
+          2.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 170,
+        "size": [
+          8.07,
+          10,
+          2.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 170,
+        "size": [
+          8.07,
+          10,
+          2.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "glass",
+        "glass"
+      ],
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        22,
+        "Plate",
+        "panel"
+      ],
+      [
+        2,
+        "glass",
+        "glass"
+      ],
+      [
+        12,
+        "Window rail",
+        "glass"
+      ],
+      [
+        18,
+        "Frame",
+        "beam"
+      ],
+      [
+        20,
+        "Frame",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ae8ed254-9e02-4b5a-94c9-5e84ad8d9d02",
+    "revision": 4,
+    "name": "Factory Striped Stack",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4320,
+      "size": [
+        6.66,
+        46.24,
+        7
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.0000049227905947191175,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4992,
+        "size": [
+          6.72,
+          46.24,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 564,
+        "size": [
+          6.66,
+          46.24,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 564,
+        "size": [
+          6.66,
+          46.24,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.06,
+      0,
+      0
+    ],
+    "done": [
+      [
+        19,
+        "Base",
+        "round"
+      ],
+      [
+        13,
+        "Service collar",
+        "round"
+      ],
+      [
+        21,
+        "Reflector",
+        "round"
+      ],
+      [
+        20,
+        "Maintenance deck",
+        "round"
+      ],
+      [
+        14,
+        "Service collar",
+        "round"
+      ],
+      [
+        24,
+        "Reflector",
+        "round"
+      ],
+      [
+        23,
+        "Maintenance deck",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "056f1959-a9dd-476c-a818-533e1d631345",
+    "revision": 3,
+    "name": "Factory Transfer Skywalk",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1544,
+      "size": [
+        62.12,
+        15.02,
+        7.97
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.21533751487731934
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1720,
+        "size": [
+          62.12,
+          15.02,
+          7.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 660,
+        "size": [
+          62.12,
+          15.02,
+          7.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 268,
+        "size": [
+          62.12,
+          15.02,
+          7.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        11,
+        "column",
+        "column"
+      ],
+      [
+        9,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "4fbb2ba0-51a1-483a-b54f-4cacdba9703e",
+    "revision": 3,
+    "name": "Factory Vehicle Pallet",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 708,
+      "size": [
+        5,
+        1.13,
+        8.19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -5.9604645663569045e-9,
+        -0.09400010108947754
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1236,
+        "size": [
+          5,
+          1.13,
+          8.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 208,
+        "size": [
+          5,
+          1.13,
+          8.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          5,
+          1.13,
+          8.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "Lens",
+        "glass"
+      ],
+      [
+        6,
+        "Socket",
+        "body"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "Light catch",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "85bb1c69-a046-4f49-a717-413cb99a6e28",
+    "revision": 3,
+    "name": "Factory West Rail Shed",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 808,
+      "size": [
+        19.17,
+        20.66,
+        42.75
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.29250049591064453
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 928,
+        "size": [
+          19.17,
+          20.66,
+          42.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 246,
+        "size": [
+          19.17,
+          20.66,
+          42.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          19.17,
+          20.5,
+          42.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        13,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "a37bf7ef-4a14-447a-ac17-3cf61867626b",
+    "revision": 4,
+    "name": "Factory Yard Bin",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1032,
+      "size": [
+        9.46,
+        3.21,
+        12.71
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.410743770222325e-9,
+        -0.10892748832702637
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1272,
+        "size": [
+          9.46,
+          3.21,
+          12.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 348,
+        "size": [
+          9.46,
+          3.21,
+          12.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 142,
+        "size": [
+          9.46,
+          3.21,
+          12.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        23,
+        "Carved trim",
+        "column"
+      ],
+      [
+        17,
+        "X brace",
+        "beam"
+      ],
+      [
+        18,
+        "X brace",
+        "beam"
+      ],
+      [
+        20,
+        "X brace",
+        "beam"
+      ],
+      [
+        21,
+        "X brace",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "04e6a2e7-8001-44a8-8d0f-1c057b184bdf",
+    "revision": 4,
+    "name": "Factory Yard Bridge Crane",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1848,
+      "size": [
+        30,
+        16.86,
+        12
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        8.344650304081824e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2064,
+        "size": [
+          30,
+          16.86,
+          12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 316,
+        "size": [
+          30,
+          16.86,
+          12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 316,
+        "size": [
+          30,
+          16.86,
+          12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        37,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        15,
+        "beam",
+        "beam"
+      ],
+      [
+        36,
+        "Carved trim",
+        "glass"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ],
+      [
+        18,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "c97d7812-bf36-416c-832b-42b261b86518",
+    "revision": 5,
+    "name": "Lift Truck Pallet Load",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1284,
+      "size": [
+        3.91,
+        2.07,
+        3.3
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -8.344650526126429e-10,
+        -0.012910544872283936
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1468,
+        "size": [
+          3.91,
+          2.07,
+          3.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 234,
+        "size": [
+          3.91,
+          2.07,
+          3.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 148,
+        "size": [
+          3.91,
+          2.07,
+          3.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        4,
+        "glass",
+        "glass"
+      ],
+      [
+        15,
+        "Badge",
+        "panel"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "Corner plate",
+        "panel"
+      ],
+      [
+        13,
+        "Corner plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "a80dc7b3-0c10-4fea-bb57-7755eb65b361",
+    "revision": 4,
+    "name": "Optical Inspection Rail",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1356,
+      "size": [
+        2.82,
+        0.83,
+        0.73
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.07150000333786011,
+        -0.09350675344467163
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1748,
+        "size": [
+          2.82,
+          0.83,
+          0.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          2.82,
+          0.83,
+          0.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 188,
+        "size": [
+          2.82,
+          0.83,
+          0.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        17,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        18,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        19,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        24,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        21,
+        "Crown",
+        "round"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        15,
+        "Lens",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "c30c96f9-9def-4ad4-8625-117bed78be65",
+    "revision": 3,
+    "name": "Paint Cell Ceiling Rail",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 656,
+      "size": [
+        26.45,
+        1.59,
+        7.55
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.019000006839632988,
+        -0.04617500305175781
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 872,
+        "size": [
+          26.45,
+          1.59,
+          7.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          26.45,
+          1.59,
+          7.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 72,
+        "size": [
+          26.45,
+          1.52,
+          7.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        8,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "48bba18f-ff72-4f2a-b118-3f31f8c2b675",
+    "revision": 4,
+    "name": "Paint Cell Robot",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1956,
+      "size": [
+        2.49,
+        2.43,
+        1
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.1580110788345337,
+        -7.1525572131747595e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2388,
+        "size": [
+          2.49,
+          2.43,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 433,
+        "size": [
+          2.49,
+          2.42,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 383,
+        "size": [
+          2.49,
+          2.42,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        24,
+        "Carved trim",
+        "column"
+      ],
+      [
+        26,
+        "Carved trim",
+        "column"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        20,
+        "Turned collar",
+        "round"
+      ],
+      [
+        25,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        28,
+        "Crown",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "b558a587-0a41-406c-b47c-1fa7bcbdfe64",
+    "revision": 3,
+    "name": "Press Line Crossbeam",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 968,
+      "size": [
+        29.24,
+        10.93,
+        2.54
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.38418573772492e-9,
+        -0.11555004119873047
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1336,
+        "size": [
+          29.24,
+          10.93,
+          2.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 262,
+        "size": [
+          29.24,
+          10.93,
+          2.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 106,
+        "size": [
+          29.24,
+          10.93,
+          2.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        20,
+        "Lens",
+        "glass"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "Band",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "555cd312-cd2c-4b33-a3d3-e582b5de63c0",
+    "revision": 3,
+    "name": "Press Lower Platen",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1280,
+      "size": [
+        10,
+        3.06,
+        12.66
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.25500011444091797
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1848,
+        "size": [
+          10,
+          3.06,
+          12.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 186,
+        "size": [
+          10,
+          3.04,
+          12.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          10,
+          3.04,
+          12.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Lens",
+        "glass"
+      ],
+      [
+        11,
+        "Socket",
+        "body"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "897c3308-0f05-42b6-83cd-ad201d733a4f",
+    "revision": 4,
+    "name": "Press Moving Die",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1104,
+      "size": [
+        9.14,
+        6,
+        9.19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.9604645663569045e-9,
+        -0.02050018310546875
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1520,
+        "size": [
+          9.14,
+          6,
+          9.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          9,
+          6,
+          9.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 52,
+        "size": [
+          9,
+          6,
+          9.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "Carved trim",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        16,
+        "Crown",
+        "round"
+      ],
+      [
+        15,
+        "Crown",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "d017d3e7-db9b-4e46-bb33-b6a10dcb4488",
+    "revision": 5,
+    "name": "West Gate Loaded Carrier",
+    "course": "factory",
+    "courses": [
+      "factory"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3808,
+      "size": [
+        6.1,
+        6.54,
+        18.72
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.04500000178813934,
+        -0.06084012985229492
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4176,
+        "size": [
+          6.1,
+          6.54,
+          18.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 710,
+        "size": [
+          6.1,
+          6.54,
+          18.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 288,
+        "size": [
+          6.1,
+          6.49,
+          18.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "glass",
+        "glass"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "beam",
+        "beam"
+      ],
+      [
+        25,
+        "beam",
+        "beam"
+      ],
+      [
+        37,
+        "moulding",
+        "moulding"
+      ],
+      [
+        41,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  }
+]

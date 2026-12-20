@@ -1,0 +1,85 @@
+{
+  "perf": {
+    "id": "apex-desert",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 1,
+      "world": 1,
+      "props": 0,
+      "triangles": 12,
+      "materials": 1,
+      "instances": 0,
+      "textures": 0,
+      "gpuMB": 0
+    },
+    "measured": {
+      "drawCalls": 1,
+      "triangles": 12,
+      "materials": 1,
+      "instances": 0,
+      "textures": 0,
+      "gpuMB": 0
+    },
+    "budget": [
+      "1/400",
+      "12/400000"
+    ],
+    "top": [
+      [
+        "blocks",
+        "L0_grass",
+        1,
+        12
+      ]
+    ],
+    "suggestions": []
+  },
+  "diff": {
+    "map": "desert",
+    "world": "apex-desert",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {},
+    "other": [
+      "environment"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "sync": {
+    "map": "desert",
+    "world": "apex-desert",
+    "from": 1,
+    "revision": 2,
+    "changed": 9,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "nav.json",
+      "+1"
+    ],
+    "swap": "rename"
+  }
+}

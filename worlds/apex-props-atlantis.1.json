@@ -1,0 +1,560 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-atlantis",
+ "name": "Apex Rush / atlantis / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-dcff0cca-5d17-49ab-949c-8ecaf525b6a4",
+   "ref": {
+    "asset": "dcff0cca-5d17-49ab-949c-8ecaf525b6a4",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Amber Shoal Fish",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7899b284-06de-49ab-85d9-cc5904d388ac",
+   "ref": {
+    "asset": "7899b284-06de-49ab-85d9-cc5904d388ac",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Avenue Beacon",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.6631299734748011,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1274bb87-0944-4415-86f5-b99fb13c7754",
+   "ref": {
+    "asset": "1274bb87-0944-4415-86f5-b99fb13c7754",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Fluted Column",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a8caacd4-3b46-46a0-b29b-a74110996d86",
+   "ref": {
+    "asset": "a8caacd4-3b46-46a0-b29b-a74110996d86",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Gallery Marker",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6121b484-3b23-4671-960b-c18fbc15f951",
+   "ref": {
+    "asset": "6121b484-3b23-4671-960b-c18fbc15f951",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Atlantis Jar",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a0a78aa1-2900-4f58-b698-8a967b73e932",
+   "ref": {
+    "asset": "a0a78aa1-2900-4f58-b698-8a967b73e932",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Liner Drum Row",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5850574c-9f4f-495a-a238-d3600f64e5f0",
+   "ref": {
+    "asset": "5850574c-9f4f-495a-a238-d3600f64e5f0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Liner Funnel",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.5353319057815846,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3a14715f-9a3d-411a-bd8d-339a8b1d7576",
+   "ref": {
+    "asset": "3a14715f-9a3d-411a-bd8d-339a8b1d7576",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Atlantis Liner Lifeboat",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-75d545d9-9ce6-4435-bb9e-6551e2a69f85",
+   "ref": {
+    "asset": "75d545d9-9ce6-4435-bb9e-6551e2a69f85",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Atlantis Liner Light Beam",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.32051282051282054,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1102077e-d9fe-4375-9b77-4d1ffa0e9f3d",
+   "ref": {
+    "asset": "1102077e-d9fe-4375-9b77-4d1ffa0e9f3d",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Atlantis Liner Porthole",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-02917037-4b28-4b9b-b9d5-4ff4a4647dd0",
+   "ref": {
+    "asset": "02917037-4b28-4b9b-b9d5-4ff4a4647dd0",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Atlantis Liner Rib",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6093845216331505,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7d867380-6c43-4f0b-8051-1db05666dfb1",
+   "ref": {
+    "asset": "7d867380-6c43-4f0b-8051-1db05666dfb1",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Atlantis Palace Colonnade",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6112469437652812,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b0d2c835-9995-470f-a4b8-ffc19efe3706",
+   "ref": {
+    "asset": "b0d2c835-9995-470f-a4b8-ffc19efe3706",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Pearl Shrine",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0e062be9-b112-4032-9959-0b7feec19f00",
+   "ref": {
+    "asset": "0e062be9-b112-4032-9959-0b7feec19f00",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Pressure Lock",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5089058524173028,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-df860b4d-e4af-4eb6-96e5-2713ba6c653f",
+   "ref": {
+    "asset": "df860b4d-e4af-4eb6-96e5-2713ba6c653f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Processional Steps",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5945303210463734,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8281b2c6-ebc1-4653-8ff1-8ceb7da11fd6",
+   "ref": {
+    "asset": "8281b2c6-ebc1-4653-8ff1-8ceb7da11fd6",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Reef Arch",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.38240917782026773,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-490e7012-f0c0-4521-a8c4-7e4d9b34788a",
+   "ref": {
+    "asset": "490e7012-f0c0-4521-a8c4-7e4d9b34788a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Reef Fan",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.927643784786642,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9d504842-a0a0-4118-b476-c32cba0147ca",
+   "ref": {
+    "asset": "9d504842-a0a0-4118-b476-c32cba0147ca",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Research Drum",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.31776294884016526,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-db046db3-6095-4329-b9c6-dfba9079a84d",
+   "ref": {
+    "asset": "db046db3-6095-4329-b9c6-dfba9079a84d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Seal Wheel",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5305039787798408,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-82fdea78-63a9-4d90-96c9-7e477d9502db",
+   "ref": {
+    "asset": "82fdea78-63a9-4d90-96c9-7e477d9502db",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Atlantis Shell Palace",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.365764447695684,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3ca08bac-31e6-40b1-96b4-411348a939ab",
+   "ref": {
+    "asset": "3ca08bac-31e6-40b1-96b4-411348a939ab",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Atlantis Survey Sub",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0e85b556-7e11-453b-aaa9-c75b2623e0d7",
+   "ref": {
+    "asset": "0e85b556-7e11-453b-aaa9-c75b2623e0d7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Transfer Tube",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.4997501249375312,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-09fe1bdd-9694-4098-954d-261cfcfd5698",
+   "ref": {
+    "asset": "09fe1bdd-9694-4098-954d-261cfcfd5698",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Atlantis Upper Cabin Bay",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9236ec01-ff88-4a3f-b2cf-17c17a19aed0",
+   "ref": {
+    "asset": "9236ec01-ff88-4a3f-b2cf-17c17a19aed0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Grotto Kraken",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0af22dd7-90d8-4901-b404-d482ec8a0715",
+   "ref": {
+    "asset": "0af22dd7-90d8-4901-b404-d482ec8a0715",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Ivory Tip Coral",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9eb9df5f-8de5-47f1-97dd-788fc07fb876",
+   "ref": {
+    "asset": "9eb9df5f-8de5-47f1-97dd-788fc07fb876",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Lagoon Manta",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-65682639-b5fb-4e1a-93fd-9e5ca2b1b194",
+   "ref": {
+    "asset": "65682639-b5fb-4e1a-93fd-9e5ca2b1b194",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Reef Shark",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

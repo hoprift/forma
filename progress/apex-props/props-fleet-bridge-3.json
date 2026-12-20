@@ -1,0 +1,115 @@
+{
+  "perf": {
+    "id": "apex-props-fleet",
+    "revision": 3,
+    "estimate": {
+      "drawCalls": 24,
+      "world": 0,
+      "props": 24,
+      "triangles": 47700,
+      "materials": 24,
+      "instances": 24,
+      "textures": 0,
+      "gpuMB": 4.4
+    },
+    "measured": {
+      "drawCalls": 24,
+      "triangles": 47700,
+      "materials": 24,
+      "instances": 24,
+      "textures": 0,
+      "gpuMB": 4.9
+    },
+    "budget": [
+      "24/400",
+      "47700/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Riviera Roadster@3",
+        1,
+        4012,
+        1
+      ],
+      [
+        "prop",
+        "Safari Overlander@3",
+        1,
+        3644,
+        1
+      ],
+      [
+        "prop",
+        "V8 Muscle Fastback@3",
+        1,
+        3440,
+        1
+      ],
+      [
+        "prop",
+        "Alpine Rally Hatch@3",
+        1,
+        3428,
+        1
+      ],
+      [
+        "prop",
+        "Apex GT Coupe@3",
+        1,
+        3148,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 19,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-fleet",
+    "world": "apex-props-fleet",
+    "from": 2,
+    "to": 3,
+    "head": 3,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-a5902bdb-771e-4ce3-9103-be3a508eda6b"
+        ]
+      }
+    },
+    "assets": [
+      "a5902bdb-771e-4ce3-9103-be3a508eda6b: 3 → 4"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "props.glb",
+        "manifest.json"
+      ],
+      "skipped": 7,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-fleet",
+    "world": "apex-props-fleet",
+    "from": 2,
+    "revision": 3,
+    "changed": 3,
+    "skipped": 7,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "props.glb",
+      "manifest.json"
+    ],
+    "backup": "2026-12-20T07-40-36-639Z-r2",
+    "swap": "rename"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-mesa",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 41,
+      "world": 0,
+      "props": 41,
+      "triangles": 98220,
+      "materials": 41,
+      "instances": 41,
+      "textures": 0,
+      "gpuMB": 9
+    },
+    "measured": {
+      "drawCalls": 41,
+      "triangles": 98220,
+      "materials": 41,
+      "instances": 41,
+      "textures": 0,
+      "gpuMB": 10.1
+    },
+    "budget": [
+      "41/400",
+      "98220/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Mesa Copper Saloon@5",
+        1,
+        4604,
+        1
+      ],
+      [
+        "prop",
+        "Mesa Sunset Hotel@6",
+        1,
+        4484,
+        1
+      ],
+      [
+        "prop",
+        "Mesa Flowering Cactus@5",
+        1,
+        4280,
+        1
+      ],
+      [
+        "prop",
+        "Mesa Tumbleweed@5",
+        1,
+        3672,
+        1
+      ],
+      [
+        "prop",
+        "Mesa Chestnut Horse@5",
+        1,
+        3616,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 36,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-mesa",
+    "world": "apex-props-mesa",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-71cbb80e-face-4d99-b56a-b5714190f2f1",
+          "model-7fd2f106-f094-4d62-8077-3617224c4543",
+          "model-7b95607b-d914-4f8f-af31-f81904a9945b",
+          "model-80aa98fc-393b-4aeb-9f42-7587bdc927b4",
+          "model-252ad6b9-9ceb-4cd8-ad2d-5121b4bb6a7c",
+          "model-8b4dabbd-17f3-4e1a-98c7-e0c385a24c55",
+          "+35"
+        ]
+      }
+    },
+    "assets": [
+      "71cbb80e-face-4d99-b56a-b5714190f2f1: 4 → 5",
+      "7fd2f106-f094-4d62-8077-3617224c4543: 4 → 5",
+      "7b95607b-d914-4f8f-af31-f81904a9945b: 4 → 5",
+      "80aa98fc-393b-4aeb-9f42-7587bdc927b4: 6 → 7",
+      "252ad6b9-9ceb-4cd8-ad2d-5121b4bb6a7c: 4 → 5",
+      "8b4dabbd-17f3-4e1a-98c7-e0c385a24c55: 4 → 5",
+      "+35"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-mesa",
+    "world": "apex-props-mesa",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

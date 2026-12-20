@@ -1,0 +1,2155 @@
+[
+  {
+    "id": "67650d29-8dff-4e83-92fb-c75a442e84c5",
+    "revision": 4,
+    "name": "Lunar Hydroponics",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2136,
+      "size": [
+        32.34,
+        26.81,
+        34
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2272,
+        "size": [
+          32.51,
+          26.81,
+          34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 540,
+        "size": [
+          32.34,
+          26.81,
+          34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 193,
+        "size": [
+          32.34,
+          26.81,
+          33.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.17,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Banded rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "b621d842-a14b-45ab-af06-8fad1eca9845",
+    "revision": 4,
+    "name": "Lunar Solar Observatory",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2208,
+      "size": [
+        32.34,
+        55.81,
+        34
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2344,
+        "size": [
+          32.51,
+          55.81,
+          34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 436,
+        "size": [
+          32.34,
+          55.81,
+          34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 238,
+        "size": [
+          32.34,
+          40.45,
+          34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.17,
+      0,
+      0
+    ],
+    "done": [
+      [
+        20,
+        "Banded rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "ff40e54f-7f59-4309-ad15-81f109446237",
+    "revision": 5,
+    "name": "Lunar Surface Rover",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3560,
+      "size": [
+        2.99,
+        3.03,
+        3.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0217303354293108,
+        0.025249779224395752
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3928,
+        "size": [
+          2.99,
+          3.05,
+          3.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1004,
+        "size": [
+          3.01,
+          3.03,
+          3.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 408,
+        "size": [
+          3.01,
+          3.03,
+          3.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.02,
+      0
+    ],
+    "done": [
+      [
+        44,
+        "Mudguard",
+        "beam"
+      ],
+      [
+        31,
+        "moulding",
+        "moulding"
+      ],
+      [
+        35,
+        "moulding",
+        "moulding"
+      ],
+      [
+        45,
+        "Reflective band",
+        "beam"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        9,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "2360a319-02d3-4b86-9454-77de81b86956",
+    "revision": 4,
+    "name": "Lunar Tank Station",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2240,
+      "size": [
+        33.05,
+        30.75,
+        34.75
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2528,
+        "size": [
+          33.2,
+          30.75,
+          34.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 626,
+        "size": [
+          33.05,
+          30.75,
+          34.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          33.05,
+          30.75,
+          34.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.15,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "376e1542-6386-4402-92f9-67146d928928",
+    "revision": 4,
+    "name": "Lunar Transfer Span",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 848,
+      "size": [
+        28,
+        15.27,
+        7.55
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1000,
+        "size": [
+          28,
+          15.27,
+          7.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 284,
+        "size": [
+          28,
+          15.27,
+          7.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          28,
+          15.27,
+          7.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        14,
+        "Binding",
+        "beam"
+      ],
+      [
+        16,
+        "Binding",
+        "beam"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "6a56242f-a71e-49cc-96d5-9b8f6e653bca",
+    "revision": 4,
+    "name": "Lunar Transit Pod",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 736,
+      "size": [
+        5.86,
+        3.38,
+        3.78
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -3.3378602104505717e-9,
+        -0.08836501836776733
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 864,
+        "size": [
+          5.86,
+          3.38,
+          3.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 216,
+        "size": [
+          5.86,
+          3.38,
+          3.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 88,
+        "size": [
+          5.86,
+          3.38,
+          3.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Binding",
+        "glass"
+      ],
+      [
+        13,
+        "Binding",
+        "beam"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "Binding",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "67db70ff-fb9d-44a9-9425-7266885f60c4",
+    "revision": 5,
+    "name": "Moon Case",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2196,
+      "size": [
+        1.77,
+        1.31,
+        1.29
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.003999999258667231,
+        -0.012250006198883057
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2156,
+        "size": [
+          1.77,
+          1.31,
+          1.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 436,
+        "size": [
+          1.68,
+          1.28,
+          1.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 436,
+        "size": [
+          1.68,
+          1.28,
+          1.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        34,
+        "Spine",
+        "moulding"
+      ],
+      [
+        35,
+        "Lid accent",
+        "panel"
+      ],
+      [
+        36,
+        "Shield",
+        "panel"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        14,
+        "panel",
+        "panel"
+      ],
+      [
+        39,
+        "Lid X",
+        "panel"
+      ],
+      [
+        40,
+        "Lid X",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "a5999bab-bf38-489b-81e1-e438a07a9b7f",
+    "revision": 4,
+    "name": "Moon Lab Airlock",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 792,
+      "size": [
+        24.53,
+        9.02,
+        3.79
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.07752496004104614
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1000,
+        "size": [
+          24.53,
+          9.02,
+          3.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          24.53,
+          9.02,
+          3.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          24.53,
+          9.02,
+          3.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        15,
+        "Binding",
+        "beam"
+      ],
+      [
+        12,
+        "Apron",
+        "beam"
+      ],
+      [
+        16,
+        "Binding",
+        "beam"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ],
+      [
+        8,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "176c1699-9e90-4455-a798-3409603a831d",
+    "revision": 4,
+    "name": "Moon Landing Pod",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2184,
+      "size": [
+        2.92,
+        2.51,
+        2.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.768371253405235e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3016,
+        "size": [
+          2.92,
+          2.51,
+          2.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 654,
+        "size": [
+          2.92,
+          2.51,
+          2.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 258,
+        "size": [
+          2.92,
+          2.51,
+          2.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        26,
+        "Collar",
+        "round"
+      ],
+      [
+        27,
+        "Collar",
+        "round"
+      ],
+      [
+        22,
+        "Banded rim",
+        "round"
+      ],
+      [
+        21,
+        "Banded rim",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "31381294-0e0b-42e2-95cb-22522175f4ad",
+    "revision": 5,
+    "name": "Moon Maglev Gallery",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 760,
+      "size": [
+        12.68,
+        6.62,
+        6.54
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.629394893626795e-9,
+        -0.014085054397583008
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1232,
+        "size": [
+          12.68,
+          6.62,
+          6.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          12.44,
+          6.62,
+          5.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 76,
+        "size": [
+          12.44,
+          6.62,
+          5.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "glass",
+        "glass"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        23,
+        "Cover",
+        "panel"
+      ],
+      [
+        1,
+        "glass",
+        "glass"
+      ],
+      [
+        5,
+        "glass",
+        "glass"
+      ],
+      [
+        21,
+        "Service gantry",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "19315ade-2907-4bd8-b919-f38911fae59c",
+    "revision": 4,
+    "name": "Moon Retracting Deck",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 876,
+      "size": [
+        19.5,
+        0.5,
+        2.29
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -3.218650901359865e-9,
+        -0.030640006065368652
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1052,
+        "size": [
+          19.5,
+          0.5,
+          2.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 50,
+        "size": [
+          19.5,
+          0.48,
+          2.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 20,
+        "size": [
+          19.5,
+          0.48,
+          2.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "Apron",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "Rail",
+        "beam"
+      ],
+      [
+        10,
+        "Binding",
+        "moulding"
+      ],
+      [
+        11,
+        "Binding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "f4d3c701-544d-4083-a108-14e60d21f032",
+    "revision": 3,
+    "name": "Orbit Bypass Loop",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1104,
+      "size": [
+        15.84,
+        15.84,
+        0.73
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.11999998986721039,
+        -0.016499996185302734
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1552,
+        "size": [
+          15.84,
+          15.84,
+          0.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 318,
+        "size": [
+          15.84,
+          15.84,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 268,
+        "size": [
+          15.84,
+          15.84,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        10,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        11,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        12,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        13,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        14,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        15,
+        "Hub clasp",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "59dd0198-963d-41bf-b20a-88a4cd29c3d4",
+    "revision": 4,
+    "name": "Orbit Drift Slab",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 452,
+      "size": [
+        5.14,
+        0.99,
+        6.03
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.324581194201869e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 564,
+        "size": [
+          5.14,
+          0.99,
+          6.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          5.14,
+          0.99,
+          6.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 64,
+        "size": [
+          5.14,
+          0.98,
+          6.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "Binding",
+        "beam"
+      ],
+      [
+        8,
+        "Binding",
+        "beam"
+      ],
+      [
+        6,
+        "Edge guards",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "825a45ce-e8dc-44c4-8ecc-d4ced25b7734",
+    "revision": 4,
+    "name": "Orbit Fork Cantilever",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 796,
+      "size": [
+        10.71,
+        7.97,
+        0.91
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.05499982833862305,
+        3.5762786065873797e-9,
+        0.11783748865127563
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 940,
+        "size": [
+          10.71,
+          7.97,
+          0.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 216,
+        "size": [
+          10.71,
+          7.97,
+          0.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 216,
+        "size": [
+          10.71,
+          7.97,
+          0.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Binding",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        21,
+        "Binding",
+        "beam"
+      ],
+      [
+        19,
+        "Binding",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "dec37605-f664-42af-b6ee-be2419590757",
+    "revision": 3,
+    "name": "Orbit Launch Dais",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1480,
+      "size": [
+        22.1,
+        3.43,
+        22.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.0728836485895954e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1616,
+        "size": [
+          22.26,
+          3.43,
+          22.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 496,
+        "size": [
+          22.1,
+          3.43,
+          22.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 202,
+        "size": [
+          22.1,
+          3.43,
+          22.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.16,
+      0,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "Banded rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "01483306-96f0-49c7-8325-ffab56246b93",
+    "revision": 4,
+    "name": "Orbit Launch Vehicle",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2836,
+      "size": [
+        9.48,
+        30.51,
+        6.23
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3508,
+        "size": [
+          9.48,
+          30.51,
+          6.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 533,
+        "size": [
+          9.34,
+          30.51,
+          6.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 268,
+        "size": [
+          9.34,
+          30.51,
+          6.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.05
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        25,
+        "Collar",
+        "round"
+      ],
+      [
+        26,
+        "Collar",
+        "round"
+      ],
+      [
+        21,
+        "Banded rim",
+        "round"
+      ],
+      [
+        20,
+        "Banded rim",
+        "round"
+      ],
+      [
+        27,
+        "Collar",
+        "round"
+      ],
+      [
+        10,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "834d2e60-1d54-4545-b614-7e5aef08bba9",
+    "revision": 5,
+    "name": "Orbit Research Satellite",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1240,
+      "size": [
+        6.15,
+        1.3,
+        1.93
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.10795345902442932,
+        -0.2780000865459442
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1424,
+        "size": [
+          6.15,
+          1.3,
+          1.93
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 447,
+        "size": [
+          6.15,
+          1.3,
+          1.93
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 181,
+        "size": [
+          6.15,
+          1.3,
+          1.93
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "Binding",
+        "moulding"
+      ],
+      [
+        16,
+        "Binding",
+        "moulding"
+      ],
+      [
+        17,
+        "Binding",
+        "moulding"
+      ],
+      [
+        18,
+        "Binding",
+        "moulding"
+      ],
+      [
+        13,
+        "Banded rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "217abc50-e98c-45d9-a30c-c3b3053483be",
+    "revision": 4,
+    "name": "Orbit Service Arch",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 920,
+      "size": [
+        23.8,
+        10.59,
+        2.43
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.668930060816365e-8,
+        -0.07400000095367432
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1048,
+        "size": [
+          23.8,
+          10.59,
+          2.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          23.8,
+          10.59,
+          2.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 176,
+        "size": [
+          23.8,
+          10.59,
+          2.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        23,
+        "Binding",
+        "column"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        14,
+        "beam",
+        "beam"
+      ],
+      [
+        15,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "575415e1-feda-4848-a38e-f7adea78440b",
+    "revision": 4,
+    "name": "Orbit Service Mast",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1624,
+      "size": [
+        5.53,
+        25.58,
+        3.18
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4305114426349519e-8,
+        -0.02249997854232788
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2080,
+        "size": [
+          5.53,
+          25.58,
+          3.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 496,
+        "size": [
+          5.53,
+          25.58,
+          3.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 202,
+        "size": [
+          5.53,
+          25.07,
+          3.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        18,
+        "moulding",
+        "moulding"
+      ],
+      [
+        25,
+        "Binding",
+        "beam"
+      ],
+      [
+        27,
+        "Binding",
+        "beam"
+      ],
+      [
+        30,
+        "Binding",
+        "beam"
+      ],
+      [
+        32,
+        "Binding",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "df5f0fa6-ab39-409f-8746-2999a6e26f97",
+    "revision": 5,
+    "name": "Orbit Signal Dome",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2996,
+      "size": [
+        15.67,
+        13.94,
+        15.67
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.029999999329447746,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3860,
+        "size": [
+          15.67,
+          13.94,
+          15.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 415,
+        "size": [
+          15.51,
+          13.94,
+          15.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 308,
+        "size": [
+          15.51,
+          10.49,
+          15.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Banded rim",
+        "round"
+      ],
+      [
+        15,
+        "Collar",
+        "round"
+      ],
+      [
+        16,
+        "Collar",
+        "round"
+      ],
+      [
+        10,
+        "Banded rim",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "e131412c-2232-4508-b65f-d0679d27829a",
+    "revision": 5,
+    "name": "Orbit Solar Tracker",
+    "course": "moon",
+    "courses": [
+      "moon"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 908,
+      "size": [
+        3.43,
+        4.76,
+        9
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.003195464611053467,
+        4.172325152040912e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1328,
+        "size": [
+          3.41,
+          4.76,
+          9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          3.47,
+          4.69,
+          9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 56,
+        "size": [
+          3.47,
+          4.51,
+          9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      -0.02,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "post",
+        "post"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  }
+]

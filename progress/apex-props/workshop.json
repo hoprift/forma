@@ -1,0 +1,1449 @@
+[
+  {
+    "id": "b15f0ac9-fc19-4a6d-a013-7c67860e4f73",
+    "revision": 4,
+    "name": "Pit Box Sign",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 844,
+      "size": [
+        6.54,
+        1.14,
+        0.19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.059999991208314896,
+        -0.011436998844146729
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1020,
+        "size": [
+          6.54,
+          1.14,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 222,
+        "size": [
+          6.54,
+          1.14,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 164,
+        "size": [
+          6.54,
+          1.14,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        28,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        29,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        30,
+        "Carved trim",
+        "column"
+      ],
+      [
+        27,
+        "Frame",
+        "beam"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "92de34ad-1148-4ed0-aee5-49710ddb1531",
+    "revision": 5,
+    "name": "Pit Drawer Chest",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2300,
+      "size": [
+        3.38,
+        1.53,
+        1.19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.9604645663569045e-9,
+        -0.02974998950958252
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2556,
+        "size": [
+          3.38,
+          1.53,
+          1.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 446,
+        "size": [
+          3.38,
+          1.53,
+          1.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 182,
+        "size": [
+          3.38,
+          1.53,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Worktop",
+        "moulding"
+      ],
+      [
+        19,
+        "Inlay",
+        "moulding"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        11,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "64f913ee-0e89-4a78-9474-e865526aa148",
+    "revision": 4,
+    "name": "Pit Epoxy Floor Section",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1092,
+      "size": [
+        8,
+        0.1,
+        8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.2218952516462878e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1572,
+        "size": [
+          8,
+          0.1,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 588,
+        "size": [
+          8,
+          0.1,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          8,
+          0.1,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "Pit line",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "Safety marking",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "995645d8-e86b-45a3-ba45-3b819d42c222",
+    "revision": 4,
+    "name": "Pit Inspection Light",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 508,
+      "size": [
+        3.23,
+        0.39,
+        0.52
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.3411045607369942e-9,
+        -0.018612496554851532
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 796,
+        "size": [
+          3.23,
+          0.39,
+          0.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 170,
+        "size": [
+          3.23,
+          0.39,
+          0.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 68,
+        "size": [
+          3.23,
+          0.39,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "Edge binding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "67a2b5c7-a8a2-48cb-bcf8-fde6252503ed",
+    "revision": 4,
+    "name": "Pit Light Truss",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1556,
+      "size": [
+        18,
+        0.63,
+        0.66
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        8.940696794024205e-11,
+        -0.012950107455253601
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1796,
+        "size": [
+          18,
+          0.63,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1124,
+        "size": [
+          18,
+          0.63,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1124,
+        "size": [
+          18,
+          0.63,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "8b99541f-5fc1-4ad1-8307-e14bc32d6f15",
+    "revision": 4,
+    "name": "Pit Overhead LED Batten",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 624,
+      "size": [
+        5.14,
+        0.37,
+        0.57
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -8.940696516468449e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 832,
+        "size": [
+          5.14,
+          0.37,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 164,
+        "size": [
+          5.09,
+          0.37,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 66,
+        "size": [
+          5.09,
+          0.37,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        5,
+        "Brackets",
+        "body"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "bd63b687-7621-43e4-a669-ff928ec934a0",
+    "revision": 3,
+    "name": "Pit Roller Door",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1332,
+      "size": [
+        8.02,
+        5.55,
+        0.76
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.8610228852699038e-8,
+        -0.16789941489696503
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1556,
+        "size": [
+          8.02,
+          5.55,
+          0.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 408,
+        "size": [
+          7.87,
+          5.55,
+          0.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 408,
+        "size": [
+          7.87,
+          5.55,
+          0.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "glass",
+        "glass"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "Front lip",
+        "beam"
+      ],
+      [
+        12,
+        "Bright inlay",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "Mount",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "461a1f02-418a-47fc-9d0b-f033b6ae8dd4",
+    "revision": 4,
+    "name": "Pit Service Bay",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1140,
+      "size": [
+        5.25,
+        0.04,
+        7.58
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.3213366218708416e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1428,
+        "size": [
+          5.25,
+          0.04,
+          7.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 460,
+        "size": [
+          5.25,
+          0.04,
+          7.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          5.25,
+          0.04,
+          7.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "7a2ca98b-12bf-483c-83ae-6c359c7e3972",
+    "revision": 4,
+    "name": "Pit Sidewall Bay",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 956,
+      "size": [
+        6,
+        8,
+        0.64
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1920929132713809e-8,
+        -0.21762750670313835
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1068,
+        "size": [
+          6,
+          8,
+          0.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 264,
+        "size": [
+          6,
+          8,
+          0.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          6,
+          8,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        15,
+        "Carved trim",
+        "glass"
+      ],
+      [
+        12,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "4de6e8e7-ffec-432e-9aa3-a6083a3c1d85",
+    "revision": 3,
+    "name": "Pit Single Slick",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1196,
+      "size": [
+        1.11,
+        0.35,
+        1.13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1356,
+        "size": [
+          1.11,
+          0.35,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 472,
+        "size": [
+          1.1,
+          0.35,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          1.1,
+          0.34,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "2e9c2d8d-45b4-4180-a382-dfb7d2524fc2",
+    "revision": 4,
+    "name": "Pit Slick Stack",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3176,
+      "size": [
+        1.15,
+        1.38,
+        1.16
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3576,
+        "size": [
+          1.15,
+          1.38,
+          1.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1372,
+        "size": [
+          1.14,
+          1.38,
+          1.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 558,
+        "size": [
+          1.1,
+          1.38,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "Wheel",
+        "round"
+      ],
+      [
+        10,
+        "Inset",
+        "round"
+      ],
+      [
+        12,
+        "Hub",
+        "round"
+      ],
+      [
+        11,
+        "Spoke",
+        "moulding"
+      ],
+      [
+        13,
+        "Tire code",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "cf55c685-50ca-48f8-a2b1-dd7dd7f9bf73",
+    "revision": 4,
+    "name": "Pit Strip Light Post",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 588,
+      "size": [
+        0.51,
+        8,
+        0.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.025499999523162842
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 764,
+        "size": [
+          0.51,
+          8,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 52,
+        "size": [
+          0.51,
+          8,
+          0.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 52,
+        "size": [
+          0.51,
+          8,
+          0.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "Joint",
+        "column"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        14,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "Band",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "a90209ec-3776-4b26-ae16-a37c25184cf5",
+    "revision": 4,
+    "name": "Pit Tool Board",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2252,
+      "size": [
+        3.45,
+        1.77,
+        0.42
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.04599998891353607,
+        -0.09750000387430191
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2444,
+        "size": [
+          3.45,
+          1.77,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 628,
+        "size": [
+          3.45,
+          1.77,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 444,
+        "size": [
+          3.45,
+          1.77,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        46,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        44,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        45,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        47,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ccabb8f1-d482-49eb-8006-aec045147474",
+    "revision": 4,
+    "name": "Pit Window Bank",
+    "course": "workshop",
+    "courses": [
+      "workshop"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 992,
+      "size": [
+        5.67,
+        2.68,
+        0.48
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.33786012163273e-8,
+        -0.12969989329576492
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1312,
+        "size": [
+          5.67,
+          2.68,
+          0.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 176,
+        "size": [
+          5.67,
+          2.68,
+          0.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          5.67,
+          2.68,
+          0.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "glass",
+        "glass"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        15,
+        "Crown",
+        "beam"
+      ],
+      [
+        17,
+        "Inset",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ]
+    ]
+  }
+]

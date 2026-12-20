@@ -1,0 +1,614 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-medieval",
+ "name": "Apex Rush / medieval / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-cc4ee050-eab1-4def-9950-ff63dab18316",
+   "ref": {
+    "asset": "cc4ee050-eab1-4def-9950-ff63dab18316",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Canal Timber Span",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-71fcafc4-c758-44ad-b4e1-91a08b670eaf",
+   "ref": {
+    "asset": "71fcafc4-c758-44ad-b4e1-91a08b670eaf",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Castle Battlement Crown",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.7423904974016332,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e5007774-f6ff-41be-9153-8b242424c58a",
+   "ref": {
+    "asset": "e5007774-f6ff-41be-9153-8b242424c58a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Castle Draft Horse",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a7cc383b-d02a-407e-91f5-1b77f42d58eb",
+   "ref": {
+    "asset": "a7cc383b-d02a-407e-91f5-1b77f42d58eb",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Castle Pennant Spire",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.5154639175257733,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4ed8b299-46ae-4e2f-88c2-550e157a399e",
+   "ref": {
+    "asset": "4ed8b299-46ae-4e2f-88c2-550e157a399e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Castle Rampart",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c9db9305-221c-4932-b262-258d395ff55e",
+   "ref": {
+    "asset": "c9db9305-221c-4932-b262-258d395ff55e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Castle Woodland Spruce",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.7530120481927711,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-94f7504e-e966-43a4-886e-0782827bce9c",
+   "ref": {
+    "asset": "94f7504e-e966-43a4-886e-0782827bce9c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Guild Arcade",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d483e0ea-5ced-4e5f-b6d0-f0f7bc156b92",
+   "ref": {
+    "asset": "d483e0ea-5ced-4e5f-b6d0-f0f7bc156b92",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Guild Town Hall",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.21331058020477814,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-762dec2b-aecc-47c8-984f-d577fdc20d71",
+   "ref": {
+    "asset": "762dec2b-aecc-47c8-984f-d577fdc20d71",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Hamlet Cottage",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2cb67718-210d-4b77-9793-83863334dc73",
+   "ref": {
+    "asset": "2cb67718-210d-4b77-9793-83863334dc73",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Harvest Sheaves",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d989464f-c63c-4626-b792-8ca341432d22",
+   "ref": {
+    "asset": "d989464f-c63c-4626-b792-8ca341432d22",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Jousting Gallery",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-be8ef784-974d-4046-99e9-97038e6718c0",
+   "ref": {
+    "asset": "be8ef784-974d-4046-99e9-97038e6718c0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Jousting Pennant",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d5fa061b-f63c-43af-a608-d672da3d192d",
+   "ref": {
+    "asset": "d5fa061b-f63c-43af-a608-d672da3d192d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Jousting Pony Rider",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3d984ae6-004c-4bd7-8874-5195283fac7d",
+   "ref": {
+    "asset": "3d984ae6-004c-4bd7-8874-5195283fac7d",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Keep Candle Crown",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d9abc5fc-be05-4206-9986-6d0cdd79d093",
+   "ref": {
+    "asset": "d9abc5fc-be05-4206-9986-6d0cdd79d093",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Keep Gatehouse",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.2895193977996526,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c81a1b21-dc2f-4ffb-bdd7-77ca5020d33f",
+   "ref": {
+    "asset": "c81a1b21-dc2f-4ffb-bdd7-77ca5020d33f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Keep Lancet Window",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-454ce48a-c856-4df1-9fb6-a9a7a14f89df",
+   "ref": {
+    "asset": "454ce48a-c856-4df1-9fb6-a9a7a14f89df",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Keep Portcullis",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5e83619e-f998-4176-890e-0ad3064e811e",
+   "ref": {
+    "asset": "5e83619e-f998-4176-890e-0ad3064e811e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Keep Rib Vault",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.2857142857142857,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fe84d10e-f5b0-4e58-addc-f4eb8b3e1400",
+   "ref": {
+    "asset": "fe84d10e-f5b0-4e58-addc-f4eb8b3e1400",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Keep Sconce",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-79e53ce8-9ea8-45f0-916f-f065311e1847",
+   "ref": {
+    "asset": "79e53ce8-9ea8-45f0-916f-f065311e1847",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Medieval Barrel",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3149cd45-bda4-4f44-8249-6377a6b25fc4",
+   "ref": {
+    "asset": "3149cd45-bda4-4f44-8249-6377a6b25fc4",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Millrace Paddle Wheel",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-029bb1c0-34eb-47c6-9239-4bbdf0aeb266",
+   "ref": {
+    "asset": "029bb1c0-34eb-47c6-9239-4bbdf0aeb266",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Millrace Water Channel",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1bb0c2f4-71c6-40ab-8941-0b44f7de4445",
+   "ref": {
+    "asset": "1bb0c2f4-71c6-40ab-8941-0b44f7de4445",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Old Town Apple Booth",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ea56a566-9ee5-4931-8eeb-685f32ab7cf9",
+   "ref": {
+    "asset": "ea56a566-9ee5-4931-8eeb-685f32ab7cf9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rampart Store Cottage",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.7092198581560284,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-59a6d03e-b507-4028-b53b-8d9001c81c7e",
+   "ref": {
+    "asset": "59a6d03e-b507-4028-b53b-8d9001c81c7e",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "River Timber Mill",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.37453183520599254,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-114d7d3b-b644-4619-920a-737ddbd958d8",
+   "ref": {
+    "asset": "114d7d3b-b644-4619-920a-737ddbd958d8",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sawmill Loading Bay",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5882352941176471,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dce2421d-9052-4697-8ab3-0f5cca52c74f",
+   "ref": {
+    "asset": "dce2421d-9052-4697-8ab3-0f5cca52c74f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sawmill Log Rack",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e61a8e94-f313-46ba-9790-a0d98e0d7237",
+   "ref": {
+    "asset": "e61a8e94-f313-46ba-9790-a0d98e0d7237",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sawmill Timber Shed",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.4125412541254126,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-837edbb0-f7ad-401f-9a52-902be8723ccf",
+   "ref": {
+    "asset": "837edbb0-f7ad-401f-9a52-902be8723ccf",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Summit Dragon",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0faede29-b95f-4f04-b786-3aa855729cda",
+   "ref": {
+    "asset": "0faede29-b95f-4f04-b786-3aa855729cda",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Village Hay Wagon",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "4cf84531-ddb7-41bc-b0e0-f2b0178509ad",
+    "revision": 5,
+    "name": "Alpine Chalet Chimney",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 932,
+      "size": [
+        0.86,
+        2.22,
+        0.88
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.000999976648017764,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1148,
+        "size": [
+          0.86,
+          2.22,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 228,
+        "size": [
+          0.86,
+          2.22,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          0.86,
+          2.19,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "Brick",
+        "panel"
+      ],
+      [
+        13,
+        "Brick",
+        "panel"
+      ],
+      [
+        14,
+        "Brick",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "fa43b680-cded-49eb-a492-aa73daeeecc2",
+    "revision": 4,
+    "name": "Alpine Ice Blocks",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 760,
+      "size": [
+        1.45,
+        1.26,
+        0.87
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.010000020265579224,
+        -7.1525572131747595e-9,
+        -0.011374995112419128
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 864,
+        "size": [
+          1.45,
+          1.26,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          1.45,
+          1.26,
+          0.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          1.45,
+          1.26,
+          0.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        14,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        16,
+        "column",
+        "column"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "e50d2842-af46-4fec-b6c3-f5f26edc51fa",
+    "revision": 5,
+    "name": "Alpine Lift Cabin",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1272,
+      "size": [
+        2.51,
+        3.16,
+        2.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.004999987781047821,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1640,
+        "size": [
+          2.51,
+          3.16,
+          2.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 452,
+        "size": [
+          2.51,
+          3.16,
+          2.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          2.51,
+          3.16,
+          2.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        29,
+        "Glazing",
+        "glass"
+      ],
+      [
+        36,
+        "Glazing",
+        "glass"
+      ],
+      [
+        28,
+        "Recess",
+        "panel"
+      ],
+      [
+        35,
+        "Recess",
+        "panel"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "a055316e-dc16-4201-b5f5-f95af9e57557",
+    "revision": 4,
+    "name": "Alpine Lift Terminal",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1984,
+      "size": [
+        16.5,
+        18.35,
+        18.8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.7683716530855236e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2240,
+        "size": [
+          16.5,
+          18.35,
+          18.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          16.5,
+          18.35,
+          18.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 88,
+        "size": [
+          16.5,
+          18.35,
+          18.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        25,
+        "Glazing",
+        "glass"
+      ],
+      [
+        29,
+        "Glazing",
+        "glass"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "210b894a-e6f8-4ba7-a17b-b01f4d79c0cb",
+    "revision": 4,
+    "name": "Alpine Rail Fence",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2204,
+      "size": [
+        8.82,
+        1.55,
+        0.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.6212464259979242e-8,
+        -0.06300009042024612
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2540,
+        "size": [
+          8.82,
+          1.55,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1246,
+        "size": [
+          8.82,
+          1.55,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1246,
+        "size": [
+          8.82,
+          1.55,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        27,
+        "Rails",
+        "beam"
+      ],
+      [
+        14,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ],
+      [
+        15,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "2476c191-7a46-4f73-9e3b-1cd7b72e1198",
+    "revision": 3,
+    "name": "Alpine Snow Rocks",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 940,
+      "size": [
+        1.81,
+        1.22,
+        1.12
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.12761130928993225,
+        0.12462999671697617,
+        -0.0896257609128952
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 940,
+        "size": [
+          1.81,
+          1.23,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 652,
+        "size": [
+          1.81,
+          1.21,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 656,
+        "size": [
+          1.81,
+          1.21,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.01,
+      0.01
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "b4697925-7f51-4f87-93aa-c48da45f7bb4",
+    "revision": 5,
+    "name": "Chalet Balcony",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1260,
+      "size": [
+        3.47,
+        1.26,
+        1.22
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.0265580324974053e-9,
+        -0.04577675461769104
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1588,
+        "size": [
+          3.47,
+          1.26,
+          1.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 472,
+        "size": [
+          3.47,
+          1.26,
+          1.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          3.33,
+          1.26,
+          1.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "Rim",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "370a171e-6980-40ca-9dbc-7c1933d5b07a",
+    "revision": 4,
+    "name": "Chalet Ribbon Window",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 872,
+      "size": [
+        7.56,
+        1.76,
+        0.76
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.7881393032936899e-9,
+        -0.11619320511817932
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1192,
+        "size": [
+          7.56,
+          1.76,
+          0.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 348,
+        "size": [
+          7.56,
+          1.76,
+          0.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          7.56,
+          1.76,
+          0.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "55785a76-40dd-4ac0-9ceb-6b89792b0d06",
+    "revision": 4,
+    "name": "Glacier Avalanche Ball",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1520,
+      "size": [
+        4,
+        4.16,
+        4.38
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.028601884841918945,
+        -0.010288996621966362,
+        -0.07547402381896973
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1820,
+        "size": [
+          4,
+          4.16,
+          4.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          4,
+          4.16,
+          4.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          4,
+          4.16,
+          4.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        15,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        16,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        17,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        18,
+        "Cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "d14e7623-9ccb-4cd5-b29d-43d326712a4b",
+    "revision": 3,
+    "name": "Glacier Breakaway Ice",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 756,
+      "size": [
+        5.43,
+        2.18,
+        0.83
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.02832770347595215,
+        0.08621230721473694,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 996,
+        "size": [
+          5.43,
+          2.18,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 332,
+        "size": [
+          5.43,
+          2.15,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 276,
+        "size": [
+          5.43,
+          2.15,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        17,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "732f5c60-333a-490b-a206-a07fa244ac2a",
+    "revision": 3,
+    "name": "Glacier Bypass Ridge",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 592,
+      "size": [
+        12.7,
+        13.95,
+        10.93
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.019718647003173828,
+        1.7589998245239258,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 952,
+        "size": [
+          12.7,
+          13.95,
+          10.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 386,
+        "size": [
+          12.7,
+          13.9,
+          10.93
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 386,
+        "size": [
+          12.7,
+          13.9,
+          10.93
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.04
+    ],
+    "done": [
+      [
+        7,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        12,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        8,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "2769921a-f574-4480-8728-a1f4c905dbb4",
+    "revision": 5,
+    "name": "Glacier Chalet Roof",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1032,
+      "size": [
+        16.75,
+        4.97,
+        16.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.06499999761581421,
+        -0.41333723068237305
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1144,
+        "size": [
+          16.75,
+          4.97,
+          16.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 164,
+        "size": [
+          16.82,
+          4.97,
+          16.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 66,
+        "size": [
+          16.72,
+          4.97,
+          16.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        20,
+        "Dormer",
+        "panel"
+      ],
+      [
+        21,
+        "Pane",
+        "panel"
+      ],
+      [
+        25,
+        "Snow",
+        "moulding"
+      ],
+      [
+        26,
+        "Snow",
+        "moulding"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "cf0507bf-bdd1-47df-8933-436d79049788",
+    "revision": 4,
+    "name": "Glacier Crystal Spire",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 628,
+      "size": [
+        3.41,
+        7.06,
+        2.98
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.18695306777954102,
+        0.010650787502527237,
+        -0.009675681591033936
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 988,
+        "size": [
+          3.41,
+          7.06,
+          2.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          3.35,
+          7.06,
+          2.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 122,
+        "size": [
+          3.36,
+          7.06,
+          2.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        8,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        9,
+        "Cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "f625cefc-cb16-43cd-854e-754a24f333d3",
+    "revision": 4,
+    "name": "Glacier Downhill Racer",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2248,
+      "size": [
+        1.76,
+        3.12,
+        4.12
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.4311091899871826,
+        -0.42949944734573364
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2432,
+        "size": [
+          1.76,
+          3.12,
+          4.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          1.66,
+          3.12,
+          4.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 339,
+        "size": [
+          1.64,
+          3.12,
+          4.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        37,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        27,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        31,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        38,
+        "Hood",
+        "cushion"
+      ],
+      [
+        30,
+        "Padded shoulder",
+        "cushion"
+      ],
+      [
+        34,
+        "Padded shoulder",
+        "cushion"
+      ],
+      [
+        15,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "3b8ba409-b244-4caf-a3d5-14d89f3c29b6",
+    "revision": 5,
+    "name": "Glacier Gallery Bay",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 728,
+      "size": [
+        6.68,
+        4.5,
+        2.66
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.912780665084938e-8,
+        -0.02531445026397705
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 888,
+        "size": [
+          6.68,
+          4.5,
+          2.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 110,
+        "size": [
+          6.68,
+          4.5,
+          2.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 44,
+        "size": [
+          6.68,
+          4.5,
+          2.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "glass",
+        "glass"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "Plate",
+        "panel"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "a6dc6146-e511-47dc-8435-5ec2523704d4",
+    "revision": 3,
+    "name": "Glacier Pendant Ice",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 564,
+      "size": [
+        5.9,
+        6.79,
+        2.7
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 924,
+        "size": [
+          5.9,
+          6.79,
+          2.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 239,
+        "size": [
+          5.9,
+          6.79,
+          2.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 97,
+        "size": [
+          5.9,
+          6.72,
+          2.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        8,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        9,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "95d70363-339c-4487-8234-fd68f73193b3",
+    "revision": 5,
+    "name": "Glacier Snow Cabin",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2084,
+      "size": [
+        6.56,
+        6.12,
+        8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2036,
+        "size": [
+          6.58,
+          6.12,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 250,
+        "size": [
+          6.67,
+          6.12,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 102,
+        "size": [
+          6.67,
+          6.12,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        11,
+        "panel",
+        "panel"
+      ],
+      [
+        19,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "5e41186c-265e-4988-80fd-54f16bcfdb44",
+    "revision": 4,
+    "name": "Glacier Snow Fir",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3520,
+      "size": [
+        4.07,
+        7.4,
+        4.28
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.7683716530855236e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3596,
+        "size": [
+          4.07,
+          7.4,
+          4.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 502,
+        "size": [
+          4.07,
+          7.4,
+          4.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 502,
+        "size": [
+          4.07,
+          7.4,
+          4.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "e6fdef38-e951-413e-a3dc-1525d3df82f1",
+    "revision": 5,
+    "name": "Glacier Snowplow",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2548,
+      "size": [
+        3.2,
+        2.68,
+        4.42
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.021871626377105713,
+        0.021000005304813385,
+        -0.5428493618965149
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3068,
+        "size": [
+          3.2,
+          2.68,
+          4.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 372,
+        "size": [
+          3.2,
+          2.67,
+          4.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 372,
+        "size": [
+          3.2,
+          2.67,
+          4.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        46,
+        "Light bar",
+        "body"
+      ],
+      [
+        21,
+        "glass",
+        "glass"
+      ],
+      [
+        25,
+        "round",
+        "round"
+      ],
+      [
+        29,
+        "round",
+        "round"
+      ],
+      [
+        33,
+        "round",
+        "round"
+      ],
+      [
+        37,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "4a767dda-c598-47bd-ae3f-1bf567dd25c1",
+    "revision": 5,
+    "name": "Glacier Timber Chalet",
+    "course": "alpine",
+    "courses": [
+      "alpine"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1684,
+      "size": [
+        5.85,
+        5.38,
+        5.11
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -3.4570692974966732e-9,
+        -0.02349996566772461
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1796,
+        "size": [
+          5.85,
+          5.38,
+          5.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          5.85,
+          5.26,
+          5.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          5.85,
+          5.26,
+          5.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  }
+]

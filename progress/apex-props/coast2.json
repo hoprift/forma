@@ -1,0 +1,7803 @@
+[
+  {
+    "id": "98384766-0e33-4c16-8f52-82ee64c0dd24",
+    "revision": 4,
+    "name": "Bay Bridge Beacon Pier",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 552,
+      "size": [
+        3.49,
+        34.15,
+        3.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 808,
+        "size": [
+          3.49,
+          34.15,
+          3.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 138,
+        "size": [
+          3.49,
+          34.15,
+          3.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 56,
+        "size": [
+          3.49,
+          34.15,
+          3.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        17,
+        "Rib",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "Boot",
+        "cushion"
+      ],
+      [
+        15,
+        "Boot",
+        "cushion"
+      ],
+      [
+        12,
+        "Spine",
+        "beam"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "5ffc24e4-d60d-4965-95aa-63a257d3a8bc",
+    "revision": 4,
+    "name": "Bay Bridge Leaf",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2664,
+      "size": [
+        10.87,
+        0.99,
+        38.2
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.5497207961345794e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3072,
+        "size": [
+          10.87,
+          0.99,
+          38.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          10.68,
+          0.99,
+          38.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          10.68,
+          0.99,
+          38.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        21,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "d7576678-4f37-4206-b152-ab7f4e9357e8",
+    "revision": 3,
+    "name": "Bay Bridge Side Beam",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 800,
+      "size": [
+        40.13,
+        1.81,
+        3.1
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.38418573772492e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1008,
+        "size": [
+          40.13,
+          1.81,
+          3.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 414,
+        "size": [
+          40.13,
+          1.81,
+          3.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          40.13,
+          1.81,
+          3.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "Rail",
+        "beam"
+      ],
+      [
+        8,
+        "Rail",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "7bbf6748-8b55-41b6-bcfc-2f96a13e0183",
+    "revision": 4,
+    "name": "Bay Hotel Exit Beam",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1616,
+      "size": [
+        24,
+        2.44,
+        2.37
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.2191400527954102,
+        -0.1838235855102539
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2016,
+        "size": [
+          24,
+          2.44,
+          2.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          24,
+          2.44,
+          2.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          24,
+          2.44,
+          2.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        40,
+        "Lightbox",
+        "glass"
+      ],
+      [
+        42,
+        "Lightbox",
+        "glass"
+      ],
+      [
+        21,
+        "column",
+        "column"
+      ],
+      [
+        24,
+        "column",
+        "column"
+      ],
+      [
+        13,
+        "column",
+        "column"
+      ],
+      [
+        19,
+        "column",
+        "column"
+      ],
+      [
+        26,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "6cff0aea-c52f-4e63-8bf2-437f6a051c7c",
+    "revision": 4,
+    "name": "Bay Jump Abutment",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 600,
+      "size": [
+        21.64,
+        31.1,
+        7.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 888,
+        "size": [
+          21.64,
+          31.1,
+          7.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          21.64,
+          31.1,
+          7.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 88,
+        "size": [
+          21.64,
+          31,
+          7.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Rib",
+        "column"
+      ],
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        13,
+        "Trim",
+        "moulding"
+      ],
+      [
+        15,
+        "Trim",
+        "moulding"
+      ],
+      [
+        12,
+        "Boot",
+        "cushion"
+      ],
+      [
+        14,
+        "Boot",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "f73cd7e2-54cc-4752-9d00-8baf575a32ec",
+    "revision": 3,
+    "name": "Coast Agave",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 590,
+      "size": [
+        4.16,
+        2.65,
+        4.04
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.057409048080444336,
+        0.4722937047481537,
+        0.07927310466766357
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 590,
+        "size": [
+          4.15,
+          2.63,
+          4.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          4.05,
+          2.53,
+          3.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          4.05,
+          2.53,
+          3.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      -0.01,
+      -0.02,
+      -0.01
+    ],
+    "done": [
+      [
+        1,
+        "Leaf",
+        "leaf"
+      ],
+      [
+        2,
+        "Leaf",
+        "leaf"
+      ],
+      [
+        3,
+        "Leaf",
+        "leaf"
+      ],
+      [
+        4,
+        "Leaf",
+        "leaf"
+      ],
+      [
+        5,
+        "Leaf",
+        "leaf"
+      ],
+      [
+        6,
+        "Leaf",
+        "leaf"
+      ],
+      [
+        7,
+        "Leaf",
+        "leaf"
+      ]
+    ]
+  },
+  {
+    "id": "38bace76-ac16-4de6-8377-177cf493d7a7",
+    "revision": 4,
+    "name": "Coast Aquarium Tunnel",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1668,
+      "size": [
+        34,
+        13.65,
+        5.08
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.39941760897636414,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1804,
+        "size": [
+          34,
+          13.65,
+          5.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 186,
+        "size": [
+          34,
+          13.25,
+          5.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 76,
+        "size": [
+          34,
+          13.25,
+          5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        35,
+        "Trim",
+        "beam"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        14,
+        "column",
+        "column"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        15,
+        "column",
+        "column"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "536948c7-856e-41f9-b789-64f67b78bfe9",
+    "revision": 5,
+    "name": "Coast Banner Plane",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": true,
+    "next": 6,
+    "before": {
+      "triangles": 1456,
+      "size": [
+        16.92,
+        5.88,
+        23.63
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.2774860858917236,
+        5.3729822635650635
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1568,
+        "size": [
+          16.81,
+          5.94,
+          23.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 534,
+        "size": [
+          16.81,
+          5.94,
+          23.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 218,
+        "size": [
+          16.74,
+          5.85,
+          14.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      -0.11,
+      0.06,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "Wing",
+        "moulding"
+      ],
+      [
+        4,
+        "Tailplane",
+        "moulding"
+      ],
+      [
+        3,
+        "Rudder",
+        "panel"
+      ],
+      [
+        6,
+        "Wingtip",
+        "moulding"
+      ],
+      [
+        9,
+        "Tyre",
+        "round"
+      ],
+      [
+        13,
+        "Propeller",
+        "beam"
+      ],
+      [
+        15,
+        "Propeller",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "efab4a2d-c4cd-46b0-82cf-e90781021ce0",
+    "revision": 3,
+    "name": "Coast Bougainvillea Apricot",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1420,
+      "size": [
+        3.42,
+        2.17,
+        3.21
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.0031963586807250977,
+        0.5664900541305542,
+        0.1261446475982666
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1660,
+        "size": [
+          3.42,
+          2.19,
+          3.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 614,
+        "size": [
+          3.41,
+          2.17,
+          3.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 342,
+        "size": [
+          3.35,
+          2.17,
+          3.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.02,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Spray",
+        "lobes"
+      ],
+      [
+        3,
+        "Spray",
+        "lobes"
+      ],
+      [
+        5,
+        "Spray",
+        "lobes"
+      ],
+      [
+        7,
+        "Spray",
+        "lobes"
+      ],
+      [
+        9,
+        "Spray",
+        "lobes"
+      ],
+      [
+        12,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        14,
+        "Petal cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "42d9becf-8c8d-4b82-a265-1e2f339cbe68",
+    "revision": 3,
+    "name": "Coast Bougainvillea Rosa",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1420,
+      "size": [
+        3.42,
+        2.17,
+        3.21
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.0031963586807250977,
+        0.5664900541305542,
+        0.1261446475982666
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1660,
+        "size": [
+          3.42,
+          2.19,
+          3.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 614,
+        "size": [
+          3.41,
+          2.17,
+          3.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 342,
+        "size": [
+          3.35,
+          2.17,
+          3.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.02,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Spray",
+        "lobes"
+      ],
+      [
+        3,
+        "Spray",
+        "lobes"
+      ],
+      [
+        5,
+        "Spray",
+        "lobes"
+      ],
+      [
+        7,
+        "Spray",
+        "lobes"
+      ],
+      [
+        9,
+        "Spray",
+        "lobes"
+      ],
+      [
+        12,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        14,
+        "Petal cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "77ca5483-bf36-479f-9603-03ea8226272b",
+    "revision": 3,
+    "name": "Coast Boulevard Planter",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 992,
+      "size": [
+        1.84,
+        2.1,
+        4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        8.344650304081824e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1000,
+        "size": [
+          1.84,
+          2.13,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          1.79,
+          2.01,
+          3.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 76,
+        "size": [
+          1.79,
+          2,
+          3.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.03,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Stone",
+        "body"
+      ],
+      [
+        1,
+        "Soil",
+        "moulding"
+      ],
+      [
+        5,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        6,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        7,
+        "Sunlit foliage",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "43c05976-3bf2-48c3-b99e-8fdd987a1aa6",
+    "revision": 5,
+    "name": "Coast Bypass Hotel Bay",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1476,
+      "size": [
+        10.15,
+        7.11,
+        6.58
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.907348590179936e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2148,
+        "size": [
+          10.15,
+          7.11,
+          6.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 536,
+        "size": [
+          9.96,
+          7.11,
+          6.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 252,
+        "size": [
+          9.96,
+          7.11,
+          6.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        16,
+        "Glazing",
+        "glass"
+      ],
+      [
+        23,
+        "Glazing",
+        "glass"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "Recess",
+        "panel"
+      ],
+      [
+        22,
+        "Recess",
+        "panel"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "632beb5c-64d9-46ce-bebd-fc1a81354012",
+    "revision": 5,
+    "name": "Coast Cabana",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1528,
+      "size": [
+        4.63,
+        4.77,
+        4.59
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        1.1920928955078125e-7,
+        9.53674295089968e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1956,
+        "size": [
+          4.63,
+          4.77,
+          4.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 482,
+        "size": [
+          4.63,
+          4.77,
+          4.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 376,
+        "size": [
+          4.63,
+          4.77,
+          4.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        20,
+        "Valance",
+        "panel"
+      ],
+      [
+        22,
+        "Valance",
+        "panel"
+      ],
+      [
+        23,
+        "Rim",
+        "round"
+      ],
+      [
+        24,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "1658aeda-3822-46a1-99e6-a1e388b2a4c7",
+    "revision": 5,
+    "name": "Coast Cafe Set",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1816,
+      "size": [
+        4.72,
+        4.08,
+        4.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        1.1920928955078125e-7,
+        3.5762786065873797e-9,
+        1.1920928955078125e-7
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2128,
+        "size": [
+          4.72,
+          4.08,
+          4.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 462,
+        "size": [
+          4.72,
+          3.89,
+          4.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 462,
+        "size": [
+          4.72,
+          3.89,
+          4.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "Valance",
+        "round"
+      ],
+      [
+        2,
+        "Table",
+        "round"
+      ],
+      [
+        0,
+        "Base",
+        "round"
+      ],
+      [
+        8,
+        "Stool",
+        "moulding"
+      ],
+      [
+        12,
+        "Stool",
+        "moulding"
+      ],
+      [
+        17,
+        "Valance",
+        "panel"
+      ],
+      [
+        20,
+        "Rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "98da4838-8a01-4120-9c79-88305dbf8200",
+    "revision": 3,
+    "name": "Coast Club Gallery",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 564,
+      "size": [
+        44.84,
+        10.73,
+        9.48
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.5762786065873797e-9,
+        -0.29227304458618164
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 940,
+        "size": [
+          44.84,
+          10.73,
+          9.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          44.84,
+          10.73,
+          9.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          44,
+          10.73,
+          9.45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "Front lip",
+        "beam"
+      ],
+      [
+        10,
+        "Bright inlay",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "3cdfda76-ee78-4338-8596-a3e2e559b5b9",
+    "revision": 4,
+    "name": "Coast Club Locker",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1480,
+      "size": [
+        4.88,
+        1.81,
+        2.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.907348723406699e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1512,
+        "size": [
+          4.88,
+          1.81,
+          2.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 246,
+        "size": [
+          4.88,
+          1.81,
+          2.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          4.88,
+          1.81,
+          2.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        16,
+        "Frame",
+        "beam"
+      ],
+      [
+        17,
+        "Frame",
+        "beam"
+      ],
+      [
+        19,
+        "Frame",
+        "beam"
+      ],
+      [
+        20,
+        "Frame",
+        "beam"
+      ],
+      [
+        11,
+        "Plaque",
+        "panel"
+      ],
+      [
+        9,
+        "Lid brace",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "9e1e1d5d-0fc3-4844-89b3-bd10b012c132",
+    "revision": 4,
+    "name": "Coast Coral Fins",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1660,
+      "size": [
+        13.9,
+        30.86,
+        11.85
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.26999998092651367
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1828,
+        "size": [
+          13.9,
+          30.86,
+          11.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 628,
+        "size": [
+          13.9,
+          30.86,
+          11.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 256,
+        "size": [
+          13.9,
+          30.86,
+          11.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e",
+    "revision": 4,
+    "name": "Coast Dancer Azure",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 2836,
+      "size": [
+        2.29,
+        2.46,
+        0.65
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.04278502240777016,
+        0.031915828585624695
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3052,
+        "size": [
+          2.29,
+          2.47,
+          0.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1198,
+        "size": [
+          2.29,
+          2.47,
+          0.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1198,
+        "size": [
+          2.29,
+          2.47,
+          0.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.01,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "Leg",
+        "column"
+      ],
+      [
+        0,
+        "Shirt",
+        "body"
+      ],
+      [
+        33,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        10,
+        "Forearm",
+        "column"
+      ],
+      [
+        14,
+        "Forearm",
+        "column"
+      ],
+      [
+        3,
+        "Face",
+        "body"
+      ],
+      [
+        34,
+        "Hood",
+        "cushion"
+      ],
+      [
+        38,
+        "Sole stripe",
+        "assembly"
+      ],
+      [
+        39,
+        "Festival wristband",
+        "assembly"
+      ],
+      [
+        40,
+        "Festival wristband",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "c21cd7d7-6266-402a-aedf-6e170df50012",
+    "revision": 4,
+    "name": "Coast Dancer Berry",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 2684,
+      "size": [
+        2.29,
+        2.32,
+        0.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.04278502240777016,
+        -0.05641750991344452
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2964,
+        "size": [
+          2.29,
+          2.33,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1004,
+        "size": [
+          2.29,
+          2.33,
+          0.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1004,
+        "size": [
+          2.29,
+          2.33,
+          0.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.01,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Leg",
+        "column"
+      ],
+      [
+        0,
+        "Shirt",
+        "body"
+      ],
+      [
+        5,
+        "Visor",
+        "glass"
+      ],
+      [
+        32,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        11,
+        "Forearm",
+        "column"
+      ],
+      [
+        15,
+        "Forearm",
+        "column"
+      ],
+      [
+        4,
+        "Cap",
+        "cap"
+      ],
+      [
+        37,
+        "Sole stripe",
+        "assembly"
+      ],
+      [
+        38,
+        "Festival wristband",
+        "assembly"
+      ],
+      [
+        39,
+        "Festival wristband",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "be8f54a0-33da-4ddc-84c8-548aae884cb6",
+    "revision": 5,
+    "name": "Coast Dancer Lime",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": true,
+    "next": 6,
+    "before": {
+      "triangles": 1300,
+      "size": [
+        2.29,
+        2.46,
+        0.72
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.04278502240777016,
+        -0.006129622459411621
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1648,
+        "size": [
+          2.29,
+          2.47,
+          0.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 602,
+        "size": [
+          2.29,
+          2.47,
+          0.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          2.29,
+          2.47,
+          0.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.01,
+      0
+    ],
+    "done": [
+      [
+        21,
+        "Crown",
+        "lobes"
+      ],
+      [
+        6,
+        "Leg",
+        "column"
+      ],
+      [
+        20,
+        "Visor",
+        "glass"
+      ],
+      [
+        0,
+        "Shirt",
+        "body"
+      ],
+      [
+        10,
+        "Forearm",
+        "column"
+      ],
+      [
+        14,
+        "Forearm",
+        "column"
+      ],
+      [
+        18,
+        "Vest",
+        "column"
+      ],
+      [
+        22,
+        "Sole stripe",
+        "assembly"
+      ],
+      [
+        23,
+        "Festival wristband",
+        "assembly"
+      ],
+      [
+        24,
+        "Festival wristband",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "82bb565b-fc05-4b08-ad6b-77c124d20acd",
+    "revision": 4,
+    "name": "Coast Dancer Mango",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 2684,
+      "size": [
+        2.29,
+        2.32,
+        0.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.04278502240777016,
+        -0.05641750991344452
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2964,
+        "size": [
+          2.29,
+          2.33,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1004,
+        "size": [
+          2.29,
+          2.33,
+          0.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1004,
+        "size": [
+          2.29,
+          2.33,
+          0.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.01,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Leg",
+        "column"
+      ],
+      [
+        0,
+        "Shirt",
+        "body"
+      ],
+      [
+        5,
+        "Visor",
+        "glass"
+      ],
+      [
+        32,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        11,
+        "Forearm",
+        "column"
+      ],
+      [
+        15,
+        "Forearm",
+        "column"
+      ],
+      [
+        4,
+        "Cap",
+        "cap"
+      ],
+      [
+        37,
+        "Sole stripe",
+        "assembly"
+      ],
+      [
+        38,
+        "Festival wristband",
+        "assembly"
+      ],
+      [
+        39,
+        "Festival wristband",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "0224144f-5440-43b8-b9fc-22f18eab8109",
+    "revision": 5,
+    "name": "Coast Day Sailer",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 7,
+    "before": {
+      "triangles": 2316,
+      "size": [
+        6.08,
+        7.54,
+        2.23
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.0635000467300415,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2532,
+        "size": [
+          6.08,
+          7.54,
+          2.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 381,
+        "size": [
+          6.08,
+          7.54,
+          2.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 379,
+        "size": [
+          6.08,
+          7.54,
+          2.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        21,
+        "moulding",
+        "moulding"
+      ],
+      [
+        23,
+        "moulding",
+        "moulding"
+      ],
+      [
+        25,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        11,
+        "panel",
+        "panel"
+      ],
+      [
+        33,
+        "glass",
+        "glass"
+      ],
+      [
+        36,
+        "glass",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "c453d0c9-eb95-46ad-b2f7-c566e0631d30",
+    "revision": 4,
+    "name": "Coast Dolphin",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2908,
+      "size": [
+        2.08,
+        1.64,
+        4.04
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.5600000023841858,
+        -0.06762683391571045
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3124,
+        "size": [
+          2.07,
+          1.64,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 903,
+        "size": [
+          2.11,
+          1.64,
+          4.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 903,
+        "size": [
+          2.11,
+          1.64,
+          4.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      -0.01,
+      0,
+      -0.04
+    ],
+    "done": [
+      [
+        6,
+        "Fluke",
+        "leaf"
+      ],
+      [
+        20,
+        "Flipper",
+        "leaf"
+      ],
+      [
+        5,
+        "Flipper",
+        "leaf"
+      ]
+    ]
+  },
+  {
+    "id": "46cdb20f-e282-409e-9487-acd81fb83ca3",
+    "revision": 5,
+    "name": "Coast Drum Hotel",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2444,
+      "size": [
+        14.34,
+        43.26,
+        15.66
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.9604645663569045e-9,
+        -0.29250001907348633
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2440,
+        "size": [
+          14.34,
+          43.26,
+          15.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1072,
+        "size": [
+          14.34,
+          43.26,
+          15.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1072,
+        "size": [
+          14.34,
+          43.26,
+          15.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "4d311269-2b9f-4f28-b692-62cef753f774",
+    "revision": 3,
+    "name": "Coast Festival Deck",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 208,
+      "size": [
+        19.78,
+        8,
+        11.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.0490417423625331e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 644,
+        "size": [
+          19.78,
+          8,
+          11.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 76,
+        "size": [
+          19.78,
+          8,
+          11.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 64,
+        "size": [
+          19.78,
+          8,
+          11.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.07
+    ],
+    "done": [
+      [
+        2,
+        "Glass",
+        "glass"
+      ],
+      [
+        4,
+        "Rose light",
+        "moulding"
+      ],
+      [
+        5,
+        "Lower rail",
+        "moulding"
+      ],
+      [
+        1,
+        "LED strip",
+        "moulding"
+      ],
+      [
+        0,
+        "Skirt",
+        "moulding"
+      ],
+      [
+        6,
+        "Stage fascia",
+        "assembly"
+      ],
+      [
+        7,
+        "Waveform",
+        "assembly"
+      ],
+      [
+        8,
+        "Equalizer",
+        "assembly"
+      ],
+      [
+        9,
+        "Equalizer",
+        "assembly"
+      ],
+      [
+        10,
+        "Equalizer",
+        "assembly"
+      ],
+      [
+        11,
+        "Equalizer",
+        "assembly"
+      ],
+      [
+        12,
+        "Equalizer",
+        "assembly"
+      ],
+      [
+        13,
+        "Equalizer",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "841d9176-bf6e-4b61-9ff0-e45979cf8295",
+    "revision": 5,
+    "name": "Coast Festival Lights",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1868,
+      "size": [
+        28.43,
+        14.03,
+        0.44
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2500,
+        "size": [
+          28.43,
+          14.03,
+          0.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 958,
+        "size": [
+          28.3,
+          14,
+          0.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 958,
+        "size": [
+          28.3,
+          14,
+          0.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Pole",
+        "post"
+      ],
+      [
+        24,
+        "Lantern cap",
+        "moulding"
+      ],
+      [
+        26,
+        "Lantern cap",
+        "moulding"
+      ],
+      [
+        28,
+        "Lantern cap",
+        "moulding"
+      ],
+      [
+        30,
+        "Lantern cap",
+        "moulding"
+      ],
+      [
+        32,
+        "Lantern cap",
+        "moulding"
+      ],
+      [
+        34,
+        "Lantern cap",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "9c68cb30-cb2a-4ec0-bd0d-8fe2d6d627a2",
+    "revision": 4,
+    "name": "Coast Flight Banner",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2428,
+      "size": [
+        19.32,
+        3.86,
+        0.23
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.9950000047683716,
+        -0.028499998152256012
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2652,
+        "size": [
+          19.32,
+          3.86,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 706,
+        "size": [
+          19.32,
+          3.86,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 340,
+        "size": [
+          19.32,
+          3.72,
+          0.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        47,
+        "Gold hem",
+        "beam"
+      ],
+      [
+        46,
+        "Hem",
+        "beam"
+      ],
+      [
+        42,
+        "T",
+        "column"
+      ],
+      [
+        1,
+        "N",
+        "column"
+      ],
+      [
+        3,
+        "N",
+        "column"
+      ],
+      [
+        13,
+        "O",
+        "column"
+      ],
+      [
+        14,
+        "O",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "3a221883-3489-41fe-8ed1-f7697934ab34",
+    "revision": 4,
+    "name": "Coast Fuel Plaza",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1604,
+      "size": [
+        31.1,
+        10.46,
+        52
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        30.049999237060547,
+        2.950000047683716,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1780,
+        "size": [
+          31.1,
+          10.46,
+          52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 640,
+        "size": [
+          31.1,
+          10.46,
+          52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          31.1,
+          10.46,
+          52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Concrete",
+        "moulding"
+      ],
+      [
+        7,
+        "Edge",
+        "moulding"
+      ],
+      [
+        8,
+        "Edge",
+        "moulding"
+      ],
+      [
+        9,
+        "Edge",
+        "moulding"
+      ],
+      [
+        6,
+        "Canopy",
+        "moulding"
+      ],
+      [
+        4,
+        "Fascia",
+        "panel"
+      ],
+      [
+        5,
+        "Roof strip",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "f5b274aa-cc1f-4ce3-b701-a7adecf64dec",
+    "revision": 4,
+    "name": "Coast Fuel Pump",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1372,
+      "size": [
+        3.36,
+        2.55,
+        1.99
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.00999998115003109,
+        -0.10650002956390381
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1672,
+        "size": [
+          3.36,
+          2.55,
+          1.99
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          3.36,
+          2.46,
+          1.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 98,
+        "size": [
+          3.36,
+          2.45,
+          1.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Base",
+        "moulding"
+      ],
+      [
+        20,
+        "Light",
+        "moulding"
+      ],
+      [
+        19,
+        "Top cap",
+        "moulding"
+      ],
+      [
+        1,
+        "Housing",
+        "body"
+      ],
+      [
+        18,
+        "Apron",
+        "moulding"
+      ],
+      [
+        2,
+        "Console",
+        "body"
+      ],
+      [
+        3,
+        "Display",
+        "glass"
+      ],
+      [
+        24,
+        "Meter bezel",
+        "assembly"
+      ],
+      [
+        25,
+        "Meter glass",
+        "assembly"
+      ],
+      [
+        26,
+        "Readout",
+        "assembly"
+      ],
+      [
+        27,
+        "Octane selector",
+        "assembly"
+      ],
+      [
+        28,
+        "Hose return",
+        "assembly"
+      ],
+      [
+        29,
+        "Hose ferrule",
+        "assembly"
+      ],
+      [
+        30,
+        "Nozzle",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "092f5092-1130-4157-a7ca-b3645de0511d",
+    "revision": 4,
+    "name": "Coast Gas Pylon",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1132,
+      "size": [
+        7,
+        12.26,
+        1.1
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.9073486612342094e-7,
+        -0.022269994020462036
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1292,
+        "size": [
+          7,
+          12.26,
+          1.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          6.96,
+          12.24,
+          1.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 88,
+        "size": [
+          6.95,
+          12.23,
+          1.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Post",
+        "column"
+      ],
+      [
+        1,
+        "Sign",
+        "panel"
+      ],
+      [
+        17,
+        "Prices",
+        "panel"
+      ],
+      [
+        29,
+        "Light rim",
+        "beam"
+      ],
+      [
+        3,
+        "G",
+        "column"
+      ],
+      [
+        28,
+        "Spine",
+        "beam"
+      ],
+      [
+        4,
+        "G",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5",
+    "revision": 5,
+    "name": "Coast Hotel Porte Cochere",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1008,
+      "size": [
+        27,
+        9.72,
+        14.24
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.0980834847250662e-7,
+        -0.11787009239196777
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1208,
+        "size": [
+          27,
+          9.72,
+          14.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 278,
+        "size": [
+          27,
+          9.72,
+          14.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          27,
+          9.65,
+          14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        20,
+        "Plate",
+        "panel"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "47350d69-c98d-43fb-b831-a36bbb8830ad",
+    "revision": 4,
+    "name": "Coast Jet Rider",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1316,
+      "size": [
+        1.09,
+        2.26,
+        1.63
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.5514834523200989,
+        0.23723313212394714
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1564,
+        "size": [
+          1.09,
+          2.26,
+          1.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          1.09,
+          2.26,
+          1.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          1.09,
+          2.26,
+          1.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "Chin trim",
+        "round"
+      ],
+      [
+        6,
+        "Vest belt",
+        "moulding"
+      ],
+      [
+        12,
+        "Zip",
+        "beam"
+      ],
+      [
+        11,
+        "Reflective band",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "6702cadf-75a4-4b86-92f6-985bf430c807",
+    "revision": 4,
+    "name": "Coast Jet Ski",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1420,
+      "size": [
+        1.05,
+        1.36,
+        2.97
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.03527863323688507,
+        0.06079286336898804
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1780,
+        "size": [
+          1.07,
+          1.36,
+          2.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 310,
+        "size": [
+          1.07,
+          1.36,
+          2.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 126,
+        "size": [
+          1.07,
+          1.36,
+          2.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      0
+    ],
+    "done": [
+      [
+        17,
+        "Front cowl",
+        "glass"
+      ],
+      [
+        15,
+        "Hydrofoil",
+        "beam"
+      ],
+      [
+        12,
+        "Bumper",
+        "beam"
+      ],
+      [
+        16,
+        "Scarf",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "d6fda092-5589-4913-a383-926cfe4db5a5",
+    "revision": 5,
+    "name": "Coast Lap Pool",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1552,
+      "size": [
+        9.31,
+        1.73,
+        18.3
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1682510070443186e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1888,
+        "size": [
+          9.31,
+          1.73,
+          18.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 747,
+        "size": [
+          9.31,
+          1.73,
+          18.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          9.25,
+          1,
+          18.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "Lane floats",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "5c6cf143-4bbe-4166-a925-ee3eef14eb87",
+    "revision": 4,
+    "name": "Coast Lowrider Cherry",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 2628,
+      "size": [
+        3,
+        1.99,
+        6.69
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02447172999382019,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3048,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1034,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1036,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Chrome",
+        "moulding"
+      ],
+      [
+        9,
+        "Paint",
+        "moulding"
+      ],
+      [
+        8,
+        "Chassis",
+        "beam"
+      ],
+      [
+        11,
+        "Cabin",
+        "moulding"
+      ],
+      [
+        12,
+        "Windscreen",
+        "glass"
+      ],
+      [
+        14,
+        "Grille",
+        "glass"
+      ],
+      [
+        21,
+        "Leather",
+        "cushion"
+      ],
+      [
+        25,
+        "Cockpit centre tunnel",
+        "assembly"
+      ],
+      [
+        26,
+        "Dash coaming",
+        "assembly"
+      ],
+      [
+        27,
+        "Steering column",
+        "assembly"
+      ],
+      [
+        28,
+        "Steering wheel",
+        "assembly"
+      ],
+      [
+        29,
+        "Horn button",
+        "assembly"
+      ],
+      [
+        30,
+        "Door spear",
+        "assembly"
+      ],
+      [
+        31,
+        "Quarterlight mirror",
+        "assembly"
+      ],
+      [
+        32,
+        "Seat piping",
+        "assembly"
+      ],
+      [
+        33,
+        "Bonnet vents",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "e810a89c-b9f2-4064-97d2-bf2b11471980",
+    "revision": 4,
+    "name": "Coast Lowrider Honey",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 2672,
+      "size": [
+        3,
+        1.99,
+        6.69
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02447172999382019,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3092,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1030,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1032,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Chrome",
+        "moulding"
+      ],
+      [
+        9,
+        "Paint",
+        "moulding"
+      ],
+      [
+        8,
+        "Chassis",
+        "beam"
+      ],
+      [
+        11,
+        "Cabin",
+        "moulding"
+      ],
+      [
+        12,
+        "Windscreen",
+        "glass"
+      ],
+      [
+        14,
+        "Grille",
+        "glass"
+      ],
+      [
+        21,
+        "Leather",
+        "cushion"
+      ],
+      [
+        25,
+        "Cockpit centre tunnel",
+        "assembly"
+      ],
+      [
+        26,
+        "Dash coaming",
+        "assembly"
+      ],
+      [
+        27,
+        "Steering column",
+        "assembly"
+      ],
+      [
+        28,
+        "Steering wheel",
+        "assembly"
+      ],
+      [
+        29,
+        "Horn button",
+        "assembly"
+      ],
+      [
+        30,
+        "Door spear",
+        "assembly"
+      ],
+      [
+        31,
+        "Quarterlight mirror",
+        "assembly"
+      ],
+      [
+        32,
+        "Seat piping",
+        "assembly"
+      ],
+      [
+        33,
+        "Bonnet vents",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "f8a7cbd8-fbd0-4720-851c-12508fe50c37",
+    "revision": 4,
+    "name": "Coast Lowrider Lagoon",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 2672,
+      "size": [
+        3,
+        1.99,
+        6.69
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02447172999382019,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3092,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1030,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1032,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Chrome",
+        "moulding"
+      ],
+      [
+        9,
+        "Paint",
+        "moulding"
+      ],
+      [
+        8,
+        "Chassis",
+        "beam"
+      ],
+      [
+        11,
+        "Cabin",
+        "moulding"
+      ],
+      [
+        12,
+        "Windscreen",
+        "glass"
+      ],
+      [
+        14,
+        "Grille",
+        "glass"
+      ],
+      [
+        21,
+        "Leather",
+        "cushion"
+      ],
+      [
+        25,
+        "Cockpit centre tunnel",
+        "assembly"
+      ],
+      [
+        26,
+        "Dash coaming",
+        "assembly"
+      ],
+      [
+        27,
+        "Steering column",
+        "assembly"
+      ],
+      [
+        28,
+        "Steering wheel",
+        "assembly"
+      ],
+      [
+        29,
+        "Horn button",
+        "assembly"
+      ],
+      [
+        30,
+        "Door spear",
+        "assembly"
+      ],
+      [
+        31,
+        "Quarterlight mirror",
+        "assembly"
+      ],
+      [
+        32,
+        "Seat piping",
+        "assembly"
+      ],
+      [
+        33,
+        "Bonnet vents",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "9ac84134-8b1c-4ac0-bbdd-fb490b8555af",
+    "revision": 4,
+    "name": "Coast Lowrider Mint",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 2628,
+      "size": [
+        3,
+        1.99,
+        6.69
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02447172999382019,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3048,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1034,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1036,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Chrome",
+        "moulding"
+      ],
+      [
+        9,
+        "Paint",
+        "moulding"
+      ],
+      [
+        8,
+        "Chassis",
+        "beam"
+      ],
+      [
+        11,
+        "Cabin",
+        "moulding"
+      ],
+      [
+        12,
+        "Windscreen",
+        "glass"
+      ],
+      [
+        14,
+        "Grille",
+        "glass"
+      ],
+      [
+        21,
+        "Leather",
+        "cushion"
+      ],
+      [
+        25,
+        "Cockpit centre tunnel",
+        "assembly"
+      ],
+      [
+        26,
+        "Dash coaming",
+        "assembly"
+      ],
+      [
+        27,
+        "Steering column",
+        "assembly"
+      ],
+      [
+        28,
+        "Steering wheel",
+        "assembly"
+      ],
+      [
+        29,
+        "Horn button",
+        "assembly"
+      ],
+      [
+        30,
+        "Door spear",
+        "assembly"
+      ],
+      [
+        31,
+        "Quarterlight mirror",
+        "assembly"
+      ],
+      [
+        32,
+        "Seat piping",
+        "assembly"
+      ],
+      [
+        33,
+        "Bonnet vents",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "ec0ccf4e-9f34-4838-8086-dde543a2edea",
+    "revision": 4,
+    "name": "Coast Lowrider Sunset",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 2628,
+      "size": [
+        3,
+        1.99,
+        6.69
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02447172999382019,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3048,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1034,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1036,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Chrome",
+        "moulding"
+      ],
+      [
+        9,
+        "Paint",
+        "moulding"
+      ],
+      [
+        8,
+        "Chassis",
+        "beam"
+      ],
+      [
+        11,
+        "Cabin",
+        "moulding"
+      ],
+      [
+        12,
+        "Windscreen",
+        "glass"
+      ],
+      [
+        14,
+        "Grille",
+        "glass"
+      ],
+      [
+        21,
+        "Leather",
+        "cushion"
+      ],
+      [
+        25,
+        "Cockpit centre tunnel",
+        "assembly"
+      ],
+      [
+        26,
+        "Dash coaming",
+        "assembly"
+      ],
+      [
+        27,
+        "Steering column",
+        "assembly"
+      ],
+      [
+        28,
+        "Steering wheel",
+        "assembly"
+      ],
+      [
+        29,
+        "Horn button",
+        "assembly"
+      ],
+      [
+        30,
+        "Door spear",
+        "assembly"
+      ],
+      [
+        31,
+        "Quarterlight mirror",
+        "assembly"
+      ],
+      [
+        32,
+        "Seat piping",
+        "assembly"
+      ],
+      [
+        33,
+        "Bonnet vents",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "400cd0bd-313b-4746-b5d4-a3238f9d67b2",
+    "revision": 4,
+    "name": "Coast Lowrider Violet",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 2672,
+      "size": [
+        3,
+        1.99,
+        6.69
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02447172999382019,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3092,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1030,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1032,
+        "size": [
+          3,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Chrome",
+        "moulding"
+      ],
+      [
+        9,
+        "Paint",
+        "moulding"
+      ],
+      [
+        8,
+        "Chassis",
+        "beam"
+      ],
+      [
+        11,
+        "Cabin",
+        "moulding"
+      ],
+      [
+        12,
+        "Windscreen",
+        "glass"
+      ],
+      [
+        14,
+        "Grille",
+        "glass"
+      ],
+      [
+        21,
+        "Leather",
+        "cushion"
+      ],
+      [
+        25,
+        "Cockpit centre tunnel",
+        "assembly"
+      ],
+      [
+        26,
+        "Dash coaming",
+        "assembly"
+      ],
+      [
+        27,
+        "Steering column",
+        "assembly"
+      ],
+      [
+        28,
+        "Steering wheel",
+        "assembly"
+      ],
+      [
+        29,
+        "Horn button",
+        "assembly"
+      ],
+      [
+        30,
+        "Door spear",
+        "assembly"
+      ],
+      [
+        31,
+        "Quarterlight mirror",
+        "assembly"
+      ],
+      [
+        32,
+        "Seat piping",
+        "assembly"
+      ],
+      [
+        33,
+        "Bonnet vents",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "2b7bf352-b7e5-4aed-aee1-6f55233d20d5",
+    "revision": 4,
+    "name": "Coast Mint Apartment Block",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1624,
+      "size": [
+        19.36,
+        20.1,
+        18.34
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.03354997560381889,
+        -0.16866588592529297
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1688,
+        "size": [
+          19.36,
+          20.1,
+          18.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 410,
+        "size": [
+          19,
+          20.02,
+          18.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          19,
+          19.99,
+          18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "3042d2b5-6100-4f8f-abdc-b57e586c4882",
+    "revision": 5,
+    "name": "Coast Ocean Coral",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3216,
+      "size": [
+        26,
+        26.47,
+        22.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        28,
+        2.9700000286102295,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3404,
+        "size": [
+          26,
+          26.47,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 466,
+        "size": [
+          26,
+          26.47,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          26,
+          26.47,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Promenade",
+        "moulding"
+      ],
+      [
+        2,
+        "Stucco",
+        "body"
+      ],
+      [
+        11,
+        "Parapet",
+        "moulding"
+      ],
+      [
+        12,
+        "Crown",
+        "moulding"
+      ],
+      [
+        3,
+        "Storefront",
+        "beam"
+      ],
+      [
+        13,
+        "Stepped crown",
+        "moulding"
+      ],
+      [
+        14,
+        "Stepped crown",
+        "moulding"
+      ],
+      [
+        37,
+        "Transom",
+        "assembly"
+      ],
+      [
+        38,
+        "Transom",
+        "assembly"
+      ],
+      [
+        39,
+        "Transom",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "a2b76e76-b655-48b1-993f-cd2bfc621823",
+    "revision": 4,
+    "name": "Coast Ocean Drive Sign",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1480,
+      "size": [
+        11.3,
+        3.52,
+        0.88
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.7599999904632568,
+        -0.012499988079071045
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1784,
+        "size": [
+          11.3,
+          3.52,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 712,
+        "size": [
+          11.3,
+          3.52,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 712,
+        "size": [
+          11.3,
+          3.52,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Lightbox",
+        "glass"
+      ],
+      [
+        1,
+        "Neon trim",
+        "beam"
+      ],
+      [
+        45,
+        "Light rim",
+        "beam"
+      ],
+      [
+        3,
+        "O",
+        "column"
+      ],
+      [
+        4,
+        "O",
+        "column"
+      ],
+      [
+        7,
+        "C",
+        "column"
+      ],
+      [
+        21,
+        "N",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "8352ec04-e0d0-4b9a-8244-df34eb1db602",
+    "revision": 5,
+    "name": "Coast Ocean Lagoon",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 4080,
+      "size": [
+        26,
+        25.69,
+        22.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        28,
+        2.9700000286102295,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4860,
+        "size": [
+          26,
+          25.69,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 940,
+        "size": [
+          26,
+          25.69,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 562,
+        "size": [
+          26,
+          25.69,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Promenade",
+        "moulding"
+      ],
+      [
+        2,
+        "Stucco",
+        "body"
+      ],
+      [
+        11,
+        "Parapet",
+        "moulding"
+      ],
+      [
+        12,
+        "Crown",
+        "moulding"
+      ],
+      [
+        13,
+        "Corner tower",
+        "post"
+      ],
+      [
+        3,
+        "Storefront",
+        "beam"
+      ],
+      [
+        23,
+        "Seaglass",
+        "glass"
+      ],
+      [
+        46,
+        "Transom",
+        "assembly"
+      ],
+      [
+        47,
+        "Transom",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "ccf24a92-76f2-44ac-89bd-d351b0237fe6",
+    "revision": 5,
+    "name": "Coast Ocean Lilac",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3756,
+      "size": [
+        26,
+        22.59,
+        22.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        28,
+        2.9700000286102295,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4400,
+        "size": [
+          26,
+          22.59,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 816,
+        "size": [
+          26,
+          22.59,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 508,
+        "size": [
+          26,
+          22.59,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Promenade",
+        "moulding"
+      ],
+      [
+        2,
+        "Stucco",
+        "body"
+      ],
+      [
+        11,
+        "Parapet",
+        "moulding"
+      ],
+      [
+        12,
+        "Crown",
+        "moulding"
+      ],
+      [
+        13,
+        "Corner tower",
+        "post"
+      ],
+      [
+        3,
+        "Storefront",
+        "beam"
+      ],
+      [
+        23,
+        "Seaglass",
+        "glass"
+      ],
+      [
+        46,
+        "Transom",
+        "assembly"
+      ],
+      [
+        47,
+        "Transom",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "d0d43629-71ad-4247-9eb0-add48e2aea2e",
+    "revision": 5,
+    "name": "Coast Ocean Mango",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2588,
+      "size": [
+        26,
+        17.17,
+        22.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        28,
+        2.9700000286102295,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2732,
+        "size": [
+          26,
+          17.17,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 480,
+        "size": [
+          26,
+          17.17,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 376,
+        "size": [
+          26,
+          17.17,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Promenade",
+        "moulding"
+      ],
+      [
+        11,
+        "Parapet",
+        "moulding"
+      ],
+      [
+        12,
+        "Crown",
+        "moulding"
+      ],
+      [
+        2,
+        "Stucco",
+        "body"
+      ],
+      [
+        3,
+        "Storefront",
+        "beam"
+      ],
+      [
+        13,
+        "Stepped crown",
+        "moulding"
+      ],
+      [
+        14,
+        "Stepped crown",
+        "moulding"
+      ],
+      [
+        47,
+        "Transom",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "aa049d3f-7278-4b46-b33a-6b0bcb37d440",
+    "revision": 5,
+    "name": "Coast Ocean Palm",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2176,
+      "size": [
+        26,
+        16.39,
+        22.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        28,
+        2.9700000286102295,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2372,
+        "size": [
+          26,
+          16.39,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          26,
+          16.39,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 188,
+        "size": [
+          26,
+          16.39,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Promenade",
+        "moulding"
+      ],
+      [
+        11,
+        "Parapet",
+        "moulding"
+      ],
+      [
+        12,
+        "Crown",
+        "moulding"
+      ],
+      [
+        2,
+        "Stucco",
+        "body"
+      ],
+      [
+        3,
+        "Storefront",
+        "beam"
+      ],
+      [
+        13,
+        "Corner tower",
+        "post"
+      ],
+      [
+        15,
+        "Tower cap",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "d2a10d3f-a4fc-4cdf-9f88-29f8bd30772e",
+    "revision": 5,
+    "name": "Coast Ocean Pearl",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3080,
+      "size": [
+        26,
+        20.27,
+        22.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        28,
+        2.9700000286102295,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3200,
+        "size": [
+          26,
+          20.27,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 414,
+        "size": [
+          26,
+          20.27,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          26,
+          20.27,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Promenade",
+        "moulding"
+      ],
+      [
+        11,
+        "Parapet",
+        "moulding"
+      ],
+      [
+        12,
+        "Crown",
+        "moulding"
+      ],
+      [
+        2,
+        "Stucco",
+        "body"
+      ],
+      [
+        3,
+        "Storefront",
+        "beam"
+      ],
+      [
+        13,
+        "Stepped crown",
+        "moulding"
+      ],
+      [
+        14,
+        "Stepped crown",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "18f0ef57-72b5-4e4c-a61d-b093739b0336",
+    "revision": 5,
+    "name": "Coast Ocean Rose",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2584,
+      "size": [
+        26,
+        20.27,
+        22.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        28,
+        2.9700000286102295,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2700,
+        "size": [
+          26,
+          20.27,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 524,
+        "size": [
+          26,
+          20.27,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          26,
+          20.27,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Promenade",
+        "moulding"
+      ],
+      [
+        11,
+        "Parapet",
+        "moulding"
+      ],
+      [
+        12,
+        "Crown",
+        "moulding"
+      ],
+      [
+        2,
+        "Stucco",
+        "body"
+      ],
+      [
+        3,
+        "Storefront",
+        "beam"
+      ],
+      [
+        13,
+        "Stepped crown",
+        "moulding"
+      ],
+      [
+        14,
+        "Stepped crown",
+        "moulding"
+      ],
+      [
+        38,
+        "Transom",
+        "assembly"
+      ],
+      [
+        39,
+        "Transom",
+        "assembly"
+      ],
+      [
+        40,
+        "Transom",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "036785c6-b23e-4adc-8352-926900c56912",
+    "revision": 5,
+    "name": "Coast Ocean Sun",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3272,
+      "size": [
+        26,
+        19.49,
+        22.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        28,
+        2.9700000286102295,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3780,
+        "size": [
+          26,
+          19.49,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 482,
+        "size": [
+          26,
+          19.49,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          26,
+          19.49,
+          22.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Promenade",
+        "moulding"
+      ],
+      [
+        11,
+        "Parapet",
+        "moulding"
+      ],
+      [
+        12,
+        "Crown",
+        "moulding"
+      ],
+      [
+        2,
+        "Stucco",
+        "body"
+      ],
+      [
+        3,
+        "Storefront",
+        "beam"
+      ],
+      [
+        13,
+        "Corner tower",
+        "post"
+      ],
+      [
+        23,
+        "Seaglass",
+        "glass"
+      ],
+      [
+        46,
+        "Transom",
+        "assembly"
+      ],
+      [
+        47,
+        "Transom",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "5af32c03-86dd-4d25-932b-d811ab8cd26b",
+    "revision": 5,
+    "name": "Coast Party Yacht",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3260,
+      "size": [
+        3,
+        4.7,
+        8.88
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.03527863323688507,
+        -0.12287354469299316
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3444,
+        "size": [
+          3,
+          4.7,
+          8.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 814,
+        "size": [
+          3,
+          4.7,
+          8.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 814,
+        "size": [
+          3,
+          4.7,
+          8.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        30,
+        "Salon visor",
+        "glass"
+      ],
+      [
+        25,
+        "Teak bridge",
+        "moulding"
+      ],
+      [
+        32,
+        "Canopy",
+        "moulding"
+      ],
+      [
+        17,
+        "moulding",
+        "moulding"
+      ],
+      [
+        28,
+        "Side skirting",
+        "moulding"
+      ],
+      [
+        27,
+        "Deck fence",
+        "beam"
+      ],
+      [
+        21,
+        "Brass rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "103c1575-5be5-4f2d-bd00-9a7eab743777",
+    "revision": 4,
+    "name": "Coast Pearl Rotunda",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1796,
+      "size": [
+        18.07,
+        26.63,
+        19.33
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1920929132713809e-8,
+        -0.16324996948242188
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2708,
+        "size": [
+          18.12,
+          26.63,
+          19.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 571,
+        "size": [
+          18.07,
+          26.63,
+          19.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          17.65,
+          26.63,
+          18.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.05,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Trim",
+        "round"
+      ],
+      [
+        20,
+        "Trim",
+        "round"
+      ],
+      [
+        17,
+        "Boot",
+        "round"
+      ],
+      [
+        19,
+        "Boot",
+        "round"
+      ],
+      [
+        14,
+        "Gilt seam",
+        "round"
+      ],
+      [
+        16,
+        "Gilt seam",
+        "round"
+      ],
+      [
+        13,
+        "Joint",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "810f152a-6b6d-4a5c-9850-601568d60e41",
+    "revision": 3,
+    "name": "Coast Pool Lounger",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 568,
+      "size": [
+        1.21,
+        1.47,
+        2.42
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -2.9802322387695312e-8,
+        7.1525572131747595e-9,
+        0.01804405450820923
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 816,
+        "size": [
+          1.21,
+          1.47,
+          2.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          1.21,
+          1.47,
+          2.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 154,
+        "size": [
+          1.21,
+          1.47,
+          2.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.03
+    ],
+    "done": [
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c",
+    "revision": 4,
+    "name": "Coast Promenade Light",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 792,
+      "size": [
+        0.55,
+        4.02,
+        0.57
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1140,
+        "size": [
+          0.55,
+          4.02,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 174,
+        "size": [
+          0.55,
+          4.02,
+          0.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 70,
+        "size": [
+          0.52,
+          4.02,
+          0.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "post",
+        "post"
+      ],
+      [
+        10,
+        "Collar",
+        "round"
+      ],
+      [
+        9,
+        "Collar",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "f621ac92-7c1f-4ab6-9a0f-e4aec46b24de",
+    "revision": 3,
+    "name": "Coast Promenade Parasol",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1872,
+      "size": [
+        3.54,
+        3.73,
+        3.58
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2432,
+        "size": [
+          3.55,
+          3.73,
+          3.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 613,
+        "size": [
+          3.54,
+          3.64,
+          3.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 249,
+        "size": [
+          3.54,
+          3.64,
+          3.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        17,
+        "Collar",
+        "round"
+      ],
+      [
+        18,
+        "Collar",
+        "round"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "b30482d6-f456-451c-9d08-16c4f996ad9f",
+    "revision": 5,
+    "name": "Coast Ribbon Apartments",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2428,
+      "size": [
+        14.14,
+        36.87,
+        17.34
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.09156608581542969
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2836,
+        "size": [
+          14.14,
+          36.87,
+          17.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 284,
+        "size": [
+          13.88,
+          36.87,
+          16.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 132,
+        "size": [
+          13.88,
+          36.62,
+          15.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        26,
+        "Cornice",
+        "moulding"
+      ],
+      [
+        27,
+        "Cornice",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "0929cb89-9825-470a-902f-754495cfd2ba",
+    "revision": 4,
+    "name": "Coast Sea Spray",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 480,
+      "size": [
+        0.85,
+        0.85,
+        0.87
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.4253253936767578,
+        -0.009469673037528992
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 840,
+        "size": [
+          0.88,
+          0.85,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.03,
+      0,
+      0.01
+    ],
+    "done": [
+      [
+        0,
+        "Foam",
+        "lobes"
+      ],
+      [
+        1,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        2,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        3,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        4,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        5,
+        "Cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "11317f2b-fef5-4340-ab74-f55da4949915",
+    "revision": 5,
+    "name": "Coast Service Shelter",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 896,
+      "size": [
+        7.51,
+        6.7,
+        7.3
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        8.201599399626502e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1224,
+        "size": [
+          7.51,
+          6.7,
+          7.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 72,
+        "size": [
+          7.23,
+          6.7,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 50,
+        "size": [
+          7.23,
+          6.7,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Glow",
+        "moulding"
+      ],
+      [
+        13,
+        "Canopy",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        16,
+        "Half wall",
+        "panel"
+      ],
+      [
+        18,
+        "Counter",
+        "panel"
+      ],
+      [
+        15,
+        "Purlin",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "9686c8b1-ab22-4009-9d52-6982e6d473dd",
+    "revision": 4,
+    "name": "Coast Skytrain",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1780,
+      "size": [
+        3.51,
+        3.38,
+        8.95
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.039999984204769135,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2172,
+        "size": [
+          3.51,
+          3.38,
+          8.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 510,
+        "size": [
+          3.51,
+          3.36,
+          8.95
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 208,
+        "size": [
+          3.45,
+          3.35,
+          8.95
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.01
+    ],
+    "done": [
+      [
+        3,
+        "Windows",
+        "glass"
+      ],
+      [
+        4,
+        "Light line",
+        "moulding"
+      ],
+      [
+        2,
+        "Livery",
+        "moulding"
+      ],
+      [
+        1,
+        "Cabin",
+        "body"
+      ],
+      [
+        0,
+        "Undercarriage",
+        "moulding"
+      ],
+      [
+        6,
+        "Pillar",
+        "column"
+      ],
+      [
+        7,
+        "Pillar",
+        "column"
+      ],
+      [
+        25,
+        "Destination board",
+        "assembly"
+      ],
+      [
+        26,
+        "Destination pixels",
+        "assembly"
+      ],
+      [
+        27,
+        "Centre coupler",
+        "assembly"
+      ],
+      [
+        28,
+        "Wipers",
+        "assembly"
+      ]
+    ]
+  },
+  {
+    "id": "5299bf66-d400-4269-a037-26c8a86cd25d",
+    "revision": 3,
+    "name": "Coast Skytrain Beam",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 512,
+      "size": [
+        3.98,
+        1.45,
+        4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.76837147544984e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 736,
+        "size": [
+          3.98,
+          1.45,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 206,
+        "size": [
+          3.98,
+          1.45,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          3.94,
+          1.45,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Glow",
+        "moulding"
+      ],
+      [
+        0,
+        "Guideway",
+        "moulding"
+      ],
+      [
+        2,
+        "Rail",
+        "beam"
+      ],
+      [
+        3,
+        "Rail",
+        "beam"
+      ],
+      [
+        7,
+        "Rail",
+        "beam"
+      ],
+      [
+        6,
+        "Skirt",
+        "moulding"
+      ],
+      [
+        10,
+        "Skirt",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "4559f211-cf10-4eab-9384-62706a966492",
+    "revision": 4,
+    "name": "Coast Skytrain Pier",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 404,
+      "size": [
+        3.6,
+        19.5,
+        2.4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 668,
+        "size": [
+          3.6,
+          19.5,
+          2.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          3.6,
+          19.5,
+          2.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 38,
+        "size": [
+          3.6,
+          19.5,
+          2.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Pier",
+        "column"
+      ],
+      [
+        13,
+        "Rib",
+        "beam"
+      ],
+      [
+        9,
+        "Boot",
+        "cushion"
+      ],
+      [
+        11,
+        "Boot",
+        "cushion"
+      ],
+      [
+        1,
+        "Cap",
+        "cap"
+      ],
+      [
+        8,
+        "Spine",
+        "beam"
+      ],
+      [
+        2,
+        "Collar",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "99e1dbdd-70ee-42cf-8211-ba9053dd39e6",
+    "revision": 4,
+    "name": "Coast Speaker Stack",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2140,
+      "size": [
+        2.64,
+        4.8,
+        2
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        9.536743306171047e-8,
+        -0.15043196082115173
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2492,
+        "size": [
+          2.64,
+          4.8,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 490,
+        "size": [
+          2.64,
+          4.75,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 450,
+        "size": [
+          2.64,
+          4.75,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Cabinet",
+        "column"
+      ],
+      [
+        16,
+        "Escutcheon",
+        "round"
+      ],
+      [
+        19,
+        "Escutcheon",
+        "round"
+      ],
+      [
+        1,
+        "Ring",
+        "round"
+      ],
+      [
+        4,
+        "Ring",
+        "round"
+      ],
+      [
+        22,
+        "Protection",
+        "moulding"
+      ],
+      [
+        23,
+        "Protection",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "ea213f60-7b38-4825-bc7b-6436bab6f19d",
+    "revision": 4,
+    "name": "Coast Terrace Hotel",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1196,
+      "size": [
+        38.72,
+        17.35,
+        18.36
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.3841858265427618e-8,
+        -0.032500267028808594
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1252,
+        "size": [
+          38.72,
+          17.35,
+          18.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 420,
+        "size": [
+          38.72,
+          17.35,
+          18.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 170,
+        "size": [
+          38,
+          17.35,
+          18.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        20,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "91ad7f77-b1d8-405e-b64d-06f61b29fdc5",
+    "revision": 5,
+    "name": "Coast Triple Terrace",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1932,
+      "size": [
+        20.68,
+        54.31,
+        14.9
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.045499999076128006,
+        -0.004999876022338867
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2052,
+        "size": [
+          20.68,
+          54.31,
+          14.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 316,
+        "size": [
+          20.68,
+          54.31,
+          14.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          20.68,
+          54.27,
+          14.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        11,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        13,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "c1125963-b75e-4153-b914-b3f2dfab44ac",
+    "revision": 4,
+    "name": "Coast Twin Motorboat",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1568,
+      "size": [
+        1.94,
+        1.45,
+        6.11
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.03527863323688507,
+        0.11330091953277588
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2160,
+        "size": [
+          1.94,
+          1.45,
+          6.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 252,
+        "size": [
+          1.88,
+          1.45,
+          6.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 102,
+        "size": [
+          1.88,
+          1.45,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Gunwale",
+        "beam"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ],
+      [
+        13,
+        "Planking",
+        "beam"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "body",
+        "body"
+      ],
+      [
+        10,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb",
+    "revision": 4,
+    "name": "Coast Water Jet",
+    "course": "coast2",
+    "courses": [
+      "coast2",
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1258,
+      "size": [
+        4.46,
+        2.97,
+        3.55
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.19209286886246e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1826,
+        "size": [
+          4.46,
+          2.97,
+          3.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 274,
+        "size": [
+          4.46,
+          2.97,
+          3.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 269,
+        "size": [
+          4.46,
+          2.97,
+          3.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "Collar",
+        "round"
+      ],
+      [
+        9,
+        "Collar",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1",
+    "revision": 5,
+    "name": "Neon Coast Cooler",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1812,
+      "size": [
+        1.79,
+        1.4,
+        1.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.01499999687075615,
+        -0.030750006437301636
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1972,
+        "size": [
+          1.79,
+          1.4,
+          1.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 650,
+        "size": [
+          1.79,
+          1.4,
+          1.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 368,
+        "size": [
+          1.79,
+          1.39,
+          1.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        33,
+        "Strap",
+        "panel"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        13,
+        "panel",
+        "panel"
+      ],
+      [
+        34,
+        "Logo",
+        "panel"
+      ],
+      [
+        35,
+        "Core",
+        "panel"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "c8f7b505-adc9-431e-a193-e160261aff05",
+    "revision": 5,
+    "name": "Neon Coast Light Tower",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2764,
+      "size": [
+        6.66,
+        31,
+        7
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3172,
+        "size": [
+          6.66,
+          31,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1426,
+        "size": [
+          6.66,
+          31,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1426,
+        "size": [
+          6.66,
+          31,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        45,
+        "Rim",
+        "round"
+      ],
+      [
+        44,
+        "Rim",
+        "round"
+      ],
+      [
+        47,
+        "Rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "288e084b-bac5-4283-97e0-6d9e3aa645a3",
+    "revision": 3,
+    "name": "Vegas Neon Corner Light",
+    "course": "coast2",
+    "courses": [
+      "coast2"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 544,
+      "size": [
+        1.62,
+        4.85,
+        0.62
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.5156229436397552,
+        3.6358833721550354e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 800,
+        "size": [
+          1.64,
+          4.85,
+          0.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          1.62,
+          4.85,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 52,
+        "size": [
+          1.62,
+          4.85,
+          0.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      -0.03
+    ],
+    "done": [
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Spine",
+        "column"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "body",
+        "body"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  }
+]

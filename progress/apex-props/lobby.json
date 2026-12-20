@@ -1,0 +1,158 @@
+[
+  {
+    "id": "7bd93aee-82f5-4bf0-82ee-92e57d7f9b86",
+    "revision": 2,
+    "name": "Apex Grid Apron",
+    "course": "lobby",
+    "courses": [
+      "lobby"
+    ],
+    "rig": false,
+    "next": 3,
+    "before": {
+      "triangles": 12,
+      "size": [
+        100,
+        0.1,
+        100
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.450580707946131e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 52,
+        "size": [
+          100,
+          0.1,
+          100
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 6,
+        "size": [
+          100,
+          0.1,
+          100
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 4,
+        "size": [
+          100,
+          0.1,
+          100
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Continuous course surface",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "b9b8db8b-fe83-451d-b833-5b5cc61be4c2",
+    "revision": 2,
+    "name": "Apex Launch Plinth",
+    "course": "lobby",
+    "courses": [
+      "lobby"
+    ],
+    "rig": false,
+    "next": 3,
+    "before": {
+      "triangles": 1044,
+      "size": [
+        6,
+        0.18,
+        5.91
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1188,
+        "size": [
+          6,
+          0.18,
+          5.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 676,
+        "size": [
+          6,
+          0.18,
+          5.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 676,
+        "size": [
+          6,
+          0.18,
+          5.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Footing",
+        "recessed course"
+      ]
+    ]
+  }
+]

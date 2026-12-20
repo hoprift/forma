@@ -1,0 +1,560 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-sakura",
+ "name": "Apex Rush / sakura / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-c8d645a3-a1fe-415f-888c-7dc5bbc67446",
+   "ref": {
+    "asset": "c8d645a3-a1fe-415f-888c-7dc5bbc67446",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Old Town Tram",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-655f2f6a-0a35-4dde-8505-25c7efbfc177",
+   "ref": {
+    "asset": "655f2f6a-0a35-4dde-8505-25c7efbfc177",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Bamboo Grove",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8c8117aa-6053-4ca8-812e-a7f8129946d9",
+   "ref": {
+    "asset": "8c8117aa-6053-4ca8-812e-a7f8129946d9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Blossom Tree",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.945179584120983,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-77c68f8b-43ba-4cd2-8ab7-8fc09509205e",
+   "ref": {
+    "asset": "77c68f8b-43ba-4cd2-8ab7-8fc09509205e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Breakaway Shoji",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d039c801-a5f1-4ac8-bfe0-1ab75c5818a7",
+   "ref": {
+    "asset": "d039c801-a5f1-4ac8-bfe0-1ab75c5818a7",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sakura Bridge Lantern",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4e5f3119-bd26-43e0-a3cd-a1ca2f460553",
+   "ref": {
+    "asset": "4e5f3119-bd26-43e0-a3cd-a1ca2f460553",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Bullet Cab",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-85706966-fe6d-4a2a-94e9-1cf63a0c2458",
+   "ref": {
+    "asset": "85706966-fe6d-4a2a-94e9-1cf63a0c2458",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sakura Covered Fork Gate",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.7911392405063291,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dbccd909-5cfc-4f91-bca9-820f014642a4",
+   "ref": {
+    "asset": "dbccd909-5cfc-4f91-bca9-820f014642a4",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sakura Festival Lantern Cable",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.47619047619047616,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7b75ebfc-5df2-44ed-8366-b30935f5d6cf",
+   "ref": {
+    "asset": "7b75ebfc-5df2-44ed-8366-b30935f5d6cf",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sakura Five Tier Pagoda",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.3179650238473768,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c0156e74-d89d-4e92-b3f8-e8062bae55ff",
+   "ref": {
+    "asset": "c0156e74-d89d-4e92-b3f8-e8062bae55ff",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sakura Fruit Crate",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-58580500-ed53-49b9-a11d-a42740e282ed",
+   "ref": {
+    "asset": "58580500-ed53-49b9-a11d-a42740e282ed",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sakura Lantern Row Shop",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.972762645914397,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6a7b87bf-e2a8-4461-9f1f-d5524d1bb4f8",
+   "ref": {
+    "asset": "6a7b87bf-e2a8-4461-9f1f-d5524d1bb4f8",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sakura Lantern Torii",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3566333808844508,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6f5b8aae-fbac-4dc1-ae43-b2a66921ff7b",
+   "ref": {
+    "asset": "6f5b8aae-fbac-4dc1-ae43-b2a66921ff7b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Lattice Screen",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-134addfb-c7a8-4ab2-b1e4-225367dfe844",
+   "ref": {
+    "asset": "134addfb-c7a8-4ab2-b1e4-225367dfe844",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sakura Merchant Hall",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5162622612287041,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-49f93485-52d6-4f04-91d8-89e06267df37",
+   "ref": {
+    "asset": "49f93485-52d6-4f04-91d8-89e06267df37",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sakura Pagoda Eaves",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3894080996884735,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-82e58ac4-8d96-4b55-b006-d47dbe6984ff",
+   "ref": {
+    "asset": "82e58ac4-8d96-4b55-b006-d47dbe6984ff",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Pavilion Lantern",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-321a841d-7755-43ad-90c4-9515f0f69536",
+   "ref": {
+    "asset": "321a841d-7755-43ad-90c4-9515f0f69536",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Pond Koi",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e9ac1d7a-4091-4563-9530-880fa77fdf09",
+   "ref": {
+    "asset": "e9ac1d7a-4091-4563-9530-880fa77fdf09",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sakura Pond Rock",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2761d976-cacf-4290-8d49-9d5ecd24a3ea",
+   "ref": {
+    "asset": "2761d976-cacf-4290-8d49-9d5ecd24a3ea",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Shrine Window",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.7473841554559043,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4756cfd1-94c2-4a3c-aea2-493bb9047c24",
+   "ref": {
+    "asset": "4756cfd1-94c2-4a3c-aea2-493bb9047c24",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Sky Lantern",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e80bd9aa-4231-42fd-bead-caad734fe810",
+   "ref": {
+    "asset": "e80bd9aa-4231-42fd-bead-caad734fe810",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Spring Basin",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.6578947368421053,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7db257fc-bf03-4bcb-b541-d5e5449fbc76",
+   "ref": {
+    "asset": "7db257fc-bf03-4bcb-b541-d5e5449fbc76",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sakura Street Beacon",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2502b134-7d17-450f-8026-e15a60a936a0",
+   "ref": {
+    "asset": "2502b134-7d17-450f-8026-e15a60a936a0",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sakura Tea Bench",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-366c08d1-570a-420c-8886-e5e49bc40749",
+   "ref": {
+    "asset": "366c08d1-570a-420c-8886-e5e49bc40749",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sakura Tea Pavilion",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-edbad041-9722-4725-8e55-467af567c630",
+   "ref": {
+    "asset": "edbad041-9722-4725-8e55-467af567c630",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Vermilion Gate",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c2e344f0-d87d-49ab-8588-ee4005ca7511",
+   "ref": {
+    "asset": "c2e344f0-d87d-49ab-8588-ee4005ca7511",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sakura Water Lily",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-50dd2b8c-0498-4247-815e-26b4d5e209d0",
+   "ref": {
+    "asset": "50dd2b8c-0498-4247-815e-26b4d5e209d0",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Tram Wire Mast",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

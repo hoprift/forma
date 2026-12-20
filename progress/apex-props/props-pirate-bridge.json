@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-pirate",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 27,
+      "world": 0,
+      "props": 27,
+      "triangles": 54676,
+      "materials": 27,
+      "instances": 27,
+      "textures": 0,
+      "gpuMB": 5
+    },
+    "measured": {
+      "drawCalls": 27,
+      "triangles": 54676,
+      "materials": 27,
+      "instances": 27,
+      "textures": 0,
+      "gpuMB": 5.6
+    },
+    "budget": [
+      "27/400",
+      "54676/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Grotto Doubloon Chest@5",
+        1,
+        4988,
+        1
+      ],
+      [
+        "prop",
+        "Lagoon Merchant Ship@6",
+        1,
+        3700,
+        1
+      ],
+      [
+        "prop",
+        "Harbour Gull@5",
+        1,
+        3080,
+        1
+      ],
+      [
+        "prop",
+        "Quay Fruit Counter@5",
+        1,
+        2748,
+        1
+      ],
+      [
+        "prop",
+        "Pirate Barrel@6",
+        1,
+        2736,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 22,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-pirate",
+    "world": "apex-props-pirate",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-37f6a9e7-4aab-4091-8f8b-f1bba5fd2e2a",
+          "model-8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5",
+          "model-0231952b-3f36-4efc-829f-0f2b0864a1ad",
+          "model-d29769a0-e41e-4994-9a7b-45a69bd9d46c",
+          "model-1192039b-ccbb-4efd-915d-995a19e62886",
+          "model-139bd936-3e75-4ded-9e3e-296241822725",
+          "+21"
+        ]
+      }
+    },
+    "assets": [
+      "37f6a9e7-4aab-4091-8f8b-f1bba5fd2e2a: 4 → 5",
+      "8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5: 3 → 5",
+      "0231952b-3f36-4efc-829f-0f2b0864a1ad: 4 → 5",
+      "d29769a0-e41e-4994-9a7b-45a69bd9d46c: 3 → 4",
+      "1192039b-ccbb-4efd-915d-995a19e62886: 5 → 6",
+      "139bd936-3e75-4ded-9e3e-296241822725: 3 → 4",
+      "+21"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-pirate",
+    "world": "apex-props-pirate",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

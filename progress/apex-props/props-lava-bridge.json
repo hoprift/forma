@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-lava",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 20,
+      "world": 0,
+      "props": 20,
+      "triangles": 33464,
+      "materials": 20,
+      "instances": 20,
+      "textures": 0,
+      "gpuMB": 3.1
+    },
+    "measured": {
+      "drawCalls": 20,
+      "triangles": 33464,
+      "materials": 20,
+      "instances": 20,
+      "textures": 0,
+      "gpuMB": 3.4
+    },
+    "budget": [
+      "20/400",
+      "33464/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Caldera Summit Volcano@5",
+        1,
+        2988,
+        1
+      ],
+      [
+        "prop",
+        "Lava Ore Crate@6",
+        1,
+        2840,
+        1
+      ],
+      [
+        "prop",
+        "Caldera Turbine Hall@6",
+        1,
+        2816,
+        1
+      ],
+      [
+        "prop",
+        "Caldera Lava Vent@5",
+        1,
+        2476,
+        1
+      ],
+      [
+        "prop",
+        "Geothermal Surge Tank@5",
+        1,
+        2108,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 15,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-lava",
+    "world": "apex-props-lava",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-69556560-0e89-493e-9cbc-81fe7c029b5d",
+          "model-e7eedce1-902f-403d-b767-f3ac91870c41",
+          "model-98725606-c744-4b00-be89-8c2c5929153f",
+          "model-447031fa-cd2b-40e2-81b9-b4ea25f06513",
+          "model-689576dc-05be-42e2-851d-cb7ce4e2d643",
+          "model-cb446e3c-9c70-4266-b017-c53fea58596e",
+          "+14"
+        ]
+      }
+    },
+    "assets": [
+      "69556560-0e89-493e-9cbc-81fe7c029b5d: 4 → 5",
+      "e7eedce1-902f-403d-b767-f3ac91870c41: 4 → 5",
+      "98725606-c744-4b00-be89-8c2c5929153f: 4 → 5",
+      "447031fa-cd2b-40e2-81b9-b4ea25f06513: 4 → 5",
+      "689576dc-05be-42e2-851d-cb7ce4e2d643: 3 → 4",
+      "cb446e3c-9c70-4266-b017-c53fea58596e: 4 → 5",
+      "+14"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-lava",
+    "world": "apex-props-lava",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

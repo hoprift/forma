@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-factory",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 33,
+      "world": 0,
+      "props": 33,
+      "triangles": 65632,
+      "materials": 33,
+      "instances": 33,
+      "textures": 0,
+      "gpuMB": 6
+    },
+    "measured": {
+      "drawCalls": 33,
+      "triangles": 65632,
+      "materials": 33,
+      "instances": 33,
+      "textures": 0,
+      "gpuMB": 6.8
+    },
+    "budget": [
+      "33/400",
+      "65632/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Factory Striped Stack@5",
+        1,
+        4992,
+        1
+      ],
+      [
+        "prop",
+        "West Gate Loaded Carrier@6",
+        1,
+        4176,
+        1
+      ],
+      [
+        "prop",
+        "Assembly Line Coupe@4",
+        1,
+        3792,
+        1
+      ],
+      [
+        "prop",
+        "Factory Roller Belt@4",
+        1,
+        3532,
+        1
+      ],
+      [
+        "prop",
+        "Factory Sawtooth Works@5",
+        1,
+        3456,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 28,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-factory",
+    "world": "apex-props-factory",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-5db2295e-7cd3-43a3-bc79-201397efac9d",
+          "model-5929a1b7-f6e1-40b7-ae15-036c4678cb26",
+          "model-8e782b99-3368-4bbb-949a-7338776c8140",
+          "model-04e43447-ef37-4228-bbe3-8bb1fd7745ca",
+          "model-8afaf13d-3a2e-449b-8fd9-6a109066e8de",
+          "model-02546bbf-9ee7-4aa1-97ff-a14da2e03e89",
+          "+27"
+        ]
+      }
+    },
+    "assets": [
+      "5db2295e-7cd3-43a3-bc79-201397efac9d: 3 → 4",
+      "5929a1b7-f6e1-40b7-ae15-036c4678cb26: 4 → 5",
+      "8e782b99-3368-4bbb-949a-7338776c8140: 5 → 6",
+      "04e43447-ef37-4228-bbe3-8bb1fd7745ca: 4 → 5",
+      "8afaf13d-3a2e-449b-8fd9-6a109066e8de: 3 → 4",
+      "02546bbf-9ee7-4aa1-97ff-a14da2e03e89: 4 → 5",
+      "+27"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-factory",
+    "world": "apex-props-factory",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

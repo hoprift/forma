@@ -1,0 +1,434 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-alpine",
+ "name": "Apex Rush / alpine / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-4cf84531-ddb7-41bc-b0e0-f2b0178509ad",
+   "ref": {
+    "asset": "4cf84531-ddb7-41bc-b0e0-f2b0178509ad",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Alpine Chalet Chimney",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fa43b680-cded-49eb-a492-aa73daeeecc2",
+   "ref": {
+    "asset": "fa43b680-cded-49eb-a492-aa73daeeecc2",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Alpine Ice Blocks",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e50d2842-af46-4fec-b6c3-f5f26edc51fa",
+   "ref": {
+    "asset": "e50d2842-af46-4fec-b6c3-f5f26edc51fa",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Alpine Lift Cabin",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a055316e-dc16-4201-b5f5-f95af9e57557",
+   "ref": {
+    "asset": "a055316e-dc16-4201-b5f5-f95af9e57557",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Alpine Lift Terminal",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.5319148936170213,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-210b894a-e6f8-4ba7-a17b-b01f4d79c0cb",
+   "ref": {
+    "asset": "210b894a-e6f8-4ba7-a17b-b01f4d79c0cb",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Alpine Rail Fence",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2476c191-7a46-4f73-9e3b-1cd7b72e1198",
+   "ref": {
+    "asset": "2476c191-7a46-4f73-9e3b-1cd7b72e1198",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Alpine Snow Rocks",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b4697925-7f51-4f87-93aa-c48da45f7bb4",
+   "ref": {
+    "asset": "b4697925-7f51-4f87-93aa-c48da45f7bb4",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Chalet Balcony",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-370a171e-6980-40ca-9dbc-7c1933d5b07a",
+   "ref": {
+    "asset": "370a171e-6980-40ca-9dbc-7c1933d5b07a",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Chalet Ribbon Window",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-55785a76-40dd-4ac0-9ceb-6b89792b0d06",
+   "ref": {
+    "asset": "55785a76-40dd-4ac0-9ceb-6b89792b0d06",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Glacier Avalanche Ball",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d14e7623-9ccb-4cd5-b29d-43d326712a4b",
+   "ref": {
+    "asset": "d14e7623-9ccb-4cd5-b29d-43d326712a4b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Glacier Breakaway Ice",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-732f5c60-333a-490b-a206-a07fa244ac2a",
+   "ref": {
+    "asset": "732f5c60-333a-490b-a206-a07fa244ac2a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Glacier Bypass Ridge",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.7168458781362007,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2769921a-f574-4480-8728-a1f4c905dbb4",
+   "ref": {
+    "asset": "2769921a-f574-4480-8728-a1f4c905dbb4",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Glacier Chalet Roof",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5970149253731343,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cf0507bf-bdd1-47df-8933-436d79049788",
+   "ref": {
+    "asset": "cf0507bf-bdd1-47df-8933-436d79049788",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Glacier Crystal Spire",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f625cefc-cb16-43cd-854e-754a24f333d3",
+   "ref": {
+    "asset": "f625cefc-cb16-43cd-854e-754a24f333d3",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Glacier Downhill Racer",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3b8ba409-b244-4caf-a3d5-14d89f3c29b6",
+   "ref": {
+    "asset": "3b8ba409-b244-4caf-a3d5-14d89f3c29b6",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Glacier Gallery Bay",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a6dc6146-e511-47dc-8435-5ec2523704d4",
+   "ref": {
+    "asset": "a6dc6146-e511-47dc-8435-5ec2523704d4",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Glacier Pendant Ice",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-95d70363-339c-4487-8234-fd68f73193b3",
+   "ref": {
+    "asset": "95d70363-339c-4487-8234-fd68f73193b3",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Glacier Snow Cabin",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5e41186c-265e-4988-80fd-54f16bcfdb44",
+   "ref": {
+    "asset": "5e41186c-265e-4988-80fd-54f16bcfdb44",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Glacier Snow Fir",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e6fdef38-e951-413e-a3dc-1525d3df82f1",
+   "ref": {
+    "asset": "e6fdef38-e951-413e-a3dc-1525d3df82f1",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Glacier Snowplow",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4a767dda-c598-47bd-ae3f-1bf567dd25c1",
+   "ref": {
+    "asset": "4a767dda-c598-47bd-ae3f-1bf567dd25c1",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Glacier Timber Chalet",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

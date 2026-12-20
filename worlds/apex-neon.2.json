@@ -1,0 +1,72 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-neon",
+ "name": "Apex Rush / neon",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": true
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": true,
+   "density": 0.006
+  },
+  "style": {
+   "sunColor": "#ffa1c7",
+   "shadowColor": "#9baaff",
+   "shallowColor": "#38799c",
+   "deepColor": "#111836",
+   "sunIntensity": 0.72,
+   "fillIntensity": 1.03,
+   "wind": 0.56,
+   "exposure": 1.14,
+   "contrast": 1.035,
+   "bloom": 1
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

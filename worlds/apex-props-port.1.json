@@ -1,0 +1,830 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-port",
+ "name": "Apex Rush / port / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-2dbb0234-8e4e-4419-93e7-e206560090f0",
+   "ref": {
+    "asset": "2dbb0234-8e4e-4419-93e7-e206560090f0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock 07 Lift Header",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.37037037037037035,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
+   "ref": {
+    "asset": "2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dock Banded Freight",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b8eebe22-e110-46e4-a85a-009debfc5ab6",
+   "ref": {
+    "asset": "b8eebe22-e110-46e4-a85a-009debfc5ab6",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Breakaway Stack",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1a41efc0-6f79-4559-8071-11751ef9eb53",
+   "ref": {
+    "asset": "1a41efc0-6f79-4559-8071-11751ef9eb53",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Bypass Cargo Pier",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ba041424-5d1d-4660-9e47-1d7384c4cdf8",
+   "ref": {
+    "asset": "ba041424-5d1d-4660-9e47-1d7384c4cdf8",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Cantilever Crane",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.14042971492767872,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-15f691fa-e8d5-48f9-953a-5b0d18a58139",
+   "ref": {
+    "asset": "15f691fa-e8d5-48f9-953a-5b0d18a58139",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dock Cargo Forklift",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-984e8c64-32d4-41de-8369-acb4d63e76e2",
+   "ref": {
+    "asset": "984e8c64-32d4-41de-8369-acb4d63e76e2",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dock Cold Store",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.3448275862068966,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1ca4e47d-915b-4c3f-a708-2ff640366829",
+   "ref": {
+    "asset": "1ca4e47d-915b-4c3f-a708-2ff640366829",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Crane Pier",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.3808073115003808,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d18ea266-ba44-4ce8-a5be-66b03262fa9d",
+   "ref": {
+    "asset": "d18ea266-ba44-4ce8-a5be-66b03262fa9d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Customs Bay",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.32341526520051744,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-88890bf0-19ae-4394-b720-1594f0be3d5e",
+   "ref": {
+    "asset": "88890bf0-19ae-4394-b720-1594f0be3d5e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Express Viaduct",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.2777777777777778,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3a652a20-a08d-4724-a6f8-53f23138ef02",
+   "ref": {
+    "asset": "3a652a20-a08d-4724-a6f8-53f23138ef02",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Floating Crane",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3803727653100038,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a9e06e1d-170d-41fe-9511-a2f8d0daa8d0",
+   "ref": {
+    "asset": "a9e06e1d-170d-41fe-9511-a2f8d0daa8d0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Freight Container",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-143176fb-d651-42ea-9737-f5667e582e51",
+   "ref": {
+    "asset": "143176fb-d651-42ea-9737-f5667e582e51",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Lane Stop",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dd0a8e74-335b-40fd-b4c5-966b82759ee5",
+   "ref": {
+    "asset": "dd0a8e74-335b-40fd-b4c5-966b82759ee5",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Lattice Girder",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.8064516129032258,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-55605d18-424e-49dc-bf0d-552b04fffee8",
+   "ref": {
+    "asset": "55605d18-424e-49dc-bf0d-552b04fffee8",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Lift Crash Rail",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.2493143854400399,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ab6ff1e5-a0fb-4fcc-a798-d909f6a68a01",
+   "ref": {
+    "asset": "ab6ff1e5-a0fb-4fcc-a798-d909f6a68a01",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dock Lift Operator Cab",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9a86122f-01a2-44f9-b724-c11fd8b87e95",
+   "ref": {
+    "asset": "9a86122f-01a2-44f9-b724-c11fd8b87e95",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dock Lift Tower",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3455425017277125,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-20fe63c0-0f23-4399-b3b7-b56800d385f3",
+   "ref": {
+    "asset": "20fe63c0-0f23-4399-b3b7-b56800d385f3",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dock Night Offices",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3333333333333333,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d9734fcc-2b3b-443f-9dd8-ae9e695263b2",
+   "ref": {
+    "asset": "d9734fcc-2b3b-443f-9dd8-ae9e695263b2",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Overhead Crane Beam",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.33266799733865604,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-56bfc106-d411-45a4-8867-adca29387b4c",
+   "ref": {
+    "asset": "56bfc106-d411-45a4-8867-adca29387b4c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Parcel Conveyor",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5797101449275363,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7ca05782-6095-4f74-b96f-ef5565784c52",
+   "ref": {
+    "asset": "7ca05782-6095-4f74-b96f-ef5565784c52",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Parcel Picker",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f000e5ec-dac8-4450-aa6f-4f8f4bcf9e3e",
+   "ref": {
+    "asset": "f000e5ec-dac8-4450-aa6f-4f8f4bcf9e3e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dock Pipe Trestle",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5165289256198348,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-48e24b82-2b93-4aed-909d-662933873267",
+   "ref": {
+    "asset": "48e24b82-2b93-4aed-909d-662933873267",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Rail Terminal",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.22727272727272727,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-100071be-817e-4e09-8cdb-e4398d51ec2d",
+   "ref": {
+    "asset": "100071be-817e-4e09-8cdb-e4398d51ec2d",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Dock Tank Farm",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.35174111853675694,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cc655635-7cb9-4475-820b-7dd2d0bdac24",
+   "ref": {
+    "asset": "cc655635-7cb9-4475-820b-7dd2d0bdac24",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Transfer Crane",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.11494252873563218,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-36893036-12c2-4644-a320-bea187c956fc",
+   "ref": {
+    "asset": "36893036-12c2-4644-a320-bea187c956fc",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Dock Warning Deck",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.258732212160414,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3cffcc40-0727-48f4-949d-61c246f31f11",
+   "ref": {
+    "asset": "3cffcc40-0727-48f4-949d-61c246f31f11",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Dock Yard Freight Block",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5104645227156712,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-92c9a10a-7e97-408c-9af3-5c5e6cd5f101",
+   "ref": {
+    "asset": "92c9a10a-7e97-408c-9af3-5c5e6cd5f101",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Docklands Cargo Overpass",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.22727272727272727,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ffb18c44-dc47-477e-bbbd-7afe90af710c",
+   "ref": {
+    "asset": "ffb18c44-dc47-477e-bbbd-7afe90af710c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Docklands Elevated Commuter",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.562429696287964,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b0b24aad-9cbd-4c75-b3db-54081d55c6ae",
+   "ref": {
+    "asset": "b0b24aad-9cbd-4c75-b3db-54081d55c6ae",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Docklands Metro Coach",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.9099181073703366,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-52bff7c8-9ee8-4e5f-b7ef-7cda94899727",
+   "ref": {
+    "asset": "52bff7c8-9ee8-4e5f-b7ef-7cda94899727",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Docklands Platform Edge",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.5263157894736842,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1ae2869f-994b-490d-acd1-a01453ae0067",
+   "ref": {
+    "asset": "1ae2869f-994b-490d-acd1-a01453ae0067",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Harbour Container Ship",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.999000999000999,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bd297aca-29e5-41ed-ae60-1700ee285ab9",
+   "ref": {
+    "asset": "bd297aca-29e5-41ed-ae60-1700ee285ab9",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Metro Cut Retaining Wall",
+   "position": [
+    -30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.7092198581560284,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fd1d35e1-d8bb-40fb-ab87-bd2d77cb6fd2",
+   "ref": {
+    "asset": "fd1d35e1-d8bb-40fb-ab87-bd2d77cb6fd2",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Midnight Harbour Highrise",
+   "position": [
+    -18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.16458196181698487,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dc400498-766c-4616-8128-cc202fd77004",
+   "ref": {
+    "asset": "dc400498-766c-4616-8128-cc202fd77004",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Port Cargo Box",
+   "position": [
+    -6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-92177571-98de-41e2-95d0-8c104b03b39c",
+   "ref": {
+    "asset": "92177571-98de-41e2-95d0-8c104b03b39c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Port Crane Trolley",
+   "position": [
+    6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9983cbc1-bbe2-491e-a212-e9cfd657c4e9",
+   "ref": {
+    "asset": "9983cbc1-bbe2-491e-a212-e9cfd657c4e9",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Port Cut Gallery",
+   "position": [
+    18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.45454545454545453,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1db8c382-0742-4a92-acc1-7e48b4d0338e",
+   "ref": {
+    "asset": "1db8c382-0742-4a92-acc1-7e48b4d0338e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Port Inspection Arm",
+   "position": [
+    30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-55a359ce-2787-454d-9920-e226fda020d7",
+   "ref": {
+    "asset": "55a359ce-2787-454d-9920-e226fda020d7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Port Mast Light",
+   "position": [
+    42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e09eab0b-f25e-447a-a3fe-7bd1a747a798",
+   "ref": {
+    "asset": "e09eab0b-f25e-447a-a3fe-7bd1a747a798",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Port Pilot Launch",
+   "position": [
+    54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-109aaa83-2134-4d18-a49a-ca71baee0814",
+   "ref": {
+    "asset": "109aaa83-2134-4d18-a49a-ca71baee0814",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Quay Rubber Fender",
+   "position": [
+    -54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6673ed67-ba9c-4cb6-aea9-4e24589e888a",
+   "ref": {
+    "asset": "6673ed67-ba9c-4cb6-aea9-4e24589e888a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Quay Two Platform Marker",
+   "position": [
+    -42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

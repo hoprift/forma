@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-medieval",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 30,
+      "world": 0,
+      "props": 30,
+      "triangles": 68684,
+      "materials": 30,
+      "instances": 30,
+      "textures": 0,
+      "gpuMB": 6.3
+    },
+    "measured": {
+      "drawCalls": 30,
+      "triangles": 68684,
+      "materials": 30,
+      "instances": 30,
+      "textures": 0,
+      "gpuMB": 7.1
+    },
+    "budget": [
+      "30/400",
+      "68684/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Castle Woodland Spruce@5",
+        1,
+        4740,
+        1
+      ],
+      [
+        "prop",
+        "Keep Candle Crown@6",
+        1,
+        4244,
+        1
+      ],
+      [
+        "prop",
+        "Summit Dragon@5",
+        1,
+        4084,
+        1
+      ],
+      [
+        "prop",
+        "Village Hay Wagon@6",
+        1,
+        3916,
+        1
+      ],
+      [
+        "prop",
+        "Harvest Sheaves@5",
+        1,
+        3616,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 25,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-medieval",
+    "world": "apex-props-medieval",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-cc4ee050-eab1-4def-9950-ff63dab18316",
+          "model-71fcafc4-c758-44ad-b4e1-91a08b670eaf",
+          "model-e5007774-f6ff-41be-9153-8b242424c58a",
+          "model-a7cc383b-d02a-407e-91f5-1b77f42d58eb",
+          "model-4ed8b299-46ae-4e2f-88c2-550e157a399e",
+          "model-c9db9305-221c-4932-b262-258d395ff55e",
+          "+24"
+        ]
+      }
+    },
+    "assets": [
+      "cc4ee050-eab1-4def-9950-ff63dab18316: 4 → 5",
+      "71fcafc4-c758-44ad-b4e1-91a08b670eaf: 4 → 5",
+      "e5007774-f6ff-41be-9153-8b242424c58a: 4 → 5",
+      "a7cc383b-d02a-407e-91f5-1b77f42d58eb: 4 → 5",
+      "4ed8b299-46ae-4e2f-88c2-550e157a399e: 4 → 5",
+      "c9db9305-221c-4932-b262-258d395ff55e: 4 → 5",
+      "+24"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-medieval",
+    "world": "apex-props-medieval",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

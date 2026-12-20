@@ -1,0 +1,2108 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-leipzig",
+ "name": "Apex Rush / leipzig / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-6b6f735b-9e5f-4db3-bc15-34c516075007",
+   "ref": {
+    "asset": "6b6f735b-9e5f-4db3-bc15-34c516075007",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Regatta Buoy",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-64f52bfe-09fc-4ede-8185-b26c5bcb67a5",
+   "ref": {
+    "asset": "64f52bfe-09fc-4ede-8185-b26c5bcb67a5",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Boulevard Compact",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4a2cec22-cd30-4d3e-8074-568cb93f44e1",
+   "ref": {
+    "asset": "4a2cec22-cd30-4d3e-8074-568cb93f44e1",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Leipzig Traffic Cone",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-faac9b36-d0c9-40d5-acf8-19fb54f368fb",
+   "ref": {
+    "asset": "faac9b36-d0c9-40d5-acf8-19fb54f368fb",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Messe Cheering Visitor",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-48ee07f9-fb0c-4998-850c-50b46d3aab5e",
+   "ref": {
+    "asset": "48ee07f9-fb0c-4998-850c-50b46d3aab5e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Arena Mown Pitch",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.09615384615384616,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fddff781-d934-4bf2-88c8-0f53cd59fcc2",
+   "ref": {
+    "asset": "fddff781-d934-4bf2-88c8-0f53cd59fcc2",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Arena Player Tunnel",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-783bdb13-069d-4e69-99e6-9a5782972290",
+   "ref": {
+    "asset": "783bdb13-069d-4e69-99e6-9a5782972290",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Arena Twin Floodlight Pylon",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.18477457501847747,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bef3c4dd-4817-4c5f-9b1f-ab66f7a50105",
+   "ref": {
+    "asset": "bef3c4dd-4817-4c5f-9b1f-ab66f7a50105",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Augustusplatz Bike Shelter",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fa3e20a8-a72d-4d68-9d4a-a57899aeee74",
+   "ref": {
+    "asset": "fa3e20a8-a72d-4d68-9d4a-a57899aeee74",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Augustusplatz City Bike",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3eb0d48e-9b38-43d7-bad0-f16f2c18bf4c",
+   "ref": {
+    "asset": "3eb0d48e-9b38-43d7-bad0-f16f2c18bf4c",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Augustusplatz Granite Seat",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1696c47b-0eed-409d-97f3-dfe3c8773a86",
+   "ref": {
+    "asset": "1696c47b-0eed-409d-97f3-dfe3c8773a86",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Augustusplatz Plaza Sign",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.7524454477050414,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-87a297ff-1aab-4e00-aa7e-e93331497309",
+   "ref": {
+    "asset": "87a297ff-1aab-4e00-aa7e-e93331497309",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Augustusplatz Rose Bed",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d4e5fb5c-0af2-40a8-a274-1f249b34f728",
+   "ref": {
+    "asset": "d4e5fb5c-0af2-40a8-a274-1f249b34f728",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Augustusplatz Visitor",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e736cdc8-edb3-4ca3-a342-4c5ec07b71e2",
+   "ref": {
+    "asset": "e736cdc8-edb3-4ca3-a342-4c5ec07b71e2",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Bandstand Pipe Organ",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5199e2a8-a2ad-44bd-8961-3dc3bac86a8b",
+   "ref": {
+    "asset": "5199e2a8-a2ad-44bd-8961-3dc3bac86a8b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Bandstand Speaker",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f1f831b0-cceb-47be-8af5-0e25c200eda6",
+   "ref": {
+    "asset": "f1f831b0-cceb-47be-8af5-0e25c200eda6",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Boulevard Bronze Finial",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9ec3345c-e25e-410e-b916-7c2c68fe7293",
+   "ref": {
+    "asset": "9ec3345c-e25e-410e-b916-7c2c68fe7293",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Boulevard Cantilever Bench",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-20ac558a-1ebb-4afc-8624-9630cb98128d",
+   "ref": {
+    "asset": "20ac558a-1ebb-4afc-8624-9630cb98128d",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Boulevard Marigold Border",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-954f7ac9-c545-4298-9774-5f41ffd6ece5",
+   "ref": {
+    "asset": "954f7ac9-c545-4298-9774-5f41ffd6ece5",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Bank Sedges",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-65522fcf-c733-4435-b170-85ad38c0ce9a",
+   "ref": {
+    "asset": "65522fcf-c733-4435-b170-85ad38c0ce9a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Boathouse Nameboard",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.4235493434985176,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7172588d-cadf-431f-9097-5445a0633f6f",
+   "ref": {
+    "asset": "7172588d-cadf-431f-9097-5445a0633f6f",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Clara Bridge Finial",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-38ea4ca2-351e-4230-bfd4-59c292c987e0",
+   "ref": {
+    "asset": "38ea4ca2-351e-4230-bfd4-59c292c987e0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Fair Pennants",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.35137034434293746,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-88b20e9a-8274-4125-8b5d-7ce6b9945209",
+   "ref": {
+    "asset": "88b20e9a-8274-4125-8b5d-7ce6b9945209",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Fair Visitor",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8efddd84-5454-4343-aad2-0cc52d833e36",
+   "ref": {
+    "asset": "8efddd84-5454-4343-aad2-0cc52d833e36",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Clara Festival Balloon",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.35112359550561795,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-433ef2dd-4d48-4a90-ab06-99c378af1d0a",
+   "ref": {
+    "asset": "433ef2dd-4d48-4a90-ab06-99c378af1d0a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Floating Landing",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.6150061500615005,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2e2336ba-370f-48bd-8606-6be038b99bc5",
+   "ref": {
+    "asset": "2e2336ba-370f-48bd-8606-6be038b99bc5",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Flower Ribbon",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4ce7cb41-9c0b-45e2-9227-af8cc43224b6",
+   "ref": {
+    "asset": "4ce7cb41-9c0b-45e2-9227-af8cc43224b6",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Clara Gate Lodge",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.6455777921239509,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fea48e95-1715-4c04-b27c-45fe08b4cf68",
+   "ref": {
+    "asset": "fea48e95-1715-4c04-b27c-45fe08b4cf68",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Gilded Entrance",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.33222591362126247,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ce658260-6456-4cfe-9492-f9104bfb57d8",
+   "ref": {
+    "asset": "ce658260-6456-4cfe-9492-f9104bfb57d8",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Lake Double",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6db95312-2889-499b-9af3-6392d258c35b",
+   "ref": {
+    "asset": "6db95312-2889-499b-9af3-6392d258c35b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Clara Lake Sailboat",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5952380952380952,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d93cfe0f-4c23-4bd0-a694-ca13c6d4ffc3",
+   "ref": {
+    "asset": "d93cfe0f-4c23-4bd0-a694-ca13c6d4ffc3",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Lakeside Pier",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.3558718861209964,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-29c4652a-9261-480d-ae09-7615a691e736",
+   "ref": {
+    "asset": "29c4652a-9261-480d-ae09-7615a691e736",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Music Pavilion",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.3993610223642173,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7a15735b-5cb2-477d-bfc0-e833bc4119a9",
+   "ref": {
+    "asset": "7a15735b-5cb2-477d-bfc0-e833bc4119a9",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Clara Ornamental Tree",
+   "position": [
+    -30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.8857395925597875,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-072b201f-e963-4f0a-b7e6-82c978658fb1",
+   "ref": {
+    "asset": "072b201f-e963-4f0a-b7e6-82c978658fb1",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Park Lantern",
+   "position": [
+    -18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ef39e736-798c-4e9d-9807-cab621826a34",
+   "ref": {
+    "asset": "ef39e736-798c-4e9d-9807-cab621826a34",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Clara Rental Canoe",
+   "position": [
+    -6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.7692307692307693,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f9495622-e1d5-435c-b47c-5a9b29b904b7",
+   "ref": {
+    "asset": "f9495622-e1d5-435c-b47c-5a9b29b904b7",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Clara Rose Topiary",
+   "position": [
+    6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cd74f9e0-99c2-40b1-9889-48359fb37de3",
+   "ref": {
+    "asset": "cd74f9e0-99c2-40b1-9889-48359fb37de3",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Clara Timber Boathouse",
+   "position": [
+    18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.2631578947368421,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-83f1499e-157d-494e-af89-0c285161fec5",
+   "ref": {
+    "asset": "83f1499e-157d-494e-af89-0c285161fec5",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cycle Hire Terminal",
+   "position": [
+    30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b042be44-b75a-4ac5-804e-6e979c346c5a",
+   "ref": {
+    "asset": "b042be44-b75a-4ac5-804e-6e979c346c5a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Elster Brick Warehouse",
+   "position": [
+    42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.2777777777777778,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1e2d5ec9-5013-4ca1-aaa6-0ac564607c22",
+   "ref": {
+    "asset": "1e2d5ec9-5013-4ca1-aaa6-0ac564607c22",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Elster Canal Banner",
+   "position": [
+    54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2507e91c-ea01-44aa-966f-cd2ec78b2177",
+   "ref": {
+    "asset": "2507e91c-ea01-44aa-966f-cd2ec78b2177",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Elster Canal Lighter",
+   "position": [
+    -54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.9090909090909091,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-903a388e-93ab-40d3-80b2-c69d81f76c9c",
+   "ref": {
+    "asset": "903a388e-93ab-40d3-80b2-c69d81f76c9c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Elster Launch Ramp Deck",
+   "position": [
+    -42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.3635041802980734,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-716b756d-6fc2-4e6d-9c9a-f1594e050b2e",
+   "ref": {
+    "asset": "716b756d-6fc2-4e6d-9c9a-f1594e050b2e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Elster Passenger Launch",
+   "position": [
+    -30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-31be6d96-b8cd-44ba-9ad8-688b250389ca",
+   "ref": {
+    "asset": "31be6d96-b8cd-44ba-9ad8-688b250389ca",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Elster Quay Post",
+   "position": [
+    -18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-603f54a1-7bb9-4254-9757-0121d30ed349",
+   "ref": {
+    "asset": "603f54a1-7bb9-4254-9757-0121d30ed349",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Elster Racing Four",
+   "position": [
+    -6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dabb789b-868a-4483-b038-59ccd59efaf9",
+   "ref": {
+    "asset": "dabb789b-868a-4483-b038-59ccd59efaf9",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Elster Red Handrail",
+   "position": [
+    6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b12adc2e-7286-40ee-98b3-2e063500fd43",
+   "ref": {
+    "asset": "b12adc2e-7286-40ee-98b3-2e063500fd43",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Elster Tram Crossing",
+   "position": [
+    18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.13333333333333333,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bd960564-cb07-4167-843c-27ca19804068",
+   "ref": {
+    "asset": "bd960564-cb07-4167-843c-27ca19804068",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Elster Viaduct Bearing",
+   "position": [
+    30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.8779631255487269,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-efc9e8a4-f476-4727-909d-44b4e28b264f",
+   "ref": {
+    "asset": "efc9e8a4-f476-4727-909d-44b4e28b264f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Elsterkai Timber Landing",
+   "position": [
+    42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1a793d46-8446-42bc-abde-9724a9537103",
+   "ref": {
+    "asset": "1a793d46-8446-42bc-abde-9724a9537103",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Elsterkai Warehouse Crest",
+   "position": [
+    54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.4166666666666667,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3010767c-6b1f-4bf7-a6c1-37a561f63522",
+   "ref": {
+    "asset": "3010767c-6b1f-4bf7-a6c1-37a561f63522",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Gewandhaus Cornice Sign",
+   "position": [
+    -54,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.24950099800399203,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c4f826a0-4bd6-448b-86f5-a7981dc4427f",
+   "ref": {
+    "asset": "c4f826a0-4bd6-448b-86f5-a7981dc4427f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Articulated Tram",
+   "position": [
+    -42,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.33178500331785005,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9dfc46d7-2dcf-4182-a47b-08dff332201c",
+   "ref": {
+    "asset": "9dfc46d7-2dcf-4182-a47b-08dff332201c",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Leipzig Battle Monument",
+   "position": [
+    -30,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3dd2e6dc-8abc-4d37-83c2-9d94164e68cc",
+   "ref": {
+    "asset": "3dd2e6dc-8abc-4d37-83c2-9d94164e68cc",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Boulevard Lantern",
+   "position": [
+    -18,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.9624639076034648,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-74667234-736a-4b64-83cd-ef73a4a5e67e",
+   "ref": {
+    "asset": "74667234-736a-4b64-83cd-ef73a4a5e67e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Leipzig Cafe Pair",
+   "position": [
+    -6,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-db8fa3b8-7101-49b5-b9da-c0c66ee766a9",
+   "ref": {
+    "asset": "db8fa3b8-7101-49b5-b9da-c0c66ee766a9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Central Train Hall",
+   "position": [
+    6,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.08236553825879252,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f369db20-3d36-420c-8f1d-53268c154fab",
+   "ref": {
+    "asset": "f369db20-3d36-420c-8f1d-53268c154fab",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig City Tower",
+   "position": [
+    18,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.06434178355424013,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-71fcf0b3-641b-4a70-99a1-f5fbbc64c317",
+   "ref": {
+    "asset": "71fcf0b3-641b-4a70-99a1-f5fbbc64c317",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Corner Flag",
+   "position": [
+    30,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b170d32e-99fe-46b1-9bb7-faf84cf5b241",
+   "ref": {
+    "asset": "b170d32e-99fe-46b1-9bb7-faf84cf5b241",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Double Decker",
+   "position": [
+    42,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c20590a5-1801-4eac-aade-8b7c11b8c75d",
+   "ref": {
+    "asset": "c20590a5-1801-4eac-aade-8b7c11b8c75d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Double M Pylon",
+   "position": [
+    54,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.23809523809523808,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-618f739f-56d7-4fb0-aaf8-546586f767ca",
+   "ref": {
+    "asset": "618f739f-56d7-4fb0-aaf8-546586f767ca",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Flower Stall",
+   "position": [
+    -54,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-45208ce2-7501-4d01-9014-905fb506c4f9",
+   "ref": {
+    "asset": "45208ce2-7501-4d01-9014-905fb506c4f9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Formal Parterre",
+   "position": [
+    -42,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.9090909090909091,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-795864a5-d5a3-4a90-bb77-ede680bb3d1d",
+   "ref": {
+    "asset": "795864a5-d5a3-4a90-bb77-ede680bb3d1d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Fruit Kiosk",
+   "position": [
+    -30,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9dc7d55e-9cc1-4d42-a90f-3fd5a13500e4",
+   "ref": {
+    "asset": "9dc7d55e-9cc1-4d42-a90f-3fd5a13500e4",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Garden Terrace",
+   "position": [
+    -18,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.5515719801434087,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9d2de5e6-c1db-4f27-bce3-1891ba3e1028",
+   "ref": {
+    "asset": "9d2de5e6-c1db-4f27-bce3-1891ba3e1028",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Leipzig Gewandhaus",
+   "position": [
+    -6,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.10249051962693452,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0c28a8e7-e2c8-4e41-9423-4be990e62d9a",
+   "ref": {
+    "asset": "0c28a8e7-e2c8-4e41-9423-4be990e62d9a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig HBF Rail Sign",
+   "position": [
+    6,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.4892367906066536,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-00292bb1-44e9-4fef-808c-efee1ae65f70",
+   "ref": {
+    "asset": "00292bb1-44e9-4fef-808c-efee1ae65f70",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Leipzig Inlaid Tramway",
+   "position": [
+    18,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.8298755186721991,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-64d97280-acfa-4764-ba9a-82278d53315f",
+   "ref": {
+    "asset": "64d97280-acfa-4764-ba9a-82278d53315f",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Leipzig Lecture Wing",
+   "position": [
+    30,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.15028554253080853,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-db3f2875-6465-475f-9584-e591a2725a07",
+   "ref": {
+    "asset": "db3f2875-6465-475f-9584-e591a2725a07",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Leipzig Lime Walk Arbor",
+   "position": [
+    42,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d503f713-3d25-4734-abde-b4db70aad397",
+   "ref": {
+    "asset": "d503f713-3d25-4734-abde-b4db70aad397",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Market Arcade",
+   "position": [
+    54,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.6180469715698393,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e0540e8c-c3d7-4d1e-a9e7-de8b804ec951",
+   "ref": {
+    "asset": "e0540e8c-c3d7-4d1e-a9e7-de8b804ec951",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Leipzig Opera",
+   "position": [
+    -54,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 0.1282051282051282,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3e3a6c30-a63d-4ab8-92eb-d9a204c0cecd",
+   "ref": {
+    "asset": "3e3a6c30-a63d-4ab8-92eb-d9a204c0cecd",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Leipzig Park Bench",
+   "position": [
+    -42,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-48a0bb1d-c10b-4dd3-a611-2531d78cefc3",
+   "ref": {
+    "asset": "48a0bb1d-c10b-4dd3-a611-2531d78cefc3",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Paulinum",
+   "position": [
+    -30,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 0.17889087656529518,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a5a41458-c4e7-47d5-916e-eb517ddfd92c",
+   "ref": {
+    "asset": "a5a41458-c4e7-47d5-916e-eb517ddfd92c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Regional Coach",
+   "position": [
+    -18,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 0.5030181086519115,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4a780b23-b81a-4d68-8bd3-c4f2628f17b1",
+   "ref": {
+    "asset": "4a780b23-b81a-4d68-8bd3-c4f2628f17b1",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Street Lantern",
+   "position": [
+    -6,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-524fc6b2-2357-4c84-b9bb-3f54f438b30a",
+   "ref": {
+    "asset": "524fc6b2-2357-4c84-b9bb-3f54f438b30a",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Leipzig Street Lime",
+   "position": [
+    6,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 0.7158196134574087,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c788e03e-97bd-463f-b689-a1f2d67a6090",
+   "ref": {
+    "asset": "c788e03e-97bd-463f-b689-a1f2d67a6090",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Leipzig Tram Shelter",
+   "position": [
+    18,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 0.5302226935312832,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1742f5f2-29e2-4e4e-bc55-5098580d7403",
+   "ref": {
+    "asset": "1742f5f2-29e2-4e4e-bc55-5098580d7403",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Tram Stop Sign",
+   "position": [
+    30,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9fffd4d2-0224-4ef7-a315-eb0a95d8c95f",
+   "ref": {
+    "asset": "9fffd4d2-0224-4ef7-a315-eb0a95d8c95f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Wilhelminian Block",
+   "position": [
+    42,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 0.449236298292902,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8beacb43-b5dd-4208-9f4a-2921b51bd064",
+   "ref": {
+    "asset": "8beacb43-b5dd-4208-9f4a-2921b51bd064",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Leipzig Zebra Crossing",
+   "position": [
+    54,
+    0,
+    84
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-89942007-7de7-4257-a64b-57c51f4a9bdd",
+   "ref": {
+    "asset": "89942007-7de7-4257-a64b-57c51f4a9bdd",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Maedler Passage Entrance",
+   "position": [
+    -54,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 0.2222222222222222,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c470b01a-f075-4dba-8d64-7838bb472d10",
+   "ref": {
+    "asset": "c470b01a-f075-4dba-8d64-7838bb472d10",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mende Bronze Hippocamp",
+   "position": [
+    -42,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3fabeb02-7953-4722-a5dd-a5f7f2cf5059",
+   "ref": {
+    "asset": "3fabeb02-7953-4722-a5dd-a5f7f2cf5059",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mende Obelisk",
+   "position": [
+    -30,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f5747ba0-04c9-4989-9f4b-f7cc2c123205",
+   "ref": {
+    "asset": "f5747ba0-04c9-4989-9f4b-f7cc2c123205",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mende Quatrefoil Pool",
+   "position": [
+    -18,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 0.15723270440251572,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c435ab66-50e6-47c1-abcb-f714282104ec",
+   "ref": {
+    "asset": "c435ab66-50e6-47c1-abcb-f714282104ec",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Messe Entrance Bay",
+   "position": [
+    -6,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 0.8032128514056225,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0bb9df74-7d5d-494f-96a2-4584872ff45a",
+   "ref": {
+    "asset": "0bb9df74-7d5d-494f-96a2-4584872ff45a",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Messe Glass Hall",
+   "position": [
+    6,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 0.18518518518518517,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-28af7e9a-133e-48cf-8c86-d3f01fe350fd",
+   "ref": {
+    "asset": "28af7e9a-133e-48cf-8c86-d3f01fe350fd",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Messe Light Portal",
+   "position": [
+    18,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 0.33046926635822865,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8fff4e3e-74ea-4976-a787-3e0279649ed7",
+   "ref": {
+    "asset": "8fff4e3e-74ea-4976-a787-3e0279649ed7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Monument Bronze Portal",
+   "position": [
+    30,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 0.35714285714285715,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-77ebab2c-e74d-4914-a8a5-e5dd904922f9",
+   "ref": {
+    "asset": "77ebab2c-e74d-4914-a8a5-e5dd904922f9",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Monument Exhibition Hall",
+   "position": [
+    42,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 0.2233638597274961,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-df478668-30a1-4f1d-8ac2-41dfdd504bdd",
+   "ref": {
+    "asset": "df478668-30a1-4f1d-8ac2-41dfdd504bdd",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Monument Garden Visitors",
+   "position": [
+    54,
+    0,
+    96
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2fae17c9-238c-4e76-b2f9-86d214c0f025",
+   "ref": {
+    "asset": "2fae17c9-238c-4e76-b2f9-86d214c0f025",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Monument Grand Stair",
+   "position": [
+    -54,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 0.3718854592785422,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b1cee556-ea8d-439b-8c08-25049574251c",
+   "ref": {
+    "asset": "b1cee556-ea8d-439b-8c08-25049574251c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Monument Michael Relief",
+   "position": [
+    -42,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 0.21141649048625794,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-705819bf-5b6c-47c1-b883-cd0fe7921403",
+   "ref": {
+    "asset": "705819bf-5b6c-47c1-b883-cd0fe7921403",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Monument Reflecting Pool",
+   "position": [
+    -30,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 0.1694915254237288,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-44f46095-1ef5-4609-bd51-d7562c1cea1c",
+   "ref": {
+    "asset": "44f46095-1ef5-4609-bd51-d7562c1cea1c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Monument Stair Sphinx",
+   "position": [
+    -18,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 0.7980845969672786,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f27cdd7b-0bb7-40ca-a548-1eff3dc615db",
+   "ref": {
+    "asset": "f27cdd7b-0bb7-40ca-a548-1eff3dc615db",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Monument Stone Procession",
+   "position": [
+    -6,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 0.4880429477794046,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ef464492-9358-4f47-b3c0-adf7a41a9a4f",
+   "ref": {
+    "asset": "ef464492-9358-4f47-b3c0-adf7a41a9a4f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Old Town Hall Clocktower",
+   "position": [
+    6,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 0.1849112426035503,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-11cf702a-0e75-43e0-b1ee-694b939c2e2b",
+   "ref": {
+    "asset": "11cf702a-0e75-43e0-b1ee-694b939c2e2b",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Old Town Hall Frontage",
+   "position": [
+    18,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 0.3448275862068966,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b804a5bf-ceb9-4844-b36e-263239cd6ac0",
+   "ref": {
+    "asset": "b804a5bf-ceb9-4844-b36e-263239cd6ac0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Opera Bistro Chair",
+   "position": [
+    30,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b8576ee3-50fe-4498-b706-6c60dfc02db5",
+   "ref": {
+    "asset": "b8576ee3-50fe-4498-b706-6c60dfc02db5",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Opera Bistro Table",
+   "position": [
+    42,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-66422c18-4e49-4fd2-809b-162b446338bd",
+   "ref": {
+    "asset": "66422c18-4e49-4fd2-809b-162b446338bd",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Opera Coffee Cup",
+   "position": [
+    54,
+    0,
+    108
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8aa462c1-70aa-489b-a27d-e2bb21118a2f",
+   "ref": {
+    "asset": "8aa462c1-70aa-489b-a27d-e2bb21118a2f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Opera Leipzig Nameplate",
+   "position": [
+    -54,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 0.31665611146295125,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-77d5cf18-38ea-4e32-a9bf-9e3858f663f2",
+   "ref": {
+    "asset": "77d5cf18-38ea-4e32-a9bf-9e3858f663f2",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Opera Terrace Parasol",
+   "position": [
+    -42,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8774771b-8462-4937-81db-c37ef0188568",
+   "ref": {
+    "asset": "8774771b-8462-4937-81db-c37ef0188568",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Panorama Portico",
+   "position": [
+    -30,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 0.14345144168698898,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d7a17fb3-bfce-4e7b-bc77-5d29cc4997d7",
+   "ref": {
+    "asset": "d7a17fb3-bfce-4e7b-bc77-5d29cc4997d7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Panorama Restaurant Header",
+   "position": [
+    -18,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 0.4892367906066536,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9ef77a64-7cdb-40d5-98a2-7d039c12ff2c",
+   "ref": {
+    "asset": "9ef77a64-7cdb-40d5-98a2-7d039c12ff2c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Park Brass Trumpet",
+   "position": [
+    -6,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-242084a8-1f16-46f3-9f9a-0c266eb52a39",
+   "ref": {
+    "asset": "242084a8-1f16-46f3-9f9a-0c266eb52a39",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Passage Chandelier",
+   "position": [
+    6,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-aca4de0b-0644-4877-803b-4f770bfc0930",
+   "ref": {
+    "asset": "aca4de0b-0644-4877-803b-4f770bfc0930",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Passage Shopfront",
+   "position": [
+    18,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 0.9090909090909091,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-62012a48-44f7-43af-b304-640cf5521833",
+   "ref": {
+    "asset": "62012a48-44f7-43af-b304-640cf5521833",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Passage Wall Lantern",
+   "position": [
+    30,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-92ee173e-35e8-4349-bd4e-f15f656c69d9",
+   "ref": {
+    "asset": "92ee173e-35e8-4349-bd4e-f15f656c69d9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Paulinum Entrance Lettering",
+   "position": [
+    42,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 0.5627462014631401,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f69a4848-c281-4ca3-bc54-6b400f99d7c9",
+   "ref": {
+    "asset": "f69a4848-c281-4ca3-bc54-6b400f99d7c9",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Riverside Fair Tent",
+   "position": [
+    54,
+    0,
+    120
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a9500f00-e856-4bef-b564-5fd363b0d824",
+   "ref": {
+    "asset": "a9500f00-e856-4bef-b564-5fd363b0d824",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Saxon Arcade House",
+   "position": [
+    -54,
+    0,
+    132
+   ],
+   "yaw": 0,
+   "scale": 0.38759689922480617,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a5b2ffe6-ecc2-41a3-be64-871768b30011",
+   "ref": {
+    "asset": "a5b2ffe6-ecc2-41a3-be64-871768b30011",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Saxon Market Awning",
+   "position": [
+    -42,
+    0,
+    132
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dd1f3d72-640a-43f2-9f78-f5ac434a71a4",
+   "ref": {
+    "asset": "dd1f3d72-640a-43f2-9f78-f5ac434a71a4",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Saxon Street Bunting",
+   "position": [
+    -30,
+    0,
+    132
+   ],
+   "yaw": 0,
+   "scale": 0.35050823694356814,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

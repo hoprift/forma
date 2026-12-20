@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-cairo",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 48,
+      "world": 0,
+      "props": 48,
+      "triangles": 134426,
+      "materials": 48,
+      "instances": 48,
+      "textures": 0,
+      "gpuMB": 12.3
+    },
+    "measured": {
+      "drawCalls": 48,
+      "triangles": 134426,
+      "materials": 48,
+      "instances": 48,
+      "textures": 0,
+      "gpuMB": 13.8
+    },
+    "budget": [
+      "48/400",
+      "134426/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Cairo Carpet Shop@6",
+        1,
+        5000,
+        1
+      ],
+      [
+        "prop",
+        "Cairo Fishing Jetty@5",
+        1,
+        4988,
+        1
+      ],
+      [
+        "prop",
+        "Cairo Lotus Gate@5",
+        1,
+        4940,
+        1
+      ],
+      [
+        "prop",
+        "Cairo Dovecote@5",
+        1,
+        4932,
+        1
+      ],
+      [
+        "prop",
+        "Cairo Spice Stall@6",
+        1,
+        4904,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 43,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-cairo",
+    "world": "apex-props-cairo",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-fb9d5c4e-9392-4110-a471-9acd8aac699d",
+          "model-066ef299-0702-49f2-a8c5-35d0c25670e7",
+          "model-a36d3d9c-b129-4002-8077-3c6c0715bac1",
+          "model-256eb148-03c8-4d79-83f4-bbb9d79d8c3b",
+          "model-6b348fd2-1dff-4dc4-b09c-12c2982a083f",
+          "model-c3db034f-47e2-4a45-bb0f-ca3aad85b6fa",
+          "+42"
+        ]
+      }
+    },
+    "assets": [
+      "fb9d5c4e-9392-4110-a471-9acd8aac699d: 4 → 5",
+      "066ef299-0702-49f2-a8c5-35d0c25670e7: 5 → 6",
+      "a36d3d9c-b129-4002-8077-3c6c0715bac1: 5 → 6",
+      "256eb148-03c8-4d79-83f4-bbb9d79d8c3b: 4 → 5",
+      "6b348fd2-1dff-4dc4-b09c-12c2982a083f: 3 → 4",
+      "c3db034f-47e2-4a45-bb0f-ca3aad85b6fa: 5 → 6",
+      "+42"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-cairo",
+    "world": "apex-props-cairo",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

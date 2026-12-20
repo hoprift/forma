@@ -1,0 +1,71 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-riviera",
+ "name": "Apex Rush / riviera",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": true
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": true,
+   "density": 0.006
+  },
+  "style": {
+   "preset": "golden",
+   "sunColor": "#ffdab2",
+   "shadowColor": "#b9d8ff",
+   "sunIntensity": 1.19,
+   "fillIntensity": 0.91,
+   "haze": 0.87,
+   "exposure": 1.09,
+   "saturation": 1.04,
+   "contrast": 1.08
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

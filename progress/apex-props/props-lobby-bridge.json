@@ -1,0 +1,109 @@
+{
+  "perf": {
+    "id": "apex-props-lobby",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 2,
+      "world": 0,
+      "props": 2,
+      "triangles": 1240,
+      "materials": 2,
+      "instances": 2,
+      "textures": 0,
+      "gpuMB": 0.1
+    },
+    "measured": {
+      "drawCalls": 2,
+      "triangles": 1240,
+      "materials": 2,
+      "instances": 2,
+      "textures": 0,
+      "gpuMB": 0.1
+    },
+    "budget": [
+      "2/400",
+      "1240/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Apex Launch Plinth@3",
+        1,
+        1188,
+        1
+      ],
+      [
+        "prop",
+        "Apex Grid Apron@3",
+        1,
+        52,
+        1
+      ]
+    ],
+    "suggestions": [
+      [
+        "HEAVY_PROP",
+        "Apex Launch Plinth@3: 1 instances hold 96 % of all triangles; use a lighter revision or LOD1 for distant copies"
+      ]
+    ]
+  },
+  "diff": {
+    "map": "props-lobby",
+    "world": "apex-props-lobby",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-7bd93aee-82f5-4bf0-82ee-92e57d7f9b86",
+          "model-b9b8db8b-fe83-451d-b833-5b5cc61be4c2"
+        ]
+      }
+    },
+    "assets": [
+      "7bd93aee-82f5-4bf0-82ee-92e57d7f9b86: 2 → 3",
+      "b9b8db8b-fe83-451d-b833-5b5cc61be4c2: 2 → 3"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-lobby",
+    "world": "apex-props-lobby",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

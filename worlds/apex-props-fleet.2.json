@@ -1,0 +1,506 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-fleet",
+ "name": "Apex Rush / fleet / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-7fb4c341-7592-4bc9-9fb9-5a64bd7fb579",
+   "ref": {
+    "asset": "7fb4c341-7592-4bc9-9fb9-5a64bd7fb579",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Alpine Rally Hatch",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-81dc6610-97f6-483a-92e3-24ff4407a27b",
+   "ref": {
+    "asset": "81dc6610-97f6-483a-92e3-24ff4407a27b",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Apex Club Roll Cage",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8589fc8d-ccda-4063-8c73-d67ef146eeda",
+   "ref": {
+    "asset": "8589fc8d-ccda-4063-8c73-d67ef146eeda",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Apex GT Coupe",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a5902bdb-771e-4ce3-9103-be3a508eda6b",
+   "ref": {
+    "asset": "a5902bdb-771e-4ce3-9103-be3a508eda6b",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Breakers Surf Van",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a8d68db1-385a-477e-a23c-d039d1461245",
+   "ref": {
+    "asset": "a8d68db1-385a-477e-a23c-d039d1461245",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "GT Twin Plane Wing",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d25bfc45-8039-4b12-bb49-73ba40d1f0c9",
+   "ref": {
+    "asset": "d25bfc45-8039-4b12-bb49-73ba40d1f0c9",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Garage Aero Wheel",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7d83dd11-b281-4ae7-8728-725d8ee5b9cb",
+   "ref": {
+    "asset": "7d83dd11-b281-4ae7-8728-725d8ee5b9cb",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Garage Classic Wheel",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-87c2f5cf-6253-4d6a-bf76-c6b71dc3f8f3",
+   "ref": {
+    "asset": "87c2f5cf-6253-4d6a-bf76-c6b71dc3f8f3",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Garage Cross Wheel",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8424a549-91b7-43ca-9d70-e8e940639f32",
+   "ref": {
+    "asset": "8424a549-91b7-43ca-9d70-e8e940639f32",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Garage LM Wheel",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4281b409-8850-4f83-9295-416c28593ffb",
+   "ref": {
+    "asset": "4281b409-8850-4f83-9295-416c28593ffb",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Garage Mesh Wheel",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1ae083b9-d316-4d4b-8b6c-7a61cc2791ee",
+   "ref": {
+    "asset": "1ae083b9-d316-4d4b-8b6c-7a61cc2791ee",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Garage Rally Wheel",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5f65e59c-55cd-45e3-b73b-c47e18345e0b",
+   "ref": {
+    "asset": "5f65e59c-55cd-45e3-b73b-c47e18345e0b",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Garage Split Wheel",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7bdb30f0-9fd3-48e8-89c0-b4d9fb9b4bda",
+   "ref": {
+    "asset": "7bdb30f0-9fd3-48e8-89c0-b4d9fb9b4bda",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Garage Turbo Wheel",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3c0e99f0-18c8-4136-992d-374b68b9bbf7",
+   "ref": {
+    "asset": "3c0e99f0-18c8-4136-992d-374b68b9bbf7",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Mesa Sport Pickup",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f6aa2cec-612f-4d21-a25a-66c03ebf9f56",
+   "ref": {
+    "asset": "f6aa2cec-612f-4d21-a25a-66c03ebf9f56",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Muscle Bonnet Scoop",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a0bc0cdc-d74f-4254-b4d9-9f398b26bd1b",
+   "ref": {
+    "asset": "a0bc0cdc-d74f-4254-b4d9-9f398b26bd1b",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Pulse Hypercar",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-07c6af65-6937-4835-8003-7ca2d67f32cb",
+   "ref": {
+    "asset": "07c6af65-6937-4835-8003-7ca2d67f32cb",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Rally Quad Light Bar",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1bbcc54f-65ab-48ea-be4e-d111d2673cbe",
+   "ref": {
+    "asset": "1bbcc54f-65ab-48ea-be4e-d111d2673cbe",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Riviera Roadster",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bbc8988e-0f9d-4878-881e-924075c05ac5",
+   "ref": {
+    "asset": "bbc8988e-0f9d-4878-881e-924075c05ac5",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Roadster Bucket Seat",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-841cb28f-647f-4754-9d74-90b03097f9c4",
+   "ref": {
+    "asset": "841cb28f-647f-4754-9d74-90b03097f9c4",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Roadster Roll Hoops",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-14321374-7d69-4ca9-a725-c62d95e9292b",
+   "ref": {
+    "asset": "14321374-7d69-4ca9-a725-c62d95e9292b",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Roadster Sport Steering",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-65e789fe-432d-448c-88a2-f476fb591ae9",
+   "ref": {
+    "asset": "65e789fe-432d-448c-88a2-f476fb591ae9",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Safari Overlander",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-537f4ba0-a816-4bac-88ff-9537b9ef7074",
+   "ref": {
+    "asset": "537f4ba0-a816-4bac-88ff-9537b9ef7074",
+    "mode": "pinned",
+    "revision": 2
+   },
+   "name": "Seven Fin Diffuser",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-74974627-cad8-4ced-87a8-24171cba7e3d",
+   "ref": {
+    "asset": "74974627-cad8-4ced-87a8-24171cba7e3d",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "V8 Muscle Fastback",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

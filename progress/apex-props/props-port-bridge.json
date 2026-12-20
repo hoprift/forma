@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-port",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 42,
+      "world": 0,
+      "props": 42,
+      "triangles": 100812,
+      "materials": 42,
+      "instances": 42,
+      "textures": 0,
+      "gpuMB": 9.2
+    },
+    "measured": {
+      "drawCalls": 42,
+      "triangles": 100812,
+      "materials": 42,
+      "instances": 42,
+      "textures": 0,
+      "gpuMB": 10.4
+    },
+    "budget": [
+      "42/400",
+      "100812/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Dock Yard Freight Block@6",
+        1,
+        4144,
+        1
+      ],
+      [
+        "prop",
+        "Docklands Metro Coach@5",
+        1,
+        4016,
+        1
+      ],
+      [
+        "prop",
+        "Dock Parcel Conveyor@5",
+        1,
+        3932,
+        1
+      ],
+      [
+        "prop",
+        "Dock Bypass Cargo Pier@5",
+        1,
+        3692,
+        1
+      ],
+      [
+        "prop",
+        "Port Pilot Launch@6",
+        1,
+        3676,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 37,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-port",
+    "world": "apex-props-port",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-2dbb0234-8e4e-4419-93e7-e206560090f0",
+          "model-2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
+          "model-b8eebe22-e110-46e4-a85a-009debfc5ab6",
+          "model-1a41efc0-6f79-4559-8071-11751ef9eb53",
+          "model-ba041424-5d1d-4660-9e47-1d7384c4cdf8",
+          "model-15f691fa-e8d5-48f9-953a-5b0d18a58139",
+          "+36"
+        ]
+      }
+    },
+    "assets": [
+      "2dbb0234-8e4e-4419-93e7-e206560090f0: 4 → 5",
+      "2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86: 5 → 6",
+      "b8eebe22-e110-46e4-a85a-009debfc5ab6: 4 → 5",
+      "1a41efc0-6f79-4559-8071-11751ef9eb53: 4 → 5",
+      "ba041424-5d1d-4660-9e47-1d7384c4cdf8: 4 → 5",
+      "15f691fa-e8d5-48f9-953a-5b0d18a58139: 5 → 6",
+      "+36"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-port",
+    "world": "apex-props-port",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

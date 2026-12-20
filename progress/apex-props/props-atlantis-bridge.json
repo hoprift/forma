@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-atlantis",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 27,
+      "world": 0,
+      "props": 27,
+      "triangles": 59534,
+      "materials": 27,
+      "instances": 27,
+      "textures": 0,
+      "gpuMB": 5.5
+    },
+    "measured": {
+      "drawCalls": 27,
+      "triangles": 59534,
+      "materials": 27,
+      "instances": 27,
+      "textures": 0,
+      "gpuMB": 6.1
+    },
+    "budget": [
+      "27/400",
+      "59534/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Grotto Kraken@5",
+        1,
+        4900,
+        1
+      ],
+      [
+        "prop",
+        "Ivory Tip Coral@6",
+        1,
+        4200,
+        1
+      ],
+      [
+        "prop",
+        "Lagoon Manta@5",
+        1,
+        3800,
+        1
+      ],
+      [
+        "prop",
+        "Atlantis Jar@6",
+        1,
+        3366,
+        1
+      ],
+      [
+        "prop",
+        "Atlantis Shell Palace@4",
+        1,
+        3012,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 22,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-atlantis",
+    "world": "apex-props-atlantis",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-dcff0cca-5d17-49ab-949c-8ecaf525b6a4",
+          "model-7899b284-06de-49ab-85d9-cc5904d388ac",
+          "model-1274bb87-0944-4415-86f5-b99fb13c7754",
+          "model-a8caacd4-3b46-46a0-b29b-a74110996d86",
+          "model-6121b484-3b23-4671-960b-c18fbc15f951",
+          "model-a0a78aa1-2900-4f58-b698-8a967b73e932",
+          "+21"
+        ]
+      }
+    },
+    "assets": [
+      "dcff0cca-5d17-49ab-949c-8ecaf525b6a4: 4 → 5",
+      "7899b284-06de-49ab-85d9-cc5904d388ac: 4 → 5",
+      "1274bb87-0944-4415-86f5-b99fb13c7754: 4 → 5",
+      "a8caacd4-3b46-46a0-b29b-a74110996d86: 4 → 5",
+      "6121b484-3b23-4671-960b-c18fbc15f951: 5 → 6",
+      "a0a78aa1-2900-4f58-b698-8a967b73e932: 4 → 5",
+      "+21"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-atlantis",
+    "world": "apex-props-atlantis",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

@@ -1,0 +1,560 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-pirate",
+ "name": "Apex Rush / pirate / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-37f6a9e7-4aab-4091-8f8b-f1bba5fd2e2a",
+   "ref": {
+    "asset": "37f6a9e7-4aab-4091-8f8b-f1bba5fd2e2a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Harbour Gull",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5",
+   "ref": {
+    "asset": "8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Cove Bush Palm",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.779423226812159,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0231952b-3f36-4efc-829f-0f2b0864a1ad",
+   "ref": {
+    "asset": "0231952b-3f36-4efc-829f-0f2b0864a1ad",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cove Prism Cluster",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d29769a0-e41e-4994-9a7b-45a69bd9d46c",
+   "ref": {
+    "asset": "d29769a0-e41e-4994-9a7b-45a69bd9d46c",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Dockside Sling Load",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1192039b-ccbb-4efd-915d-995a19e62886",
+   "ref": {
+    "asset": "1192039b-ccbb-4efd-915d-995a19e62886",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Fort Sea Wall",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.898472596585804,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-139bd936-3e75-4ded-9e3e-296241822725",
+   "ref": {
+    "asset": "139bd936-3e75-4ded-9e3e-296241822725",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Galleon Bulwark",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-91bef49e-417f-4b30-8e49-4b4e187116c9",
+   "ref": {
+    "asset": "91bef49e-417f-4b30-8e49-4b4e187116c9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Galleon Keel Section",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.8291873963515755,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-961d90e8-f35d-4f0d-b267-23206a01070f",
+   "ref": {
+    "asset": "961d90e8-f35d-4f0d-b267-23206a01070f",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Galleon Lookout Basket",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7bd5c223-9c31-496f-9e73-9baeb940957e",
+   "ref": {
+    "asset": "7bd5c223-9c31-496f-9e73-9baeb940957e",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Grotto Crystal Outcrop",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c426964c-f024-40d4-97a6-c4792d289142",
+   "ref": {
+    "asset": "c426964c-f024-40d4-97a6-c4792d289142",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Grotto Doubloon Chest",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1c362237-92bc-4f20-8632-5e90009a192c",
+   "ref": {
+    "asset": "1c362237-92bc-4f20-8632-5e90009a192c",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Grotto Stalactites",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-628c8811-c2a8-4e14-b4b5-a57b8369e51a",
+   "ref": {
+    "asset": "628c8811-c2a8-4e14-b4b5-a57b8369e51a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Headland Court Gate",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3246753246753247,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1993eff5-0960-4835-afee-8b609595d5b8",
+   "ref": {
+    "asset": "1993eff5-0960-4835-afee-8b609595d5b8",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Headland Lighthouse",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7c809be1-13e2-4213-9b6a-944ef48ba2ef",
+   "ref": {
+    "asset": "7c809be1-13e2-4213-9b6a-944ef48ba2ef",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Headland Round Tower",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.30057108506161706,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-accbe669-0f5f-4995-abd7-b4341b06ea7b",
+   "ref": {
+    "asset": "accbe669-0f5f-4995-abd7-b4341b06ea7b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Lagoon Merchant Ship",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-df00b994-3ed4-47e6-95c4-6b80ec40244d",
+   "ref": {
+    "asset": "df00b994-3ed4-47e6-95c4-6b80ec40244d",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Muster Court Wall",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.8143322475570033,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a515ca7e-7137-449a-aa0f-0273a33b2224",
+   "ref": {
+    "asset": "a515ca7e-7137-449a-aa0f-0273a33b2224",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pirate Barrel",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3c9c5284-fab8-491c-8b9c-86f1ec40bf13",
+   "ref": {
+    "asset": "3c9c5284-fab8-491c-8b9c-86f1ec40bf13",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Quay Fruit Counter",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b78ae8cc-716d-4fb8-9cdf-87aaeba36fb6",
+   "ref": {
+    "asset": "b78ae8cc-716d-4fb8-9cdf-87aaeba36fb6",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Quay Hoist Carriage",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-53788eae-6c58-4568-bf58-0da0db5d071a",
+   "ref": {
+    "asset": "53788eae-6c58-4568-bf58-0da0db5d071a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Quay Merchant House",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6257822277847309,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3e33d42d-f3ef-40de-8f5c-3451fb800ff7",
+   "ref": {
+    "asset": "3e33d42d-f3ef-40de-8f5c-3451fb800ff7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Quay Timber Hoist",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-830cfd95-98da-4006-8ec2-538558f7ca4c",
+   "ref": {
+    "asset": "830cfd95-98da-4006-8ec2-538558f7ca4c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Quay Trader",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-740bd3f8-cc84-45b7-93bd-b6ff220f8ec8",
+   "ref": {
+    "asset": "740bd3f8-cc84-45b7-93bd-b6ff220f8ec8",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Red Stripe Topsail",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-18c6d52d-667b-4749-ac19-4ff3a64b2471",
+   "ref": {
+    "asset": "18c6d52d-667b-4749-ac19-4ff3a64b2471",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Shipwreck Rib Hull",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.3006614552014432,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-970d0f87-b38d-4bb4-a238-ab49472b5e3a",
+   "ref": {
+    "asset": "970d0f87-b38d-4bb4-a238-ab49472b5e3a",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Shipyard Keel Cradle",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-52447b6d-7974-4ede-ba14-c0e02ddbde20",
+   "ref": {
+    "asset": "52447b6d-7974-4ede-ba14-c0e02ddbde20",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Warehouse Wharf Steps",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-30c12004-6f4b-4b93-a4a0-463cd2c80fb0",
+   "ref": {
+    "asset": "30c12004-6f4b-4b93-a4a0-463cd2c80fb0",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Wharf Goods Warehouse",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.3827018752391887,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

@@ -1,0 +1,275 @@
+{
+  "id": "07c6af65-6937-4835-8003-7ca2d67f32cb",
+  "revision": 2,
+  "asset": {
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0,
+          -0.097
+        ],
+        "size": [
+          1.73,
+          0.143,
+          0.124
+        ],
+        "color": 2,
+        "finish": "panel"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          0.44,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -0.66,
+          0,
+          0
+        ],
+        "size": [
+          0.437,
+          0.159,
+          0.437
+        ],
+        "color": 0,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          0.44,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -0.66,
+          0,
+          0.079
+        ],
+        "size": [
+          0.391,
+          0.052,
+          0.391
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 4,
+        "step": [
+          0.44,
+          0,
+          0
+        ],
+        "pitch": 1.5708,
+        "at": [
+          -0.66,
+          0,
+          0.108
+        ],
+        "size": [
+          0.334,
+          0.036,
+          0.334
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0.44,
+          0,
+          0
+        ],
+        "at": [
+          -0.66,
+          0.081,
+          0.127
+        ],
+        "size": [
+          0.208,
+          0.037,
+          0.008
+        ],
+        "color": "#fff7e2"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          1.06,
+          0,
+          0
+        ],
+        "at": [
+          -0.53,
+          -0.154,
+          -0.103
+        ],
+        "size": [
+          0.091,
+          0.29,
+          0.12
+        ],
+        "color": 0
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          1.06,
+          0,
+          0
+        ],
+        "at": [
+          -0.53,
+          -0.276,
+          -0.1
+        ],
+        "size": [
+          0.239,
+          0.062,
+          0.28
+        ],
+        "color": 2
+      }
+    ],
+    "kind": "assembly",
+    "name": "Rally Quad Light Bar",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#151526",
+      "#fffbc7",
+      "#82969f"
+    ],
+    "distanceModel": {
+      "lodError": 0.018,
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0,
+            -0.097
+          ],
+          "size": [
+            1.73,
+            0.143,
+            0.124
+          ],
+          "color": 2
+        },
+        {
+          "type": "cylinder",
+          "repeat": 4,
+          "step": [
+            0.44,
+            0,
+            0
+          ],
+          "pitch": 1.5708,
+          "at": [
+            -0.66,
+            0,
+            0
+          ],
+          "size": [
+            0.437,
+            0.159,
+            0.437
+          ],
+          "color": 0
+        },
+        {
+          "type": "cylinder",
+          "repeat": 4,
+          "step": [
+            0.44,
+            0,
+            0
+          ],
+          "pitch": 1.5708,
+          "at": [
+            -0.66,
+            0,
+            0.079
+          ],
+          "size": [
+            0.391,
+            0.052,
+            0.391
+          ],
+          "color": 2
+        },
+        {
+          "type": "cylinder",
+          "repeat": 4,
+          "step": [
+            0.44,
+            0,
+            0
+          ],
+          "pitch": 1.5708,
+          "at": [
+            -0.66,
+            0,
+            0.108
+          ],
+          "size": [
+            0.334,
+            0.036,
+            0.334
+          ],
+          "color": 1
+        },
+        {
+          "type": "box",
+          "repeat": 2,
+          "step": [
+            1.06,
+            0,
+            0
+          ],
+          "at": [
+            -0.53,
+            -0.276,
+            -0.1
+          ],
+          "size": [
+            0.239,
+            0.062,
+            0.28
+          ],
+          "color": 2
+        }
+      ],
+      "kind": "assembly",
+      "name": "Rally Quad Light Bar",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#151526",
+        "#fffbc7",
+        "#82969f"
+      ]
+    }
+  }
+}

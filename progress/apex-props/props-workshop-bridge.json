@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-workshop",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 14,
+      "world": 0,
+      "props": 14,
+      "triangles": 22076,
+      "materials": 14,
+      "instances": 14,
+      "textures": 0,
+      "gpuMB": 2
+    },
+    "measured": {
+      "drawCalls": 14,
+      "triangles": 22076,
+      "materials": 14,
+      "instances": 14,
+      "textures": 0,
+      "gpuMB": 2.3
+    },
+    "budget": [
+      "14/400",
+      "22076/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Pit Slick Stack@5",
+        1,
+        3576,
+        1
+      ],
+      [
+        "prop",
+        "Pit Drawer Chest@6",
+        1,
+        2556,
+        1
+      ],
+      [
+        "prop",
+        "Pit Tool Board@5",
+        1,
+        2444,
+        1
+      ],
+      [
+        "prop",
+        "Pit Light Truss@5",
+        1,
+        1796,
+        1
+      ],
+      [
+        "prop",
+        "Pit Epoxy Floor Section@5",
+        1,
+        1572,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 9,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-workshop",
+    "world": "apex-props-workshop",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-b15f0ac9-fc19-4a6d-a013-7c67860e4f73",
+          "model-92de34ad-1148-4ed0-aee5-49710ddb1531",
+          "model-64f913ee-0e89-4a78-9474-e865526aa148",
+          "model-995645d8-e86b-45a3-ba45-3b819d42c222",
+          "model-67a2b5c7-a8a2-48cb-bcf8-fde6252503ed",
+          "model-8b99541f-5fc1-4ad1-8307-e14bc32d6f15",
+          "+8"
+        ]
+      }
+    },
+    "assets": [
+      "b15f0ac9-fc19-4a6d-a013-7c67860e4f73: 4 → 5",
+      "92de34ad-1148-4ed0-aee5-49710ddb1531: 5 → 6",
+      "64f913ee-0e89-4a78-9474-e865526aa148: 4 → 5",
+      "995645d8-e86b-45a3-ba45-3b819d42c222: 4 → 5",
+      "67a2b5c7-a8a2-48cb-bcf8-fde6252503ed: 4 → 5",
+      "8b99541f-5fc1-4ad1-8307-e14bc32d6f15: 4 → 5",
+      "+8"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-workshop",
+    "world": "apex-props-workshop",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

@@ -1,0 +1,3087 @@
+[
+  {
+    "id": "cc4ee050-eab1-4def-9950-ff63dab18316",
+    "revision": 4,
+    "name": "Canal Timber Span",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1976,
+      "size": [
+        3.2,
+        1.51,
+        3.92
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.3113021779531664e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2264,
+        "size": [
+          3.2,
+          1.51,
+          3.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 414,
+        "size": [
+          3.2,
+          1.51,
+          3.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          3.2,
+          1.51,
+          3.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "71fcafc4-c758-44ad-b4e1-91a08b670eaf",
+    "revision": 4,
+    "name": "Castle Battlement Crown",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1856,
+      "size": [
+        13.47,
+        8.97,
+        13.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -3.814697180359872e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2608,
+        "size": [
+          13.47,
+          8.97,
+          13.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 616,
+        "size": [
+          13.47,
+          8.97,
+          13.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 250,
+        "size": [
+          13.47,
+          8.97,
+          13.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Turned collar",
+        "round"
+      ],
+      [
+        8,
+        "Turned collar",
+        "round"
+      ],
+      [
+        13,
+        "Crown",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "e5007774-f6ff-41be-9153-8b242424c58a",
+    "revision": 4,
+    "name": "Castle Draft Horse",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2892,
+      "size": [
+        5.22,
+        4.36,
+        2.21
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.31041598320007324,
+        -3.5762786065873797e-9,
+        -0.030164062976837158
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3028,
+        "size": [
+          5.22,
+          4.36,
+          2.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 384,
+        "size": [
+          5.3,
+          4.36,
+          2.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 384,
+        "size": [
+          5.3,
+          4.36,
+          2.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        45,
+        "Piping",
+        "moulding"
+      ],
+      [
+        44,
+        "Royal saddle",
+        "body"
+      ],
+      [
+        46,
+        "Harness",
+        "panel"
+      ],
+      [
+        16,
+        "column",
+        "column"
+      ],
+      [
+        19,
+        "column",
+        "column"
+      ],
+      [
+        30,
+        "column",
+        "column"
+      ],
+      [
+        33,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "a7cc383b-d02a-407e-91f5-1b77f42d58eb",
+    "revision": 4,
+    "name": "Castle Pennant Spire",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1828,
+      "size": [
+        14.18,
+        19.4,
+        14.4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2020,
+        "size": [
+          14.18,
+          19.4,
+          14.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 786,
+        "size": [
+          14.18,
+          18.61,
+          14.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 786,
+        "size": [
+          14.18,
+          18.61,
+          14.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Coping",
+        "round"
+      ],
+      [
+        17,
+        "Eave gilt",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "4ed8b299-46ae-4e2f-88c2-550e157a399e",
+    "revision": 4,
+    "name": "Castle Rampart",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1384,
+      "size": [
+        3.61,
+        1.64,
+        0.82
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.4781951662712345e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1656,
+        "size": [
+          3.61,
+          1.64,
+          0.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 400,
+        "size": [
+          3.61,
+          1.64,
+          0.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 162,
+        "size": [
+          3.61,
+          1.64,
+          0.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Carved trim",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "Carved trim",
+        "moulding"
+      ],
+      [
+        9,
+        "Carved trim",
+        "moulding"
+      ],
+      [
+        11,
+        "Carved trim",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "c9db9305-221c-4932-b262-258d395ff55e",
+    "revision": 4,
+    "name": "Castle Woodland Spruce",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3480,
+      "size": [
+        6.03,
+        13.28,
+        6.13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.005000114440917969
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4740,
+        "size": [
+          6.03,
+          13.28,
+          6.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 426,
+        "size": [
+          6.03,
+          13.28,
+          6.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 174,
+        "size": [
+          6.03,
+          13.28,
+          6.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Bough",
+        "organic"
+      ],
+      [
+        12,
+        "Bough",
+        "organic"
+      ],
+      [
+        13,
+        "Bough",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "94f7504e-e966-43a4-886e-0782827bce9c",
+    "revision": 4,
+    "name": "Guild Arcade",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 672,
+      "size": [
+        4.9,
+        4.11,
+        2.11
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.959106547630654e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1144,
+        "size": [
+          4.9,
+          4.11,
+          2.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          4.89,
+          4.1,
+          2.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 164,
+        "size": [
+          4.89,
+          4.1,
+          2.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "Roof course",
+        "beam"
+      ],
+      [
+        18,
+        "Roof course",
+        "beam"
+      ],
+      [
+        20,
+        "Roof course",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "d483e0ea-5ced-4e5f-b6d0-f0f7bc156b92",
+    "revision": 4,
+    "name": "Guild Town Hall",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1376,
+      "size": [
+        19,
+        46.88,
+        37.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.2397766369076635e-8,
+        -0.25
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1632,
+        "size": [
+          19,
+          46.88,
+          37.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 444,
+        "size": [
+          19,
+          46.88,
+          37.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 262,
+        "size": [
+          19,
+          46.88,
+          37.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        22,
+        "Shoe",
+        "cushion"
+      ],
+      [
+        23,
+        "Capital",
+        "moulding"
+      ],
+      [
+        3,
+        "glass",
+        "glass"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "762dec2b-aecc-47c8-984f-d577fdc20d71",
+    "revision": 4,
+    "name": "Hamlet Cottage",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1800,
+      "size": [
+        4.21,
+        4.47,
+        4.18
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.01201176643371582,
+        0.0005000047967769206,
+        -0.06299996376037598
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1848,
+        "size": [
+          4.23,
+          4.47,
+          4.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 332,
+        "size": [
+          4.24,
+          4.47,
+          4.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 332,
+        "size": [
+          4.24,
+          4.47,
+          4.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "2cb67718-210d-4b77-9793-83863334dc73",
+    "revision": 4,
+    "name": "Harvest Sheaves",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2824,
+      "size": [
+        1.55,
+        1.29,
+        1.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.09645137190818787
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3616,
+        "size": [
+          1.55,
+          1.29,
+          1.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 776,
+        "size": [
+          1.55,
+          1.3,
+          1.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 509,
+        "size": [
+          1.55,
+          1.3,
+          1.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        39,
+        "Turned collar",
+        "round"
+      ],
+      [
+        40,
+        "Turned collar",
+        "round"
+      ],
+      [
+        41,
+        "Turned collar",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        14,
+        "round",
+        "round"
+      ],
+      [
+        15,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "d989464f-c63c-4626-b792-8ca341432d22",
+    "revision": 5,
+    "name": "Jousting Gallery",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1356,
+      "size": [
+        4.6,
+        3.59,
+        6.73
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        1.9249289631843567
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1508,
+        "size": [
+          4.6,
+          3.59,
+          6.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 490,
+        "size": [
+          4.51,
+          3.59,
+          6.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 198,
+        "size": [
+          4.51,
+          3.59,
+          6.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "be8ef784-974d-4046-99e9-97038e6718c0",
+    "revision": 4,
+    "name": "Jousting Pennant",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1312,
+      "size": [
+        1.65,
+        2.81,
+        0.42
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.6246390640735626,
+        2.3841858265427618e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1800,
+        "size": [
+          1.66,
+          2.81,
+          0.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 126,
+        "size": [
+          1.65,
+          2.81,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          1.65,
+          2.81,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        1,
+        "post",
+        "post"
+      ],
+      [
+        20,
+        "Wrapped handle",
+        "post"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        11,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "d5fa061b-f63c-43af-a608-d672da3d192d",
+    "revision": 4,
+    "name": "Jousting Pony Rider",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2144,
+      "size": [
+        2.01,
+        5.11,
+        6.28
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.2397766369076635e-8,
+        -0.32592976093292236
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2408,
+        "size": [
+          2.01,
+          5.11,
+          6.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 476,
+        "size": [
+          2.01,
+          5.11,
+          6.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 476,
+        "size": [
+          2.01,
+          5.11,
+          6.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        29,
+        "Trim",
+        "moulding"
+      ],
+      [
+        28,
+        "Caparison",
+        "body"
+      ],
+      [
+        15,
+        "column",
+        "column"
+      ],
+      [
+        23,
+        "column",
+        "column"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "3d984ae6-004c-4bd7-8874-5195283fac7d",
+    "revision": 5,
+    "name": "Keep Candle Crown",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 4248,
+      "size": [
+        1.6,
+        1.26,
+        1.6
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.07000000774860382,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4244,
+        "size": [
+          1.6,
+          1.26,
+          1.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 790,
+        "size": [
+          1.56,
+          1.26,
+          1.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 787,
+        "size": [
+          1.56,
+          1.26,
+          1.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        19,
+        "Crown",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "d9abc5fc-be05-4206-9986-6d0cdd79d093",
+    "revision": 5,
+    "name": "Keep Gatehouse",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1088,
+      "size": [
+        34.54,
+        20,
+        10.26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.1457672971791908e-8,
+        -0.20468854904174805
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1344,
+        "size": [
+          34.54,
+          20,
+          10.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 362,
+        "size": [
+          34.54,
+          20,
+          9.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 196,
+        "size": [
+          34.54,
+          20,
+          9.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "body",
+        "body"
+      ],
+      [
+        15,
+        "moulding",
+        "moulding"
+      ],
+      [
+        28,
+        "Plate",
+        "panel"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        6,
+        "body",
+        "body"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "c81a1b21-dc2f-4ffb-bdd7-77ca5020d33f",
+    "revision": 4,
+    "name": "Keep Lancet Window",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 476,
+      "size": [
+        1.66,
+        2.71,
+        0.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.1419999897480011
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 796,
+        "size": [
+          1.66,
+          2.71,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 170,
+        "size": [
+          1.66,
+          2.71,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 170,
+        "size": [
+          1.66,
+          2.71,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "Front lip",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "454ce48a-c856-4df1-9fb6-a9a7a14f89df",
+    "revision": 4,
+    "name": "Keep Portcullis",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2064,
+      "size": [
+        20,
+        6.08,
+        0.76
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.03326176106929779
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2320,
+        "size": [
+          20,
+          6.08,
+          0.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 698,
+        "size": [
+          20,
+          6.08,
+          0.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 430,
+        "size": [
+          20,
+          6.08,
+          0.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        20,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        16,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "X brace",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "5e83619e-f998-4176-890e-0ad3064e811e",
+    "revision": 4,
+    "name": "Keep Rib Vault",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 972,
+      "size": [
+        35,
+        24.73,
+        9.31
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.2532498836517334
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1316,
+        "size": [
+          35,
+          24.73,
+          9.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 334,
+        "size": [
+          35,
+          24.73,
+          9.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          35,
+          24.73,
+          9.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        26,
+        "Carved trim",
+        "column"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        11,
+        "body",
+        "body"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        15,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "fe84d10e-f5b0-4e58-addc-f4eb8b3e1400",
+    "revision": 5,
+    "name": "Keep Sconce",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 776,
+      "size": [
+        0.26,
+        1.24,
+        0.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0055000027641654015,
+        -0.25750329717993736
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1240,
+        "size": [
+          0.27,
+          1.24,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 250,
+        "size": [
+          0.26,
+          1.24,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 210,
+        "size": [
+          0.26,
+          1.24,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0.01
+    ],
+    "done": [
+      [
+        13,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        12,
+        "Crown",
+        "round"
+      ],
+      [
+        11,
+        "Crown",
+        "round"
+      ],
+      [
+        10,
+        "Turned collar",
+        "post"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "79e53ce8-9ea8-45f0-916f-f065311e1847",
+    "revision": 6,
+    "name": "Medieval Barrel",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 8,
+    "before": {
+      "triangles": 3076,
+      "size": [
+        1.06,
+        1.15,
+        1.12
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.030285000801086426
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3500,
+        "size": [
+          1.06,
+          1.15,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 855,
+        "size": [
+          1.02,
+          1.15,
+          1.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 348,
+        "size": [
+          1.01,
+          1.15,
+          1.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        23,
+        "Crown",
+        "round"
+      ],
+      [
+        22,
+        "Carved trim",
+        "column"
+      ],
+      [
+        9,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "3149cd45-bda4-4f44-8249-6377a6b25fc4",
+    "revision": 4,
+    "name": "Millrace Paddle Wheel",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2696,
+      "size": [
+        2.42,
+        2.45,
+        1.07
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.02500005066394806,
+        -0.0327223539352417
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3128,
+        "size": [
+          2.42,
+          2.45,
+          1.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 394,
+        "size": [
+          2.43,
+          2.45,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          2.43,
+          2.45,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        36,
+        "column",
+        "column"
+      ],
+      [
+        37,
+        "column",
+        "column"
+      ],
+      [
+        38,
+        "column",
+        "column"
+      ],
+      [
+        39,
+        "column",
+        "column"
+      ],
+      [
+        44,
+        "Crown",
+        "round"
+      ],
+      [
+        45,
+        "Crown",
+        "round"
+      ],
+      [
+        46,
+        "Crown",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "029bb1c0-34eb-47c6-9239-4bbdf0aeb266",
+    "revision": 4,
+    "name": "Millrace Water Channel",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1180,
+      "size": [
+        7.3,
+        1.32,
+        6
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.007500023581087589,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1740,
+        "size": [
+          7.3,
+          1.32,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 76,
+        "size": [
+          7.13,
+          1.32,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 64,
+        "size": [
+          7.13,
+          1.32,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        13,
+        "Carved trim",
+        "body"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "Joint",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "1bb0c2f4-71c6-40ab-8941-0b44f7de4445",
+    "revision": 5,
+    "name": "Old Town Apple Booth",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2852,
+      "size": [
+        9,
+        4.75,
+        6.38
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.76837147544984e-9,
+        -0.21990954875946045
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2948,
+        "size": [
+          9,
+          4.75,
+          6.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 608,
+        "size": [
+          9,
+          4.78,
+          6.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 266,
+        "size": [
+          9,
+          4.78,
+          6.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.01
+    ],
+    "done": [
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ],
+      [
+        20,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ea56a566-9ee5-4931-8eeb-685f32ab7cf9",
+    "revision": 4,
+    "name": "Rampart Store Cottage",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1736,
+      "size": [
+        14.1,
+        11.85,
+        7.36
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -3.5762786065873797e-9,
+        -0.06174266338348389
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1920,
+        "size": [
+          14.1,
+          11.85,
+          7.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 222,
+        "size": [
+          14.1,
+          11.85,
+          7.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 90,
+        "size": [
+          14,
+          11.85,
+          7.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "glass",
+        "glass"
+      ],
+      [
+        19,
+        "glass",
+        "glass"
+      ],
+      [
+        12,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "59a6d03e-b507-4028-b53b-8d9001c81c7e",
+    "revision": 3,
+    "name": "River Timber Mill",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1164,
+      "size": [
+        18,
+        26.7,
+        24
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1340,
+        "size": [
+          18,
+          26.7,
+          24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 334,
+        "size": [
+          18,
+          26.7,
+          24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          18,
+          26.7,
+          24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        22,
+        "Fascia",
+        "panel"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "114d7d3b-b644-4619-920a-737ddbd958d8",
+    "revision": 3,
+    "name": "Sawmill Loading Bay",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 572,
+      "size": [
+        17,
+        15.24,
+        7
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.814697180359872e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 980,
+        "size": [
+          17,
+          15.24,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 152,
+        "size": [
+          17,
+          15.24,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          17,
+          15.24,
+          7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        17,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Joint",
+        "body"
+      ],
+      [
+        13,
+        "Band",
+        "moulding"
+      ],
+      [
+        14,
+        "Band",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "dce2421d-9052-4697-8ab3-0f5cca52c74f",
+    "revision": 4,
+    "name": "Sawmill Log Rack",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2240,
+      "size": [
+        1.66,
+        0.97,
+        2.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.5762786065873797e-9,
+        -0.04500621557235718
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2332,
+        "size": [
+          1.66,
+          0.96,
+          2.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 482,
+        "size": [
+          1.66,
+          0.97,
+          2.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 306,
+        "size": [
+          1.66,
+          0.97,
+          2.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.01,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "post",
+        "post"
+      ],
+      [
+        14,
+        "post",
+        "post"
+      ],
+      [
+        18,
+        "post",
+        "post"
+      ],
+      [
+        22,
+        "post",
+        "post"
+      ],
+      [
+        26,
+        "post",
+        "post"
+      ],
+      [
+        11,
+        "post",
+        "post"
+      ],
+      [
+        15,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "e61a8e94-f313-46ba-9790-a0d98e0d7237",
+    "revision": 3,
+    "name": "Sawmill Timber Shed",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1168,
+      "size": [
+        15.12,
+        15.72,
+        24.24
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.025000104680657387,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1264,
+        "size": [
+          15.12,
+          15.72,
+          24.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          15,
+          15.72,
+          24.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 48,
+        "size": [
+          15,
+          15.55,
+          24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ],
+      [
+        13,
+        "panel",
+        "panel"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        11,
+        "panel",
+        "panel"
+      ],
+      [
+        9,
+        "column",
+        "column"
+      ],
+      [
+        16,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "837edbb0-f7ad-401f-9a52-902be8723ccf",
+    "revision": 4,
+    "name": "Summit Dragon",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3664,
+      "size": [
+        5.93,
+        2.46,
+        6.05
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.026128970086574554,
+        0.3204076290130615
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4084,
+        "size": [
+          5.93,
+          2.46,
+          6.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 994,
+        "size": [
+          5.93,
+          2.46,
+          6.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 994,
+        "size": [
+          5.93,
+          2.46,
+          6.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.03
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "0faede29-b95f-4f04-b786-3aa855729cda",
+    "revision": 5,
+    "name": "Village Hay Wagon",
+    "course": "medieval",
+    "courses": [
+      "medieval"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3396,
+      "size": [
+        1.63,
+        1.53,
+        3.19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.008108895272016525,
+        0.6074999570846558
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3916,
+        "size": [
+          1.63,
+          1.54,
+          3.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1440,
+        "size": [
+          1.63,
+          1.53,
+          3.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1440,
+        "size": [
+          1.63,
+          1.53,
+          3.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.01,
+      -0.01
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        45,
+        "Side boards",
+        "beam"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ],
+      [
+        12,
+        "round",
+        "round"
+      ],
+      [
+        21,
+        "round",
+        "round"
+      ],
+      [
+        26,
+        "round",
+        "round"
+      ],
+      [
+        8,
+        "round",
+        "round"
+      ]
+    ]
+  }
+]

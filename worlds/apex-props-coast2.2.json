@@ -1,0 +1,1316 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-coast2",
+ "name": "Apex Rush / coast2 / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-98384766-0e33-4c16-8f52-82ee64c0dd24",
+   "ref": {
+    "asset": "98384766-0e33-4c16-8f52-82ee64c0dd24",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Bay Bridge Beacon Pier",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.29282576866764276,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5ffc24e4-d60d-4965-95aa-63a257d3a8bc",
+   "ref": {
+    "asset": "5ffc24e4-d60d-4965-95aa-63a257d3a8bc",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Bay Bridge Leaf",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.2617801047120419,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d7576678-4f37-4206-b152-ab7f4e9357e8",
+   "ref": {
+    "asset": "d7576678-4f37-4206-b152-ab7f4e9357e8",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Bay Bridge Side Beam",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.24919013207076998,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7bbf6748-8b55-41b6-bcfc-2f96a13e0183",
+   "ref": {
+    "asset": "7bbf6748-8b55-41b6-bcfc-2f96a13e0183",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Bay Hotel Exit Beam",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.4166666666666667,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6cff0aea-c52f-4e63-8bf2-437f6a051c7c",
+   "ref": {
+    "asset": "6cff0aea-c52f-4e63-8bf2-437f6a051c7c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Bay Jump Abutment",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.3215434083601286,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f73cd7e2-54cc-4752-9d00-8baf575a32ec",
+   "ref": {
+    "asset": "f73cd7e2-54cc-4752-9d00-8baf575a32ec",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Agave",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-38bace76-ac16-4de6-8377-177cf493d7a7",
+   "ref": {
+    "asset": "38bace76-ac16-4de6-8377-177cf493d7a7",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Aquarium Tunnel",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.29411764705882354,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-536948c7-856e-41f9-b789-64f67b78bfe9",
+   "ref": {
+    "asset": "536948c7-856e-41f9-b789-64f67b78bfe9",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Banner Plane",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.42319085907744397,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-efab4a2d-c4cd-46b0-82cf-e90781021ce0",
+   "ref": {
+    "asset": "efab4a2d-c4cd-46b0-82cf-e90781021ce0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Bougainvillea Apricot",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-42d9becf-8c8d-4b82-a265-1e2f339cbe68",
+   "ref": {
+    "asset": "42d9becf-8c8d-4b82-a265-1e2f339cbe68",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Bougainvillea Rosa",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-77ca5483-bf36-479f-9603-03ea8226272b",
+   "ref": {
+    "asset": "77ca5483-bf36-479f-9603-03ea8226272b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Boulevard Planter",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-43c05976-3bf2-48c3-b99e-8fdd987a1aa6",
+   "ref": {
+    "asset": "43c05976-3bf2-48c3-b99e-8fdd987a1aa6",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Bypass Hotel Bay",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.9852216748768473,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-632beb5c-64d9-46ce-bebd-fc1a81354012",
+   "ref": {
+    "asset": "632beb5c-64d9-46ce-bebd-fc1a81354012",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Cabana",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1658aeda-3822-46a1-99e6-a1e388b2a4c7",
+   "ref": {
+    "asset": "1658aeda-3822-46a1-99e6-a1e388b2a4c7",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Cafe Set",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-98da4838-8a01-4120-9c79-88305dbf8200",
+   "ref": {
+    "asset": "98da4838-8a01-4120-9c79-88305dbf8200",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Club Gallery",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.2230151650312221,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3cdfda76-ee78-4338-8596-a3e2e559b5b9",
+   "ref": {
+    "asset": "3cdfda76-ee78-4338-8596-a3e2e559b5b9",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Club Locker",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9e1e1d5d-0fc3-4844-89b3-bd10b012c132",
+   "ref": {
+    "asset": "9e1e1d5d-0fc3-4844-89b3-bd10b012c132",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Coral Fins",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.32404406999351915,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e",
+   "ref": {
+    "asset": "a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Dancer Azure",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c21cd7d7-6266-402a-aedf-6e170df50012",
+   "ref": {
+    "asset": "c21cd7d7-6266-402a-aedf-6e170df50012",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Dancer Berry",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-be8f54a0-33da-4ddc-84c8-548aae884cb6",
+   "ref": {
+    "asset": "be8f54a0-33da-4ddc-84c8-548aae884cb6",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Dancer Lime",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-82bb565b-fc05-4b08-ad6b-77c124d20acd",
+   "ref": {
+    "asset": "82bb565b-fc05-4b08-ad6b-77c124d20acd",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Dancer Mango",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0224144f-5440-43b8-b9fc-22f18eab8109",
+   "ref": {
+    "asset": "0224144f-5440-43b8-b9fc-22f18eab8109",
+    "mode": "pinned",
+    "revision": 7
+   },
+   "name": "Coast Day Sailer",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c453d0c9-eb95-46ad-b2f7-c566e0631d30",
+   "ref": {
+    "asset": "c453d0c9-eb95-46ad-b2f7-c566e0631d30",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Dolphin",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-46cdb20f-e282-409e-9487-acd81fb83ca3",
+   "ref": {
+    "asset": "46cdb20f-e282-409e-9487-acd81fb83ca3",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Drum Hotel",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.23116042533518263,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4d311269-2b9f-4f28-b692-62cef753f774",
+   "ref": {
+    "asset": "4d311269-2b9f-4f28-b692-62cef753f774",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Festival Deck",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5055611729019212,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-841d9176-bf6e-4b61-9ff0-e45979cf8295",
+   "ref": {
+    "asset": "841d9176-bf6e-4b61-9ff0-e45979cf8295",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Festival Lights",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.35174111853675694,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9c68cb30-cb2a-4ec0-bd0d-8fe2d6d627a2",
+   "ref": {
+    "asset": "9c68cb30-cb2a-4ec0-bd0d-8fe2d6d627a2",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Flight Banner",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5175983436853002,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3a221883-3489-41fe-8ed1-f7697934ab34",
+   "ref": {
+    "asset": "3a221883-3489-41fe-8ed1-f7697934ab34",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Fuel Plaza",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.19230769230769232,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f5b274aa-cc1f-4ce3-b701-a7adecf64dec",
+   "ref": {
+    "asset": "f5b274aa-cc1f-4ce3-b701-a7adecf64dec",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Fuel Pump",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-092f5092-1130-4157-a7ca-b3645de0511d",
+   "ref": {
+    "asset": "092f5092-1130-4157-a7ca-b3645de0511d",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Gas Pylon",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.8156606851549756,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5",
+   "ref": {
+    "asset": "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Hotel Porte Cochere",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.37037037037037035,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-47350d69-c98d-43fb-b831-a36bbb8830ad",
+   "ref": {
+    "asset": "47350d69-c98d-43fb-b831-a36bbb8830ad",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Jet Rider",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6702cadf-75a4-4b86-92f6-985bf430c807",
+   "ref": {
+    "asset": "6702cadf-75a4-4b86-92f6-985bf430c807",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Jet Ski",
+   "position": [
+    -30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d6fda092-5589-4913-a383-926cfe4db5a5",
+   "ref": {
+    "asset": "d6fda092-5589-4913-a383-926cfe4db5a5",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Lap Pool",
+   "position": [
+    -18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.5464480874316939,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5c6cf143-4bbe-4166-a925-ee3eef14eb87",
+   "ref": {
+    "asset": "5c6cf143-4bbe-4166-a925-ee3eef14eb87",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Lowrider Cherry",
+   "position": [
+    -6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e810a89c-b9f2-4064-97d2-bf2b11471980",
+   "ref": {
+    "asset": "e810a89c-b9f2-4064-97d2-bf2b11471980",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Lowrider Honey",
+   "position": [
+    6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f8a7cbd8-fbd0-4720-851c-12508fe50c37",
+   "ref": {
+    "asset": "f8a7cbd8-fbd0-4720-851c-12508fe50c37",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Lowrider Lagoon",
+   "position": [
+    18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9ac84134-8b1c-4ac0-bbdd-fb490b8555af",
+   "ref": {
+    "asset": "9ac84134-8b1c-4ac0-bbdd-fb490b8555af",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Lowrider Mint",
+   "position": [
+    30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ec0ccf4e-9f34-4838-8086-dde543a2edea",
+   "ref": {
+    "asset": "ec0ccf4e-9f34-4838-8086-dde543a2edea",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Lowrider Sunset",
+   "position": [
+    42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-400cd0bd-313b-4746-b5d4-a3238f9d67b2",
+   "ref": {
+    "asset": "400cd0bd-313b-4746-b5d4-a3238f9d67b2",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Lowrider Violet",
+   "position": [
+    54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2b7bf352-b7e5-4aed-aee1-6f55233d20d5",
+   "ref": {
+    "asset": "2b7bf352-b7e5-4aed-aee1-6f55233d20d5",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Mint Apartment Block",
+   "position": [
+    -54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.49751243781094523,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3042d2b5-6100-4f8f-abdc-b57e586c4882",
+   "ref": {
+    "asset": "3042d2b5-6100-4f8f-abdc-b57e586c4882",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Ocean Coral",
+   "position": [
+    -42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.37778617302606726,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a2b76e76-b655-48b1-993f-cd2bfc621823",
+   "ref": {
+    "asset": "a2b76e76-b655-48b1-993f-cd2bfc621823",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Ocean Drive Sign",
+   "position": [
+    -30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.8849557522123893,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8352ec04-e0d0-4b9a-8244-df34eb1db602",
+   "ref": {
+    "asset": "8352ec04-e0d0-4b9a-8244-df34eb1db602",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Ocean Lagoon",
+   "position": [
+    -18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.38461538461538464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ccf24a92-76f2-44ac-89bd-d351b0237fe6",
+   "ref": {
+    "asset": "ccf24a92-76f2-44ac-89bd-d351b0237fe6",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Ocean Lilac",
+   "position": [
+    -6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.38461538461538464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d0d43629-71ad-4247-9eb0-add48e2aea2e",
+   "ref": {
+    "asset": "d0d43629-71ad-4247-9eb0-add48e2aea2e",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Ocean Mango",
+   "position": [
+    6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.38461538461538464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-aa049d3f-7278-4b46-b33a-6b0bcb37d440",
+   "ref": {
+    "asset": "aa049d3f-7278-4b46-b33a-6b0bcb37d440",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Ocean Palm",
+   "position": [
+    18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.38461538461538464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d2a10d3f-a4fc-4cdf-9f88-29f8bd30772e",
+   "ref": {
+    "asset": "d2a10d3f-a4fc-4cdf-9f88-29f8bd30772e",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Ocean Pearl",
+   "position": [
+    30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.38461538461538464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-18f0ef57-72b5-4e4c-a61d-b093739b0336",
+   "ref": {
+    "asset": "18f0ef57-72b5-4e4c-a61d-b093739b0336",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Ocean Rose",
+   "position": [
+    42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.38461538461538464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-036785c6-b23e-4adc-8352-926900c56912",
+   "ref": {
+    "asset": "036785c6-b23e-4adc-8352-926900c56912",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Ocean Sun",
+   "position": [
+    54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.38461538461538464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5af32c03-86dd-4d25-932b-d811ab8cd26b",
+   "ref": {
+    "asset": "5af32c03-86dd-4d25-932b-d811ab8cd26b",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Party Yacht",
+   "position": [
+    -54,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-103c1575-5be5-4f2d-bd00-9a7eab743777",
+   "ref": {
+    "asset": "103c1575-5be5-4f2d-bd00-9a7eab743777",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Pearl Rotunda",
+   "position": [
+    -42,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.3755163349605708,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-810f152a-6b6d-4a5c-9850-601568d60e41",
+   "ref": {
+    "asset": "810f152a-6b6d-4a5c-9850-601568d60e41",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Pool Lounger",
+   "position": [
+    -30,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c",
+   "ref": {
+    "asset": "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Promenade Light",
+   "position": [
+    -18,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f621ac92-7c1f-4ab6-9a0f-e4aec46b24de",
+   "ref": {
+    "asset": "f621ac92-7c1f-4ab6-9a0f-e4aec46b24de",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Promenade Parasol",
+   "position": [
+    -6,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b30482d6-f456-451c-9d08-16c4f996ad9f",
+   "ref": {
+    "asset": "b30482d6-f456-451c-9d08-16c4f996ad9f",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Ribbon Apartments",
+   "position": [
+    6,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.27122321670735017,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0929cb89-9825-470a-902f-754495cfd2ba",
+   "ref": {
+    "asset": "0929cb89-9825-470a-902f-754495cfd2ba",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Sea Spray",
+   "position": [
+    18,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-11317f2b-fef5-4340-ab74-f55da4949915",
+   "ref": {
+    "asset": "11317f2b-fef5-4340-ab74-f55da4949915",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Service Shelter",
+   "position": [
+    30,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9686c8b1-ab22-4009-9d52-6982e6d473dd",
+   "ref": {
+    "asset": "9686c8b1-ab22-4009-9d52-6982e6d473dd",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Skytrain",
+   "position": [
+    42,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5299bf66-d400-4269-a037-26c8a86cd25d",
+   "ref": {
+    "asset": "5299bf66-d400-4269-a037-26c8a86cd25d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Coast Skytrain Beam",
+   "position": [
+    54,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4559f211-cf10-4eab-9384-62706a966492",
+   "ref": {
+    "asset": "4559f211-cf10-4eab-9384-62706a966492",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Skytrain Pier",
+   "position": [
+    -54,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.5128205128205128,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-99e1dbdd-70ee-42cf-8211-ba9053dd39e6",
+   "ref": {
+    "asset": "99e1dbdd-70ee-42cf-8211-ba9053dd39e6",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Speaker Stack",
+   "position": [
+    -42,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ea213f60-7b38-4825-bc7b-6436bab6f19d",
+   "ref": {
+    "asset": "ea213f60-7b38-4825-bc7b-6436bab6f19d",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Terrace Hotel",
+   "position": [
+    -30,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.2582644628099174,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-91ad7f77-b1d8-405e-b64d-06f61b29fdc5",
+   "ref": {
+    "asset": "91ad7f77-b1d8-405e-b64d-06f61b29fdc5",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Coast Triple Terrace",
+   "position": [
+    -18,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.18412815319462345,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c1125963-b75e-4153-b914-b3f2dfab44ac",
+   "ref": {
+    "asset": "c1125963-b75e-4153-b914-b3f2dfab44ac",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Twin Motorboat",
+   "position": [
+    -6,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ea216eb5-4bc1-44d2-bee5-c8c468e42dcb",
+   "ref": {
+    "asset": "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Water Jet",
+   "position": [
+    6,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1",
+   "ref": {
+    "asset": "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Neon Coast Cooler",
+   "position": [
+    18,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c8f7b505-adc9-431e-a193-e160261aff05",
+   "ref": {
+    "asset": "c8f7b505-adc9-431e-a193-e160261aff05",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Neon Coast Light Tower",
+   "position": [
+    30,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.3225806451612903,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-288e084b-bac5-4283-97e0-6d9e3aa645a3",
+   "ref": {
+    "asset": "288e084b-bac5-4283-97e0-6d9e3aa645a3",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Vegas Neon Corner Light",
+   "position": [
+    42,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

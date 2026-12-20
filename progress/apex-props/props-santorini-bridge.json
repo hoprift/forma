@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-santorini",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 32,
+      "world": 0,
+      "props": 32,
+      "triangles": 84238,
+      "materials": 32,
+      "instances": 32,
+      "textures": 0,
+      "gpuMB": 7.7
+    },
+    "measured": {
+      "drawCalls": 32,
+      "triangles": 84238,
+      "materials": 32,
+      "instances": 32,
+      "textures": 0,
+      "gpuMB": 8.7
+    },
+    "budget": [
+      "32/400",
+      "84238/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Assyrtiko Vine Passage@5",
+        1,
+        4732,
+        1
+      ],
+      [
+        "prop",
+        "Santorini Olive@5",
+        1,
+        4704,
+        1
+      ],
+      [
+        "prop",
+        "Aegean Ferry Quay@6",
+        1,
+        4320,
+        1
+      ],
+      [
+        "prop",
+        "Oia Bougainvillea@4",
+        1,
+        4180,
+        1
+      ],
+      [
+        "prop",
+        "Aegean Chapel@6",
+        1,
+        3824,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 27,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-santorini",
+    "world": "apex-props-santorini",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-31f98776-2870-4135-82a6-5e08de8f4bca",
+          "model-7968a274-7df5-4888-9233-cae4a2fe3c19",
+          "model-84d29810-de9b-4d56-b069-9e508627de07",
+          "model-a21c36a3-9afa-43a4-aece-279af1d2cf4b",
+          "model-8f8a557d-dc90-414f-ac58-a91b45177796",
+          "model-6fc3a986-23ea-457a-9362-dd6a3d6c007c",
+          "+26"
+        ]
+      }
+    },
+    "assets": [
+      "31f98776-2870-4135-82a6-5e08de8f4bca: 5 → 6",
+      "7968a274-7df5-4888-9233-cae4a2fe3c19: 5 → 6",
+      "84d29810-de9b-4d56-b069-9e508627de07: 5 → 6",
+      "a21c36a3-9afa-43a4-aece-279af1d2cf4b: 4 → 5",
+      "8f8a557d-dc90-414f-ac58-a91b45177796: 5 → 6",
+      "6fc3a986-23ea-457a-9362-dd6a3d6c007c: 4 → 5",
+      "+26"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-santorini",
+    "world": "apex-props-santorini",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

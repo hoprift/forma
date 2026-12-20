@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-rio",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 70,
+      "world": 0,
+      "props": 70,
+      "triangles": 174900,
+      "materials": 70,
+      "instances": 70,
+      "textures": 0,
+      "gpuMB": 16
+    },
+    "measured": {
+      "drawCalls": 70,
+      "triangles": 174900,
+      "materials": 70,
+      "instances": 70,
+      "textures": 0,
+      "gpuMB": 18
+    },
+    "budget": [
+      "70/400",
+      "174900/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Rio Flamboyant@4",
+        1,
+        4912,
+        1
+      ],
+      [
+        "prop",
+        "Rio Golden Ipe@5",
+        1,
+        4912,
+        1
+      ],
+      [
+        "prop",
+        "Rio Quaresmeira@4",
+        1,
+        4912,
+        1
+      ],
+      [
+        "prop",
+        "Rio Shrub Pot@6",
+        1,
+        4810,
+        1
+      ],
+      [
+        "prop",
+        "Rio Open Arena@5",
+        1,
+        4724,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 65,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-rio",
+    "world": "apex-props-rio",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-7e01d9b1-cf7c-43b5-87cd-9216f93e23ce",
+          "model-71a8b922-33eb-42f0-853a-973f062a1974",
+          "model-e41b94f0-2ce3-4325-8015-3a781d64c895",
+          "model-ae7ce9b1-6f5d-4885-839e-2b66a57aea4e",
+          "model-dc34905f-60a7-4d95-b877-1b790a64515b",
+          "model-ead12e4d-fe16-496b-b393-f1fde9b7f5a9",
+          "+64"
+        ]
+      }
+    },
+    "assets": [
+      "7e01d9b1-cf7c-43b5-87cd-9216f93e23ce: 4 → 5",
+      "71a8b922-33eb-42f0-853a-973f062a1974: 5 → 6",
+      "e41b94f0-2ce3-4325-8015-3a781d64c895: 5 → 6",
+      "ae7ce9b1-6f5d-4885-839e-2b66a57aea4e: 4 → 5",
+      "dc34905f-60a7-4d95-b877-1b790a64515b: 5 → 6",
+      "ead12e4d-fe16-496b-b393-f1fde9b7f5a9: 3 → 5",
+      "+64"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-rio",
+    "world": "apex-props-rio",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-leipzig",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 113,
+      "world": 0,
+      "props": 113,
+      "triangles": 233142,
+      "materials": 113,
+      "instances": 113,
+      "textures": 0,
+      "gpuMB": 21.4
+    },
+    "measured": {
+      "drawCalls": 113,
+      "triangles": 233142,
+      "materials": 113,
+      "instances": 113,
+      "textures": 0,
+      "gpuMB": 24
+    },
+    "budget": [
+      "113/400",
+      "233142/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Augustusplatz Rose Bed@4",
+        1,
+        4972,
+        1
+      ],
+      [
+        "prop",
+        "Leipzig Central Train Hall@5",
+        1,
+        4808,
+        1
+      ],
+      [
+        "prop",
+        "Boulevard Marigold Border@4",
+        1,
+        4720,
+        1
+      ],
+      [
+        "prop",
+        "Clara Flower Ribbon@5",
+        1,
+        4512,
+        1
+      ],
+      [
+        "prop",
+        "Bandstand Pipe Organ@6",
+        1,
+        4056,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 108,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-leipzig",
+    "world": "apex-props-leipzig",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-6b6f735b-9e5f-4db3-bc15-34c516075007",
+          "model-64f52bfe-09fc-4ede-8185-b26c5bcb67a5",
+          "model-4a2cec22-cd30-4d3e-8074-568cb93f44e1",
+          "model-faac9b36-d0c9-40d5-acf8-19fb54f368fb",
+          "model-48ee07f9-fb0c-4998-850c-50b46d3aab5e",
+          "model-fddff781-d934-4bf2-88c8-0f53cd59fcc2",
+          "+107"
+        ]
+      }
+    },
+    "assets": [
+      "6b6f735b-9e5f-4db3-bc15-34c516075007: 4 → 6",
+      "64f52bfe-09fc-4ede-8185-b26c5bcb67a5: 4 → 5",
+      "4a2cec22-cd30-4d3e-8074-568cb93f44e1: 5 → 6",
+      "faac9b36-d0c9-40d5-acf8-19fb54f368fb: 4 → 5",
+      "48ee07f9-fb0c-4998-850c-50b46d3aab5e: 4 → 5",
+      "fddff781-d934-4bf2-88c8-0f53cd59fcc2: 4 → 5",
+      "+107"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-leipzig",
+    "world": "apex-props-leipzig",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

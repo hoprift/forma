@@ -1,0 +1,4370 @@
+[
+  {
+    "id": "71cbb80e-face-4d99-b56a-b5714190f2f1",
+    "revision": 4,
+    "name": "Copper Mine Cage",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1284,
+      "size": [
+        2.31,
+        2.97,
+        1.59
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.4570692974966732e-9,
+        -0.012000024318695068
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1396,
+        "size": [
+          2.31,
+          2.97,
+          1.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 600,
+        "size": [
+          2.31,
+          2.97,
+          1.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 600,
+        "size": [
+          2.31,
+          2.97,
+          1.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        22,
+        "Beam",
+        "moulding"
+      ],
+      [
+        21,
+        "Skid",
+        "moulding"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        25,
+        "Side brace",
+        "beam"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "7fd2f106-f094-4d62-8077-3617224c4543",
+    "revision": 4,
+    "name": "Copper Mine Headframe",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1796,
+      "size": [
+        14.25,
+        31.44,
+        9
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.11930736899375916,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1964,
+        "size": [
+          14.25,
+          31.47,
+          9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 536,
+        "size": [
+          14.25,
+          31.48,
+          9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 218,
+        "size": [
+          14.25,
+          31.48,
+          9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.03,
+      0
+    ],
+    "done": [
+      [
+        20,
+        "moulding",
+        "moulding"
+      ],
+      [
+        23,
+        "moulding",
+        "moulding"
+      ],
+      [
+        22,
+        "moulding",
+        "moulding"
+      ],
+      [
+        21,
+        "body",
+        "body"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "7b95607b-d914-4f8f-af31-f81904a9945b",
+    "revision": 4,
+    "name": "Express Y Viaduct",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1624,
+      "size": [
+        36,
+        15.05,
+        7.07
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1800,
+        "size": [
+          36,
+          15.05,
+          7.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          36,
+          15.05,
+          6.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 68,
+        "size": [
+          36,
+          14.73,
+          6.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        5,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "80aa98fc-393b-4aeb-9f42-7587bdc927b4",
+    "revision": 6,
+    "name": "Mesa Barrel",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 7,
+    "before": {
+      "triangles": 2172,
+      "size": [
+        1.1,
+        1.14,
+        1.12
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2948,
+        "size": [
+          1.12,
+          1.14,
+          1.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 750,
+        "size": [
+          1.1,
+          1.14,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 454,
+        "size": [
+          1.1,
+          1.14,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        19,
+        "Band",
+        "round"
+      ],
+      [
+        18,
+        "Band",
+        "round"
+      ],
+      [
+        17,
+        "Collar",
+        "round"
+      ],
+      [
+        16,
+        "Collar",
+        "round"
+      ],
+      [
+        9,
+        "round",
+        "round"
+      ],
+      [
+        20,
+        "Roundel",
+        "panel"
+      ],
+      [
+        12,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "252ad6b9-9ceb-4cd8-ad2d-5121b4bb6a7c",
+    "revision": 4,
+    "name": "Mesa Boxcar",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2348,
+      "size": [
+        2.48,
+        2.77,
+        7.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.025258932262659073,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2436,
+        "size": [
+          2.48,
+          2.77,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 870,
+        "size": [
+          2.48,
+          2.77,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 354,
+        "size": [
+          2.46,
+          2.77,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        26,
+        "Door",
+        "panel"
+      ],
+      [
+        31,
+        "Rear shutter",
+        "panel"
+      ],
+      [
+        13,
+        "panel",
+        "panel"
+      ],
+      [
+        17,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "8b4dabbd-17f3-4e1a-98c7-e0c385a24c55",
+    "revision": 4,
+    "name": "Mesa Breakaway Fence",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1580,
+      "size": [
+        4.83,
+        1.88,
+        0.32
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.073288030146614e-8,
+        -0.07124999910593033
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1820,
+        "size": [
+          4.83,
+          1.88,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 680,
+        "size": [
+          4.83,
+          1.88,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 276,
+        "size": [
+          4.83,
+          1.88,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        30,
+        "Brace",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "Rail",
+        "beam"
+      ],
+      [
+        17,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ec88bee4-d6f9-495a-8c69-40623884a569",
+    "revision": 4,
+    "name": "Mesa Bypass Timber Truss",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1804,
+      "size": [
+        8.51,
+        4.1,
+        0.62
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.030000150203704834
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2012,
+        "size": [
+          8.51,
+          4.1,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 822,
+        "size": [
+          8.51,
+          4.1,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 822,
+        "size": [
+          8.51,
+          4.1,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Rail",
+        "beam"
+      ],
+      [
+        15,
+        "Rail",
+        "beam"
+      ],
+      [
+        20,
+        "Toe plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "a004fbf8-09e2-4ad6-a505-d4417b5ec074",
+    "revision": 3,
+    "name": "Mesa Canyon Bridge Bluff",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1160,
+      "size": [
+        15.41,
+        29.26,
+        13.8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.618880033493042,
+        0.42999982833862305,
+        0.08716917037963867
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1760,
+        "size": [
+          15.41,
+          29.26,
+          13.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 550,
+        "size": [
+          15.41,
+          28.69,
+          13.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 540,
+        "size": [
+          15.41,
+          28.69,
+          13.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        26,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        16,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        27,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        18,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "e2763096-3643-4af5-8b33-4864e01bceea",
+    "revision": 4,
+    "name": "Mesa Chestnut Horse",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": true,
+    "next": 5,
+    "before": {
+      "triangles": 3056,
+      "size": [
+        0.94,
+        2.38,
+        3.07
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.01610499434173107,
+        -0.11841601133346558
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3616,
+        "size": [
+          0.94,
+          2.38,
+          3.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1470,
+        "size": [
+          0.93,
+          2.38,
+          3.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1468,
+        "size": [
+          0.93,
+          2.38,
+          3.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "post",
+        "post"
+      ],
+      [
+        14,
+        "post",
+        "post"
+      ],
+      [
+        21,
+        "post",
+        "post"
+      ],
+      [
+        25,
+        "post",
+        "post"
+      ],
+      [
+        11,
+        "round",
+        "round"
+      ],
+      [
+        15,
+        "round",
+        "round"
+      ],
+      [
+        22,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "d49999ed-e9e8-4936-8218-f10e78685993",
+    "revision": 4,
+    "name": "Mesa Copper Saloon",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4348,
+      "size": [
+        16.79,
+        19.14,
+        15.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.239999771118164,
+        -0.4049999713897705
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4604,
+        "size": [
+          16.79,
+          19.14,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2466,
+        "size": [
+          16.79,
+          19.14,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2466,
+        "size": [
+          16.79,
+          19.14,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Plank deck",
+        "moulding"
+      ],
+      [
+        0,
+        "Stone base",
+        "moulding"
+      ],
+      [
+        5,
+        "Roof",
+        "moulding"
+      ],
+      [
+        2,
+        "Timber siding",
+        "body"
+      ],
+      [
+        6,
+        "False front",
+        "panel"
+      ],
+      [
+        20,
+        "Porch roof",
+        "moulding"
+      ],
+      [
+        26,
+        "Window",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "b904e3a7-cbab-47bc-a28b-e9442d0290ab",
+    "revision": 4,
+    "name": "Mesa Crossing Signal",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1640,
+      "size": [
+        1.6,
+        3.57,
+        0.67
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.1324882143171067e-9,
+        -0.020999997854232788
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2124,
+        "size": [
+          1.58,
+          3.55,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          1.56,
+          3.54,
+          0.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 274,
+        "size": [
+          1.56,
+          3.54,
+          0.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      -0.02,
+      -0.02,
+      -0.01
+    ],
+    "done": [
+      [
+        28,
+        "Backplate",
+        "panel"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        19,
+        "Gilt bead",
+        "round"
+      ],
+      [
+        20,
+        "Flange",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "36fc25e3-d59e-40a0-a789-cf439b0134c9",
+    "revision": 5,
+    "name": "Mesa Diesel Engine",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3220,
+      "size": [
+        2.28,
+        3.18,
+        7.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.025258932262659073,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3596,
+        "size": [
+          2.28,
+          3.18,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 688,
+        "size": [
+          2.28,
+          3.18,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 324,
+        "size": [
+          2.28,
+          3.18,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        27,
+        "Window frame",
+        "glass"
+      ],
+      [
+        12,
+        "moulding",
+        "moulding"
+      ],
+      [
+        26,
+        "Cab visor",
+        "glass"
+      ],
+      [
+        29,
+        "Cantrail",
+        "beam"
+      ],
+      [
+        22,
+        "Cab grille",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "ec7986ad-4c1a-4f39-a760-da53560ce167",
+    "revision": 4,
+    "name": "Mesa Flowering Cactus",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3080,
+      "size": [
+        1.92,
+        3.45,
+        1.04
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.0003374814987182617,
+        0.030899032950401306,
+        0.0018869638442993164
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4280,
+        "size": [
+          1.92,
+          3.45,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1436,
+        "size": [
+          1.92,
+          3.45,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 584,
+        "size": [
+          1.91,
+          3.45,
+          0.99
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        36,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        37,
+        "Bloom",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "da6bd4fc-8e36-45ff-896e-af97ed808f88",
+    "revision": 4,
+    "name": "Mesa Frontier Bank",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2876,
+      "size": [
+        16.79,
+        14.13,
+        15.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.239999771118164,
+        -0.4049999713897705
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3132,
+        "size": [
+          16.79,
+          14.13,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1472,
+        "size": [
+          16.79,
+          14.05,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1472,
+        "size": [
+          16.79,
+          14.05,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Plank deck",
+        "moulding"
+      ],
+      [
+        0,
+        "Stone base",
+        "moulding"
+      ],
+      [
+        5,
+        "Roof",
+        "moulding"
+      ],
+      [
+        2,
+        "Timber siding",
+        "body"
+      ],
+      [
+        6,
+        "False front",
+        "panel"
+      ],
+      [
+        10,
+        "Porch roof",
+        "moulding"
+      ],
+      [
+        16,
+        "Window",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "08dd650e-aae2-422f-af61-e1b3acfa7d25",
+    "revision": 5,
+    "name": "Mesa General Store",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2824,
+      "size": [
+        17.97,
+        14.13,
+        15.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.239999771118164,
+        -0.4049999713897705
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3048,
+        "size": [
+          17.97,
+          14.13,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1512,
+        "size": [
+          17.97,
+          14.05,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1512,
+        "size": [
+          17.97,
+          14.05,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Plank deck",
+        "moulding"
+      ],
+      [
+        0,
+        "Stone base",
+        "moulding"
+      ],
+      [
+        5,
+        "Roof",
+        "moulding"
+      ],
+      [
+        2,
+        "Timber siding",
+        "body"
+      ],
+      [
+        6,
+        "False front",
+        "panel"
+      ],
+      [
+        10,
+        "Porch roof",
+        "moulding"
+      ],
+      [
+        16,
+        "Window",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "0b7e4336-3ebb-4baa-a9fe-f5846ec9fa7c",
+    "revision": 5,
+    "name": "Mesa Highline Freight Van",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2536,
+      "size": [
+        17.78,
+        4.69,
+        4.86
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.348076683731051e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3120,
+        "size": [
+          17.78,
+          4.69,
+          4.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 678,
+        "size": [
+          17.78,
+          4.69,
+          4.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 678,
+        "size": [
+          17.78,
+          4.69,
+          4.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        10,
+        "glass",
+        "glass"
+      ],
+      [
+        15,
+        "glass",
+        "glass"
+      ],
+      [
+        8,
+        "glass",
+        "glass"
+      ],
+      [
+        31,
+        "Side rails",
+        "beam"
+      ],
+      [
+        30,
+        "Side rails",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "3b32736a-249e-438c-ac65-8a2d6ee7edb8",
+    "revision": 3,
+    "name": "Mesa Highline Lead Car",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1556,
+      "size": [
+        17.78,
+        5.19,
+        4.72
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.348076683731051e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2100,
+        "size": [
+          17.78,
+          5.19,
+          4.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 476,
+        "size": [
+          17.78,
+          5.19,
+          4.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 194,
+        "size": [
+          17.78,
+          5.12,
+          4.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        17,
+        "Duct",
+        "moulding"
+      ],
+      [
+        15,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "panel",
+        "panel"
+      ],
+      [
+        9,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "3ae938b1-98b2-4472-819d-5fa91087346c",
+    "revision": 4,
+    "name": "Mesa Hitching Rail",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1572,
+      "size": [
+        5.73,
+        2.28,
+        0.51
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.17999999225139618,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2076,
+        "size": [
+          5.73,
+          2.28,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 460,
+        "size": [
+          5.73,
+          2.28,
+          0.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 254,
+        "size": [
+          5.73,
+          2.28,
+          0.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        1,
+        "Cross beam",
+        "beam"
+      ],
+      [
+        0,
+        "Posts",
+        "post"
+      ],
+      [
+        2,
+        "Lashing",
+        "round"
+      ],
+      [
+        9,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        12,
+        "Toe plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "f2fb05ba-caf9-4717-945d-62d85acd5b8e",
+    "revision": 4,
+    "name": "Mesa Layered Bluff",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1752,
+      "size": [
+        15.76,
+        21.93,
+        16.38
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.827049970626831,
+        -0.1902613639831543
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2520,
+        "size": [
+          15.76,
+          21.93,
+          16.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 508,
+        "size": [
+          15.76,
+          21.93,
+          15.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 508,
+        "size": [
+          15.76,
+          21.93,
+          15.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        9,
+        "round",
+        "round"
+      ],
+      [
+        10,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        12,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        11,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        13,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "a36a585c-9008-4c89-a7a2-6035ebd2cabe",
+    "revision": 5,
+    "name": "Mesa Miners Cottage",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1704,
+      "size": [
+        12.9,
+        6.61,
+        12.66
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.7683716530855236e-8,
+        -0.48104333877563477
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1864,
+        "size": [
+          12.9,
+          6.61,
+          12.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 142,
+        "size": [
+          12.9,
+          6.61,
+          12.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 72,
+        "size": [
+          12.9,
+          6.61,
+          12.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        43,
+        "False front",
+        "beam"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        11,
+        "glass",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "b5c3dc6b-d1dd-4351-ba8d-d9fb2e9ca7ce",
+    "revision": 3,
+    "name": "Mesa Ore Bunker",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 780,
+      "size": [
+        16.43,
+        7.33,
+        13.71
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.0490417423625331e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1132,
+        "size": [
+          16.43,
+          7.33,
+          13.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 304,
+        "size": [
+          16.43,
+          7.33,
+          13.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 164,
+        "size": [
+          16.43,
+          7.33,
+          13.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "Rail",
+        "beam"
+      ],
+      [
+        14,
+        "Rail",
+        "beam"
+      ],
+      [
+        13,
+        "Skirt",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "fddf0bdd-ddd0-4950-90d9-de7cb18d4fcc",
+    "revision": 3,
+    "name": "Mesa Ore Silo",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1096,
+      "size": [
+        10.18,
+        28.71,
+        10.7
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.1525572131747595e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1576,
+        "size": [
+          10.18,
+          28.71,
+          10.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 348,
+        "size": [
+          10.18,
+          28.45,
+          10.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 348,
+        "size": [
+          10.18,
+          28.45,
+          10.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Gilt seam",
+        "round"
+      ],
+      [
+        16,
+        "Gilt seam",
+        "round"
+      ],
+      [
+        13,
+        "Joint",
+        "round"
+      ],
+      [
+        15,
+        "Joint",
+        "round"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "880e1948-1c0c-47ad-9676-b1b55e7a57e7",
+    "revision": 4,
+    "name": "Mesa Ore Trolley",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2992,
+      "size": [
+        1.98,
+        2.58,
+        3.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02251344732940197,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3432,
+        "size": [
+          1.98,
+          2.61,
+          3.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 962,
+        "size": [
+          1.98,
+          2.58,
+          3.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 544,
+        "size": [
+          1.98,
+          2.58,
+          3.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.03,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ],
+      [
+        12,
+        "round",
+        "round"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "cb3ab65a-c803-4f5e-ac9f-0d4daef0fce0",
+    "revision": 4,
+    "name": "Mesa Painted Escarpment",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 760,
+      "size": [
+        64.1,
+        72.16,
+        42.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        1.0962247848510742,
+        0.11999999731779099,
+        -0.43000030517578125
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 760,
+        "size": [
+          64.1,
+          72.16,
+          42.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 410,
+        "size": [
+          64.1,
+          72.16,
+          42.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 308,
+        "size": [
+          64.1,
+          70.45,
+          42.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        "Stratum 0",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Stratum 1",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Stratum 2",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Stratum 3",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Stratum 4",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Stratum 5",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Stratum 6",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Stratum 7",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Stratum 8",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Stratum 9",
+        "Silhouette",
+        "facets"
+      ]
+    ]
+  },
+  {
+    "id": "50394533-e740-4f0f-a34e-82739ab0e973",
+    "revision": 5,
+    "name": "Mesa Post House",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2732,
+      "size": [
+        17.97,
+        14.13,
+        15.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.239999771118164,
+        -0.4049999713897705
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2956,
+        "size": [
+          17.97,
+          14.13,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1420,
+        "size": [
+          17.97,
+          14.05,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1420,
+        "size": [
+          17.97,
+          14.05,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Plank deck",
+        "moulding"
+      ],
+      [
+        0,
+        "Stone base",
+        "moulding"
+      ],
+      [
+        5,
+        "Roof",
+        "moulding"
+      ],
+      [
+        2,
+        "Timber siding",
+        "body"
+      ],
+      [
+        6,
+        "False front",
+        "panel"
+      ],
+      [
+        10,
+        "Porch roof",
+        "moulding"
+      ],
+      [
+        16,
+        "Window",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "c12c78f4-a8f0-4482-91bc-d6014490ae60",
+    "revision": 5,
+    "name": "Mesa Prairie Water Tower",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1632,
+      "size": [
+        9.7,
+        23,
+        10.2
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2432,
+        "size": [
+          9.7,
+          23,
+          10.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 388,
+        "size": [
+          9.7,
+          22.48,
+          10.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 388,
+        "size": [
+          9.7,
+          22.48,
+          10.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        22,
+        "Rim",
+        "round"
+      ],
+      [
+        24,
+        "Rim",
+        "round"
+      ],
+      [
+        26,
+        "Rim",
+        "round"
+      ],
+      [
+        6,
+        "Floor",
+        "moulding"
+      ],
+      [
+        8,
+        "Hoops",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "bcd1a913-47ee-4f3f-b26e-39dacbb5ff53",
+    "revision": 4,
+    "name": "Mesa Rail Gantry",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1596,
+      "size": [
+        24,
+        15.26,
+        13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        8.344650304081824e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1740,
+        "size": [
+          24,
+          15.26,
+          13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          24,
+          15.26,
+          13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 72,
+        "size": [
+          24,
+          15.26,
+          13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "body",
+        "body"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "056a0a48-5f76-4401-9c37-e18d348d1cc0",
+    "revision": 4,
+    "name": "Mesa Rain Drum",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1220,
+      "size": [
+        1.27,
+        1.81,
+        1.52
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.6822091214739885e-9,
+        -0.10584399104118347
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1628,
+        "size": [
+          1.31,
+          1.81,
+          1.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 399,
+        "size": [
+          1.27,
+          1.81,
+          1.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          1.24,
+          1.76,
+          1.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.04,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        14,
+        "Band",
+        "round"
+      ],
+      [
+        10,
+        "Gilt seam",
+        "round"
+      ],
+      [
+        12,
+        "Gilt seam",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "86269ffd-b76a-4e68-bbdc-f11adf778a47",
+    "revision": 3,
+    "name": "Mesa Red Scree",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 496,
+      "size": [
+        5.32,
+        6.18,
+        5.41
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.029000043869018555,
+        0.16758696734905243,
+        -0.944084107875824
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 856,
+        "size": [
+          5.32,
+          6.18,
+          5.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 284,
+        "size": [
+          5.32,
+          6.18,
+          5.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 284,
+        "size": [
+          5.32,
+          6.18,
+          5.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        10,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        7,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "0b9f421e-6ec9-42c9-93ea-4ef8236a0df6",
+    "revision": 4,
+    "name": "Mesa Rope Bridge Beacon",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 660,
+      "size": [
+        1.48,
+        8.79,
+        1.48
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 972,
+        "size": [
+          1.48,
+          8.79,
+          1.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          1.48,
+          8.79,
+          1.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          1.48,
+          8.06,
+          1.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        20,
+        "Rib",
+        "column"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "Boot",
+        "cushion"
+      ],
+      [
+        18,
+        "Boot",
+        "cushion"
+      ],
+      [
+        17,
+        "Trim",
+        "moulding"
+      ],
+      [
+        19,
+        "Trim",
+        "moulding"
+      ],
+      [
+        12,
+        "Gilt seam",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "dda21c3f-645f-481d-88ab-bc72032a00fb",
+    "revision": 4,
+    "name": "Mesa Rope Truss",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1876,
+      "size": [
+        6.11,
+        5.1,
+        0.98
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -9.53674295089968e-9,
+        -0.013104185461997986
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2004,
+        "size": [
+          6.11,
+          5.1,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 614,
+        "size": [
+          6.12,
+          5.1,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 250,
+        "size": [
+          6.12,
+          5.1,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        18,
+        "Toe plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "fad5f253-d916-49b2-8811-70b945347983",
+    "revision": 4,
+    "name": "Mesa Sandstone Hoodoo",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1816,
+      "size": [
+        7.75,
+        11.53,
+        7.73
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.05504496023058891,
+        -0.08997011184692383
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1912,
+        "size": [
+          7.75,
+          11.53,
+          7.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 690,
+        "size": [
+          7.75,
+          11.53,
+          7.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 690,
+        "size": [
+          7.75,
+          11.53,
+          7.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.03
+    ],
+    "done": [
+      [
+        0,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "0da2f15b-194f-42c2-b284-d75dd147f6d1",
+    "revision": 5,
+    "name": "Mesa Sheriff Office",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3272,
+      "size": [
+        17.97,
+        14.13,
+        15.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.239999771118164,
+        -0.4049999713897705
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3560,
+        "size": [
+          17.97,
+          14.13,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1604,
+        "size": [
+          17.97,
+          14.05,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1604,
+        "size": [
+          17.97,
+          14.05,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Plank deck",
+        "moulding"
+      ],
+      [
+        0,
+        "Stone base",
+        "moulding"
+      ],
+      [
+        5,
+        "Roof",
+        "moulding"
+      ],
+      [
+        6,
+        "False front",
+        "glass"
+      ],
+      [
+        2,
+        "Timber siding",
+        "body"
+      ],
+      [
+        10,
+        "Porch roof",
+        "moulding"
+      ],
+      [
+        16,
+        "Window",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "ccf06510-2efe-4e05-90ee-73fa3a613443",
+    "revision": 4,
+    "name": "Mesa Soaring Vulture",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2948,
+      "size": [
+        7.52,
+        0.79,
+        3.07
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.00502932071685791,
+        -0.03343825414776802,
+        -0.054444193840026855
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3548,
+        "size": [
+          7.52,
+          0.79,
+          3.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          7.53,
+          0.79,
+          3.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          7.53,
+          0.79,
+          3.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.03
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ],
+      [
+        7,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "b025d668-9e92-4989-adf8-47761b3eee52",
+    "revision": 4,
+    "name": "Mesa Split Plank",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1108,
+      "size": [
+        10.4,
+        0.55,
+        1.75
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.029999999329447746,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1364,
+        "size": [
+          10.4,
+          0.55,
+          1.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 162,
+        "size": [
+          10.4,
+          0.55,
+          1.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 98,
+        "size": [
+          10.4,
+          0.55,
+          1.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Strap",
+        "beam"
+      ],
+      [
+        15,
+        "Strap",
+        "beam"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "post",
+        "post"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "fe9c9117-0997-4d72-b949-0f516e68c752",
+    "revision": 4,
+    "name": "Mesa Split Rock",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1080,
+      "size": [
+        42.23,
+        87.52,
+        39.2
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.1197652816772461,
+        0.11999999731779099,
+        -0.39999961853027344
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1464,
+        "size": [
+          42.23,
+          87.52,
+          39.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 452,
+        "size": [
+          42.23,
+          87.52,
+          39.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 340,
+        "size": [
+          42.23,
+          86.04,
+          39.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Pinnacle",
+        "round"
+      ],
+      [
+        11,
+        "Cap",
+        "round"
+      ],
+      [
+        13,
+        "Cap",
+        "round"
+      ],
+      [
+        10,
+        "Pinnacle",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "63fe9fbb-c923-47ba-8cb0-d6259e201dd9",
+    "revision": 5,
+    "name": "Mesa Sunset Hotel",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 4100,
+      "size": [
+        17.97,
+        19.14,
+        15.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.239999771118164,
+        -0.4049999713897705
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4484,
+        "size": [
+          17.97,
+          19.14,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1984,
+        "size": [
+          17.97,
+          19.14,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1984,
+        "size": [
+          17.97,
+          19.14,
+          15.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Plank deck",
+        "moulding"
+      ],
+      [
+        0,
+        "Stone base",
+        "moulding"
+      ],
+      [
+        5,
+        "Roof",
+        "moulding"
+      ],
+      [
+        2,
+        "Timber siding",
+        "body"
+      ],
+      [
+        6,
+        "False front",
+        "panel"
+      ],
+      [
+        20,
+        "Porch roof",
+        "moulding"
+      ],
+      [
+        40,
+        "Side casing",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "ff41655e-d3f1-4413-aef0-97772593cd41",
+    "revision": 4,
+    "name": "Mesa Track Panel",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1344,
+      "size": [
+        2.52,
+        0.4,
+        4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.5497207961345794e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1632,
+        "size": [
+          2.52,
+          0.4,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 518,
+        "size": [
+          2.52,
+          0.4,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 210,
+        "size": [
+          2.52,
+          0.4,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Bullhead",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "07870853-e5f4-4377-9d69-e617e06ae61b",
+    "revision": 4,
+    "name": "Mesa Tumbleweed",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3672,
+      "size": [
+        1.05,
+        0.89,
+        1.05
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.0012313425540924072,
+        -0.15351392328739166,
+        0.0008233189582824707
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3672,
+        "size": [
+          1.05,
+          0.9,
+          1.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2296,
+        "size": [
+          1.05,
+          0.9,
+          1.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2290,
+        "size": [
+          1.05,
+          0.9,
+          1.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.01,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        1,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        2,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        3,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        4,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        5,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        6,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        7,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        8,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        9,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        10,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        11,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        12,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        13,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        14,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        15,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        16,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        17,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        18,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        19,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        20,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        21,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        22,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        23,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        24,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        25,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        26,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        27,
+        "Branch",
+        "offset fork"
+      ],
+      [
+        28,
+        "Branch",
+        "offset fork"
+      ]
+    ]
+  },
+  {
+    "id": "9de865af-f2f0-47e0-a7fa-66bc04786a43",
+    "revision": 5,
+    "name": "Mesa Unloading Shelter",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1224,
+      "size": [
+        15.42,
+        15.64,
+        12.36
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.76837147544984e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1532,
+        "size": [
+          15.42,
+          15.64,
+          12.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          15.4,
+          15.64,
+          12.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          15.4,
+          15.64,
+          12.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        20,
+        "Glazing",
+        "glass"
+      ],
+      [
+        22,
+        "Roof",
+        "moulding"
+      ],
+      [
+        24,
+        "Fascia",
+        "panel"
+      ],
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "body",
+        "body"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "c9a8e18a-99e1-4287-b6a0-697d2adb2b1c",
+    "revision": 4,
+    "name": "Red Mesa Table Butte",
+    "course": "mesa",
+    "courses": [
+      "mesa"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2508,
+      "size": [
+        26.18,
+        18.88,
+        26.43
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.21355199813842773
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3348,
+        "size": [
+          26.18,
+          18.88,
+          26.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 504,
+        "size": [
+          25.61,
+          18.88,
+          26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 266,
+        "size": [
+          25.61,
+          18.88,
+          25.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  }
+]

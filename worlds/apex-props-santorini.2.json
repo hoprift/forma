@@ -1,0 +1,650 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-santorini",
+ "name": "Apex Rush / santorini / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-31f98776-2870-4135-82a6-5e08de8f4bca",
+   "ref": {
+    "asset": "31f98776-2870-4135-82a6-5e08de8f4bca",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Aegean Bell",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7968a274-7df5-4888-9233-cae4a2fe3c19",
+   "ref": {
+    "asset": "7968a274-7df5-4888-9233-cae4a2fe3c19",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Aegean Chapel",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-84d29810-de9b-4d56-b069-9e508627de07",
+   "ref": {
+    "asset": "84d29810-de9b-4d56-b069-9e508627de07",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Aegean Ferry Quay",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.15151515151515152,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a21c36a3-9afa-43a4-aece-279af1d2cf4b",
+   "ref": {
+    "asset": "a21c36a3-9afa-43a4-aece-279af1d2cf4b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Aegean Fishing Tavern",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.6770480704129993,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8f8a557d-dc90-414f-ac58-a91b45177796",
+   "ref": {
+    "asset": "8f8a557d-dc90-414f-ac58-a91b45177796",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Assyrtiko Storehouse",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.6207324643078833,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6fc3a986-23ea-457a-9362-dd6a3d6c007c",
+   "ref": {
+    "asset": "6fc3a986-23ea-457a-9362-dd6a3d6c007c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Assyrtiko Vine Passage",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.39603960396039606,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e90a0708-e082-4c81-81a6-3e30abbc46d6",
+   "ref": {
+    "asset": "e90a0708-e082-4c81-81a6-3e30abbc46d6",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Assyrtiko Wine Cask",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9830d29b-b36a-449e-b641-7be020ac4cfa",
+   "ref": {
+    "asset": "9830d29b-b36a-449e-b641-7be020ac4cfa",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Caldera Cable Car",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d63fde5e-9e71-46e8-aa69-4e59fbf7302b",
+   "ref": {
+    "asset": "d63fde5e-9e71-46e8-aa69-4e59fbf7302b",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Caldera Cable Pavilion",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.612369871402327,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7fe06ed5-d83e-4716-8eed-1605d0db4dd8",
+   "ref": {
+    "asset": "7fe06ed5-d83e-4716-8eed-1605d0db4dd8",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Caldera Cypress",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6fa2e301-4162-45aa-b032-46241a868f46",
+   "ref": {
+    "asset": "6fa2e301-4162-45aa-b032-46241a868f46",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Caldera Quay Shelter",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f71b7df3-ad52-482d-ad50-3a934480a7c9",
+   "ref": {
+    "asset": "f71b7df3-ad52-482d-ad50-3a934480a7c9",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Cyclades Roof House",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7797b49c-9ae3-4efd-ab44-7f0fa4c266cb",
+   "ref": {
+    "asset": "7797b49c-9ae3-4efd-ab44-7f0fa4c266cb",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cyclades Shutter",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-576005ac-b267-41ac-9d18-5add5d579262",
+   "ref": {
+    "asset": "576005ac-b267-41ac-9d18-5add5d579262",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Oia Alley Stairs",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.8496176720475787,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3e314980-6b79-4d57-9dfb-bf79f493ce8a",
+   "ref": {
+    "asset": "3e314980-6b79-4d57-9dfb-bf79f493ce8a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Oia Bell Arcade",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.7288629737609329,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6e31510d-ccb4-4164-a204-51c9df054aa2",
+   "ref": {
+    "asset": "6e31510d-ccb4-4164-a204-51c9df054aa2",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Oia Blossom Post",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e1a0c595-9827-4a24-9592-25e6bbdb12e9",
+   "ref": {
+    "asset": "e1a0c595-9827-4a24-9592-25e6bbdb12e9",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Oia Blue Door",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-247c6c12-1957-4b4b-b3c6-0058e8b3e3c5",
+   "ref": {
+    "asset": "247c6c12-1957-4b4b-b3c6-0058e8b3e3c5",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Oia Bougainvillea",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7251ecf3-063b-4f9c-8b41-b0afd0605d2a",
+   "ref": {
+    "asset": "7251ecf3-063b-4f9c-8b41-b0afd0605d2a",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Oia Eight Sail Rotor",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6480881399870383,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-aad098df-2eaf-4162-bd68-e5119f3c8128",
+   "ref": {
+    "asset": "aad098df-2eaf-4162-bd68-e5119f3c8128",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Oia Floral Gateway",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.4219409282700422,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0925f2ea-4f0b-48b8-8571-07a2589188f0",
+   "ref": {
+    "asset": "0925f2ea-4f0b-48b8-8571-07a2589188f0",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Oia Harbour Sloop",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5263157894736842,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ff76cf49-f4c2-422a-a74d-4c12f1c5a3c2",
+   "ref": {
+    "asset": "ff76cf49-f4c2-422a-a74d-4c12f1c5a3c2",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Oia Hillside Bakery",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.7558578987150415,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-49d753cd-0f9d-4a8e-8aeb-b3a5f5a5463d",
+   "ref": {
+    "asset": "49d753cd-0f9d-4a8e-8aeb-b3a5f5a5463d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Oia Narrow Timber Pier",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.8264462809917356,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1227142d-0e11-4e26-8564-3ad0102ed0c4",
+   "ref": {
+    "asset": "1227142d-0e11-4e26-8564-3ad0102ed0c4",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Oia Produce Stand",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-65bd5f66-1a70-472d-b775-0912e62d6c78",
+   "ref": {
+    "asset": "65bd5f66-1a70-472d-b775-0912e62d6c78",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Plaka Blue Cafe Chair",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d85f91d2-6e87-430e-8f0e-fff27f6a7ede",
+   "ref": {
+    "asset": "d85f91d2-6e87-430e-8f0e-fff27f6a7ede",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Plaka Cafe Patron",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4af1f2a5-89fc-4d4d-adc5-4492f95ca10f",
+   "ref": {
+    "asset": "4af1f2a5-89fc-4d4d-adc5-4492f95ca10f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Plaka Parasol Table",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6d8ca805-3683-4d44-a3a9-d93366b0d583",
+   "ref": {
+    "asset": "6d8ca805-3683-4d44-a3a9-d93366b0d583",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Santorini Island Ferry",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f5550b09-2a98-4ef0-943a-088914fbc295",
+   "ref": {
+    "asset": "f5550b09-2a98-4ef0-943a-088914fbc295",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Santorini Jar",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d7acb67f-485b-4633-a715-7d06904d5a50",
+   "ref": {
+    "asset": "d7acb67f-485b-4633-a715-7d06904d5a50",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Santorini Olive",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-70aa49ac-1bba-4fb7-a69f-d55d7ff3d33e",
+   "ref": {
+    "asset": "70aa49ac-1bba-4fb7-a69f-d55d7ff3d33e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Santorini Saffron Canopy",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-37312d66-3218-470d-95aa-2c18e2a42bfc",
+   "ref": {
+    "asset": "37312d66-3218-470d-95aa-2c18e2a42bfc",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Volcanic Vineyard Wall",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

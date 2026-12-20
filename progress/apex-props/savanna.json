@@ -1,0 +1,3318 @@
+[
+  {
+    "id": "b7354965-6577-4043-ba55-795249663383",
+    "revision": 4,
+    "name": "Acacia Giraffe",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4484,
+      "size": [
+        1.32,
+        5.86,
+        4.02
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.0011078811949118972,
+        -0.4947700500488281
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4940,
+        "size": [
+          1.32,
+          5.86,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1048,
+        "size": [
+          1.32,
+          5.51,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1048,
+        "size": [
+          1.32,
+          5.51,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ],
+      [
+        6,
+        "post",
+        "post"
+      ],
+      [
+        21,
+        "post",
+        "post"
+      ],
+      [
+        31,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "95791539-8cc9-4024-9dc7-b8ebc71f4597",
+    "revision": 3,
+    "name": "African Fish Eagle",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2028,
+      "size": [
+        2.76,
+        0.5,
+        1.57
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.002027750015258789,
+        -0.03751948103308678,
+        -0.010109484195709229
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2448,
+        "size": [
+          2.76,
+          0.5,
+          1.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 383,
+        "size": [
+          2.76,
+          0.5,
+          1.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 383,
+        "size": [
+          2.76,
+          0.5,
+          1.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ],
+      [
+        7,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "db4f7186-06eb-441e-81c7-790e8c1b10fe",
+    "revision": 4,
+    "name": "Kalahari Springbok",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3404,
+      "size": [
+        0.62,
+        2.01,
+        1.91
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.074241667315846e-9,
+        -0.17685171961784363
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3996,
+        "size": [
+          0.62,
+          2.01,
+          1.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 756,
+        "size": [
+          0.62,
+          2.01,
+          1.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 744,
+        "size": [
+          0.62,
+          2.01,
+          1.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "post",
+        "post"
+      ],
+      [
+        9,
+        "post",
+        "post"
+      ],
+      [
+        16,
+        "post",
+        "post"
+      ],
+      [
+        19,
+        "post",
+        "post"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ],
+      [
+        10,
+        "round",
+        "round"
+      ],
+      [
+        17,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "1efa54fe-65f7-497e-9a99-94f826ce2cab",
+    "revision": 4,
+    "name": "Lagoon Flamingo",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3180,
+      "size": [
+        0.48,
+        1.92,
+        1.1
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.003055150620639324,
+        -0.1380438655614853
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3600,
+        "size": [
+          0.48,
+          1.92,
+          1.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 781,
+        "size": [
+          0.51,
+          1.92,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 781,
+        "size": [
+          0.51,
+          1.92,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ],
+      [
+        7,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "cb633059-0f78-4408-b62d-bb994b4c2609",
+    "revision": 4,
+    "name": "Lake Jetty Section",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1304,
+      "size": [
+        1.95,
+        1.46,
+        2.12
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.956390332542469e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1528,
+        "size": [
+          1.95,
+          1.46,
+          2.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 250,
+        "size": [
+          1.95,
+          1.46,
+          2.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          1.95,
+          1.46,
+          2.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "Binding",
+        "beam"
+      ],
+      [
+        15,
+        "Binding",
+        "beam"
+      ],
+      [
+        12,
+        "Bracket",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "0294359e-3f0b-46e3-a37f-5a16d2d63376",
+    "revision": 4,
+    "name": "Safari Aloe",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2570,
+      "size": [
+        2.5,
+        3.48,
+        2.44
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.0028306245803833008,
+        -3.5762786065873797e-9,
+        -0.05744892358779907
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3846,
+        "size": [
+          2.5,
+          3.48,
+          2.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1150,
+        "size": [
+          2.49,
+          3.28,
+          2.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 468,
+        "size": [
+          2.49,
+          3.28,
+          2.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        42,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        43,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "8172d614-0b4f-4d23-8294-785abf60b556",
+    "revision": 5,
+    "name": "Safari Cargo Box",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1948,
+      "size": [
+        1.77,
+        1.14,
+        1.26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.003999999258667231,
+        -0.027750015258789062
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2108,
+        "size": [
+          1.77,
+          1.14,
+          1.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 512,
+        "size": [
+          1.77,
+          1.14,
+          1.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 512,
+        "size": [
+          1.77,
+          1.14,
+          1.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        14,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "glass",
+        "glass"
+      ],
+      [
+        19,
+        "glass",
+        "glass"
+      ],
+      [
+        37,
+        "Badge",
+        "panel"
+      ],
+      [
+        28,
+        "Cross strap",
+        "beam"
+      ],
+      [
+        29,
+        "Cross strap",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "44340777-16ea-4cf4-8dcc-e1156ef88cca",
+    "revision": 4,
+    "name": "Safari Checkpoint Gate",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1232,
+      "size": [
+        8.97,
+        4.72,
+        0.63
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.0032892227172851562,
+        -1.5497207961345794e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1664,
+        "size": [
+          8.97,
+          4.72,
+          0.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 388,
+        "size": [
+          8.98,
+          4.72,
+          0.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          8.98,
+          4.7,
+          0.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        20,
+        "Plate",
+        "panel"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "glass",
+        "glass"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        8,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "4acbcd9b-d255-49a0-94f6-c8d9ef96d410",
+    "revision": 5,
+    "name": "Safari Fruit Stall",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1736,
+      "size": [
+        5.12,
+        3.77,
+        3
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.38418573772492e-9,
+        -0.08721882104873657
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1888,
+        "size": [
+          5.12,
+          3.78,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          5.12,
+          3.78,
+          2.99
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 88,
+        "size": [
+          5.12,
+          3.78,
+          2.99
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.01,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        41,
+        "Rail",
+        "beam"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "6ee47c60-5c9b-4bd4-8c09-b9df766fa2cb",
+    "revision": 3,
+    "name": "Safari Golden Grass",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1530,
+      "size": [
+        1.1,
+        1.6,
+        0.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.05306088924407959,
+        0.15561479330062866,
+        -0.08061937987804413
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2186,
+        "size": [
+          1.1,
+          1.6,
+          0.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 804,
+        "size": [
+          1.09,
+          1.6,
+          0.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 326,
+        "size": [
+          1.09,
+          1.6,
+          0.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        25,
+        "post",
+        "post"
+      ],
+      [
+        21,
+        "post",
+        "post"
+      ],
+      [
+        19,
+        "post",
+        "post"
+      ],
+      [
+        27,
+        "post",
+        "post"
+      ],
+      [
+        29,
+        "post",
+        "post"
+      ],
+      [
+        23,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "f563f98d-b36f-4c7c-a9c9-bba1ee6be553",
+    "revision": 4,
+    "name": "Safari Jetty Visitor",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2408,
+      "size": [
+        1.1,
+        2.05,
+        0.8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.0967254882032762e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2736,
+        "size": [
+          1.1,
+          2.05,
+          0.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          1.1,
+          2.05,
+          0.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 130,
+        "size": [
+          1.08,
+          2.05,
+          0.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.04
+    ],
+    "done": [
+      [
+        12,
+        "round",
+        "round"
+      ],
+      [
+        32,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        33,
+        "Daypack",
+        "cushion"
+      ],
+      [
+        22,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        26,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        14,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "79a834ee-cc04-4c8e-aa86-385f3d9e62b0",
+    "revision": 3,
+    "name": "Safari King Protea",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2994,
+      "size": [
+        1.72,
+        2.38,
+        1.78
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.0019775331020355225,
+        0.0560452863574028,
+        -0.04959428310394287
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2994,
+        "size": [
+          1.72,
+          2.37,
+          1.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1604,
+        "size": [
+          1.71,
+          2.38,
+          1.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 653,
+        "size": [
+          1.7,
+          2.38,
+          1.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.01,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "246f8d6e-95fa-40b7-a782-e6f102633937",
+    "revision": 4,
+    "name": "Safari Lake Dinghy",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1192,
+      "size": [
+        5.95,
+        1.4,
+        2.08
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.014999985694885254,
+        0,
+        -0.0258522629737854
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1392,
+        "size": [
+          5.95,
+          1.4,
+          2.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 412,
+        "size": [
+          5.95,
+          1.4,
+          2.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 412,
+        "size": [
+          5.95,
+          1.4,
+          2.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "Binding",
+        "beam"
+      ],
+      [
+        16,
+        "Binding",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Apron",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "38bbd072-de19-42c8-ba6b-49d89cff1869",
+    "revision": 4,
+    "name": "Safari River Reeds",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2266,
+      "size": [
+        1.56,
+        2.71,
+        1.3
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.0769396722316742,
+        0.23462432622909546,
+        -0.11060771346092224
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2794,
+        "size": [
+          1.56,
+          2.71,
+          1.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 986,
+        "size": [
+          1.56,
+          2.7,
+          1.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 400,
+        "size": [
+          1.55,
+          2.7,
+          1.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        40,
+        "Reed stalk",
+        "beam"
+      ],
+      [
+        37,
+        "Reed stalk",
+        "beam"
+      ],
+      [
+        43,
+        "Reed stalk",
+        "beam"
+      ],
+      [
+        28,
+        "post",
+        "post"
+      ],
+      [
+        22,
+        "post",
+        "post"
+      ],
+      [
+        19,
+        "post",
+        "post"
+      ],
+      [
+        31,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "6d60309e-5e04-49c8-a7ee-f211d1bd76e0",
+    "revision": 4,
+    "name": "Safari Rondavel",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1640,
+      "size": [
+        12.08,
+        9.91,
+        12.7
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.60283641704018e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2432,
+        "size": [
+          12.13,
+          9.91,
+          12.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          12.08,
+          9.91,
+          12.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 392,
+        "size": [
+          12.08,
+          9.66,
+          12.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.05,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Collar",
+        "round"
+      ],
+      [
+        16,
+        "Banded rim",
+        "round"
+      ],
+      [
+        15,
+        "Banded rim",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "c16597f2-82c2-495f-ad0b-a870c54fe192",
+    "revision": 4,
+    "name": "Safari Tunnel Brace",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 864,
+      "size": [
+        3.7,
+        8.04,
+        0.96
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -1.2799999713897705,
+        4.291534239087014e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1048,
+        "size": [
+          3.7,
+          8.04,
+          0.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          3.7,
+          8.04,
+          0.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          3.7,
+          8.04,
+          0.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Binding",
+        "beam"
+      ],
+      [
+        15,
+        "Binding",
+        "beam"
+      ],
+      [
+        16,
+        "Binding",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Wrap",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "8c3cedbe-b0c6-4d67-ac17-d3ea24492acf",
+    "revision": 3,
+    "name": "Savanna Acacia",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3604,
+      "size": [
+        6.68,
+        5.45,
+        6.79
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.2647526264190674,
+        0.06331364065408707,
+        0.09667754173278809
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3604,
+        "size": [
+          6.68,
+          5.47,
+          6.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 714,
+        "size": [
+          6.61,
+          5.39,
+          6.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 282,
+        "size": [
+          6.61,
+          5.27,
+          6.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.02,
+      0
+    ],
+    "done": [
+      [
+        32,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        33,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        31,
+        "Sunlit foliage",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "3774f0bf-8ec0-4ff2-93dd-1eb7936ce1e6",
+    "revision": 3,
+    "name": "Savanna Acacia Overlook",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2148,
+      "size": [
+        8.5,
+        16.3,
+        9.31
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.08553004264831543,
+        2.315999984741211,
+        -0.08338356018066406
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2164,
+        "size": [
+          8.5,
+          16.3,
+          9.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          8.25,
+          16.06,
+          9.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          8.25,
+          16.06,
+          9.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        15,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        16,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        18,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        17,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        19,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "f44853ec-17a4-46f2-a52b-0e535cccce83",
+    "revision": 4,
+    "name": "Savanna Bull Elephant",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3628,
+      "size": [
+        4.99,
+        4.12,
+        7.21
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1920929132713809e-8,
+        -1.0517077445983887
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4220,
+        "size": [
+          4.99,
+          4.12,
+          7.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 679,
+        "size": [
+          5.01,
+          4.28,
+          7.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 655,
+        "size": [
+          5.01,
+          4.28,
+          7.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ],
+      [
+        11,
+        "post",
+        "post"
+      ],
+      [
+        13,
+        "post",
+        "post"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        12,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "2178e938-9a50-49f9-9858-5a0cdb190487",
+    "revision": 4,
+    "name": "Savanna Lake Islet",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2952,
+      "size": [
+        34.24,
+        14.5,
+        24.3
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1920929132713809e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3048,
+        "size": [
+          34.24,
+          14.5,
+          24.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 610,
+        "size": [
+          34.24,
+          14.5,
+          24.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 612,
+        "size": [
+          34.24,
+          14.5,
+          24.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "4cd9a63f-4035-4cc6-b7f1-6d3865f8e02c",
+    "revision": 4,
+    "name": "Savanna Lion",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3484,
+      "size": [
+        1.43,
+        1.9,
+        2.9
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.03950199484825134,
+        0.0012768901651725173,
+        -0.05500483512878418
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3788,
+        "size": [
+          1.43,
+          1.9,
+          2.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 518,
+        "size": [
+          1.4,
+          1.89,
+          2.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 518,
+        "size": [
+          1.4,
+          1.89,
+          2.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ],
+      [
+        6,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "8c5c494d-12db-4d8e-82c2-f1726e84767a",
+    "revision": 4,
+    "name": "Savanna Lodge",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1452,
+      "size": [
+        14.88,
+        8.84,
+        11.97
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -5.9604645663569045e-9,
+        -0.3900001049041748
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1612,
+        "size": [
+          14.88,
+          8.84,
+          11.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 268,
+        "size": [
+          14.88,
+          8.84,
+          11.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 268,
+        "size": [
+          14.88,
+          8.84,
+          11.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        19,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        21,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "2e4f969b-e3a4-4d80-b1c0-68c34df17181",
+    "revision": 5,
+    "name": "Savanna Lookout",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1628,
+      "size": [
+        6.57,
+        11.19,
+        6.91
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.05634331330657005,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1844,
+        "size": [
+          6.57,
+          11.19,
+          6.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 406,
+        "size": [
+          6.57,
+          11.19,
+          6.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 214,
+        "size": [
+          6.57,
+          11.14,
+          6.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "round",
+        "round"
+      ],
+      [
+        19,
+        "Wrap",
+        "moulding"
+      ],
+      [
+        18,
+        "Joint",
+        "beam"
+      ],
+      [
+        21,
+        "Binding",
+        "beam"
+      ],
+      [
+        23,
+        "Binding",
+        "beam"
+      ],
+      [
+        26,
+        "Binding",
+        "beam"
+      ],
+      [
+        28,
+        "Binding",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "03cd64ec-548e-4368-ab49-b191581ebbd2",
+    "revision": 4,
+    "name": "Savanna Ochre Scrub",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2340,
+      "size": [
+        2.14,
+        1.31,
+        1.49
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.012338407337665558,
+        -0.05736711621284485
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2760,
+        "size": [
+          2.16,
+          1.31,
+          1.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 500,
+        "size": [
+          2.14,
+          1.31,
+          1.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 500,
+        "size": [
+          2.14,
+          1.31,
+          1.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      -0.01
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "054ffc40-4dd8-4b1f-9a54-9217a76c05e6",
+    "revision": 4,
+    "name": "Savanna Reed Canopy",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3008,
+      "size": [
+        9.08,
+        6.89,
+        5.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -5.9604645663569045e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3128,
+        "size": [
+          9.08,
+          6.89,
+          5.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 802,
+        "size": [
+          9.08,
+          6.89,
+          5.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 562,
+        "size": [
+          9.08,
+          6.89,
+          5.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "Painted fascia",
+        "panel"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "4bdabc33-4a0c-480e-b5c9-12472b4c251b",
+    "revision": 4,
+    "name": "Savanna Shallow Ford",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2940,
+      "size": [
+        13.7,
+        2.5,
+        8.85
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -1.9674997329711914,
+        -2.6822091214739885e-9,
+        -0.0229799747467041
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3100,
+        "size": [
+          13.7,
+          2.5,
+          8.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1072,
+        "size": [
+          13.7,
+          2.5,
+          8.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 436,
+        "size": [
+          13.7,
+          2.5,
+          8.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        41,
+        "Binding",
+        "beam"
+      ],
+      [
+        38,
+        "Apron",
+        "beam"
+      ],
+      [
+        42,
+        "Binding",
+        "beam"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        39,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "124c0c1f-095b-4ba7-ac34-5daaa7c30b30",
+    "revision": 4,
+    "name": "Savanna Spear Grass",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1588,
+      "size": [
+        2.59,
+        3.74,
+        2.08
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.3569941222667694,
+        0.08562969416379929,
+        -0.12998899817466736
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1732,
+        "size": [
+          2.59,
+          3.74,
+          2.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 630,
+        "size": [
+          2.59,
+          3.74,
+          2.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 256,
+        "size": [
+          2.56,
+          3.74,
+          2.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        19,
+        "Reed stalk",
+        "beam"
+      ],
+      [
+        16,
+        "Reed stalk",
+        "beam"
+      ],
+      [
+        22,
+        "Reed stalk",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "53454624-7260-4107-b82b-1d25d3763bfd",
+    "revision": 4,
+    "name": "Savanna Split Reed Fence",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1224,
+      "size": [
+        3.24,
+        1.86,
+        0.33
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.876281790520352e-8,
+        -0.07599999755620956
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1656,
+        "size": [
+          3.24,
+          1.86,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 452,
+        "size": [
+          3.24,
+          1.86,
+          0.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          3.24,
+          1.86,
+          0.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        22,
+        "Cross beam",
+        "beam"
+      ],
+      [
+        24,
+        "Cross beam",
+        "beam"
+      ],
+      [
+        18,
+        "beam",
+        "beam"
+      ],
+      [
+        20,
+        "beam",
+        "beam"
+      ],
+      [
+        23,
+        "Lashing",
+        "column"
+      ],
+      [
+        25,
+        "Lashing",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "0f357c63-d4e7-4c85-aaa6-48b5e9809a93",
+    "revision": 4,
+    "name": "Savanna Trail Reflector",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 588,
+      "size": [
+        0.28,
+        1.62,
+        0.27
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.9604643443123e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 724,
+        "size": [
+          0.28,
+          1.62,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          0.28,
+          1.62,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 56,
+        "size": [
+          0.28,
+          1.62,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Binding",
+        "beam"
+      ],
+      [
+        11,
+        "Binding",
+        "beam"
+      ],
+      [
+        12,
+        "Binding",
+        "beam"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "Wrap",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "686068fc-1f5a-489b-95e6-3e052765f75d",
+    "revision": 4,
+    "name": "Savanna Zebra",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3368,
+      "size": [
+        0.84,
+        2.47,
+        2.58
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.19209286886246e-9,
+        -0.2389887571334839
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4040,
+        "size": [
+          0.84,
+          2.47,
+          2.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 720,
+        "size": [
+          0.84,
+          2.41,
+          2.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 720,
+        "size": [
+          0.84,
+          2.41,
+          2.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "post",
+        "post"
+      ],
+      [
+        9,
+        "post",
+        "post"
+      ],
+      [
+        14,
+        "post",
+        "post"
+      ],
+      [
+        17,
+        "post",
+        "post"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ],
+      [
+        10,
+        "round",
+        "round"
+      ],
+      [
+        15,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "7599528d-ee5c-49d4-a5e9-75aae4183e93",
+    "revision": 4,
+    "name": "Table Mountain Ridge",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2648,
+      "size": [
+        17.66,
+        7.56,
+        10.99
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.024471759796142578,
+        0.3635450303554535,
+        -0.7170619964599609
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3128,
+        "size": [
+          17.85,
+          7.56,
+          10.99
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 722,
+        "size": [
+          17.66,
+          7.56,
+          11.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 724,
+        "size": [
+          17.66,
+          7.56,
+          11.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.19,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        10,
+        "round",
+        "round"
+      ],
+      [
+        12,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "d87c3915-c863-4069-be20-0c09ee09c85c",
+    "revision": 4,
+    "name": "Waterhole Hippo",
+    "course": "savanna",
+    "courses": [
+      "savanna"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2760,
+      "size": [
+        1.82,
+        1.96,
+        4.02
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.0023119712714105844,
+        -0.3942260146141052
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3064,
+        "size": [
+          1.82,
+          1.96,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 728,
+        "size": [
+          1.82,
+          1.96,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 728,
+        "size": [
+          1.82,
+          1.96,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ],
+      [
+        6,
+        "post",
+        "post"
+      ]
+    ]
+  }
+]

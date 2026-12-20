@@ -1,0 +1,1334 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-rio",
+ "name": "Apex Rush / rio / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-7e01d9b1-cf7c-43b5-87cd-9216f93e23ce",
+   "ref": {
+    "asset": "7e01d9b1-cf7c-43b5-87cd-9216f93e23ce",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Bus Passenger",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-71a8b922-33eb-42f0-853a-973f062a1974",
+   "ref": {
+    "asset": "71a8b922-33eb-42f0-853a-973f062a1974",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Flower Bed",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e41b94f0-2ce3-4325-8015-3a781d64c895",
+   "ref": {
+    "asset": "e41b94f0-2ce3-4325-8015-3a781d64c895",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Fruit Crate",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ae7ce9b1-6f5d-4885-839e-2b66a57aea4e",
+   "ref": {
+    "asset": "ae7ce9b1-6f5d-4885-839e-2b66a57aea4e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Juice Kiosk",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dc34905f-60a7-4d95-b877-1b790a64515b",
+   "ref": {
+    "asset": "dc34905f-60a7-4d95-b877-1b790a64515b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Promenade Bench",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ead12e4d-fe16-496b-b393-f1fde9b7f5a9",
+   "ref": {
+    "asset": "ead12e4d-fe16-496b-b393-f1fde9b7f5a9",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Promenade Blossom Tree",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-21aa8fed-9ed6-4511-bdec-a7dbd5d5583d",
+   "ref": {
+    "asset": "21aa8fed-9ed6-4511-bdec-a7dbd5d5583d",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Shrub Pot",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7284dd6e-7809-44f5-8887-15ae40f6bb80",
+   "ref": {
+    "asset": "7284dd6e-7809-44f5-8887-15ae40f6bb80",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Taxi",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2e924560-ef2b-46da-96c6-bf13cc660a3a",
+   "ref": {
+    "asset": "2e924560-ef2b-46da-96c6-bf13cc660a3a",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Taxi Bay",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7c2e5da8-7074-4bd7-bfc9-f3511b3dc469",
+   "ref": {
+    "asset": "7c2e5da8-7074-4bd7-bfc9-f3511b3dc469",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Ticket Queue",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3afc8f82-8034-4b2d-8443-8089931e3952",
+   "ref": {
+    "asset": "3afc8f82-8034-4b2d-8443-8089931e3952",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Arara Parade Float",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-410d18a4-a748-4939-bfa2-ad11c326813a",
+   "ref": {
+    "asset": "410d18a4-a748-4939-bfa2-ad11c326813a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Copacabana Beach Towel",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-de37f624-8a26-4429-a8f8-7a2a2ea3cba8",
+   "ref": {
+    "asset": "de37f624-8a26-4429-a8f8-7a2a2ea3cba8",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Copacabana Parasol",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3dfb226a-ad06-4844-be97-5d170f87e58c",
+   "ref": {
+    "asset": "3dfb226a-ad06-4844-be97-5d170f87e58c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Copacabana Wave Paving",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4f365644-1fea-4c49-ad52-4c5e23fa411f",
+   "ref": {
+    "asset": "4f365644-1fea-4c49-ad52-4c5e23fa411f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Corcovado Cristo",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.27693159789531985,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8327f229-b0cb-498e-9b91-69fc64c52115",
+   "ref": {
+    "asset": "8327f229-b0cb-498e-9b91-69fc64c52115",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Favela Hillside House",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.9285051067780873,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0ece19a2-9db7-4df7-a795-29be15a3d1e8",
+   "ref": {
+    "asset": "0ece19a2-9db7-4df7-a795-29be15a3d1e8",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Favela Laundry",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b211d927-f8b8-4e83-a629-e12482ddbd2b",
+   "ref": {
+    "asset": "b211d927-f8b8-4e83-a629-e12482ddbd2b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Favela Roof Cistern",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-176a9fc1-1714-4e92-aa8f-e33806008b87",
+   "ref": {
+    "asset": "176a9fc1-1714-4e92-aa8f-e33806008b87",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Guanabara Twin Sail",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.9661835748792271,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-36b54da1-f504-47c5-bdc5-36d439c480a7",
+   "ref": {
+    "asset": "36b54da1-f504-47c5-bdc5-36d439c480a7",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Arena Blue Bleachers",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4def4fc5-b453-43ef-8ab1-c74335e125cd",
+   "ref": {
+    "asset": "4def4fc5-b453-43ef-8ab1-c74335e125cd",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Arena Brazil Flag",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.6527415143603134,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b86cf764-14ef-4134-a035-779e50e4eb88",
+   "ref": {
+    "asset": "b86cf764-14ef-4134-a035-779e50e4eb88",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Arena Fan Palm",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-db0913b5-7a6b-466b-8e4b-fe4e544b2bc8",
+   "ref": {
+    "asset": "db0913b5-7a6b-466b-8e4b-fe4e544b2bc8",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Arena Golden Football",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.8012820512820512,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d50fdd07-24ce-4110-8860-7e54e9bf8f35",
+   "ref": {
+    "asset": "d50fdd07-24ce-4110-8860-7e54e9bf8f35",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Arena Grove Tree",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.8779631255487269,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-48733409-69e3-41ae-9593-e8e27964b375",
+   "ref": {
+    "asset": "48733409-69e3-41ae-9593-e8e27964b375",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Arena Shade Canopy",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5263157894736842,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fa8c3ba7-0f63-4aa0-b1cb-56f4bfc10fd4",
+   "ref": {
+    "asset": "fa8c3ba7-0f63-4aa0-b1cb-56f4bfc10fd4",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Banner Lamp",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fe22d222-9926-498a-8255-cf9c13149354",
+   "ref": {
+    "asset": "fe22d222-9926-498a-8255-cf9c13149354",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Bateria Drummer",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f2ab665c-af8b-4b49-bd1b-a639b4b33c64",
+   "ref": {
+    "asset": "f2ab665c-af8b-4b49-bd1b-a639b4b33c64",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Beach Chair",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b3ed3f73-9570-4a38-926e-848aae6e4f1d",
+   "ref": {
+    "asset": "b3ed3f73-9570-4a38-926e-848aae6e4f1d",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Rio Beach Table",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-72b3b17e-2185-4d13-b7b1-2a4be1e6f0ee",
+   "ref": {
+    "asset": "72b3b17e-2185-4d13-b7b1-2a4be1e6f0ee",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Blue Gold Macaw",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ebcdf215-b86e-4f27-aa83-b7886499daf9",
+   "ref": {
+    "asset": "ebcdf215-b86e-4f27-aa83-b7886499daf9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Brick Lofts",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.22251891410769917,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9751485b-aa56-4dc0-8ab0-97068ead1efe",
+   "ref": {
+    "asset": "9751485b-aa56-4dc0-8ab0-97068ead1efe",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Bus Stop",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-256d0aa5-969d-45ea-a265-e6fee661a3cf",
+   "ref": {
+    "asset": "256d0aa5-969d-45ea-a265-e6fee661a3cf",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Canopy Door",
+   "position": [
+    -30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6968503f-fb35-42ab-847b-80c670a6585e",
+   "ref": {
+    "asset": "6968503f-fb35-42ab-847b-80c670a6585e",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Channel Bloom Shrub",
+   "position": [
+    -18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-198721aa-8bb9-498e-8df7-8a3a2341cf57",
+   "ref": {
+    "asset": "198721aa-8bb9-498e-8df7-8a3a2341cf57",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Channel Boulder",
+   "position": [
+    -6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fcc7aa54-b795-4805-ad22-ed036fd022fa",
+   "ref": {
+    "asset": "fcc7aa54-b795-4805-ad22-ed036fd022fa",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Coconut Palm",
+   "position": [
+    6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-16ad1eea-9b5d-499c-a083-32c2b73299c7",
+   "ref": {
+    "asset": "16ad1eea-9b5d-499c-a083-32c2b73299c7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Coral Fins",
+   "position": [
+    18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.15037593984962405,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0a07c586-3864-4ff3-8ba2-1628b1aec067",
+   "ref": {
+    "asset": "0a07c586-3864-4ff3-8ba2-1628b1aec067",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Deco Palace",
+   "position": [
+    30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.16803898504453033,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4ce158d5-08f0-4a56-8703-227fafcd7d6f",
+   "ref": {
+    "asset": "4ce158d5-08f0-4a56-8703-227fafcd7d6f",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Festival Cantilever",
+   "position": [
+    42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.6934812760055479,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-db1da371-ebc8-40b6-9d10-781223638f94",
+   "ref": {
+    "asset": "db1da371-ebc8-40b6-9d10-781223638f94",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Festival Line",
+   "position": [
+    54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8183c0cc-a1e4-46db-8bea-5bb701ec4722",
+   "ref": {
+    "asset": "8183c0cc-a1e4-46db-8bea-5bb701ec4722",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Flamboyant",
+   "position": [
+    -54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9ad55c1d-5f63-4664-b3fa-1e0e907f7b41",
+   "ref": {
+    "asset": "9ad55c1d-5f63-4664-b3fa-1e0e907f7b41",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Futsal Boundary Wall",
+   "position": [
+    -42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.48828125,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1b6f44e3-faf7-4b34-b8de-255f2048d0b5",
+   "ref": {
+    "asset": "1b6f44e3-faf7-4b34-b8de-255f2048d0b5",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Futsal Court",
+   "position": [
+    -30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.49067713444553485,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c93eb5e4-2fe5-441e-96da-18dd26b0f543",
+   "ref": {
+    "asset": "c93eb5e4-2fe5-441e-96da-18dd26b0f543",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Futsal Goal",
+   "position": [
+    -18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dd8a11db-610b-442f-ad2f-005946917522",
+   "ref": {
+    "asset": "dd8a11db-610b-442f-ad2f-005946917522",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Golden Ipe",
+   "position": [
+    -6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e829b5cd-41d2-4f37-8850-df7fcaad8e22",
+   "ref": {
+    "asset": "e829b5cd-41d2-4f37-8850-df7fcaad8e22",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Hanging Gardens",
+   "position": [
+    6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.21910604732690622,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8bc3548e-7d8e-42cd-9a20-05bf1df8f172",
+   "ref": {
+    "asset": "8bc3548e-7d8e-42cd-9a20-05bf1df8f172",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Heliconia",
+   "position": [
+    18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e245ae42-ca5a-4ace-9b53-5f8dd550bcba",
+   "ref": {
+    "asset": "e245ae42-ca5a-4ace-9b53-5f8dd550bcba",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Hillside Steps",
+   "position": [
+    30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cf6ffe2c-9a44-431e-aaa8-d2b1d89cbfc7",
+   "ref": {
+    "asset": "cf6ffe2c-9a44-431e-aaa8-d2b1d89cbfc7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Lookout Floral Hedge",
+   "position": [
+    42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-265973a8-75ba-4ce3-a25d-3b0097cc028e",
+   "ref": {
+    "asset": "265973a8-75ba-4ce3-a25d-3b0097cc028e",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Lookout Rock Portal",
+   "position": [
+    54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.27770063871146905,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-61b4c5df-a349-466b-ba1c-bb9cb7a7a0ac",
+   "ref": {
+    "asset": "61b4c5df-a349-466b-ba1c-bb9cb7a7a0ac",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Match Ball",
+   "position": [
+    -54,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2233fc5d-36a0-4e37-a96d-bd4741919529",
+   "ref": {
+    "asset": "2233fc5d-36a0-4e37-a96d-bd4741919529",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Open Arena",
+   "position": [
+    -42,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.05154639175257732,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2fe40b2a-f2dd-40a5-9aa8-c05c64206514",
+   "ref": {
+    "asset": "2fe40b2a-f2dd-40a5-9aa8-c05c64206514",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Panorama Spire",
+   "position": [
+    -30,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.11702750146284377,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9e63f578-ab27-43dc-ac33-44d84006d881",
+   "ref": {
+    "asset": "9e63f578-ab27-43dc-ac33-44d84006d881",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Passista",
+   "position": [
+    -18,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-baf2fc58-d7ee-493b-98f3-1a1c17df403a",
+   "ref": {
+    "asset": "baf2fc58-d7ee-493b-98f3-1a1c17df403a",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Quaresmeira",
+   "position": [
+    -6,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-91afcbaa-c18e-4895-bc9f-4f8b504026a1",
+   "ref": {
+    "asset": "91afcbaa-c18e-4895-bc9f-4f8b504026a1",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Sail Tower",
+   "position": [
+    6,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.11967448539971277,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4cb1d820-6edf-4c3e-b626-385090652ac0",
+   "ref": {
+    "asset": "4cb1d820-6edf-4c3e-b626-385090652ac0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Side Street Block",
+   "position": [
+    18,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.4206983592763988,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-852edeef-cb67-449b-9bb2-3a36de28b648",
+   "ref": {
+    "asset": "852edeef-cb67-449b-9bb2-3a36de28b648",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Stadium Hedge Planter",
+   "position": [
+    30,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9ba5a161-830d-41d4-9037-b9388746a88e",
+   "ref": {
+    "asset": "9ba5a161-830d-41d4-9037-b9388746a88e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Rio Stadium Ticket Gate",
+   "position": [
+    42,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.6134969325153374,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bb9fa273-d4df-4c32-ba2a-a235b2d9c352",
+   "ref": {
+    "asset": "bb9fa273-d4df-4c32-ba2a-a235b2d9c352",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Rio Twin Link",
+   "position": [
+    54,
+    0,
+    60
+   ],
+   "yaw": 0,
+   "scale": 0.14285714285714285,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dce61b8a-0f7e-4f59-b394-55ba5101d4f2",
+   "ref": {
+    "asset": "dce61b8a-0f7e-4f59-b394-55ba5101d4f2",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Rio Varanda Bay",
+   "position": [
+    -54,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-320868f0-264a-4131-b4bb-7d857cbc4d48",
+   "ref": {
+    "asset": "320868f0-264a-4131-b4bb-7d857cbc4d48",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Samba Lantern Strand",
+   "position": [
+    -42,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.376081233546446,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4fe0bf01-1e54-4c06-a9e9-32020cafc1ec",
+   "ref": {
+    "asset": "4fe0bf01-1e54-4c06-a9e9-32020cafc1ec",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Samba Parade Bleachers",
+   "position": [
+    -30,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-50d551ec-31bf-4be0-8044-5ca52059db4d",
+   "ref": {
+    "asset": "50d551ec-31bf-4be0-8044-5ca52059db4d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sol Parade Float",
+   "position": [
+    -18,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cd5d347d-5168-4e72-8703-1184fa4c3e37",
+   "ref": {
+    "asset": "cd5d347d-5168-4e72-8703-1184fa4c3e37",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sugarloaf Gondola",
+   "position": [
+    -6,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-da8478dc-ab6b-49d5-8451-a7cf9e5e2fc4",
+   "ref": {
+    "asset": "da8478dc-ab6b-49d5-8451-a7cf9e5e2fc4",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Tijuca Abutment",
+   "position": [
+    6,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.3894080996884735,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1905afdf-6a4d-48fc-b20a-500f96a4f337",
+   "ref": {
+    "asset": "1905afdf-6a4d-48fc-b20a-500f96a4f337",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Tijuca Bridge Deck",
+   "position": [
+    18,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.38895371450797356,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5cd8e3ab-6c65-47f4-9e16-eddd1ca9f4e9",
+   "ref": {
+    "asset": "5cd8e3ab-6c65-47f4-9e16-eddd1ca9f4e9",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Tijuca Liana Tree",
+   "position": [
+    30,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.574712643678161,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e95deb9b-6b2c-473a-85eb-7c0ad7371981",
+   "ref": {
+    "asset": "e95deb9b-6b2c-473a-85eb-7c0ad7371981",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Tijuca Moss Rocks",
+   "position": [
+    42,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-85332ef0-5d0b-4509-ab60-50f7dcbe112f",
+   "ref": {
+    "asset": "85332ef0-5d0b-4509-ab60-50f7dcbe112f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Urca Cable Station",
+   "position": [
+    54,
+    0,
+    72
+   ],
+   "yaw": 0,
+   "scale": 0.4142502071251036,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

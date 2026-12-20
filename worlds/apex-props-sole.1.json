@@ -1,0 +1,632 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-sole",
+ "name": "Apex Rush / sole / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-c1208e3f-0af3-4c58-b45d-0e40d1cb4d75",
+   "ref": {
+    "asset": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Produce Cart",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2fe22fdf-b645-4512-8cb7-0d39be8eba21",
+   "ref": {
+    "asset": "2fe22fdf-b645-4512-8cb7-0d39be8eba21",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sole Scooter Courier",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ce15ec6c-0305-40eb-976b-e6215cd95135",
+   "ref": {
+    "asset": "ce15ec6c-0305-40eb-976b-e6215cd95135",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mercato Entrance Lettering",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.4142502071251036,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-84abf237-e63a-4b50-ada2-c838ed1832bc",
+   "ref": {
+    "asset": "84abf237-e63a-4b50-ada2-c838ed1832bc",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Mercato Hanging Lantern",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7020f443-1fe7-4d31-b6a6-e2d871e6e6f8",
+   "ref": {
+    "asset": "7020f443-1fe7-4d31-b6a6-e2d871e6e6f8",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mercato Produce Counter",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-433f36fa-20f2-40e9-ba5a-fec6b9b01f27",
+   "ref": {
+    "asset": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Mercato Roof Truss",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.2247191011235955,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3d3b1920-3f7f-4bff-a85b-ae9133ffe880",
+   "ref": {
+    "asset": "3d3b1920-3f7f-4bff-a85b-ae9133ffe880",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mesa Steam Engine",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-aeae9a84-1302-4cc0-ad5e-f851a63e3116",
+   "ref": {
+    "asset": "aeae9a84-1302-4cc0-ad5e-f851a63e3116",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Mesa Trestle Pier",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8ae42f6d-4da3-4cbf-b693-b9917e3eac2e",
+   "ref": {
+    "asset": "8ae42f6d-4da3-4cbf-b693-b9917e3eac2e",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Orchard Tractor",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-81588a28-4067-4096-b0db-8b61482869fb",
+   "ref": {
+    "asset": "81588a28-4067-4096-b0db-8b61482869fb",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Aerial Tram",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298",
+   "ref": {
+    "asset": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sole Cable Tower",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.28506271379703535,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0568cdf7-f0f1-4929-a2a5-de3e522f46ad",
+   "ref": {
+    "asset": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sole Cafe Set",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4f4b8334-200d-4f80-8921-1b13aa6215a8",
+   "ref": {
+    "asset": "4f4b8334-200d-4f80-8921-1b13aa6215a8",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Farm Cypress",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.8771929824561403,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-25f2382d-efb4-4bb8-90c1-ed795b110431",
+   "ref": {
+    "asset": "25f2382d-efb4-4bb8-90c1-ed795b110431",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Festival Fountain",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5555555555555556,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3571c151-3b93-4701-91bb-8b9789e6bbd6",
+   "ref": {
+    "asset": "3571c151-3b93-4701-91bb-8b9789e6bbd6",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sole Flower Box",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e58ecac5-cb22-4069-814b-86dc48c54d00",
+   "ref": {
+    "asset": "e58ecac5-cb22-4069-814b-86dc48c54d00",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sole Fruit Crate",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48",
+   "ref": {
+    "asset": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sole Hillside Parapet",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4ba0e36a-55e1-459a-8c1e-dbe0fc289791",
+   "ref": {
+    "asset": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sole Lower Arcade",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6920415224913495,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-95019173-de2b-43cb-a29a-2601ad829c8c",
+   "ref": {
+    "asset": "95019173-de2b-43cb-a29a-2601ad829c8c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Outskirts Apartments",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.46685340802987857,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-76e551ed-9a6f-4970-a6e5-4f8e9ed1596a",
+   "ref": {
+    "asset": "76e551ed-9a6f-4970-a6e5-4f8e9ed1596a",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sole Pass Rockfall",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a6912822-3d3f-4ed6-8aee-8588af4b205c",
+   "ref": {
+    "asset": "a6912822-3d3f-4ed6-8aee-8588af4b205c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sole Piazza Bench",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7f8d07d2-6ce6-488d-a9b3-bd0f39d495be",
+   "ref": {
+    "asset": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sole Piazza Bollard",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-86a048e8-2173-46e8-b1f9-38fbe833a7dd",
+   "ref": {
+    "asset": "86a048e8-2173-46e8-b1f9-38fbe833a7dd",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Piazza Lamp",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dab82e1e-28be-44a9-81fb-3ff9ac02c77b",
+   "ref": {
+    "asset": "dab82e1e-28be-44a9-81fb-3ff9ac02c77b",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sole Plaza Lift",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5390835579514824,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1e3bee55-9289-4c7b-8c7e-b97dd13ed25d",
+   "ref": {
+    "asset": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Sole Road Chevron",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed",
+   "ref": {
+    "asset": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Scooter",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7ecbc029-6b78-47f2-b299-d7db9442a6d7",
+   "ref": {
+    "asset": "7ecbc029-6b78-47f2-b299-d7db9442a6d7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Summit Campanile",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.1720578114246387,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ac32c321-4f77-4299-a60b-0221394581af",
+   "ref": {
+    "asset": "ac32c321-4f77-4299-a60b-0221394581af",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Terracotta Villa",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5211047420531526,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-129d4549-50a1-4c28-96b5-3df0dc951025",
+   "ref": {
+    "asset": "129d4549-50a1-4c28-96b5-3df0dc951025",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sole Tricolore Pennants",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.2933411557641537,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d2fa44ac-17cc-49e0-919b-da776a3034a5",
+   "ref": {
+    "asset": "d2fa44ac-17cc-49e0-919b-da776a3034a5",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Sole Valley Station",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.46511627906976744,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ca5b6fe7-be40-425b-b930-78b3efc1a564",
+   "ref": {
+    "asset": "ca5b6fe7-be40-425b-b930-78b3efc1a564",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Sole Vineyard Row",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

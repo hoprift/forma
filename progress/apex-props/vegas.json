@@ -1,0 +1,3775 @@
+[
+  {
+    "id": "4fa80bc5-f9db-43ee-8d80-6c358b43b90f",
+    "revision": 3,
+    "name": "Brass Lounge Table",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1208,
+      "size": [
+        0.69,
+        0.56,
+        0.73
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.003545521300225e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1688,
+        "size": [
+          0.73,
+          0.56,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 340,
+        "size": [
+          0.69,
+          0.56,
+          0.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 138,
+        "size": [
+          0.69,
+          0.56,
+          0.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.04,
+      0,
+      -0.04
+    ],
+    "done": [
+      [
+        6,
+        "Inlay",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "Brass disc",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "36e1a977-56f6-4c33-a641-f1e00167c09e",
+    "revision": 5,
+    "name": "Casino Velvet Stool",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1332,
+      "size": [
+        0.49,
+        0.78,
+        0.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.5199184133507515e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1852,
+        "size": [
+          0.5,
+          0.78,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 394,
+        "size": [
+          0.47,
+          0.78,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 161,
+        "size": [
+          0.47,
+          0.78,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Rim",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "085e3acd-cf61-4eb1-b374-087f477ee6e1",
+    "revision": 5,
+    "name": "Drive In Roof Sign",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2388,
+      "size": [
+        17.41,
+        3.84,
+        1
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.1457672971791908e-8,
+        0.06999999284744263
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2780,
+        "size": [
+          17.41,
+          3.84,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 840,
+        "size": [
+          17.41,
+          3.84,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 420,
+        "size": [
+          17.41,
+          3.84,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        42,
+        "Lightbox",
+        "glass"
+      ],
+      [
+        44,
+        "Lightbox",
+        "glass"
+      ],
+      [
+        32,
+        "beam",
+        "beam"
+      ],
+      [
+        41,
+        "Left chevrons",
+        "column"
+      ],
+      [
+        30,
+        "column",
+        "column"
+      ],
+      [
+        31,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "121a6b4f-0641-4b27-96c6-07b2e0b91b77",
+    "revision": 5,
+    "name": "Emerald Gaming Table",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3892,
+      "size": [
+        1.73,
+        1.01,
+        1.74
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.3841856267026174e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4564,
+        "size": [
+          1.74,
+          1.01,
+          1.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 848,
+        "size": [
+          1.73,
+          1.01,
+          1.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 822,
+        "size": [
+          1.73,
+          1.01,
+          1.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      -0.01
+    ],
+    "done": [
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ],
+      [
+        17,
+        "Inlay",
+        "round"
+      ],
+      [
+        18,
+        "Felt",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "5c11679a-2ba0-4738-a507-82221cecbf13",
+    "revision": 5,
+    "name": "Grand Hotel Pendant",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1760,
+      "size": [
+        1.46,
+        1.52,
+        1.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.009188171476125717,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2472,
+        "size": [
+          1.49,
+          1.52,
+          1.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 571,
+        "size": [
+          1.41,
+          1.52,
+          1.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          1.41,
+          1.52,
+          1.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.03,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Rim",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        8,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "4cb6dc51-dec5-43cb-87d1-3f2164652386",
+    "revision": 4,
+    "name": "Hotel Lounge Sofa",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 964,
+      "size": [
+        2.38,
+        1.07,
+        0.94
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        9.536743617033494e-10,
+        -0.0032500028610229492
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1252,
+        "size": [
+          2.38,
+          1.06,
+          0.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 256,
+        "size": [
+          2.38,
+          1.09,
+          0.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          2.38,
+          1.02,
+          0.94
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.01,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Pillow",
+        "cushion"
+      ],
+      [
+        19,
+        "Pillow",
+        "cushion"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        16,
+        "Front lip",
+        "body"
+      ],
+      [
+        17,
+        "Bright inlay",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "79014d31-a8dd-4438-bb0e-d4d66ee28cca",
+    "revision": 3,
+    "name": "Neon Supper Counter",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2432,
+      "size": [
+        2.42,
+        1.32,
+        0.83
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.005000006873160601,
+        -0.0015000104904174805
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2464,
+        "size": [
+          2.42,
+          1.32,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 712,
+        "size": [
+          2.42,
+          1.32,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 290,
+        "size": [
+          2.42,
+          1.27,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Foot bar",
+        "beam"
+      ],
+      [
+        15,
+        "Neon",
+        "beam"
+      ],
+      [
+        16,
+        "Trim",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "79dd1810-7855-48d8-afce-57f8e21b25af",
+    "revision": 4,
+    "name": "Strip Amphitheatre",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 824,
+      "size": [
+        13.32,
+        8.15,
+        14.22
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.8610228852699038e-8,
+        0.7283999919891357
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1056,
+        "size": [
+          13.32,
+          8.15,
+          14.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          13.32,
+          8.15,
+          14.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 110,
+        "size": [
+          13.32,
+          8.15,
+          14.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "panel",
+        "panel"
+      ],
+      [
+        9,
+        "body",
+        "body"
+      ],
+      [
+        6,
+        "body",
+        "body"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        13,
+        "beam",
+        "beam"
+      ],
+      [
+        17,
+        "Binding",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "c6010c96-cb6f-4420-a7f0-4364cbfa6863",
+    "revision": 4,
+    "name": "Strip Casino Ceiling",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 640,
+      "size": [
+        49.93,
+        6.56,
+        8.54
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.12029119580984116,
+        -0.2695746421813965
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 952,
+        "size": [
+          49.93,
+          6.56,
+          8.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          49.93,
+          6.56,
+          8.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          49.93,
+          6.56,
+          8.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "Front lip",
+        "beam"
+      ],
+      [
+        13,
+        "Bright inlay",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        16,
+        "Front lip",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "761f060b-287f-4f85-8af0-c79793be4346",
+    "revision": 5,
+    "name": "Strip Casino Column",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1352,
+      "size": [
+        2.82,
+        12,
+        2.96
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1700,
+        "size": [
+          2.82,
+          12,
+          2.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 534,
+        "size": [
+          2.82,
+          12,
+          2.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 438,
+        "size": [
+          2.82,
+          12,
+          2.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        8,
+        "Shoe",
+        "round"
+      ],
+      [
+        9,
+        "Capital",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "bcd7395a-c5e7-4795-b806-f84230eb15e0",
+    "revision": 4,
+    "name": "Strip Check In Desk",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 716,
+      "size": [
+        2.54,
+        1.23,
+        0.85
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.0728835597717534e-9,
+        -0.0286874920129776
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1156,
+        "size": [
+          2.54,
+          1.23,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          2.54,
+          1.23,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 98,
+        "size": [
+          2.45,
+          1.23,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Binding",
+        "beam"
+      ],
+      [
+        10,
+        "Valance",
+        "beam"
+      ],
+      [
+        12,
+        "Binding",
+        "beam"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "3265ac70-89f0-4ff2-8e7a-8bb93bfd890e",
+    "revision": 3,
+    "name": "Strip Cinema Parking Pad",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 380,
+      "size": [
+        27.28,
+        2.13,
+        9.43
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        9.53674295089968e-9,
+        -0.16458487510681152
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 668,
+        "size": [
+          27.28,
+          2.13,
+          9.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          27.28,
+          2.13,
+          9.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 68,
+        "size": [
+          27.28,
+          2.13,
+          9.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "Apron",
+        "beam"
+      ],
+      [
+        7,
+        "Rail",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "92928d44-13ac-478c-864f-63edcff5e821",
+    "revision": 3,
+    "name": "Strip Fan Palm",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1200,
+      "size": [
+        3.08,
+        4.39,
+        3.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.016194403171539307,
+        0,
+        -0.05960911512374878
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1200,
+        "size": [
+          3.08,
+          4.39,
+          3.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 493,
+        "size": [
+          2.98,
+          4.39,
+          3.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 484,
+        "size": [
+          2.92,
+          4.39,
+          2.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        3,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        4,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        5,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        6,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        7,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        8,
+        "Outer frond",
+        "leaf"
+      ]
+    ]
+  },
+  {
+    "id": "e766fa88-bbed-4f81-8df4-4bbeb7ca4776",
+    "revision": 5,
+    "name": "Strip Food Market Canopy",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1272,
+      "size": [
+        26.29,
+        8.97,
+        11.83
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.40625,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1848,
+        "size": [
+          26.29,
+          8.97,
+          11.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          26.05,
+          8.94,
+          11.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          26.05,
+          8.94,
+          11.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        20,
+        "Glazing",
+        "glass"
+      ],
+      [
+        13,
+        "Front lip",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "b948e2d3-0712-4233-a6ce-205a415d5c4b",
+    "revision": 4,
+    "name": "Strip Fountain Terrace",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2212,
+      "size": [
+        17.32,
+        6.9,
+        11.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.03172002360224724,
+        -0.1458890438079834
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2428,
+        "size": [
+          17.32,
+          6.9,
+          11.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 892,
+        "size": [
+          17.32,
+          6.9,
+          11.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 537,
+        "size": [
+          17.32,
+          6.82,
+          11.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "Front lip",
+        "beam"
+      ],
+      [
+        18,
+        "Bright inlay",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "bccf5fd5-405f-4f88-98a2-8234d4ef06ab",
+    "revision": 5,
+    "name": "Strip Gaming Arcade",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1088,
+      "size": [
+        15.1,
+        13.96,
+        8.36
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.33062514662742615,
+        -0.03250002861022949
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1340,
+        "size": [
+          15.1,
+          13.96,
+          8.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          15.1,
+          13.05,
+          8.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 86,
+        "size": [
+          15,
+          13.05,
+          8.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "glass",
+        "glass"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        22,
+        "Plate",
+        "panel"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "Window rail",
+        "glass"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "34e97a05-aea0-44bf-afce-80276f046451",
+    "revision": 4,
+    "name": "Strip Grand Hotel Arcade",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1104,
+      "size": [
+        14.84,
+        44.52,
+        38.06
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.288818308215923e-7,
+        0.3924999237060547
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1320,
+        "size": [
+          14.84,
+          44.52,
+          38.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 238,
+        "size": [
+          14.44,
+          44.52,
+          37.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          14.44,
+          44.52,
+          37.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "Shoe",
+        "cushion"
+      ],
+      [
+        19,
+        "Capital",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "glass",
+        "glass"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "0cb42462-ee26-47ac-8bce-21bf1fea2fc6",
+    "revision": 4,
+    "name": "Strip Jackpot Portal",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2232,
+      "size": [
+        30,
+        15.64,
+        2.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.668930060816365e-8,
+        -0.035224974155426025
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2424,
+        "size": [
+          30,
+          15.64,
+          2.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 616,
+        "size": [
+          29.58,
+          15.64,
+          2.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 250,
+        "size": [
+          29.58,
+          15.64,
+          2.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        46,
+        "Binding",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        47,
+        "Binding",
+        "beam"
+      ],
+      [
+        41,
+        "Wrap",
+        "moulding"
+      ],
+      [
+        44,
+        "Wrap",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "9295490e-b783-4c00-a20c-a9eaa9dafa75",
+    "revision": 5,
+    "name": "Strip Monorail Coach",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2264,
+      "size": [
+        5.03,
+        4,
+        16.26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.7418136649970393e-9,
+        -0.04637861251831055
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2792,
+        "size": [
+          5.03,
+          4,
+          16.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 504,
+        "size": [
+          5.03,
+          4,
+          16.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 204,
+        "size": [
+          5.03,
+          4,
+          16.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        19,
+        "Window frame",
+        "glass"
+      ],
+      [
+        6,
+        "glass",
+        "glass"
+      ],
+      [
+        10,
+        "glass",
+        "glass"
+      ],
+      [
+        21,
+        "Cantrail",
+        "beam"
+      ],
+      [
+        22,
+        "Cab sunhood",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "28fb0359-0181-4dc1-bc70-50f22ba70e0e",
+    "revision": 4,
+    "name": "Strip Monorail Deck",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 996,
+      "size": [
+        7.22,
+        2.49,
+        20
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1252,
+        "size": [
+          7.22,
+          2.49,
+          20
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          7.22,
+          2.49,
+          20
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 64,
+        "size": [
+          7,
+          2.49,
+          20
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "Copper busbar",
+        "beam"
+      ],
+      [
+        6,
+        "Side rail",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "f9ddbf93-68b5-4318-b2be-e7c291464e46",
+    "revision": 4,
+    "name": "Strip Monorail Pier",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 520,
+      "size": [
+        6.14,
+        35,
+        6.1
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.907348590179936e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 664,
+        "size": [
+          6.14,
+          35,
+          6.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          6.14,
+          35,
+          6.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 50,
+        "size": [
+          6.14,
+          35,
+          6.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Binding",
+        "column"
+      ],
+      [
+        11,
+        "Binding",
+        "column"
+      ],
+      [
+        9,
+        "Binding",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "Wrap",
+        "moulding"
+      ],
+      [
+        6,
+        "Joint",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "be582a39-9d1c-4907-8e98-512fe7ae68ac",
+    "revision": 5,
+    "name": "Strip Monorail Station",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1840,
+      "size": [
+        31.24,
+        47,
+        69.97
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2456,
+        "size": [
+          31.24,
+          47,
+          69.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 622,
+        "size": [
+          31.24,
+          47,
+          69.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 252,
+        "size": [
+          31.24,
+          47,
+          69.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "Glazing",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "34fdbcb1-1949-4ab3-b1ca-e2c25b91eac2",
+    "revision": 4,
+    "name": "Strip Night Market Sign",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2048,
+      "size": [
+        16.54,
+        3.14,
+        0.57
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.07820998877286911,
+        -0.05480559915304184
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2464,
+        "size": [
+          16.54,
+          3.14,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 708,
+        "size": [
+          16.54,
+          3.14,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 288,
+        "size": [
+          16.54,
+          3.14,
+          0.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        44,
+        "Lightbox",
+        "glass"
+      ],
+      [
+        46,
+        "Lightbox",
+        "glass"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        12,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "a4b3f39b-bcf0-4c29-a34c-213410ef67ba",
+    "revision": 5,
+    "name": "Strip Parking Stack",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2668,
+      "size": [
+        14.13,
+        19.05,
+        7.24
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.0625,
+        -3.0517577442878974e-7,
+        -0.0625
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2836,
+        "size": [
+          14.13,
+          19.05,
+          7.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 472,
+        "size": [
+          14.13,
+          19.05,
+          7.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          14.13,
+          18.97,
+          7.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "Posts",
+        "column"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ca163d07-b448-4835-b7e6-7a6ed8922d5a",
+    "revision": 5,
+    "name": "Strip Pyramid Hotel",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1164,
+      "size": [
+        31.71,
+        74.16,
+        33.31
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.3125,
+        -0.4559898376464844
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1316,
+        "size": [
+          31.71,
+          74.16,
+          33.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 170,
+        "size": [
+          31.12,
+          73,
+          32.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 68,
+        "size": [
+          31.12,
+          73,
+          32.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "2d43cb04-de33-4d17-b06f-ff766c26630a",
+    "revision": 4,
+    "name": "Strip Rose Needle Hotel",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1576,
+      "size": [
+        26.4,
+        86,
+        32.65
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.12249946594238281
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1904,
+        "size": [
+          26.4,
+          86,
+          32.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 634,
+        "size": [
+          26.4,
+          86,
+          32.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 258,
+        "size": [
+          26.4,
+          86,
+          32.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "25faf544-f2a3-4998-8f8a-b6b534aecaad",
+    "revision": 4,
+    "name": "Strip Show Guest",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1556,
+      "size": [
+        1.12,
+        2.17,
+        0.66
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4901161415892261e-9,
+        0.0014390796422958374
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1724,
+        "size": [
+          1.12,
+          2.17,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          1.1,
+          2.17,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          1.1,
+          2.17,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        30,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        31,
+        "Hood",
+        "cushion"
+      ],
+      [
+        20,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        24,
+        "Jacket front",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "a6545a80-c1d0-4205-aeb8-09d787fa1485",
+    "revision": 4,
+    "name": "Strip Sunset Cinema",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1272,
+      "size": [
+        26,
+        17.5,
+        3.87
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.0967254659988157e-8,
+        0.804889976978302
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1512,
+        "size": [
+          26,
+          17.5,
+          3.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 406,
+        "size": [
+          26,
+          17.5,
+          3.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 174,
+        "size": [
+          26,
+          17.5,
+          3.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        27,
+        "Binding",
+        "beam"
+      ],
+      [
+        30,
+        "Binding",
+        "beam"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "1582e377-0810-4b41-b278-9c161b66639c",
+    "revision": 4,
+    "name": "Strip Sunset Sphere",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2244,
+      "size": [
+        97.55,
+        98,
+        100.34
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.35774993896484375
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2436,
+        "size": [
+          97.55,
+          98,
+          100.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1168,
+        "size": [
+          97.55,
+          98,
+          100.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 525,
+        "size": [
+          97.55,
+          98,
+          100.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        23,
+        "round",
+        "round"
+      ],
+      [
+        22,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "95674b9c-9648-4703-a33d-58964c03f7a5",
+    "revision": 5,
+    "name": "Strip Taxi Beacon",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2340,
+      "size": [
+        6,
+        4.06,
+        1.01
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.027000010013580322,
+        0.140749990940094
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2484,
+        "size": [
+          6,
+          4.06,
+          1.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          6,
+          4.06,
+          1.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          6,
+          4.06,
+          1.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        20,
+        "Beacon hood",
+        "cushion"
+      ],
+      [
+        21,
+        "Footing",
+        "beam"
+      ],
+      [
+        25,
+        "Blade",
+        "column"
+      ],
+      [
+        23,
+        "Marquee",
+        "column"
+      ],
+      [
+        22,
+        "Gold piping",
+        "beam"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "113febfc-11fc-4e0b-8ee7-b3fba3112464",
+    "revision": 5,
+    "name": "Strip Triple Seven",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1852,
+      "size": [
+        1.23,
+        1.76,
+        0.85
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.05608609318733215,
+        -2.2888183792701966e-8,
+        -0.08124998211860657
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2084,
+        "size": [
+          1.23,
+          1.76,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 720,
+        "size": [
+          1.23,
+          1.76,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 292,
+        "size": [
+          1.23,
+          1.76,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        24,
+        "Binding",
+        "beam"
+      ],
+      [
+        25,
+        "Binding",
+        "beam"
+      ],
+      [
+        20,
+        "post",
+        "post"
+      ],
+      [
+        5,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        11,
+        "column",
+        "column"
+      ],
+      [
+        21,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "4593df01-c969-42e7-9287-f9172d22b9a8",
+    "revision": 4,
+    "name": "Strip Valet Canopy",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2688,
+      "size": [
+        14.13,
+        7.96,
+        12.6
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.06500005722045898,
+        0.010000011883676052,
+        -0.29949402809143066
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3144,
+        "size": [
+          14.13,
+          7.96,
+          12.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          14.13,
+          7.96,
+          12.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          14.13,
+          7.96,
+          12.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "Apron",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Binding",
+        "body"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "536d0a9f-3372-49e7-b5af-dc4ebbc88c4f",
+    "revision": 4,
+    "name": "Strip Valet Coupe",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1448,
+      "size": [
+        4.66,
+        1.86,
+        2.51
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.002749919891357422,
+        3.946089464079705e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1856,
+        "size": [
+          4.66,
+          1.84,
+          2.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          4.66,
+          1.86,
+          2.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 334,
+        "size": [
+          4.66,
+          1.86,
+          2.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.02,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "Rear spoiler",
+        "moulding"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ],
+      [
+        10,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "f339c640-e7c0-48c5-8b34-aae6de01bbf3",
+    "revision": 4,
+    "name": "Strip Valet Fascia",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2772,
+      "size": [
+        12,
+        2.34,
+        0.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1699999570846558,
+        -0.02013249695301056
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2884,
+        "size": [
+          12,
+          2.34,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 476,
+        "size": [
+          12,
+          2.34,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 392,
+        "size": [
+          12,
+          2.34,
+          0.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        23,
+        "Binding",
+        "beam"
+      ],
+      [
+        24,
+        "Binding",
+        "beam"
+      ],
+      [
+        19,
+        "beam",
+        "beam"
+      ],
+      [
+        22,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "e6859be5-7272-49c1-92b8-96372616faa5",
+    "revision": 4,
+    "name": "Strip Violet Rotunda",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1788,
+      "size": [
+        26.4,
+        46.93,
+        35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.13499999046325684,
+        -1.2999992370605469
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2512,
+        "size": [
+          26.4,
+          46.93,
+          35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 676,
+        "size": [
+          26.4,
+          46.79,
+          35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 274,
+        "size": [
+          26.4,
+          46.79,
+          32.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Collar",
+        "round"
+      ],
+      [
+        17,
+        "Collar",
+        "round"
+      ],
+      [
+        12,
+        "Banded rim",
+        "round"
+      ],
+      [
+        11,
+        "Banded rim",
+        "round"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "d59a7a40-acb4-4e29-92dc-268625514857",
+    "revision": 6,
+    "name": "Vegas Chip Stack",
+    "course": "vegas",
+    "courses": [
+      "vegas"
+    ],
+    "rig": false,
+    "next": 7,
+    "before": {
+      "triangles": 2284,
+      "size": [
+        1.04,
+        1.19,
+        1.04
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.01199997216463089,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3348,
+        "size": [
+          1.04,
+          1.19,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 958,
+        "size": [
+          1.04,
+          1.19,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 256,
+        "size": [
+          1.04,
+          1.18,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Gilt edge",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        8,
+        "round",
+        "round"
+      ],
+      [
+        9,
+        "round",
+        "round"
+      ],
+      [
+        14,
+        "Heart",
+        "round"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  }
+]

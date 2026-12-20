@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-specials",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 27,
+      "world": 0,
+      "props": 27,
+      "triangles": 39476,
+      "materials": 27,
+      "instances": 27,
+      "textures": 0,
+      "gpuMB": 3.6
+    },
+    "measured": {
+      "drawCalls": 27,
+      "triangles": 39476,
+      "materials": 27,
+      "instances": 27,
+      "textures": 0,
+      "gpuMB": 4.1
+    },
+    "budget": [
+      "27/400",
+      "39476/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Express Rail Coach@6",
+        1,
+        3840,
+        1
+      ],
+      [
+        "prop",
+        "Circuit Marshal@5",
+        1,
+        2684,
+        1
+      ],
+      [
+        "prop",
+        "Grandstand Fan@5",
+        1,
+        2608,
+        1
+      ],
+      [
+        "prop",
+        "Circuit Finish Gantry@4",
+        1,
+        2200,
+        1
+      ],
+      [
+        "prop",
+        "Arcade Mystery Cube@5",
+        1,
+        2052,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 22,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-specials",
+    "world": "apex-props-specials",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-b6025ce6-49b3-4132-ba99-007dd81d0d7c",
+          "model-0fa1fb76-10a2-4114-b486-92db0380fb68",
+          "model-58f4e48b-c6a4-486d-943b-7b312086e8fc",
+          "model-7e4917b8-8c67-40ca-8149-8859308fe799",
+          "model-e1a955ab-77f5-451f-a1a0-260e3dad5277",
+          "model-9cb4cf8c-7cb5-4222-a175-99bb6fe3f95d",
+          "+21"
+        ]
+      }
+    },
+    "assets": [
+      "b6025ce6-49b3-4132-ba99-007dd81d0d7c: 4 → 5",
+      "0fa1fb76-10a2-4114-b486-92db0380fb68: 3 → 4",
+      "58f4e48b-c6a4-486d-943b-7b312086e8fc: 4 → 5",
+      "7e4917b8-8c67-40ca-8149-8859308fe799: 4 → 5",
+      "e1a955ab-77f5-451f-a1a0-260e3dad5277: 4 → 5",
+      "9cb4cf8c-7cb5-4222-a175-99bb6fe3f95d: 4 → 5",
+      "+21"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-specials",
+    "world": "apex-props-specials",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

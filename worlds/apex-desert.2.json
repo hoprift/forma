@@ -1,0 +1,69 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-desert",
+ "name": "Apex Rush / desert",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": true
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": true,
+   "density": 0.006
+  },
+  "style": {
+   "preset": "golden",
+   "sunColor": "#ffd29e",
+   "shadowColor": "#d2d3ff",
+   "haze": 1.02,
+   "wind": 0.49,
+   "saturation": 1.03,
+   "contrast": 1.08
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

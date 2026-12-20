@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-savanna",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 32,
+      "world": 0,
+      "props": 32,
+      "triangles": 85212,
+      "materials": 32,
+      "instances": 32,
+      "textures": 0,
+      "gpuMB": 7.8
+    },
+    "measured": {
+      "drawCalls": 32,
+      "triangles": 85212,
+      "materials": 32,
+      "instances": 32,
+      "textures": 0,
+      "gpuMB": 8.8
+    },
+    "budget": [
+      "32/400",
+      "85212/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Acacia Giraffe@5",
+        1,
+        4940,
+        1
+      ],
+      [
+        "prop",
+        "Savanna Bull Elephant@5",
+        1,
+        4220,
+        1
+      ],
+      [
+        "prop",
+        "Savanna Zebra@5",
+        1,
+        4040,
+        1
+      ],
+      [
+        "prop",
+        "Kalahari Springbok@5",
+        1,
+        3996,
+        1
+      ],
+      [
+        "prop",
+        "Safari Aloe@5",
+        1,
+        3846,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 27,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-savanna",
+    "world": "apex-props-savanna",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-b7354965-6577-4043-ba55-795249663383",
+          "model-95791539-8cc9-4024-9dc7-b8ebc71f4597",
+          "model-db4f7186-06eb-441e-81c7-790e8c1b10fe",
+          "model-1efa54fe-65f7-497e-9a99-94f826ce2cab",
+          "model-cb633059-0f78-4408-b62d-bb994b4c2609",
+          "model-0294359e-3f0b-46e3-a37f-5a16d2d63376",
+          "+26"
+        ]
+      }
+    },
+    "assets": [
+      "b7354965-6577-4043-ba55-795249663383: 4 → 5",
+      "95791539-8cc9-4024-9dc7-b8ebc71f4597: 3 → 4",
+      "db4f7186-06eb-441e-81c7-790e8c1b10fe: 4 → 5",
+      "1efa54fe-65f7-497e-9a99-94f826ce2cab: 4 → 5",
+      "cb633059-0f78-4408-b62d-bb994b4c2609: 4 → 5",
+      "0294359e-3f0b-46e3-a37f-5a16d2d63376: 4 → 5",
+      "+26"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-savanna",
+    "world": "apex-props-savanna",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

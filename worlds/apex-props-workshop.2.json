@@ -1,0 +1,326 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-workshop",
+ "name": "Apex Rush / workshop / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-b15f0ac9-fc19-4a6d-a013-7c67860e4f73",
+   "ref": {
+    "asset": "b15f0ac9-fc19-4a6d-a013-7c67860e4f73",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Box Sign",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-92de34ad-1148-4ed0-aee5-49710ddb1531",
+   "ref": {
+    "asset": "92de34ad-1148-4ed0-aee5-49710ddb1531",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Pit Drawer Chest",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-64f913ee-0e89-4a78-9474-e865526aa148",
+   "ref": {
+    "asset": "64f913ee-0e89-4a78-9474-e865526aa148",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Epoxy Floor Section",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-995645d8-e86b-45a3-ba45-3b819d42c222",
+   "ref": {
+    "asset": "995645d8-e86b-45a3-ba45-3b819d42c222",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Inspection Light",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-67a2b5c7-a8a2-48cb-bcf8-fde6252503ed",
+   "ref": {
+    "asset": "67a2b5c7-a8a2-48cb-bcf8-fde6252503ed",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Light Truss",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.5555555555555556,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8b99541f-5fc1-4ad1-8307-e14bc32d6f15",
+   "ref": {
+    "asset": "8b99541f-5fc1-4ad1-8307-e14bc32d6f15",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Overhead LED Batten",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bd63b687-7621-43e4-a669-ff928ec934a0",
+   "ref": {
+    "asset": "bd63b687-7621-43e4-a669-ff928ec934a0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Pit Roller Door",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-461a1f02-418a-47fc-9d0b-f033b6ae8dd4",
+   "ref": {
+    "asset": "461a1f02-418a-47fc-9d0b-f033b6ae8dd4",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Service Bay",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7a2ca98b-12bf-483c-83ae-6c359c7e3972",
+   "ref": {
+    "asset": "7a2ca98b-12bf-483c-83ae-6c359c7e3972",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Sidewall Bay",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4de6e8e7-ffec-432e-9aa3-a6083a3c1d85",
+   "ref": {
+    "asset": "4de6e8e7-ffec-432e-9aa3-a6083a3c1d85",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Pit Single Slick",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2e9c2d8d-45b4-4180-a382-dfb7d2524fc2",
+   "ref": {
+    "asset": "2e9c2d8d-45b4-4180-a382-dfb7d2524fc2",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Slick Stack",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cf55c685-50ca-48f8-a2b1-dd7dd7f9bf73",
+   "ref": {
+    "asset": "cf55c685-50ca-48f8-a2b1-dd7dd7f9bf73",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Strip Light Post",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a90209ec-3776-4b26-ae16-a37c25184cf5",
+   "ref": {
+    "asset": "a90209ec-3776-4b26-ae16-a37c25184cf5",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Tool Board",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ccabb8f1-d482-49eb-8006-aec045147474",
+   "ref": {
+    "asset": "ccabb8f1-d482-49eb-8006-aec045147474",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Pit Window Bank",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

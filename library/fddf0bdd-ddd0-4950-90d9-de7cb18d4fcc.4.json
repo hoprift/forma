@@ -1,0 +1,444 @@
+{
+  "id": "fddf0bdd-ddd0-4950-90d9-de7cb18d4fcc",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.93,
+    "bakedLight": 0.73,
+    "lodError": 0.012,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          16,
+          0
+        ],
+        "size": [
+          10,
+          19,
+          10
+        ],
+        "color": 0,
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          6.48,
+          0
+        ],
+        "size": [
+          10.38,
+          0.54,
+          10.38
+        ],
+        "color": "#554544",
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          4,
+          0
+        ],
+        "size": [
+          2.36,
+          1.21,
+          2.36
+        ],
+        "color": "#554544",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.57,
+          0
+        ],
+        "size": [
+          2.72,
+          0.44,
+          2.72
+        ],
+        "color": 2,
+        "finish": "rim"
+      },
+      {
+        "type": "cone",
+        "at": [
+          0,
+          26.8,
+          0
+        ],
+        "size": [
+          10.7,
+          3.3,
+          10.7
+        ],
+        "color": 2
+      },
+      {
+        "type": "cone",
+        "pitch": 3.14159,
+        "at": [
+          0,
+          5.047,
+          0
+        ],
+        "size": [
+          9.84,
+          4.27,
+          9.84
+        ],
+        "color": "#7b989a"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          7,
+          0
+        ],
+        "size": [
+          10.29,
+          1,
+          10.29
+        ],
+        "color": 1,
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          11,
+          0
+        ],
+        "size": [
+          10.29,
+          1,
+          10.29
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          21,
+          0
+        ],
+        "size": [
+          10.29,
+          1,
+          10.29
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          25,
+          0
+        ],
+        "size": [
+          10.29,
+          1,
+          10.29
+        ],
+        "color": 1,
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          3.6,
+          3.94
+        ],
+        "size": [
+          0.894,
+          7.2,
+          0.897
+        ],
+        "color": "#554544"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          0.43,
+          3.94
+        ],
+        "size": [
+          1.68,
+          0.86,
+          1.68
+        ],
+        "color": "#7b989a"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          28.39,
+          0
+        ],
+        "size": [
+          1.08,
+          0.643,
+          1.08
+        ],
+        "color": "#243049",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          9.597,
+          0
+        ],
+        "size": [
+          10.42,
+          1.5770000000000002,
+          10.42
+        ],
+        "color": "#56302a",
+        "name": "Joint",
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          9.597,
+          0
+        ],
+        "size": [
+          10.53,
+          0.6465700000000001,
+          10.53
+        ],
+        "color": "#f59e43",
+        "name": "Gilt seam",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          22.403,
+          0
+        ],
+        "size": [
+          10.42,
+          1.5770000000000002,
+          10.42
+        ],
+        "color": "#56302a",
+        "name": "Joint",
+        "finish": "collar"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          22.403,
+          0
+        ],
+        "size": [
+          10.53,
+          0.6465700000000001,
+          10.53
+        ],
+        "color": "#f59e43",
+        "name": "Gilt seam",
+        "finish": "rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Mesa Ore Silo",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#fff2d6",
+      "#2f8f85",
+      "#b54320"
+    ],
+    "distanceModel": {
+      "sunlight": 0.93,
+      "lodError": 0.009,
+      "parts": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            16,
+            0
+          ],
+          "size": [
+            10,
+            19,
+            10
+          ],
+          "color": 0
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            6.48,
+            0
+          ],
+          "size": [
+            10.38,
+            0.54,
+            10.38
+          ],
+          "color": "#554544"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            3.57,
+            0
+          ],
+          "size": [
+            2.72,
+            0.44,
+            2.72
+          ],
+          "color": 2
+        },
+        {
+          "type": "cone",
+          "at": [
+            0,
+            26.8,
+            0
+          ],
+          "size": [
+            10.7,
+            3.3,
+            10.7
+          ],
+          "color": 2
+        },
+        {
+          "type": "cone",
+          "pitch": 3.14159,
+          "at": [
+            0,
+            5.047,
+            0
+          ],
+          "size": [
+            9.84,
+            4.27,
+            9.84
+          ],
+          "color": "#7b989a"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            7,
+            0
+          ],
+          "size": [
+            10.29,
+            1,
+            10.29
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            11,
+            0
+          ],
+          "size": [
+            10.29,
+            1,
+            10.29
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            21,
+            0
+          ],
+          "size": [
+            10.29,
+            1,
+            10.29
+          ],
+          "color": 1
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            25,
+            0
+          ],
+          "size": [
+            10.29,
+            1,
+            10.29
+          ],
+          "color": 1
+        },
+        {
+          "type": "box",
+          "repeat": 4,
+          "radial": true,
+          "at": [
+            0,
+            3.6,
+            3.94
+          ],
+          "size": [
+            0.894,
+            7.2,
+            0.897
+          ],
+          "color": "#554544"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Mesa Ore Silo",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#fff2d6",
+        "#2f8f85",
+        "#b54320"
+      ]
+    }
+  }
+}

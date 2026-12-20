@@ -1,0 +1,2833 @@
+[
+  {
+    "id": "c8d645a3-a1fe-415f-888c-7dc5bbc67446",
+    "revision": 5,
+    "name": "Old Town Tram",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3184,
+      "size": [
+        2.28,
+        3.62,
+        7.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.025258932262659073,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3872,
+        "size": [
+          2.28,
+          3.62,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 820,
+        "size": [
+          2.28,
+          3.62,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 812,
+        "size": [
+          2.28,
+          3.62,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        33,
+        "Window frame",
+        "glass"
+      ],
+      [
+        32,
+        "Cab visor",
+        "glass"
+      ],
+      [
+        35,
+        "Cantrail",
+        "beam"
+      ],
+      [
+        12,
+        "body",
+        "body"
+      ],
+      [
+        28,
+        "Cab grille",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "655f2f6a-0a35-4dde-8505-25c7efbfc177",
+    "revision": 4,
+    "name": "Sakura Bamboo Grove",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2160,
+      "size": [
+        3.75,
+        9.18,
+        1.21
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.04074972867965698,
+        0.04596001282334328,
+        -0.010824978351593018
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2868,
+        "size": [
+          3.75,
+          9.18,
+          1.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 690,
+        "size": [
+          3.73,
+          9.18,
+          1.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 520,
+        "size": [
+          3.73,
+          9.18,
+          1.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "post",
+        "post"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "8c8117aa-6053-4ca8-812e-a7f8129946d9",
+    "revision": 4,
+    "name": "Sakura Blossom Tree",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4654,
+      "size": [
+        10.58,
+        8.14,
+        10.23
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.059256553649902344,
+        0.13624677062034607,
+        -0.2103278636932373
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4654,
+        "size": [
+          10.58,
+          8.14,
+          10.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 352,
+        "size": [
+          9.93,
+          8.08,
+          9.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 196,
+        "size": [
+          9.93,
+          8.08,
+          9.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        "Trunk",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Root",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Branch",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Twig",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Blossom",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Branch",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Twig",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Blossom",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Branch",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Twig",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Blossom",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Branch",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Twig",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Blossom",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Branch",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Twig",
+        "Silhouette",
+        "facets"
+      ],
+      [
+        "Blossom",
+        "Silhouette",
+        "facets"
+      ]
+    ]
+  },
+  {
+    "id": "77c68f8b-43ba-4cd2-8ab7-8fc09509205e",
+    "revision": 4,
+    "name": "Sakura Breakaway Shoji",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1056,
+      "size": [
+        3.46,
+        2.53,
+        0.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.8610228852699038e-8,
+        -0.0005000010132789612
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1520,
+        "size": [
+          3.46,
+          2.53,
+          0.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 466,
+        "size": [
+          3.46,
+          2.53,
+          0.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 190,
+        "size": [
+          3.46,
+          2.53,
+          0.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        14,
+        "Inlay",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "d039c801-a5f1-4ac8-bfe0-1ab75c5818a7",
+    "revision": 5,
+    "name": "Sakura Bridge Lantern",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2860,
+      "size": [
+        1.16,
+        4.1,
+        1.16
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.833178358585542e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3052,
+        "size": [
+          1.16,
+          4.1,
+          1.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          1.07,
+          4.07,
+          1.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          1.07,
+          4.07,
+          1.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Lacquered post",
+        "column"
+      ],
+      [
+        7,
+        "Gold lip",
+        "moulding"
+      ],
+      [
+        3,
+        "Pagoda tile",
+        "moulding"
+      ],
+      [
+        11,
+        "Frame",
+        "moulding"
+      ],
+      [
+        4,
+        "Pagoda tile",
+        "moulding"
+      ],
+      [
+        1,
+        "Banded rim",
+        "round"
+      ],
+      [
+        5,
+        "Pagoda tile",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "4e5f3119-bd26-43e0-a3cd-a1ca2f460553",
+    "revision": 4,
+    "name": "Sakura Bullet Cab",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1964,
+      "size": [
+        2.24,
+        2.49,
+        8.72
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.025258932262659073,
+        -0.7898916006088257
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2684,
+        "size": [
+          2.24,
+          2.52,
+          8.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 366,
+        "size": [
+          2.32,
+          2.49,
+          8.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 364,
+        "size": [
+          2.32,
+          2.49,
+          8.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.03,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        25,
+        "Cab visor",
+        "glass"
+      ],
+      [
+        12,
+        "body",
+        "body"
+      ],
+      [
+        21,
+        "Cab grille",
+        "glass"
+      ],
+      [
+        1,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "85706966-fe6d-4a2a-94e9-1cf63a0c2458",
+    "revision": 3,
+    "name": "Sakura Covered Fork Gate",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 696,
+      "size": [
+        12.64,
+        6.7,
+        1.58
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.0678415298461914
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 888,
+        "size": [
+          12.64,
+          6.7,
+          1.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 282,
+        "size": [
+          12.64,
+          6.7,
+          1.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 282,
+        "size": [
+          12.64,
+          6.7,
+          1.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "Front lip",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "Bright inlay",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "dbccd909-5cfc-4f91-bca9-820f014642a4",
+    "revision": 3,
+    "name": "Sakura Festival Lantern Cable",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 3252,
+      "size": [
+        21,
+        1.42,
+        0.85
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.9802322831784522e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4524,
+        "size": [
+          21,
+          1.42,
+          0.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1900,
+        "size": [
+          21,
+          1.42,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1896,
+        "size": [
+          21,
+          1.42,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.04
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "Banded rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "7b75ebfc-5df2-44ed-8366-b30935f5d6cf",
+    "revision": 5,
+    "name": "Sakura Five Tier Pagoda",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2476,
+      "size": [
+        25.75,
+        31.45,
+        23.11
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -9.536743306171047e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2532,
+        "size": [
+          25.75,
+          31.45,
+          23.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1486,
+        "size": [
+          25.94,
+          31.45,
+          23.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1486,
+        "size": [
+          25.94,
+          31.45,
+          23.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        14,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        22,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "c0156e74-d89d-4e92-b3f8-e8062bae55ff",
+    "revision": 5,
+    "name": "Sakura Fruit Crate",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3776,
+      "size": [
+        1.58,
+        1.04,
+        1.13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.76837147544984e-9,
+        -0.011752933263778687
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4032,
+        "size": [
+          1.58,
+          1.04,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 688,
+        "size": [
+          1.49,
+          1.04,
+          1.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 688,
+        "size": [
+          1.49,
+          1.04,
+          1.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        32,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        33,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        16,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "58580500-ed53-49b9-a11d-a42740e282ed",
+    "revision": 5,
+    "name": "Sakura Lantern Row Shop",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2772,
+      "size": [
+        10.28,
+        4.45,
+        7.2
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.172325152040912e-9,
+        -0.04993855953216553
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2916,
+        "size": [
+          10.28,
+          4.45,
+          7.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 348,
+        "size": [
+          10.28,
+          4.45,
+          7.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 164,
+        "size": [
+          10.28,
+          4.45,
+          7.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        29,
+        "Gilt eave",
+        "moulding"
+      ],
+      [
+        28,
+        "Beam",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        31,
+        "Horn",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "6a7b87bf-e2a8-4461-9f1f-d5524d1bb4f8",
+    "revision": 3,
+    "name": "Sakura Lantern Torii",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1804,
+      "size": [
+        28.04,
+        11.3,
+        2.09
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.07943732291460037,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1948,
+        "size": [
+          28.04,
+          11.31,
+          2.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          28.04,
+          11.31,
+          2.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          28.04,
+          11.31,
+          2.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.01,
+      0
+    ],
+    "done": [
+      [
+        22,
+        "Ridge gold",
+        "beam"
+      ],
+      [
+        17,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        20,
+        "column",
+        "column"
+      ],
+      [
+        25,
+        "Crossbar",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "6f5b8aae-fbac-4dc1-ae43-b2a66921ff7b",
+    "revision": 4,
+    "name": "Sakura Lattice Screen",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 660,
+      "size": [
+        3.6,
+        1.38,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.0005000209785066545,
+        -0.056999996304512024
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 900,
+        "size": [
+          3.6,
+          1.38,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 226,
+        "size": [
+          3.6,
+          1.38,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          3.6,
+          1.38,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "134addfb-c7a8-4ab2-b1e4-225367dfe844",
+    "revision": 5,
+    "name": "Sakura Merchant Hall",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2384,
+      "size": [
+        19.37,
+        7.91,
+        16.27
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -9.536743306171047e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2480,
+        "size": [
+          19.37,
+          7.91,
+          16.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 316,
+        "size": [
+          19.37,
+          7.91,
+          16.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          19.37,
+          7.67,
+          16.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        36,
+        "Gilt eave",
+        "moulding"
+      ],
+      [
+        35,
+        "Beam",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        38,
+        "Horn",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "49f93485-52d6-4f04-91d8-89e06267df37",
+    "revision": 5,
+    "name": "Sakura Pagoda Eaves",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1284,
+      "size": [
+        25.68,
+        4.74,
+        22.9
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.5807400345802307,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1468,
+        "size": [
+          25.68,
+          4.74,
+          22.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 476,
+        "size": [
+          25.68,
+          4.74,
+          22.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          25.68,
+          4.74,
+          22.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        23,
+        "Gilt eave",
+        "moulding"
+      ],
+      [
+        22,
+        "Beam",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        25,
+        "Horn",
+        "beam"
+      ],
+      [
+        27,
+        "Horn",
+        "beam"
+      ],
+      [
+        26,
+        "Tip",
+        "beam"
+      ],
+      [
+        28,
+        "Tip",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "82e58ac4-8d96-4b55-b006-d47dbe6984ff",
+    "revision": 4,
+    "name": "Sakura Pavilion Lantern",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1540,
+      "size": [
+        1.51,
+        2.78,
+        1.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.5762786065873797e-9,
+        -0.020999997854232788
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2180,
+        "size": [
+          1.54,
+          2.78,
+          1.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 576,
+        "size": [
+          1.51,
+          2.78,
+          1.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 234,
+        "size": [
+          1.46,
+          2.78,
+          1.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.03,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Rim",
+        "round"
+      ],
+      [
+        16,
+        "Rim",
+        "round"
+      ],
+      [
+        10,
+        "Trim",
+        "round"
+      ],
+      [
+        11,
+        "Trim",
+        "round"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "321a841d-7755-43ad-90c4-9515f0f69536",
+    "revision": 4,
+    "name": "Sakura Pond Koi",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2856,
+      "size": [
+        0.49,
+        0.29,
+        1.06
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.03440050035715103,
+        0.09805512428283691
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3276,
+        "size": [
+          0.49,
+          0.29,
+          1.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 440,
+        "size": [
+          0.52,
+          0.29,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 440,
+        "size": [
+          0.52,
+          0.29,
+          1.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.02
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "e9ac1d7a-4091-4563-9530-880fa77fdf09",
+    "revision": 3,
+    "name": "Sakura Pond Rock",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 372,
+      "size": [
+        1.92,
+        1.25,
+        2.55
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.1461295783519745,
+        -3.5762786065873797e-9,
+        -0.07149702310562134
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 852,
+        "size": [
+          1.92,
+          1.25,
+          2.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 210,
+        "size": [
+          1.92,
+          1.21,
+          2.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 210,
+        "size": [
+          1.92,
+          1.21,
+          2.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        7,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        6,
+        "Outcrop",
+        "lobes"
+      ],
+      [
+        8,
+        "Outcrop",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "2761d976-cacf-4290-8d49-9d5ecd24a3ea",
+    "revision": 4,
+    "name": "Sakura Shrine Window",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 844,
+      "size": [
+        13.38,
+        2.44,
+        0.96
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.015000006183981895,
+        -0.034999996423721313
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1212,
+        "size": [
+          13.38,
+          2.44,
+          0.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 378,
+        "size": [
+          13.38,
+          2.44,
+          0.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 154,
+        "size": [
+          13.38,
+          2.44,
+          0.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "Crown",
+        "beam"
+      ],
+      [
+        12,
+        "Frame",
+        "column"
+      ],
+      [
+        13,
+        "Inset",
+        "beam"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "4756cfd1-94c2-4a3c-aea2-493bb9047c24",
+    "revision": 4,
+    "name": "Sakura Sky Lantern",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1950,
+      "size": [
+        1.48,
+        2.1,
+        1.52
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.010000000707805157,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2822,
+        "size": [
+          1.49,
+          2.1,
+          1.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 759,
+        "size": [
+          1.44,
+          2.1,
+          1.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 564,
+        "size": [
+          1.44,
+          2.1,
+          1.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Collar",
+        "round"
+      ],
+      [
+        17,
+        "Collar",
+        "round"
+      ],
+      [
+        16,
+        "Collar",
+        "round"
+      ],
+      [
+        13,
+        "Banded rim",
+        "round"
+      ],
+      [
+        12,
+        "Banded rim",
+        "round"
+      ],
+      [
+        8,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "e80bd9aa-4231-42fd-bead-caad734fe810",
+    "revision": 4,
+    "name": "Sakura Spring Basin",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4924,
+      "size": [
+        13.73,
+        2.21,
+        15.2
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.8119811429073707e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4972,
+        "size": [
+          13.73,
+          2.21,
+          15.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 704,
+        "size": [
+          13.73,
+          2.21,
+          15.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 704,
+        "size": [
+          13.73,
+          2.21,
+          15.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "7db257fc-bf03-4bcb-b541-d5e5449fbc76",
+    "revision": 3,
+    "name": "Sakura Street Beacon",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 528,
+      "size": [
+        1.01,
+        3.47,
+        1.01
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.38418573772492e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 752,
+        "size": [
+          1.01,
+          3.47,
+          1.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          1.01,
+          3.29,
+          1.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          1.01,
+          3.29,
+          1.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Window core",
+        "glass"
+      ],
+      [
+        14,
+        "Gilt eave",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "2502b134-7d17-450f-8026-e15a60a936a0",
+    "revision": 3,
+    "name": "Sakura Tea Bench",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 688,
+      "size": [
+        1.98,
+        0.5,
+        0.67
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.576278717609682e-10,
+        -0.00575004518032074
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 808,
+        "size": [
+          1.98,
+          0.5,
+          0.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 146,
+        "size": [
+          1.98,
+          0.5,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 58,
+        "size": [
+          1.98,
+          0.5,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Seat cushion",
+        "cushion"
+      ],
+      [
+        10,
+        "Tie beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "366c08d1-570a-420c-8886-e5e49bc40749",
+    "revision": 5,
+    "name": "Sakura Tea Pavilion",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2136,
+      "size": [
+        4.81,
+        3.66,
+        5.42
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0014999971026554704,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2240,
+        "size": [
+          4.81,
+          3.66,
+          5.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 368,
+        "size": [
+          4.85,
+          3.66,
+          5.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 356,
+        "size": [
+          4.85,
+          3.66,
+          5.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        42,
+        "Gilt eave",
+        "moulding"
+      ],
+      [
+        41,
+        "Beam",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        44,
+        "Horn",
+        "beam"
+      ],
+      [
+        46,
+        "Horn",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "edbad041-9722-4725-8e55-467af567c630",
+    "revision": 4,
+    "name": "Sakura Vermilion Gate",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3348,
+      "size": [
+        8.58,
+        6.47,
+        2
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.212980269675427e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3972,
+        "size": [
+          8.58,
+          6.47,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 78,
+        "size": [
+          8.58,
+          6.47,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 32,
+        "size": [
+          8.58,
+          6.47,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Border",
+        "beam"
+      ],
+      [
+        17,
+        "Lintel",
+        "beam"
+      ],
+      [
+        19,
+        "Emblem",
+        "panel"
+      ],
+      [
+        14,
+        "Post cap",
+        "moulding"
+      ],
+      [
+        20,
+        "Plaque",
+        "panel"
+      ],
+      [
+        15,
+        "Rim",
+        "round"
+      ],
+      [
+        16,
+        "Rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "c2e344f0-d87d-49ab-8588-ee4005ca7511",
+    "revision": 4,
+    "name": "Sakura Water Lily",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1860,
+      "size": [
+        0.66,
+        0.24,
+        0.69
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.470348397012103e-11,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2092,
+        "size": [
+          0.69,
+          0.24,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 520,
+        "size": [
+          0.66,
+          0.24,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 520,
+        "size": [
+          0.66,
+          0.24,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.03,
+      0,
+      -0.03
+    ],
+    "done": [
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        25,
+        "Collar",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "50dd2b8c-0498-4247-815e-26b4d5e209d0",
+    "revision": 5,
+    "name": "Tram Wire Mast",
+    "course": "sakura",
+    "courses": [
+      "sakura"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1500,
+      "size": [
+        3.14,
+        4.81,
+        0.56
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -1.3065034300088882,
+        -1.9669532669297496e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2260,
+        "size": [
+          3.16,
+          4.81,
+          0.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 278,
+        "size": [
+          3.14,
+          4.81,
+          0.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 228,
+        "size": [
+          3.14,
+          4.81,
+          0.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        14,
+        "Pedestal",
+        "post"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Ferrule",
+        "round"
+      ],
+      [
+        13,
+        "Rubber stop",
+        "round"
+      ],
+      [
+        16,
+        "Mast boot",
+        "post"
+      ],
+      [
+        17,
+        "Ceramic insulation",
+        "round"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  }
+]

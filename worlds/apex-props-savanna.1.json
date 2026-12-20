@@ -1,0 +1,650 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-savanna",
+ "name": "Apex Rush / savanna / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-b7354965-6577-4043-ba55-795249663383",
+   "ref": {
+    "asset": "b7354965-6577-4043-ba55-795249663383",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Acacia Giraffe",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-95791539-8cc9-4024-9dc7-b8ebc71f4597",
+   "ref": {
+    "asset": "95791539-8cc9-4024-9dc7-b8ebc71f4597",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "African Fish Eagle",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-db4f7186-06eb-441e-81c7-790e8c1b10fe",
+   "ref": {
+    "asset": "db4f7186-06eb-441e-81c7-790e8c1b10fe",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Kalahari Springbok",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1efa54fe-65f7-497e-9a99-94f826ce2cab",
+   "ref": {
+    "asset": "1efa54fe-65f7-497e-9a99-94f826ce2cab",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Lagoon Flamingo",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cb633059-0f78-4408-b62d-bb994b4c2609",
+   "ref": {
+    "asset": "cb633059-0f78-4408-b62d-bb994b4c2609",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Lake Jetty Section",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0294359e-3f0b-46e3-a37f-5a16d2d63376",
+   "ref": {
+    "asset": "0294359e-3f0b-46e3-a37f-5a16d2d63376",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Safari Aloe",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8172d614-0b4f-4d23-8294-785abf60b556",
+   "ref": {
+    "asset": "8172d614-0b4f-4d23-8294-785abf60b556",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Safari Cargo Box",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-44340777-16ea-4cf4-8dcc-e1156ef88cca",
+   "ref": {
+    "asset": "44340777-16ea-4cf4-8dcc-e1156ef88cca",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Safari Checkpoint Gate",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4acbcd9b-d255-49a0-94f6-c8d9ef96d410",
+   "ref": {
+    "asset": "4acbcd9b-d255-49a0-94f6-c8d9ef96d410",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Safari Fruit Stall",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6ee47c60-5c9b-4bd4-8c09-b9df766fa2cb",
+   "ref": {
+    "asset": "6ee47c60-5c9b-4bd4-8c09-b9df766fa2cb",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Safari Golden Grass",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f563f98d-b36f-4c7c-a9c9-bba1ee6be553",
+   "ref": {
+    "asset": "f563f98d-b36f-4c7c-a9c9-bba1ee6be553",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Safari Jetty Visitor",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-79a834ee-cc04-4c8e-aa86-385f3d9e62b0",
+   "ref": {
+    "asset": "79a834ee-cc04-4c8e-aa86-385f3d9e62b0",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Safari King Protea",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-246f8d6e-95fa-40b7-a782-e6f102633937",
+   "ref": {
+    "asset": "246f8d6e-95fa-40b7-a782-e6f102633937",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Safari Lake Dinghy",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-38bbd072-de19-42c8-ba6b-49d89cff1869",
+   "ref": {
+    "asset": "38bbd072-de19-42c8-ba6b-49d89cff1869",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Safari River Reeds",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6d60309e-5e04-49c8-a7ee-f211d1bd76e0",
+   "ref": {
+    "asset": "6d60309e-5e04-49c8-a7ee-f211d1bd76e0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Safari Rondavel",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.7874015748031497,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c16597f2-82c2-495f-ad0b-a870c54fe192",
+   "ref": {
+    "asset": "c16597f2-82c2-495f-ad0b-a870c54fe192",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Safari Tunnel Brace",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8c3cedbe-b0c6-4d67-ac17-d3ea24492acf",
+   "ref": {
+    "asset": "8c3cedbe-b0c6-4d67-ac17-d3ea24492acf",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Savanna Acacia",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3774f0bf-8ec0-4ff2-93dd-1eb7936ce1e6",
+   "ref": {
+    "asset": "3774f0bf-8ec0-4ff2-93dd-1eb7936ce1e6",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Savanna Acacia Overlook",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6134969325153374,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f44853ec-17a4-46f2-a52b-0e535cccce83",
+   "ref": {
+    "asset": "f44853ec-17a4-46f2-a52b-0e535cccce83",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Bull Elephant",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2178e938-9a50-49f9-9858-5a0cdb190487",
+   "ref": {
+    "asset": "2178e938-9a50-49f9-9858-5a0cdb190487",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Lake Islet",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.29205607476635514,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4cd9a63f-4035-4cc6-b7f1-6d3865f8e02c",
+   "ref": {
+    "asset": "4cd9a63f-4035-4cc6-b7f1-6d3865f8e02c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Lion",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8c5c494d-12db-4d8e-82c2-f1726e84767a",
+   "ref": {
+    "asset": "8c5c494d-12db-4d8e-82c2-f1726e84767a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Lodge",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.6720430107526881,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2e4f969b-e3a4-4d80-b1c0-68c34df17181",
+   "ref": {
+    "asset": "2e4f969b-e3a4-4d80-b1c0-68c34df17181",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Savanna Lookout",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.8936550491510278,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-03cd64ec-548e-4368-ab49-b191581ebbd2",
+   "ref": {
+    "asset": "03cd64ec-548e-4368-ab49-b191581ebbd2",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Ochre Scrub",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-054ffc40-4dd8-4b1f-9a54-9217a76c05e6",
+   "ref": {
+    "asset": "054ffc40-4dd8-4b1f-9a54-9217a76c05e6",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Reed Canopy",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4bdabc33-4a0c-480e-b5c9-12472b4c251b",
+   "ref": {
+    "asset": "4bdabc33-4a0c-480e-b5c9-12472b4c251b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Shallow Ford",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.7299270072992701,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-124c0c1f-095b-4ba7-ac34-5daaa7c30b30",
+   "ref": {
+    "asset": "124c0c1f-095b-4ba7-ac34-5daaa7c30b30",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Spear Grass",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-53454624-7260-4107-b82b-1d25d3763bfd",
+   "ref": {
+    "asset": "53454624-7260-4107-b82b-1d25d3763bfd",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Split Reed Fence",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0f357c63-d4e7-4c85-aaa6-48b5e9809a93",
+   "ref": {
+    "asset": "0f357c63-d4e7-4c85-aaa6-48b5e9809a93",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Trail Reflector",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-686068fc-1f5a-489b-95e6-3e052765f75d",
+   "ref": {
+    "asset": "686068fc-1f5a-489b-95e6-3e052765f75d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Savanna Zebra",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-7599528d-ee5c-49d4-a5e9-75aae4183e93",
+   "ref": {
+    "asset": "7599528d-ee5c-49d4-a5e9-75aae4183e93",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Table Mountain Ridge",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.5602240896358543,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d87c3915-c863-4069-be20-0c09ee09c85c",
+   "ref": {
+    "asset": "d87c3915-c863-4069-be20-0c09ee09c85c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Waterhole Hippo",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-jungle",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 26,
+      "world": 0,
+      "props": 26,
+      "triangles": 66016,
+      "materials": 26,
+      "instances": 26,
+      "textures": 0,
+      "gpuMB": 6
+    },
+    "measured": {
+      "drawCalls": 26,
+      "triangles": 66016,
+      "materials": 26,
+      "instances": 26,
+      "textures": 0,
+      "gpuMB": 6.8
+    },
+    "budget": [
+      "26/400",
+      "66016/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Jungle Elephant@5",
+        1,
+        4712,
+        1
+      ],
+      [
+        "prop",
+        "Canal Lime Cargo@6",
+        1,
+        4340,
+        1
+      ],
+      [
+        "prop",
+        "River Banyan@4",
+        1,
+        4064,
+        1
+      ],
+      [
+        "prop",
+        "Jungle Fruit Crate@6",
+        1,
+        4032,
+        1
+      ],
+      [
+        "prop",
+        "Banyan Living Arch@5",
+        1,
+        4008,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 21,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-jungle",
+    "world": "apex-props-jungle",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-869e43a3-51b2-4112-a1cd-98adf9e33caa",
+          "model-b52ffd09-b3cc-487e-b479-a99ca46bdf6e",
+          "model-fcd4b744-a100-4a0f-a943-967617a7e8f4",
+          "model-c656d40a-f25f-44fd-9a09-596721d6339c",
+          "model-9f9a3600-7f15-46b5-bda8-87ef7b33cc64",
+          "model-a0217195-7d9e-4aba-92ad-fa5a9ed2ffdc",
+          "+20"
+        ]
+      }
+    },
+    "assets": [
+      "869e43a3-51b2-4112-a1cd-98adf9e33caa: 4 → 5",
+      "b52ffd09-b3cc-487e-b479-a99ca46bdf6e: 4 → 5",
+      "fcd4b744-a100-4a0f-a943-967617a7e8f4: 4 → 5",
+      "c656d40a-f25f-44fd-9a09-596721d6339c: 4 → 5",
+      "9f9a3600-7f15-46b5-bda8-87ef7b33cc64: 4 → 5",
+      "a0217195-7d9e-4aba-92ad-fa5a9ed2ffdc: 4 → 5",
+      "+20"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-jungle",
+    "world": "apex-props-jungle",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

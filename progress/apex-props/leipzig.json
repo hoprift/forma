@@ -1,0 +1,11409 @@
+[
+  {
+    "id": "48ee07f9-fb0c-4998-850c-50b46d3aab5e",
+    "revision": 4,
+    "name": "Arena Mown Pitch",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1060,
+      "size": [
+        68.04,
+        0.54,
+        104
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.76837147544984e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1396,
+        "size": [
+          68.04,
+          0.54,
+          104
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 520,
+        "size": [
+          68.04,
+          0.54,
+          104
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          68.04,
+          0.54,
+          104
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "fddff781-d934-4bf2-88c8-0f53cd59fcc2",
+    "revision": 4,
+    "name": "Arena Player Tunnel",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1004,
+      "size": [
+        5.54,
+        3.73,
+        4.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.0030000486876815557,
+        -0.1668350100517273
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1076,
+        "size": [
+          5.54,
+          3.73,
+          4.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          5.54,
+          3.73,
+          4.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          5.54,
+          3.73,
+          4.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        15,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        16,
+        "Carved trim",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "783bdb13-069d-4e69-99e6-9a5782972290",
+    "revision": 4,
+    "name": "Arena Twin Floodlight Pylon",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2192,
+      "size": [
+        12,
+        54.12,
+        2.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.2915345943583816e-8,
+        -0.025000035762786865
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2400,
+        "size": [
+          12,
+          54.12,
+          2.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 748,
+        "size": [
+          12,
+          53.5,
+          2.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 616,
+        "size": [
+          12,
+          53.5,
+          2.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        23,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        15,
+        "Joint",
+        "column"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        27,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        30,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        28,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        31,
+        "Carved trim",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "bef3c4dd-4817-4c5f-9b1f-ab66f7a50105",
+    "revision": 4,
+    "name": "Augustusplatz Bike Shelter",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1616,
+      "size": [
+        4.13,
+        2.51,
+        2.53
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.010619963519275188,
+        -0.08555400371551514
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1928,
+        "size": [
+          4.13,
+          2.51,
+          2.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          4.12,
+          2.5,
+          2.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          4.12,
+          2.5,
+          2.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        22,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        13,
+        "Joint",
+        "column"
+      ],
+      [
+        23,
+        "Carved trim",
+        "column"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "fa3e20a8-a72d-4d68-9d4a-a57899aeee74",
+    "revision": 5,
+    "name": "Augustusplatz City Bike",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2016,
+      "size": [
+        1.78,
+        1.1,
+        0.59
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1742494621103106e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2896,
+        "size": [
+          1.78,
+          1.1,
+          0.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 832,
+        "size": [
+          1.78,
+          1.1,
+          0.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 832,
+        "size": [
+          1.78,
+          1.1,
+          0.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        35,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        34,
+        "Carved trim",
+        "moulding"
+      ],
+      [
+        33,
+        "Carved trim",
+        "body"
+      ],
+      [
+        36,
+        "Cluster",
+        "lobes"
+      ],
+      [
+        31,
+        "Spoke",
+        "column"
+      ],
+      [
+        32,
+        "Spoke",
+        "column"
+      ],
+      [
+        37,
+        "Crown",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "3eb0d48e-9b38-43d7-bad0-f16f2c18bf4c",
+    "revision": 3,
+    "name": "Augustusplatz Granite Seat",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1424,
+      "size": [
+        6.19,
+        1.03,
+        5.11
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4901161415892261e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1552,
+        "size": [
+          6.2,
+          1.03,
+          5.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 440,
+        "size": [
+          6.19,
+          1.03,
+          5.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          6.19,
+          1.01,
+          5.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "1696c47b-0eed-409d-97f3-dfe3c8773a86",
+    "revision": 4,
+    "name": "Augustusplatz Plaza Sign",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 736,
+      "size": [
+        13.29,
+        4.79,
+        0.62
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 896,
+        "size": [
+          13.29,
+          4.79,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 68,
+        "size": [
+          13,
+          4.75,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 60,
+        "size": [
+          13,
+          4.75,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        17,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        18,
+        "Carved trim",
+        "column"
+      ],
+      [
+        12,
+        "Joint",
+        "column"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "Band",
+        "moulding"
+      ],
+      [
+        14,
+        "Band",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "87a297ff-1aab-4e00-aa7e-e93331497309",
+    "revision": 3,
+    "name": "Augustusplatz Rose Bed",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 4964,
+      "size": [
+        2.78,
+        0.93,
+        1.02
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.400709104260045e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4972,
+        "size": [
+          2.78,
+          0.93,
+          1.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2544,
+        "size": [
+          2.78,
+          0.93,
+          1.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2536,
+        "size": [
+          2.78,
+          0.93,
+          1.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "d4e5fb5c-0af2-40a8-a274-1f249b34f728",
+    "revision": 4,
+    "name": "Augustusplatz Visitor",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2628,
+      "size": [
+        1.51,
+        2.28,
+        0.72
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.16365191340446472,
+        1.4901161415892261e-9,
+        -0.03347499668598175
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2796,
+        "size": [
+          1.51,
+          2.28,
+          0.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 442,
+        "size": [
+          1.52,
+          2.28,
+          0.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 436,
+        "size": [
+          1.52,
+          2.28,
+          0.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        33,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        34,
+        "Daypack",
+        "cushion"
+      ],
+      [
+        9,
+        "column",
+        "column"
+      ],
+      [
+        23,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        27,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "e736cdc8-edb3-4ca3-a342-4c5ec07b71e2",
+    "revision": 5,
+    "name": "Bandstand Pipe Organ",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3608,
+      "size": [
+        3.61,
+        2.64,
+        0.78
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.005499992053955793,
+        -0.005250006914138794
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4056,
+        "size": [
+          3.61,
+          2.64,
+          0.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 568,
+        "size": [
+          3.61,
+          2.63,
+          0.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 408,
+        "size": [
+          3.61,
+          2.63,
+          0.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        20,
+        "post",
+        "post"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        38,
+        "post",
+        "post"
+      ],
+      [
+        18,
+        "post",
+        "post"
+      ],
+      [
+        22,
+        "post",
+        "post"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "5199e2a8-a2ad-44bd-8961-3dc3bac86a8b",
+    "revision": 4,
+    "name": "Bandstand Speaker",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2624,
+      "size": [
+        0.76,
+        1.32,
+        0.79
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.004000020679086447,
+        -0.03609892725944519
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3120,
+        "size": [
+          0.76,
+          1.32,
+          0.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 488,
+        "size": [
+          0.76,
+          1.32,
+          0.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 488,
+        "size": [
+          0.76,
+          1.32,
+          0.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        27,
+        "Protection",
+        "moulding"
+      ],
+      [
+        28,
+        "Protection",
+        "moulding"
+      ],
+      [
+        21,
+        "Escutcheon",
+        "round"
+      ],
+      [
+        24,
+        "Escutcheon",
+        "round"
+      ],
+      [
+        22,
+        "Escutcheon",
+        "round"
+      ],
+      [
+        25,
+        "Escutcheon",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "f1f831b0-cceb-47be-8af5-0e25c200eda6",
+    "revision": 4,
+    "name": "Boulevard Bronze Finial",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 584,
+      "size": [
+        3.12,
+        3.38,
+        3.21
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.039471983909606934
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 856,
+        "size": [
+          3.12,
+          3.38,
+          3.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          3,
+          3.38,
+          3.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          3,
+          3.38,
+          3.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        7,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        8,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        9,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        14,
+        "Crown",
+        "round"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "9ec3345c-e25e-410e-b916-7c2c68fe7293",
+    "revision": 4,
+    "name": "Boulevard Cantilever Bench",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 928,
+      "size": [
+        3.4,
+        1.49,
+        1.22
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.0728836485895954e-8,
+        0.08024999499320984
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1088,
+        "size": [
+          3.4,
+          1.49,
+          1.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          3.4,
+          1.49,
+          1.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          3.4,
+          1.49,
+          1.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Plinth",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "Arm",
+        "panel"
+      ],
+      [
+        9,
+        "Armrest",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "20ac558a-1ebb-4afc-8624-9630cb98128d",
+    "revision": 3,
+    "name": "Boulevard Marigold Border",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 3880,
+      "size": [
+        6.4,
+        0.9,
+        1.93
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.7881393032936899e-9,
+        -0.001900017261505127
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4720,
+        "size": [
+          6.4,
+          0.9,
+          1.93
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1976,
+        "size": [
+          6.4,
+          0.89,
+          1.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1104,
+        "size": [
+          6.4,
+          0.89,
+          1.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        38,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        39,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        40,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        41,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        44,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        45,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        46,
+        "Petal cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "954f7ac9-c545-4298-9774-5f41ffd6ece5",
+    "revision": 4,
+    "name": "Clara Bank Sedges",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1204,
+      "size": [
+        2.99,
+        3.73,
+        2.58
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.01823490858078003,
+        0.01544843427836895,
+        0.13858526945114136
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1348,
+        "size": [
+          2.99,
+          3.73,
+          2.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 454,
+        "size": [
+          2.97,
+          3.72,
+          2.58
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          2.94,
+          3.72,
+          2.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Reed stalk",
+        "beam"
+      ],
+      [
+        12,
+        "Reed stalk",
+        "beam"
+      ],
+      [
+        18,
+        "Reed stalk",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "65522fcf-c733-4435-b170-85ad38c0ce9a",
+    "revision": 4,
+    "name": "Clara Boathouse Nameboard",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2176,
+      "size": [
+        23.61,
+        3.65,
+        0.6
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.8250000476837158,
+        -0.14080239832401276
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2320,
+        "size": [
+          23.61,
+          3.65,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 570,
+        "size": [
+          23.61,
+          3.65,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 570,
+        "size": [
+          23.61,
+          3.65,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        45,
+        "Gold frame",
+        "beam"
+      ],
+      [
+        44,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "column",
+        "column"
+      ],
+      [
+        14,
+        "column",
+        "column"
+      ],
+      [
+        17,
+        "column",
+        "column"
+      ],
+      [
+        20,
+        "column",
+        "column"
+      ],
+      [
+        25,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "7172588d-cadf-431f-9097-5445a0633f6f",
+    "revision": 3,
+    "name": "Clara Bridge Finial",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 556,
+      "size": [
+        2.1,
+        5.15,
+        2.52
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.004999957047402859,
+        -0.035000503063201904
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 804,
+        "size": [
+          2.1,
+          5.15,
+          2.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          2.1,
+          5.15,
+          2.45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          2.1,
+          5.15,
+          2.45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        10,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "Lens",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "38ea4ca2-351e-4230-bfd4-59c292c987e0",
+    "revision": 4,
+    "name": "Clara Fair Pennants",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2116,
+      "size": [
+        28.46,
+        12.59,
+        0.86
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3204,
+        "size": [
+          28.46,
+          12.59,
+          0.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 618,
+        "size": [
+          28.46,
+          12.59,
+          0.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 618,
+        "size": [
+          28.46,
+          12.59,
+          0.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        35,
+        "Braces",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        33,
+        "Gilt bead",
+        "round"
+      ],
+      [
+        34,
+        "Flange",
+        "round"
+      ],
+      [
+        30,
+        "Gilt bead",
+        "round"
+      ],
+      [
+        31,
+        "Flange",
+        "round"
+      ],
+      [
+        32,
+        "Socket",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "88b20e9a-8274-4125-8b5d-7ce6b9945209",
+    "revision": 4,
+    "name": "Clara Fair Visitor",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2808,
+      "size": [
+        1.28,
+        2.22,
+        0.83
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.5762786065873797e-9,
+        -0.0675399899482727
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3136,
+        "size": [
+          1.28,
+          2.22,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 524,
+        "size": [
+          1.28,
+          2.22,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 524,
+        "size": [
+          1.28,
+          2.22,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        33,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        34,
+        "Daypack",
+        "cushion"
+      ],
+      [
+        23,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        27,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        35,
+        "Pocket",
+        "panel"
+      ],
+      [
+        37,
+        "Headphone",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "8efddd84-5454-4343-aad2-0cc52d833e36",
+    "revision": 3,
+    "name": "Clara Festival Balloon",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1478,
+      "size": [
+        19.35,
+        28.48,
+        19.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.019999999552965164,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1886,
+        "size": [
+          19.35,
+          28.48,
+          19.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 383,
+        "size": [
+          18.37,
+          28.48,
+          18.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          18.37,
+          28.48,
+          18.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "body",
+        "body"
+      ],
+      [
+        14,
+        "round",
+        "round"
+      ],
+      [
+        15,
+        "round",
+        "round"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "433ef2dd-4d48-4a90-ab06-99c378af1d0a",
+    "revision": 4,
+    "name": "Clara Floating Landing",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1568,
+      "size": [
+        16.26,
+        2.11,
+        2.21
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.12750005722045898,
+        0,
+        -0.08425003290176392
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1968,
+        "size": [
+          16.26,
+          2.11,
+          2.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 396,
+        "size": [
+          16.26,
+          2.11,
+          2.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          16.2,
+          2,
+          2.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        9,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        5,
+        "body",
+        "body"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        11,
+        "Carved trim",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "2e2336ba-370f-48bd-8606-6be038b99bc5",
+    "revision": 4,
+    "name": "Clara Flower Ribbon",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3784,
+      "size": [
+        7.1,
+        1.67,
+        2.02
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.76837147544984e-9,
+        -0.008590996265411377
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4512,
+        "size": [
+          7.1,
+          1.67,
+          2.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1658,
+        "size": [
+          7.1,
+          1.67,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 968,
+        "size": [
+          7.1,
+          1.66,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        33,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        34,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        35,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        36,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        39,
+        "Petal cluster",
+        "lobes"
+      ],
+      [
+        40,
+        "Petal cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "4ce7cb41-9c0b-45e2-9227-af8cc43224b6",
+    "revision": 5,
+    "name": "Clara Gate Lodge",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1424,
+      "size": [
+        8,
+        15.49,
+        8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1536,
+        "size": [
+          8,
+          15.49,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          8,
+          15.49,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          8,
+          15.49,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "fea48e95-1715-4c04-b27c-45fe08b4cf68",
+    "revision": 4,
+    "name": "Clara Gilded Entrance",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1536,
+      "size": [
+        30.1,
+        10.83,
+        1.81
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.02284112758934498,
+        -0.09857773780822754
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2008,
+        "size": [
+          30.1,
+          10.83,
+          1.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 580,
+        "size": [
+          30.1,
+          10.9,
+          1.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 580,
+        "size": [
+          30.1,
+          10.9,
+          1.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        39,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        40,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        41,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        42,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        44,
+        "Crown",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "ce658260-6456-4cfe-9492-f9104bfb57d8",
+    "revision": 4,
+    "name": "Clara Lake Double",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 892,
+      "size": [
+        7,
+        1.08,
+        2.46
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.06999993324279785,
+        -0.05999999865889549,
+        -0.013655006885528564
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1132,
+        "size": [
+          7,
+          1.08,
+          2.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 274,
+        "size": [
+          7,
+          1.08,
+          2.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 216,
+        "size": [
+          7,
+          1.08,
+          2.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        13,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        14,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        15,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "6db95312-2889-499b-9af3-6392d258c35b",
+    "revision": 5,
+    "name": "Clara Lake Sailboat",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1528,
+      "size": [
+        14.4,
+        16.8,
+        4.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4305114426349519e-8,
+        -0.0690000057220459
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2140,
+        "size": [
+          14.4,
+          16.8,
+          4.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 468,
+        "size": [
+          14.4,
+          16.25,
+          4.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 468,
+        "size": [
+          14.4,
+          16.25,
+          4.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "post",
+        "post"
+      ],
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "moulding",
+        "moulding"
+      ],
+      [
+        27,
+        "Brass port",
+        "round"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        17,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "d93cfe0f-4c23-4bd0-a694-ca13c6d4ffc3",
+    "revision": 4,
+    "name": "Clara Lakeside Pier",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2964,
+      "size": [
+        6.32,
+        2.29,
+        28.1
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3292,
+        "size": [
+          6.32,
+          2.29,
+          28.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 994,
+        "size": [
+          6.32,
+          2.29,
+          28.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 636,
+        "size": [
+          6.32,
+          2.29,
+          28.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        6,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "29c4652a-9261-480d-ae09-7615a691e736",
+    "revision": 4,
+    "name": "Clara Music Pavilion",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2584,
+      "size": [
+        23.81,
+        22.5,
+        25.04
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.029999997466802597,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2872,
+        "size": [
+          24,
+          22.5,
+          25.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 650,
+        "size": [
+          23.81,
+          22.5,
+          25.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 278,
+        "size": [
+          23.81,
+          21.68,
+          25.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.19,
+      0,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "7a15735b-5cb2-477d-bfc0-e833bc4119a9",
+    "revision": 3,
+    "name": "Clara Ornamental Tree",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1824,
+      "size": [
+        10.25,
+        11.22,
+        9.22
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.0065097808837890625,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1856,
+        "size": [
+          10.25,
+          11.29,
+          9.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 226,
+        "size": [
+          9.7,
+          10.94,
+          8.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          9.7,
+          10.94,
+          7.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.07,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        11,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        12,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        13,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "072b201f-e963-4f0a-b7e6-82c978658fb1",
+    "revision": 4,
+    "name": "Clara Park Lantern",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 716,
+      "size": [
+        0.77,
+        3.77,
+        0.82
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.19209286886246e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1108,
+        "size": [
+          0.77,
+          3.77,
+          0.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.77,
+          3.77,
+          0.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.77,
+          3.77,
+          0.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "Turned collar",
+        "round"
+      ],
+      [
+        14,
+        "Turned collar",
+        "round"
+      ],
+      [
+        16,
+        "Lattice",
+        "panel"
+      ],
+      [
+        15,
+        "Lantern crossbar",
+        "moulding"
+      ],
+      [
+        17,
+        "Warm panes",
+        "body"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ef39e736-798c-4e9d-9807-cab621826a34",
+    "revision": 5,
+    "name": "Clara Rental Canoe",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1032,
+      "size": [
+        13,
+        0.99,
+        2.11
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -5.9604645663569045e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1240,
+        "size": [
+          13,
+          0.99,
+          2.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 194,
+        "size": [
+          13,
+          0.99,
+          2.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 78,
+        "size": [
+          13,
+          0.95,
+          2.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "Gunwale",
+        "beam"
+      ],
+      [
+        15,
+        "Spine",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "f9495622-e1d5-435c-b47c-5a9b29b904b7",
+    "revision": 3,
+    "name": "Clara Rose Topiary",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 3120,
+      "size": [
+        5.6,
+        4.59,
+        5.37
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.0068024396896362305,
+        0.383400022983551,
+        -0.0633249282836914
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3240,
+        "size": [
+          5.6,
+          4.59,
+          5.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 440,
+        "size": [
+          5.5,
+          4.51,
+          5.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 440,
+        "size": [
+          5.5,
+          4.51,
+          5.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        22,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        23,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        24,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        25,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        26,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        27,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        30,
+        "Petal cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "cd74f9e0-99c2-40b1-9889-48359fb37de3",
+    "revision": 4,
+    "name": "Clara Timber Boathouse",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1888,
+      "size": [
+        38,
+        17.35,
+        25.97
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.035000018775463104,
+        -0.35124969482421875
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2008,
+        "size": [
+          38,
+          17.31,
+          25.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 488,
+        "size": [
+          38,
+          17.4,
+          25.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 198,
+        "size": [
+          38,
+          17.4,
+          25.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.04,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        12,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "body",
+        "body"
+      ],
+      [
+        13,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "83f1499e-157d-494e-af89-0c285161fec5",
+    "revision": 4,
+    "name": "Cycle Hire Terminal",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 748,
+      "size": [
+        0.84,
+        1.66,
+        0.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.0728835597717534e-9,
+        -0.012552499771118164
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1020,
+        "size": [
+          0.84,
+          1.66,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          0.84,
+          1.66,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.84,
+          1.66,
+          0.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Carved trim",
+        "column"
+      ],
+      [
+        13,
+        "Carved trim",
+        "glass"
+      ],
+      [
+        10,
+        "Lens",
+        "glass"
+      ],
+      [
+        9,
+        "Socket",
+        "panel"
+      ],
+      [
+        14,
+        "Carved trim",
+        "body"
+      ],
+      [
+        15,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "b042be44-b75a-4ac5-804e-6e979c346c5a",
+    "revision": 4,
+    "name": "Elster Brick Warehouse",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2768,
+      "size": [
+        36,
+        22.89,
+        31
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.5032501220703125,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3304,
+        "size": [
+          36,
+          22.89,
+          31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 612,
+        "size": [
+          36,
+          22.39,
+          31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          36,
+          22.39,
+          31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        22,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        35,
+        "Front lip",
+        "beam"
+      ],
+      [
+        36,
+        "Bright inlay",
+        "beam"
+      ],
+      [
+        37,
+        "Mount",
+        "beam"
+      ],
+      [
+        2,
+        "glass",
+        "glass"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "1e2d5ec9-5013-4ca1-aaa6-0ac564607c22",
+    "revision": 5,
+    "name": "Elster Canal Banner",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 912,
+      "size": [
+        1.17,
+        3.46,
+        0.43
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.3865901604294777,
+        2.9206275176107965e-9,
+        -0.005887746810913086
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1420,
+        "size": [
+          1.18,
+          3.46,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 182,
+        "size": [
+          1.17,
+          3.46,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 74,
+        "size": [
+          1.11,
+          3.46,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      -0.01
+    ],
+    "done": [
+      [
+        13,
+        "Carved trim",
+        "column"
+      ],
+      [
+        14,
+        "Carved trim",
+        "column"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        15,
+        "Crown",
+        "round"
+      ],
+      [
+        16,
+        "Crown",
+        "round"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "2507e91c-ea01-44aa-966f-cd2ec78b2177",
+    "revision": 4,
+    "name": "Elster Canal Lighter",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1760,
+      "size": [
+        11,
+        2.27,
+        2.82
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -3.0994415922691587e-9,
+        -0.06070500612258911
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2040,
+        "size": [
+          11,
+          2.27,
+          2.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 396,
+        "size": [
+          11,
+          2.27,
+          2.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          11,
+          2.27,
+          2.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        11,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        13,
+        "Carved trim",
+        "column"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "903a388e-93ab-40d3-80b2-c69d81f76c9c",
+    "revision": 4,
+    "name": "Elster Launch Ramp Deck",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1612,
+      "size": [
+        27.51,
+        2.24,
+        11.48
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1920929132713809e-8,
+        -0.0904998779296875
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1972,
+        "size": [
+          27.51,
+          2.24,
+          11.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 472,
+        "size": [
+          27.51,
+          2.24,
+          11.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          27.51,
+          2.16,
+          11.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "Joint",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "716b756d-6fc2-4e6d-9c9a-f1594e050b2e",
+    "revision": 4,
+    "name": "Elster Passenger Launch",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2156,
+      "size": [
+        2.31,
+        2.42,
+        7.06
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.768371808516747e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2836,
+        "size": [
+          2.31,
+          2.42,
+          7.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 628,
+        "size": [
+          2.3,
+          2.42,
+          7.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 628,
+        "size": [
+          2.3,
+          2.42,
+          7.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        21,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        20,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        22,
+        "Crown",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "31be6d96-b8cd-44ba-9ad8-688b250389ca",
+    "revision": 3,
+    "name": "Elster Quay Post",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 720,
+      "size": [
+        0.66,
+        1.29,
+        0.54
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.0132790162487026e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 988,
+        "size": [
+          0.66,
+          1.29,
+          0.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 228,
+        "size": [
+          0.66,
+          1.29,
+          0.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          0.66,
+          1.29,
+          0.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        9,
+        "Edge binding",
+        "body"
+      ],
+      [
+        10,
+        "Edge binding",
+        "body"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "post",
+        "post"
+      ],
+      [
+        11,
+        "Diagonal",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "603f54a1-7bb9-4254-9757-0121d30ed349",
+    "revision": 5,
+    "name": "Elster Racing Four",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1040,
+      "size": [
+        4.03,
+        0.53,
+        7.49
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.000500006543006748,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1360,
+        "size": [
+          4.03,
+          0.53,
+          7.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 426,
+        "size": [
+          4.03,
+          0.53,
+          7.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 426,
+        "size": [
+          4.03,
+          0.53,
+          7.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        26,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        27,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        28,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        29,
+        "Carved trim",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "dabb789b-868a-4483-b038-59ccd59efaf9",
+    "revision": 3,
+    "name": "Elster Red Handrail",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 660,
+      "size": [
+        6.13,
+        1.18,
+        0.41
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.001000000280328095,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1060,
+        "size": [
+          6.13,
+          1.18,
+          0.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          6.13,
+          1.18,
+          0.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 78,
+        "size": [
+          6.13,
+          1.18,
+          0.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        6,
+        "Joint",
+        "body"
+      ],
+      [
+        7,
+        "Band",
+        "moulding"
+      ],
+      [
+        8,
+        "Band",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "b12adc2e-7286-40ee-98b3-2e063500fd43",
+    "revision": 4,
+    "name": "Elster Tram Crossing",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2176,
+      "size": [
+        12.19,
+        2.13,
+        75
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1920929132713809e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2688,
+        "size": [
+          12.19,
+          2.13,
+          75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1140,
+        "size": [
+          12.19,
+          2.13,
+          75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 464,
+        "size": [
+          12.19,
+          2.1,
+          75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "Track bed",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "Safety marking",
+        "beam"
+      ],
+      [
+        9,
+        "Track side",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "bd960564-cb07-4167-843c-27ca19804068",
+    "revision": 3,
+    "name": "Elster Viaduct Bearing",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 412,
+      "size": [
+        5.9,
+        11.39,
+        4.4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.0980834847250662e-7,
+        -0.0011979341506958008
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 644,
+        "size": [
+          5.9,
+          11.39,
+          4.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          5.9,
+          11.39,
+          4.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          5.9,
+          11.39,
+          4.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "Edge binding",
+        "body"
+      ],
+      [
+        10,
+        "Edge binding",
+        "body"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "efc9e8a4-f476-4727-909d-44b4e28b264f",
+    "revision": 4,
+    "name": "Elsterkai Timber Landing",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1816,
+      "size": [
+        9,
+        0.76,
+        6.26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4066696252257316e-8,
+        -0.07725000381469727
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2128,
+        "size": [
+          9,
+          0.76,
+          6.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 206,
+        "size": [
+          9,
+          0.72,
+          6.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          9,
+          0.72,
+          6.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        10,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "Lens",
+        "glass"
+      ],
+      [
+        6,
+        "Socket",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "1a793d46-8446-42bc-abde-9724a9537103",
+    "revision": 4,
+    "name": "Elsterkai Warehouse Crest",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1716,
+      "size": [
+        24,
+        4.17,
+        0.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.0840001106262207,
+        -0.10291639715433121
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1956,
+        "size": [
+          24,
+          4.17,
+          0.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 188,
+        "size": [
+          24,
+          4.17,
+          0.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 188,
+        "size": [
+          24,
+          4.17,
+          0.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        37,
+        "Lightbox",
+        "glass"
+      ],
+      [
+        39,
+        "Lightbox",
+        "glass"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        5,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "3010767c-6b1f-4bf7-a6c1-37a561f63522",
+    "revision": 4,
+    "name": "Gewandhaus Cornice Sign",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1072,
+      "size": [
+        40.08,
+        4.16,
+        1.43
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -3.33786012163273e-8,
+        -0.03145000338554382
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1408,
+        "size": [
+          40.08,
+          4.16,
+          1.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 318,
+        "size": [
+          40.08,
+          4.16,
+          1.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 204,
+        "size": [
+          40.08,
+          4.16,
+          1.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        45,
+        "Edge binding",
+        "beam"
+      ],
+      [
+        46,
+        "Edge binding",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        47,
+        "Crown moulding",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        15,
+        "column",
+        "column"
+      ],
+      [
+        16,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "c4f826a0-4bd6-448b-86f5-a7981dc4427f",
+    "revision": 4,
+    "name": "Leipzig Articulated Tram",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3428,
+      "size": [
+        3.07,
+        5.64,
+        30.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02006610296666622,
+        -0.04550027847290039
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3988,
+        "size": [
+          3.07,
+          5.64,
+          30.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 986,
+        "size": [
+          3.07,
+          5.64,
+          30.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 402,
+        "size": [
+          3,
+          3.49,
+          29.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "body",
+        "body"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "glass",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "9dfc46d7-2dcf-4182-a47b-08dff332201c",
+    "revision": 3,
+    "name": "Leipzig Battle Monument",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2076,
+      "size": [
+        100,
+        91.01,
+        100
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.7683716530855236e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2260,
+        "size": [
+          100,
+          91.01,
+          100
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 692,
+        "size": [
+          100,
+          91.01,
+          100
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 282,
+        "size": [
+          100,
+          91.01,
+          100
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        36,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        37,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        34,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        35,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "3dd2e6dc-8abc-4d37-83c2-9d94164e68cc",
+    "revision": 4,
+    "name": "Leipzig Boulevard Lantern",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 908,
+      "size": [
+        1.35,
+        10.39,
+        1.42
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        6.794929507947245e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1288,
+        "size": [
+          1.35,
+          10.39,
+          1.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 216,
+        "size": [
+          1.35,
+          10.39,
+          1.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 88,
+        "size": [
+          1.35,
+          10.39,
+          1.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Turned collar",
+        "round"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        12,
+        "Turned collar",
+        "round"
+      ],
+      [
+        14,
+        "Lattice",
+        "panel"
+      ],
+      [
+        13,
+        "Lantern crossbar",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "74667234-736a-4b64-83cd-ef73a4a5e67e",
+    "revision": 5,
+    "name": "Leipzig Cafe Pair",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1608,
+      "size": [
+        6.14,
+        5.02,
+        6.08
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        1.1920928955078125e-7,
+        0.01100000087171793,
+        1.1920928955078125e-7
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2056,
+        "size": [
+          6.14,
+          5.02,
+          6.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 416,
+        "size": [
+          6.14,
+          4.92,
+          6.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          6.14,
+          4.79,
+          6.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        22,
+        "Valance",
+        "panel"
+      ],
+      [
+        24,
+        "Valance",
+        "panel"
+      ],
+      [
+        25,
+        "Rim",
+        "round"
+      ],
+      [
+        26,
+        "Bloom",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "db8fa3b8-7101-49b5-b9da-c0c66ee766a9",
+    "revision": 4,
+    "name": "Leipzig Central Train Hall",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4312,
+      "size": [
+        37,
+        32.51,
+        121.41
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        9.536743306171047e-8,
+        -0.2095012664794922
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4808,
+        "size": [
+          37,
+          32.51,
+          121.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 610,
+        "size": [
+          37,
+          32.51,
+          120.99
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          37,
+          32.51,
+          120.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        14,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        34,
+        "Ridge cap",
+        "beam"
+      ],
+      [
+        35,
+        "Portal lintel",
+        "beam"
+      ],
+      [
+        16,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "f369db20-3d36-420c-8f1d-53268c154fab",
+    "revision": 4,
+    "name": "Leipzig City Tower",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1144,
+      "size": [
+        53.09,
+        155.42,
+        56.21
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        4.684499740600586,
+        0.00010918602492893115,
+        2.082000732421875
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1520,
+        "size": [
+          53.09,
+          155.42,
+          56.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 866,
+        "size": [
+          53.09,
+          155.42,
+          56.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 866,
+        "size": [
+          53.09,
+          155.42,
+          56.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "beam",
+        "beam"
+      ],
+      [
+        18,
+        "Shoe",
+        "cushion"
+      ],
+      [
+        19,
+        "Capital",
+        "moulding"
+      ],
+      [
+        16,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "71fcf0b3-641b-4a70-99a1-f5fbbc64c317",
+    "revision": 4,
+    "name": "Leipzig Corner Flag",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 996,
+      "size": [
+        0.7,
+        1.57,
+        0.29
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.2125239148736,
+        1.490116086078075e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1340,
+        "size": [
+          0.71,
+          1.57,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 86,
+        "size": [
+          0.7,
+          1.54,
+          0.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 86,
+        "size": [
+          0.7,
+          1.54,
+          0.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        14,
+        "Diamond",
+        "panel"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        15,
+        "Grip",
+        "post"
+      ],
+      [
+        13,
+        "Halyard",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "b170d32e-99fe-46b1-9bb7-faf84cf5b241",
+    "revision": 4,
+    "name": "Leipzig Double Decker",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2528,
+      "size": [
+        2.53,
+        3.53,
+        8.81
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.023114793002605438,
+        -0.007750034332275391
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2760,
+        "size": [
+          2.53,
+          3.53,
+          8.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 570,
+        "size": [
+          2.44,
+          3.53,
+          8.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          2.44,
+          3.48,
+          8.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        26,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        29,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ],
+      [
+        32,
+        "Carved trim",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "c20590a5-1801-4eac-aade-8b7c11b8c75d",
+    "revision": 4,
+    "name": "Leipzig Double M Pylon",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1176,
+      "size": [
+        26,
+        42,
+        6.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.3841858265427618e-8,
+        -0.12414145469665527
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1408,
+        "size": [
+          26,
+          42,
+          6.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 366,
+        "size": [
+          26,
+          42,
+          6.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 148,
+        "size": [
+          26,
+          42,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "Carved trim",
+        "column"
+      ],
+      [
+        20,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        21,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        15,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "618f739f-56d7-4fb0-aaf8-546586f767ca",
+    "revision": 4,
+    "name": "Leipzig Flower Stall",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3272,
+      "size": [
+        3.85,
+        2.97,
+        2.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.004500009585171938,
+        -0.013216495513916016
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3344,
+        "size": [
+          3.85,
+          2.97,
+          2.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 570,
+        "size": [
+          3.85,
+          2.97,
+          2.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 448,
+        "size": [
+          3.85,
+          2.97,
+          2.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.01
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "45208ce2-7501-4d01-9014-905fb506c4f9",
+    "revision": 4,
+    "name": "Leipzig Formal Parterre",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1144,
+      "size": [
+        11,
+        1.43,
+        11
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.9802322831784522e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1352,
+        "size": [
+          11,
+          1.43,
+          11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 72,
+        "size": [
+          11,
+          1.36,
+          11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 20,
+        "size": [
+          11,
+          1.36,
+          11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "Window box",
+        "glass"
+      ],
+      [
+        11,
+        "Lip",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "795864a5-d5a3-4a90-bb77-ede680bb3d1d",
+    "revision": 4,
+    "name": "Leipzig Fruit Kiosk",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1004,
+      "size": [
+        7.13,
+        5.34,
+        7.14
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.1525572131747595e-9,
+        -0.06974220275878906
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1060,
+        "size": [
+          7.13,
+          5.34,
+          7.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 388,
+        "size": [
+          7,
+          5.34,
+          7.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 388,
+        "size": [
+          7,
+          5.34,
+          7.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "9dc7d55e-9cc1-4d42-a90f-3fd5a13500e4",
+    "revision": 4,
+    "name": "Leipzig Garden Terrace",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1472,
+      "size": [
+        12.16,
+        16.97,
+        18.13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.023250102996826172
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1512,
+        "size": [
+          12.16,
+          16.97,
+          18.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          12.16,
+          16.45,
+          18.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          12.16,
+          16.45,
+          18.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        15,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "9d2de5e6-c1db-4f27-bce3-1891ba3e1028",
+    "revision": 3,
+    "name": "Leipzig Gewandhaus",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2512,
+      "size": [
+        97.57,
+        38.9,
+        65.64
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.1525572131747595e-9,
+        25.468749284744263
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2752,
+        "size": [
+          97.57,
+          38.9,
+          65.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 524,
+        "size": [
+          95,
+          38.9,
+          63.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          95,
+          38.9,
+          62.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        41,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        42,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        43,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        44,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "0c28a8e7-e2c8-4e41-9423-4be990e62d9a",
+    "revision": 4,
+    "name": "Leipzig HBF Rail Sign",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1164,
+      "size": [
+        20.44,
+        3.61,
+        0.66
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4487099647521973,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1436,
+        "size": [
+          20.44,
+          3.61,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 326,
+        "size": [
+          20.44,
+          3.61,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 132,
+        "size": [
+          20.44,
+          3.61,
+          0.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        45,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        46,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        44,
+        "Gold trim",
+        "beam"
+      ],
+      [
+        42,
+        "column",
+        "column"
+      ],
+      [
+        43,
+        "moulding",
+        "moulding"
+      ],
+      [
+        34,
+        "column",
+        "column"
+      ],
+      [
+        36,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "00292bb1-44e9-4fef-808c-efee1ae65f70",
+    "revision": 5,
+    "name": "Leipzig Inlaid Tramway",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1340,
+      "size": [
+        4,
+        0.36,
+        12.05
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.6822091214739885e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1508,
+        "size": [
+          4,
+          0.36,
+          12.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 394,
+        "size": [
+          4,
+          0.36,
+          12.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          4,
+          0.34,
+          12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        11,
+        "Warning paint",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "Shadow line",
+        "moulding"
+      ],
+      [
+        8,
+        "Shadow line",
+        "moulding"
+      ],
+      [
+        5,
+        "Edge flashing",
+        "moulding"
+      ],
+      [
+        7,
+        "Edge flashing",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "64d97280-acfa-4764-ba9a-82278d53315f",
+    "revision": 3,
+    "name": "Leipzig Lecture Wing",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1016,
+      "size": [
+        66.54,
+        21.5,
+        44.27
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.907348590179936e-8,
+        -1.3662500381469727
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1232,
+        "size": [
+          66.54,
+          21.5,
+          44.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 324,
+        "size": [
+          66.54,
+          21.5,
+          44.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 132,
+        "size": [
+          66.54,
+          21.5,
+          44.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        13,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        14,
+        "Eaves",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "db3f2875-6465-475f-9584-e591a2725a07",
+    "revision": 3,
+    "name": "Leipzig Lime Walk Arbor",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1232,
+      "size": [
+        9.87,
+        6.86,
+        4.57
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.037007808685302734,
+        -2.3841858265427618e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1480,
+        "size": [
+          9.87,
+          6.89,
+          4.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 226,
+        "size": [
+          9.65,
+          6.78,
+          4.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          9.65,
+          6.5,
+          4.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.03,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "post",
+        "post"
+      ],
+      [
+        5,
+        "post",
+        "post"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "d503f713-3d25-4734-abde-b4db70aad397",
+    "revision": 4,
+    "name": "Leipzig Market Arcade",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 716,
+      "size": [
+        16.18,
+        8.59,
+        8.12
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.1457672971791908e-8,
+        -0.05987882614135742
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1012,
+        "size": [
+          16.18,
+          8.59,
+          8.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 264,
+        "size": [
+          16.07,
+          8.59,
+          8.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 108,
+        "size": [
+          15.8,
+          8.5,
+          8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "Shoe",
+        "cushion"
+      ],
+      [
+        12,
+        "Capital",
+        "moulding"
+      ],
+      [
+        3,
+        "column",
+        "column"
+      ],
+      [
+        6,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "e0540e8c-c3d7-4d1e-a9e7-de8b804ec951",
+    "revision": 5,
+    "name": "Leipzig Opera",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3068,
+      "size": [
+        78,
+        41.55,
+        68.8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4305114426349519e-8,
+        26.562699794769287
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3468,
+        "size": [
+          78,
+          41.55,
+          68.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 392,
+        "size": [
+          78,
+          41.55,
+          68.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          78,
+          41.55,
+          68.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "glass",
+        "glass"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        35,
+        "Glazing",
+        "glass"
+      ],
+      [
+        42,
+        "Glazing",
+        "glass"
+      ],
+      [
+        34,
+        "Recess",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "3e3a6c30-a63d-4ab8-92eb-d9a204c0cecd",
+    "revision": 5,
+    "name": "Leipzig Park Bench",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1880,
+      "size": [
+        1.03,
+        1.52,
+        4
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.055177241563797,
+        7.450580707946131e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1984,
+        "size": [
+          1.03,
+          1.52,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 426,
+        "size": [
+          1.03,
+          1.52,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 174,
+        "size": [
+          1.03,
+          1.52,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "moulding",
+        "moulding"
+      ],
+      [
+        39,
+        "Top rail",
+        "beam"
+      ],
+      [
+        40,
+        "Apron",
+        "beam"
+      ],
+      [
+        33,
+        "Tie beam",
+        "beam"
+      ],
+      [
+        24,
+        "beam",
+        "beam"
+      ],
+      [
+        27,
+        "beam",
+        "beam"
+      ],
+      [
+        30,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "48a0bb1d-c10b-4dd3-a611-2531d78cefc3",
+    "revision": 4,
+    "name": "Leipzig Paulinum",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2608,
+      "size": [
+        45.04,
+        55.9,
+        48.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.5,
+        -1.75
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2960,
+        "size": [
+          45.04,
+          55.9,
+          48.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 772,
+        "size": [
+          45.48,
+          56.25,
+          48.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 314,
+        "size": [
+          45.48,
+          56.25,
+          48.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        30,
+        "column",
+        "column"
+      ],
+      [
+        35,
+        "round",
+        "round"
+      ],
+      [
+        36,
+        "round",
+        "round"
+      ],
+      [
+        47,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        34,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "a5a41458-c4e7-47d5-916e-eb517ddfd92c",
+    "revision": 4,
+    "name": "Leipzig Regional Coach",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3040,
+      "size": [
+        4.09,
+        4.39,
+        19.88
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.028386838734149933,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3776,
+        "size": [
+          4.09,
+          4.39,
+          19.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 548,
+        "size": [
+          4.07,
+          4.39,
+          19.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 546,
+        "size": [
+          4.07,
+          4.39,
+          19.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        25,
+        "Window frame",
+        "glass"
+      ],
+      [
+        3,
+        "body",
+        "body"
+      ],
+      [
+        27,
+        "Cantrail",
+        "beam"
+      ],
+      [
+        24,
+        "Cab visor",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "4a780b23-b81a-4d68-8bd3-c4f2628f17b1",
+    "revision": 4,
+    "name": "Leipzig Street Lantern",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 744,
+      "size": [
+        1.42,
+        8.13,
+        1.42
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1196,
+        "size": [
+          1.42,
+          8.13,
+          1.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          1.42,
+          8.13,
+          1.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          1.42,
+          8.13,
+          1.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Turned collar",
+        "round"
+      ],
+      [
+        15,
+        "Turned collar",
+        "round"
+      ],
+      [
+        17,
+        "Lattice",
+        "panel"
+      ],
+      [
+        16,
+        "Lantern crossbar",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "Warm panes",
+        "body"
+      ],
+      [
+        1,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "524fc6b2-2357-4c84-b9bb-3f54f438b30a",
+    "revision": 3,
+    "name": "Leipzig Street Lime",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1696,
+      "size": [
+        9.35,
+        13.89,
+        6.89
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.011934280395507812,
+        9.155273517080786e-8,
+        -0.06177091598510742
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1868,
+        "size": [
+          9.34,
+          13.97,
+          6.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          8.94,
+          13.55,
+          7.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          8.94,
+          8.77,
+          7.06
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      -0.01,
+      0.08,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        11,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        13,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        10,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        12,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "c788e03e-97bd-463f-b689-a1f2d67a6090",
+    "revision": 5,
+    "name": "Leipzig Tram Shelter",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1964,
+      "size": [
+        18.86,
+        4.34,
+        6.19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2076,
+        "size": [
+          18.86,
+          4.34,
+          6.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 316,
+        "size": [
+          18.86,
+          4.34,
+          6.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          18.86,
+          4.34,
+          6.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        20,
+        "Platform bench",
+        "beam"
+      ],
+      [
+        21,
+        "Seat back",
+        "cushion"
+      ],
+      [
+        16,
+        "Scallop",
+        "beam"
+      ],
+      [
+        18,
+        "Scallop",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "1742f5f2-29e2-4e4e-bc55-5098580d7403",
+    "revision": 4,
+    "name": "Leipzig Tram Stop Sign",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1148,
+      "size": [
+        1.71,
+        5.9,
+        0.64
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.1634826790896113e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1132,
+        "size": [
+          1.71,
+          5.9,
+          0.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          1.71,
+          5.9,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          1.71,
+          5.9,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Timetable case",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "9fffd4d2-0224-4ef7-a315-eb0a95d8c95f",
+    "revision": 4,
+    "name": "Leipzig Wilhelminian Block",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2412,
+      "size": [
+        20.24,
+        22.26,
+        20.44
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.10100078582763672
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2676,
+        "size": [
+          20.24,
+          22.26,
+          20.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 516,
+        "size": [
+          20,
+          22.26,
+          20.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 436,
+        "size": [
+          20,
+          22.26,
+          20.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        38,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        39,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        40,
+        "Carved trim",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "8beacb43-b5dd-4208-9f4a-2921b51bd064",
+    "revision": 4,
+    "name": "Leipzig Zebra Crossing",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 300,
+      "size": [
+        4.83,
+        0.02,
+        4.08
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.00025010108947753906,
+        1.0430813157658037e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 700,
+        "size": [
+          4.83,
+          0.02,
+          4.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 162,
+        "size": [
+          4.83,
+          0.02,
+          4.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          4.83,
+          0.02,
+          4.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "Border",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "89942007-7de7-4257-a64b-57c51f4a9bdd",
+    "revision": 3,
+    "name": "Maedler Passage Entrance",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 872,
+      "size": [
+        45,
+        30.74,
+        12
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        3.814697180359872e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1080,
+        "size": [
+          45,
+          30.74,
+          12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 262,
+        "size": [
+          45,
+          30.74,
+          12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          45,
+          29.94,
+          12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        16,
+        "column",
+        "column"
+      ],
+      [
+        36,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        37,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        38,
+        "Binding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "c470b01a-f075-4dba-8d64-7838bb472d10",
+    "revision": 4,
+    "name": "Mende Bronze Hippocamp",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1936,
+      "size": [
+        4.44,
+        5.57,
+        5.95
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.08980363607406616,
+        -0.7973096370697021
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2008,
+        "size": [
+          4.44,
+          5.57,
+          5.95
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 270,
+        "size": [
+          4.64,
+          5.56,
+          5.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 266,
+        "size": [
+          4.64,
+          5.56,
+          5.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        21,
+        "Trim",
+        "moulding"
+      ],
+      [
+        20,
+        "Caparison",
+        "body"
+      ],
+      [
+        22,
+        "Heraldry",
+        "panel"
+      ],
+      [
+        23,
+        "Heraldry",
+        "panel"
+      ],
+      [
+        24,
+        "Heraldry",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "3fabeb02-7953-4722-a5dd-a5f7f2cf5059",
+    "revision": 4,
+    "name": "Mende Obelisk",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1052,
+      "size": [
+        1.88,
+        3.86,
+        1.98
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4305114870438729e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1324,
+        "size": [
+          1.89,
+          3.86,
+          1.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 378,
+        "size": [
+          1.88,
+          3.86,
+          1.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 154,
+        "size": [
+          1.88,
+          3.86,
+          1.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Turned collar",
+        "round"
+      ],
+      [
+        12,
+        "Turned collar",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "f5747ba0-04c9-4989-9f4b-f7cc2c123205",
+    "revision": 4,
+    "name": "Mende Quatrefoil Pool",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2460,
+      "size": [
+        63.6,
+        7.31,
+        40.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.00007432950951624662,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3252,
+        "size": [
+          63.6,
+          7.31,
+          40.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1820,
+        "size": [
+          63.6,
+          7.31,
+          40.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1820,
+        "size": [
+          63.6,
+          7.31,
+          40.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Crown",
+        "round"
+      ],
+      [
+        16,
+        "Crown",
+        "round"
+      ],
+      [
+        13,
+        "Turned collar",
+        "round"
+      ],
+      [
+        14,
+        "Turned collar",
+        "round"
+      ],
+      [
+        18,
+        "Crown",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        19,
+        "Crown",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "c435ab66-50e6-47c1-abcb-f714282104ec",
+    "revision": 5,
+    "name": "Messe Entrance Bay",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1200,
+      "size": [
+        12.45,
+        12,
+        8.01
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.27552223205566406
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1448,
+        "size": [
+          12.45,
+          12,
+          8.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          12.1,
+          12,
+          7.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 40,
+        "size": [
+          12,
+          11.5,
+          7.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        11,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        15,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        20,
+        "Carved trim",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "0bb9df74-7d5d-494f-96a2-4584872ff45a",
+    "revision": 5,
+    "name": "Messe Glass Hall",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1216,
+      "size": [
+        36.68,
+        32.6,
+        54
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1656,
+        "size": [
+          36.68,
+          32.6,
+          54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          36.16,
+          32.6,
+          54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 72,
+        "size": [
+          36.16,
+          32.6,
+          54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "28af7e9a-133e-48cf-8c86-d3f01fe350fd",
+    "revision": 3,
+    "name": "Messe Light Portal",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 528,
+      "size": [
+        30.26,
+        20.81,
+        2.32
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.023759841918945312,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 720,
+        "size": [
+          30.26,
+          20.81,
+          2.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          29.89,
+          20.35,
+          2.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 52,
+        "size": [
+          29.89,
+          20.35,
+          2.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "Joint",
+        "column"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "8fff4e3e-74ea-4976-a787-3e0279649ed7",
+    "revision": 4,
+    "name": "Monument Bronze Portal",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1292,
+      "size": [
+        28,
+        27,
+        3.34
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        9.536743306171047e-8,
+        -0.465334951877594
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1356,
+        "size": [
+          28,
+          27,
+          3.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 508,
+        "size": [
+          28,
+          27,
+          3.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 508,
+        "size": [
+          28,
+          27,
+          3.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        14,
+        "Carved trim",
+        "panel"
+      ],
+      [
+        12,
+        "Edge binding",
+        "beam"
+      ],
+      [
+        13,
+        "Edge binding",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "77ebab2c-e74d-4914-a8a5-e5dd904922f9",
+    "revision": 5,
+    "name": "Monument Exhibition Hall",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1344,
+      "size": [
+        25,
+        13.32,
+        44.77
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        8.583069188716763e-8,
+        -3.112799644470215
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1656,
+        "size": [
+          25,
+          13.32,
+          44.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          25,
+          13.32,
+          44.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          25,
+          13.32,
+          42.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "Glazing",
+        "glass"
+      ],
+      [
+        25,
+        "Glazing",
+        "glass"
+      ],
+      [
+        17,
+        "Recess",
+        "panel"
+      ],
+      [
+        24,
+        "Recess",
+        "panel"
+      ],
+      [
+        12,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "df478668-30a1-4f1d-8ac2-41dfdd504bdd",
+    "revision": 4,
+    "name": "Monument Garden Visitors",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2444,
+      "size": [
+        2.87,
+        2.06,
+        0.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.008880078792572021,
+        6.794929202635913e-11,
+        -0.009100005030632019
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2980,
+        "size": [
+          2.87,
+          2.06,
+          0.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 466,
+        "size": [
+          2.86,
+          2.04,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          2.86,
+          2.04,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        30,
+        "Brim",
+        "round"
+      ],
+      [
+        34,
+        "Brim",
+        "round"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        20,
+        "column",
+        "column"
+      ],
+      [
+        32,
+        "Brim",
+        "round"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        31,
+        "Bag",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "2fae17c9-238c-4e76-b2f9-86d214c0f025",
+    "revision": 4,
+    "name": "Monument Grand Stair",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2444,
+      "size": [
+        15.2,
+        23.81,
+        26.96
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.0679043531417847,
+        2.5720224380493164
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2676,
+        "size": [
+          15.2,
+          23.75,
+          26.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 800,
+        "size": [
+          15.2,
+          23.81,
+          26.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 326,
+        "size": [
+          15.2,
+          23.81,
+          26.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.06,
+      -0.07
+    ],
+    "done": [
+      [
+        27,
+        "panel",
+        "panel"
+      ],
+      [
+        28,
+        "moulding",
+        "moulding"
+      ],
+      [
+        30,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        11,
+        "column",
+        "column"
+      ],
+      [
+        25,
+        "beam",
+        "beam"
+      ],
+      [
+        23,
+        "beam",
+        "beam"
+      ],
+      [
+        21,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "b1cee556-ea8d-439b-8c08-25049574251c",
+    "revision": 4,
+    "name": "Monument Michael Relief",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1008,
+      "size": [
+        47.3,
+        19.14,
+        5.44
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.455139398574829,
+        -0.5059300661087036
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1240,
+        "size": [
+          47.3,
+          19.18,
+          5.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 472,
+        "size": [
+          47.3,
+          19.18,
+          5.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 472,
+        "size": [
+          47.3,
+          19.18,
+          5.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.04,
+      0
+    ],
+    "done": [
+      [
+        33,
+        "Carved trim",
+        "column"
+      ],
+      [
+        34,
+        "Carved trim",
+        "column"
+      ],
+      [
+        11,
+        "column",
+        "column"
+      ],
+      [
+        22,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        21,
+        "column",
+        "column"
+      ],
+      [
+        35,
+        "Crown",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "705819bf-5b6c-47c1-b883-cd0fe7921403",
+    "revision": 4,
+    "name": "Monument Reflecting Pool",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2020,
+      "size": [
+        59,
+        0.73,
+        56
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.7881393032936899e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2500,
+        "size": [
+          59,
+          0.73,
+          56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 382,
+        "size": [
+          59,
+          0.73,
+          56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          59,
+          0.73,
+          56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "Coping",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "44f46095-1ef5-4609-bd51-d7562c1cea1c",
+    "revision": 4,
+    "name": "Monument Stair Sphinx",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1728,
+      "size": [
+        6.51,
+        12.53,
+        6.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        9.53674295089968e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1792,
+        "size": [
+          6.51,
+          12.53,
+          6.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 316,
+        "size": [
+          6.51,
+          12.53,
+          6.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 316,
+        "size": [
+          6.51,
+          12.53,
+          6.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        25,
+        "Entablature",
+        "moulding"
+      ],
+      [
+        14,
+        "Lion plinth",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        26,
+        "Flute",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "f27cdd7b-0bb7-40ca-a548-1eff3dc615db",
+    "revision": 5,
+    "name": "Monument Stone Procession",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3068,
+      "size": [
+        20.49,
+        11.16,
+        3.68
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.17249995470046997
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3108,
+        "size": [
+          20.49,
+          11.16,
+          3.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 616,
+        "size": [
+          20.49,
+          11.16,
+          3.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 250,
+        "size": [
+          20.49,
+          11.16,
+          3.68
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        34,
+        "Crown",
+        "moulding"
+      ],
+      [
+        35,
+        "Crown",
+        "moulding"
+      ],
+      [
+        36,
+        "Crown",
+        "moulding"
+      ],
+      [
+        37,
+        "Crown",
+        "moulding"
+      ],
+      [
+        38,
+        "Crown",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "ef464492-9358-4f47-b3c0-adf7a41a9a4f",
+    "revision": 5,
+    "name": "Old Town Hall Clocktower",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2240,
+      "size": [
+        13.25,
+        54.08,
+        13.43
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.21268105506896973
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3336,
+        "size": [
+          13.25,
+          54.08,
+          13.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 256,
+        "size": [
+          13,
+          54.08,
+          13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 102,
+        "size": [
+          13,
+          54.08,
+          13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        24,
+        "glass",
+        "glass"
+      ],
+      [
+        35,
+        "Glazing",
+        "glass"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "11cf702a-0e75-43e0-b1ee-694b939c2e2b",
+    "revision": 3,
+    "name": "Old Town Hall Frontage",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1156,
+      "size": [
+        15,
+        28.28,
+        29
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.4999723434448242
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1636,
+        "size": [
+          15,
+          28.28,
+          29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          15,
+          28.28,
+          29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 64,
+        "size": [
+          15,
+          28.28,
+          29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        8,
+        "glass",
+        "glass"
+      ],
+      [
+        2,
+        "body",
+        "body"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "glass",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "b804a5bf-ceb9-4844-b36e-263239cd6ac0",
+    "revision": 4,
+    "name": "Opera Bistro Chair",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 828,
+      "size": [
+        0.48,
+        0.96,
+        0.48
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.0051332698203623295,
+        0.01489470899105072
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1188,
+        "size": [
+          0.48,
+          0.96,
+          0.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.48,
+          0.96,
+          0.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          0.48,
+          0.96,
+          0.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        19,
+        "Piping",
+        "moulding"
+      ],
+      [
+        18,
+        "Cushion",
+        "cushion"
+      ],
+      [
+        20,
+        "Back cushion",
+        "cushion"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "b8576ee3-50fe-4498-b706-6c60dfc02db5",
+    "revision": 4,
+    "name": "Opera Bistro Table",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1140,
+      "size": [
+        1.16,
+        0.79,
+        1.19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.1723252630632146e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1660,
+        "size": [
+          1.19,
+          0.79,
+          1.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 439,
+        "size": [
+          1.13,
+          0.77,
+          1.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 439,
+        "size": [
+          1.13,
+          0.77,
+          1.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.03,
+      0,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "Rim",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "66422c18-4e49-4fd2-809b-162b446338bd",
+    "revision": 4,
+    "name": "Opera Coffee Cup",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 892,
+      "size": [
+        0.18,
+        0.1,
+        0.18
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1268,
+        "size": [
+          0.18,
+          0.1,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 426,
+        "size": [
+          0.18,
+          0.1,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 332,
+        "size": [
+          0.18,
+          0.1,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        9,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        7,
+        "Gilt rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "8aa462c1-70aa-489b-a27d-e2bb21118a2f",
+    "revision": 4,
+    "name": "Opera Leipzig Nameplate",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2192,
+      "size": [
+        31.58,
+        3.8,
+        0.85
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.3841858265427618e-8,
+        -0.10168209671974182
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2336,
+        "size": [
+          31.58,
+          3.8,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          31.58,
+          3.8,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          31.58,
+          3.8,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        47,
+        "Gold frame",
+        "beam"
+      ],
+      [
+        46,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        11,
+        "column",
+        "column"
+      ],
+      [
+        13,
+        "column",
+        "column"
+      ],
+      [
+        14,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "77d5cf18-38ea-4e32-a9bf-9e3858f663f2",
+    "revision": 4,
+    "name": "Opera Terrace Parasol",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1268,
+      "size": [
+        3.04,
+        2.87,
+        3.01
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        5.960464477539063e-8,
+        2.980232033378272e-11,
+        5.960464477539063e-8
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1716,
+        "size": [
+          3.04,
+          2.87,
+          3.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 340,
+        "size": [
+          3.04,
+          2.76,
+          3.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 290,
+        "size": [
+          3.04,
+          2.76,
+          3.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        11,
+        "Valance",
+        "panel"
+      ],
+      [
+        13,
+        "Valance",
+        "panel"
+      ],
+      [
+        14,
+        "Rim",
+        "round"
+      ],
+      [
+        15,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "8774771b-8462-4937-81db-c37ef0188568",
+    "revision": 3,
+    "name": "Panorama Portico",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1312,
+      "size": [
+        69.71,
+        8.4,
+        62.89
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4543533488620142e-8,
+        -1.09375
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1608,
+        "size": [
+          69.71,
+          8.4,
+          62.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 414,
+        "size": [
+          69.71,
+          8.4,
+          62.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          69.71,
+          8.4,
+          62.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        12,
+        "Edge binding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "d7a17fb3-bfce-4e7b-bc77-5d29cc4997d7",
+    "revision": 4,
+    "name": "Panorama Restaurant Header",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1116,
+      "size": [
+        20.44,
+        3.55,
+        0.71
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.4714999496936798,
+        -0.013497501611709595
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1404,
+        "size": [
+          20.44,
+          3.55,
+          0.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          20.44,
+          3.55,
+          0.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          20.44,
+          3.55,
+          0.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        36,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        37,
+        "Carved trim",
+        "beam"
+      ],
+      [
+        38,
+        "Carved trim",
+        "column"
+      ],
+      [
+        32,
+        "beam",
+        "beam"
+      ],
+      [
+        35,
+        "Golden frame",
+        "beam"
+      ],
+      [
+        26,
+        "column",
+        "column"
+      ],
+      [
+        27,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "9ef77a64-7cdb-40d5-98a2-7d039c12ff2c",
+    "revision": 5,
+    "name": "Park Brass Trumpet",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1576,
+      "size": [
+        0.58,
+        0.21,
+        0.15
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.04325006157159805,
+        -0.03449999913573265,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2056,
+        "size": [
+          0.58,
+          0.21,
+          0.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 526,
+        "size": [
+          0.58,
+          0.21,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 249,
+        "size": [
+          0.58,
+          0.21,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.01
+    ],
+    "done": [
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        10,
+        "Turned collar",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "242084a8-1f16-46f3-9f9a-0c266eb52a39",
+    "revision": 4,
+    "name": "Passage Chandelier",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2504,
+      "size": [
+        3.54,
+        5.28,
+        3.54
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        9.536743617033494e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3708,
+        "size": [
+          3.54,
+          5.28,
+          3.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 626,
+        "size": [
+          3.23,
+          5.28,
+          3.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 254,
+        "size": [
+          3.23,
+          5.28,
+          3.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "post",
+        "post"
+      ],
+      [
+        9,
+        "Turned collar",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "aca4de0b-0644-4877-803b-4f770bfc0930",
+    "revision": 3,
+    "name": "Passage Shopfront",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1536,
+      "size": [
+        9,
+        11,
+        1.54
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.5944091901183128
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1828,
+        "size": [
+          9,
+          11,
+          1.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 164,
+        "size": [
+          9,
+          11,
+          1.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 66,
+        "size": [
+          9,
+          11,
+          1.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "glass",
+        "glass"
+      ],
+      [
+        7,
+        "glass",
+        "glass"
+      ],
+      [
+        15,
+        "glass",
+        "glass"
+      ],
+      [
+        11,
+        "panel",
+        "panel"
+      ],
+      [
+        19,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "post",
+        "post"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "62012a48-44f7-43af-b304-640cf5521833",
+    "revision": 4,
+    "name": "Passage Wall Lantern",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 852,
+      "size": [
+        1.11,
+        2,
+        1.8
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.054000016301870346,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1352,
+        "size": [
+          1.13,
+          2,
+          1.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          1.07,
+          2,
+          1.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          1.07,
+          2,
+          1.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Rim",
+        "round"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "92ee173e-35e8-4349-bd4e-f15f656c69d9",
+    "revision": 4,
+    "name": "Paulinum Entrance Lettering",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1568,
+      "size": [
+        17.77,
+        2.1,
+        0.56
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.7683716530855236e-8,
+        -0.06354519724845886
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1696,
+        "size": [
+          17.77,
+          2.1,
+          0.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 276,
+        "size": [
+          17.77,
+          2.1,
+          0.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          17.77,
+          2.1,
+          0.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        30,
+        "Gold frame",
+        "beam"
+      ],
+      [
+        25,
+        "column",
+        "column"
+      ],
+      [
+        26,
+        "column",
+        "column"
+      ],
+      [
+        9,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        21,
+        "column",
+        "column"
+      ],
+      [
+        22,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "f69a4848-c281-4ca3-bc54-6b400f99d7c9",
+    "revision": 3,
+    "name": "Riverside Fair Tent",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1472,
+      "size": [
+        4.89,
+        4.13,
+        4.66
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.0014999861596152186,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1592,
+        "size": [
+          4.89,
+          4.13,
+          4.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 400,
+        "size": [
+          4.89,
+          4,
+          4.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 400,
+        "size": [
+          4.89,
+          4,
+          4.66
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        17,
+        "Window box",
+        "glass"
+      ],
+      [
+        13,
+        "panel",
+        "panel"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "a9500f00-e856-4bef-b564-5fd363b0d824",
+    "revision": 4,
+    "name": "Saxon Arcade House",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2664,
+      "size": [
+        17.4,
+        25.8,
+        13.23
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.05000000074505806,
+        -0.38403987884521484
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3496,
+        "size": [
+          17.4,
+          25.8,
+          13.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 424,
+        "size": [
+          17.4,
+          25.8,
+          12.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 172,
+        "size": [
+          17.4,
+          25.8,
+          12.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        2,
+        "glass",
+        "glass"
+      ],
+      [
+        41,
+        "Glazing",
+        "glass"
+      ],
+      [
+        40,
+        "Recess",
+        "panel"
+      ],
+      [
+        47,
+        "Recess",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "a5b2ffe6-ecc2-41a3-be64-871768b30011",
+    "revision": 4,
+    "name": "Saxon Market Awning",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 736,
+      "size": [
+        6.25,
+        1.58,
+        7.16
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.028590422123670578,
+        0.022500038146972656
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1072,
+        "size": [
+          6.25,
+          1.57,
+          7.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 170,
+        "size": [
+          6.25,
+          1.55,
+          7.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          6.25,
+          1.55,
+          7.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.01,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ],
+      [
+        22,
+        "Gold piping",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "dd1f3d72-640a-43f2-9f78-f5ac434a71a4",
+    "revision": 4,
+    "name": "Saxon Street Bunting",
+    "course": "leipzig",
+    "courses": [
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1960,
+      "size": [
+        28.51,
+        10.19,
+        0.53
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.1743774425431184e-7,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2840,
+        "size": [
+          28.53,
+          10.19,
+          0.51
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1066,
+        "size": [
+          28.51,
+          10.19,
+          0.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1066,
+        "size": [
+          28.51,
+          10.19,
+          0.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        33,
+        "Braces",
+        "beam"
+      ],
+      [
+        1,
+        "post",
+        "post"
+      ],
+      [
+        14,
+        "post",
+        "post"
+      ],
+      [
+        2,
+        "post",
+        "post"
+      ],
+      [
+        15,
+        "post",
+        "post"
+      ],
+      [
+        28,
+        "Gilt bead",
+        "round"
+      ],
+      [
+        29,
+        "Flange",
+        "round"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,8614 @@
+[
+ {
+  "id": "98384766-0e33-4c16-8f52-82ee64c0dd24",
+  "revision": 4,
+  "name": "Bay Bridge Beacon Pier",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5ffc24e4-d60d-4965-95aa-63a257d3a8bc",
+  "revision": 4,
+  "name": "Bay Bridge Leaf",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d7576678-4f37-4206-b152-ab7f4e9357e8",
+  "revision": 3,
+  "name": "Bay Bridge Side Beam",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7bbf6748-8b55-41b6-bcfc-2f96a13e0183",
+  "revision": 4,
+  "name": "Bay Hotel Exit Beam",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6cff0aea-c52f-4e63-8bf2-437f6a051c7c",
+  "revision": 4,
+  "name": "Bay Jump Abutment",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f73cd7e2-54cc-4752-9d00-8baf575a32ec",
+  "revision": 3,
+  "name": "Coast Agave",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "38bace76-ac16-4de6-8377-177cf493d7a7",
+  "revision": 4,
+  "name": "Coast Aquarium Tunnel",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "536948c7-856e-41f9-b789-64f67b78bfe9",
+  "revision": 5,
+  "name": "Coast Banner Plane",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": true
+ },
+ {
+  "id": "efab4a2d-c4cd-46b0-82cf-e90781021ce0",
+  "revision": 3,
+  "name": "Coast Bougainvillea Apricot",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "42d9becf-8c8d-4b82-a265-1e2f339cbe68",
+  "revision": 3,
+  "name": "Coast Bougainvillea Rosa",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "77ca5483-bf36-479f-9603-03ea8226272b",
+  "revision": 3,
+  "name": "Coast Boulevard Planter",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "43c05976-3bf2-48c3-b99e-8fdd987a1aa6",
+  "revision": 5,
+  "name": "Coast Bypass Hotel Bay",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "632beb5c-64d9-46ce-bebd-fc1a81354012",
+  "revision": 5,
+  "name": "Coast Cabana",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1658aeda-3822-46a1-99e6-a1e388b2a4c7",
+  "revision": 5,
+  "name": "Coast Cafe Set",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "98da4838-8a01-4120-9c79-88305dbf8200",
+  "revision": 3,
+  "name": "Coast Club Gallery",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3cdfda76-ee78-4338-8596-a3e2e559b5b9",
+  "revision": 4,
+  "name": "Coast Club Locker",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9e1e1d5d-0fc3-4844-89b3-bd10b012c132",
+  "revision": 4,
+  "name": "Coast Coral Fins",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a6ce50e3-70a1-4f89-be5f-b32a57bb3a0e",
+  "revision": 4,
+  "name": "Coast Dancer Azure",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": true
+ },
+ {
+  "id": "c21cd7d7-6266-402a-aedf-6e170df50012",
+  "revision": 4,
+  "name": "Coast Dancer Berry",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": true
+ },
+ {
+  "id": "be8f54a0-33da-4ddc-84c8-548aae884cb6",
+  "revision": 5,
+  "name": "Coast Dancer Lime",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": true
+ },
+ {
+  "id": "82bb565b-fc05-4b08-ad6b-77c124d20acd",
+  "revision": 4,
+  "name": "Coast Dancer Mango",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": true
+ },
+ {
+  "id": "0224144f-5440-43b8-b9fc-22f18eab8109",
+  "revision": 5,
+  "name": "Coast Day Sailer",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c453d0c9-eb95-46ad-b2f7-c566e0631d30",
+  "revision": 4,
+  "name": "Coast Dolphin",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "46cdb20f-e282-409e-9487-acd81fb83ca3",
+  "revision": 5,
+  "name": "Coast Drum Hotel",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4d311269-2b9f-4f28-b692-62cef753f774",
+  "revision": 3,
+  "name": "Coast Festival Deck",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "841d9176-bf6e-4b61-9ff0-e45979cf8295",
+  "revision": 5,
+  "name": "Coast Festival Lights",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9c68cb30-cb2a-4ec0-bd0d-8fe2d6d627a2",
+  "revision": 4,
+  "name": "Coast Flight Banner",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3a221883-3489-41fe-8ed1-f7697934ab34",
+  "revision": 4,
+  "name": "Coast Fuel Plaza",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f5b274aa-cc1f-4ce3-b701-a7adecf64dec",
+  "revision": 4,
+  "name": "Coast Fuel Pump",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "092f5092-1130-4157-a7ca-b3645de0511d",
+  "revision": 4,
+  "name": "Coast Gas Pylon",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f1d2b2ce-f1d5-44b3-ac2e-fd8c78e98ba5",
+  "revision": 5,
+  "name": "Coast Hotel Porte Cochere",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "47350d69-c98d-43fb-b831-a36bbb8830ad",
+  "revision": 4,
+  "name": "Coast Jet Rider",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6702cadf-75a4-4b86-92f6-985bf430c807",
+  "revision": 4,
+  "name": "Coast Jet Ski",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d6fda092-5589-4913-a383-926cfe4db5a5",
+  "revision": 5,
+  "name": "Coast Lap Pool",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5c6cf143-4bbe-4166-a925-ee3eef14eb87",
+  "revision": 4,
+  "name": "Coast Lowrider Cherry",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": true
+ },
+ {
+  "id": "e810a89c-b9f2-4064-97d2-bf2b11471980",
+  "revision": 4,
+  "name": "Coast Lowrider Honey",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": true
+ },
+ {
+  "id": "f8a7cbd8-fbd0-4720-851c-12508fe50c37",
+  "revision": 4,
+  "name": "Coast Lowrider Lagoon",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": true
+ },
+ {
+  "id": "9ac84134-8b1c-4ac0-bbdd-fb490b8555af",
+  "revision": 4,
+  "name": "Coast Lowrider Mint",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": true
+ },
+ {
+  "id": "ec0ccf4e-9f34-4838-8086-dde543a2edea",
+  "revision": 4,
+  "name": "Coast Lowrider Sunset",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": true
+ },
+ {
+  "id": "400cd0bd-313b-4746-b5d4-a3238f9d67b2",
+  "revision": 4,
+  "name": "Coast Lowrider Violet",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": true
+ },
+ {
+  "id": "2b7bf352-b7e5-4aed-aee1-6f55233d20d5",
+  "revision": 4,
+  "name": "Coast Mint Apartment Block",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3042d2b5-6100-4f8f-abdc-b57e586c4882",
+  "revision": 5,
+  "name": "Coast Ocean Coral",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a2b76e76-b655-48b1-993f-cd2bfc621823",
+  "revision": 4,
+  "name": "Coast Ocean Drive Sign",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8352ec04-e0d0-4b9a-8244-df34eb1db602",
+  "revision": 5,
+  "name": "Coast Ocean Lagoon",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ccf24a92-76f2-44ac-89bd-d351b0237fe6",
+  "revision": 5,
+  "name": "Coast Ocean Lilac",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d0d43629-71ad-4247-9eb0-add48e2aea2e",
+  "revision": 5,
+  "name": "Coast Ocean Mango",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "aa049d3f-7278-4b46-b33a-6b0bcb37d440",
+  "revision": 5,
+  "name": "Coast Ocean Palm",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d2a10d3f-a4fc-4cdf-9f88-29f8bd30772e",
+  "revision": 5,
+  "name": "Coast Ocean Pearl",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "18f0ef57-72b5-4e4c-a61d-b093739b0336",
+  "revision": 5,
+  "name": "Coast Ocean Rose",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "036785c6-b23e-4adc-8352-926900c56912",
+  "revision": 5,
+  "name": "Coast Ocean Sun",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5af32c03-86dd-4d25-932b-d811ab8cd26b",
+  "revision": 5,
+  "name": "Coast Party Yacht",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "103c1575-5be5-4f2d-bd00-9a7eab743777",
+  "revision": 4,
+  "name": "Coast Pearl Rotunda",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "810f152a-6b6d-4a5c-9850-601568d60e41",
+  "revision": 3,
+  "name": "Coast Pool Lounger",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f4cd39e0-fb9a-4bd4-aba3-e114ab6c1a6c",
+  "revision": 4,
+  "name": "Coast Promenade Light",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f621ac92-7c1f-4ab6-9a0f-e4aec46b24de",
+  "revision": 3,
+  "name": "Coast Promenade Parasol",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b30482d6-f456-451c-9d08-16c4f996ad9f",
+  "revision": 5,
+  "name": "Coast Ribbon Apartments",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0929cb89-9825-470a-902f-754495cfd2ba",
+  "revision": 4,
+  "name": "Coast Sea Spray",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "11317f2b-fef5-4340-ab74-f55da4949915",
+  "revision": 5,
+  "name": "Coast Service Shelter",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9686c8b1-ab22-4009-9d52-6982e6d473dd",
+  "revision": 4,
+  "name": "Coast Skytrain",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5299bf66-d400-4269-a037-26c8a86cd25d",
+  "revision": 3,
+  "name": "Coast Skytrain Beam",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4559f211-cf10-4eab-9384-62706a966492",
+  "revision": 4,
+  "name": "Coast Skytrain Pier",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "99e1dbdd-70ee-42cf-8211-ba9053dd39e6",
+  "revision": 4,
+  "name": "Coast Speaker Stack",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ea213f60-7b38-4825-bc7b-6436bab6f19d",
+  "revision": 4,
+  "name": "Coast Terrace Hotel",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "91ad7f77-b1d8-405e-b64d-06f61b29fdc5",
+  "revision": 5,
+  "name": "Coast Triple Terrace",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c1125963-b75e-4153-b914-b3f2dfab44ac",
+  "revision": 4,
+  "name": "Coast Twin Motorboat",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ea216eb5-4bc1-44d2-bee5-c8c468e42dcb",
+  "revision": 4,
+  "name": "Coast Water Jet",
+  "course": "coast2",
+  "courses": [
+   "coast2",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3b29ecf0-52db-47bc-b3d3-0d51aa8e8ec1",
+  "revision": 5,
+  "name": "Neon Coast Cooler",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c8f7b505-adc9-431e-a193-e160261aff05",
+  "revision": 5,
+  "name": "Neon Coast Light Tower",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "288e084b-bac5-4283-97e0-6d9e3aa645a3",
+  "revision": 3,
+  "name": "Vegas Neon Corner Light",
+  "course": "coast2",
+  "courses": [
+   "coast2"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4cf84531-ddb7-41bc-b0e0-f2b0178509ad",
+  "revision": 5,
+  "name": "Alpine Chalet Chimney",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fa43b680-cded-49eb-a492-aa73daeeecc2",
+  "revision": 4,
+  "name": "Alpine Ice Blocks",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e50d2842-af46-4fec-b6c3-f5f26edc51fa",
+  "revision": 5,
+  "name": "Alpine Lift Cabin",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a055316e-dc16-4201-b5f5-f95af9e57557",
+  "revision": 4,
+  "name": "Alpine Lift Terminal",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "210b894a-e6f8-4ba7-a17b-b01f4d79c0cb",
+  "revision": 4,
+  "name": "Alpine Rail Fence",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2476c191-7a46-4f73-9e3b-1cd7b72e1198",
+  "revision": 3,
+  "name": "Alpine Snow Rocks",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b4697925-7f51-4f87-93aa-c48da45f7bb4",
+  "revision": 5,
+  "name": "Chalet Balcony",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "370a171e-6980-40ca-9dbc-7c1933d5b07a",
+  "revision": 4,
+  "name": "Chalet Ribbon Window",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "55785a76-40dd-4ac0-9ceb-6b89792b0d06",
+  "revision": 4,
+  "name": "Glacier Avalanche Ball",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d14e7623-9ccb-4cd5-b29d-43d326712a4b",
+  "revision": 3,
+  "name": "Glacier Breakaway Ice",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "732f5c60-333a-490b-a206-a07fa244ac2a",
+  "revision": 3,
+  "name": "Glacier Bypass Ridge",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2769921a-f574-4480-8728-a1f4c905dbb4",
+  "revision": 5,
+  "name": "Glacier Chalet Roof",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cf0507bf-bdd1-47df-8933-436d79049788",
+  "revision": 4,
+  "name": "Glacier Crystal Spire",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f625cefc-cb16-43cd-854e-754a24f333d3",
+  "revision": 4,
+  "name": "Glacier Downhill Racer",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3b8ba409-b244-4caf-a3d5-14d89f3c29b6",
+  "revision": 5,
+  "name": "Glacier Gallery Bay",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a6dc6146-e511-47dc-8435-5ec2523704d4",
+  "revision": 3,
+  "name": "Glacier Pendant Ice",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "95d70363-339c-4487-8234-fd68f73193b3",
+  "revision": 5,
+  "name": "Glacier Snow Cabin",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5e41186c-265e-4988-80fd-54f16bcfdb44",
+  "revision": 4,
+  "name": "Glacier Snow Fir",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e6fdef38-e951-413e-a3dc-1525d3df82f1",
+  "revision": 5,
+  "name": "Glacier Snowplow",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4a767dda-c598-47bd-ae3f-1bf567dd25c1",
+  "revision": 5,
+  "name": "Glacier Timber Chalet",
+  "course": "alpine",
+  "courses": [
+   "alpine"
+  ],
+  "rig": false
+ },
+ {
+  "id": "71cbb80e-face-4d99-b56a-b5714190f2f1",
+  "revision": 4,
+  "name": "Copper Mine Cage",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7fd2f106-f094-4d62-8077-3617224c4543",
+  "revision": 4,
+  "name": "Copper Mine Headframe",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7b95607b-d914-4f8f-af31-f81904a9945b",
+  "revision": 4,
+  "name": "Express Y Viaduct",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "80aa98fc-393b-4aeb-9f42-7587bdc927b4",
+  "revision": 6,
+  "name": "Mesa Barrel",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "252ad6b9-9ceb-4cd8-ad2d-5121b4bb6a7c",
+  "revision": 4,
+  "name": "Mesa Boxcar",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8b4dabbd-17f3-4e1a-98c7-e0c385a24c55",
+  "revision": 4,
+  "name": "Mesa Breakaway Fence",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ec88bee4-d6f9-495a-8c69-40623884a569",
+  "revision": 4,
+  "name": "Mesa Bypass Timber Truss",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a004fbf8-09e2-4ad6-a505-d4417b5ec074",
+  "revision": 3,
+  "name": "Mesa Canyon Bridge Bluff",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e2763096-3643-4af5-8b33-4864e01bceea",
+  "revision": 4,
+  "name": "Mesa Chestnut Horse",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": true
+ },
+ {
+  "id": "d49999ed-e9e8-4936-8218-f10e78685993",
+  "revision": 4,
+  "name": "Mesa Copper Saloon",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b904e3a7-cbab-47bc-a28b-e9442d0290ab",
+  "revision": 4,
+  "name": "Mesa Crossing Signal",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "36fc25e3-d59e-40a0-a789-cf439b0134c9",
+  "revision": 5,
+  "name": "Mesa Diesel Engine",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ec7986ad-4c1a-4f39-a760-da53560ce167",
+  "revision": 4,
+  "name": "Mesa Flowering Cactus",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "da6bd4fc-8e36-45ff-896e-af97ed808f88",
+  "revision": 4,
+  "name": "Mesa Frontier Bank",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "08dd650e-aae2-422f-af61-e1b3acfa7d25",
+  "revision": 5,
+  "name": "Mesa General Store",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0b7e4336-3ebb-4baa-a9fe-f5846ec9fa7c",
+  "revision": 5,
+  "name": "Mesa Highline Freight Van",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3b32736a-249e-438c-ac65-8a2d6ee7edb8",
+  "revision": 3,
+  "name": "Mesa Highline Lead Car",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3ae938b1-98b2-4472-819d-5fa91087346c",
+  "revision": 4,
+  "name": "Mesa Hitching Rail",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f2fb05ba-caf9-4717-945d-62d85acd5b8e",
+  "revision": 4,
+  "name": "Mesa Layered Bluff",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a36a585c-9008-4c89-a7a2-6035ebd2cabe",
+  "revision": 5,
+  "name": "Mesa Miners Cottage",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b5c3dc6b-d1dd-4351-ba8d-d9fb2e9ca7ce",
+  "revision": 3,
+  "name": "Mesa Ore Bunker",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fddf0bdd-ddd0-4950-90d9-de7cb18d4fcc",
+  "revision": 3,
+  "name": "Mesa Ore Silo",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "880e1948-1c0c-47ad-9676-b1b55e7a57e7",
+  "revision": 4,
+  "name": "Mesa Ore Trolley",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cb3ab65a-c803-4f5e-ac9f-0d4daef0fce0",
+  "revision": 4,
+  "name": "Mesa Painted Escarpment",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "50394533-e740-4f0f-a34e-82739ab0e973",
+  "revision": 5,
+  "name": "Mesa Post House",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c12c78f4-a8f0-4482-91bc-d6014490ae60",
+  "revision": 5,
+  "name": "Mesa Prairie Water Tower",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "bcd1a913-47ee-4f3f-b26e-39dacbb5ff53",
+  "revision": 4,
+  "name": "Mesa Rail Gantry",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "056a0a48-5f76-4401-9c37-e18d348d1cc0",
+  "revision": 4,
+  "name": "Mesa Rain Drum",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "86269ffd-b76a-4e68-bbdc-f11adf778a47",
+  "revision": 3,
+  "name": "Mesa Red Scree",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0b9f421e-6ec9-42c9-93ea-4ef8236a0df6",
+  "revision": 4,
+  "name": "Mesa Rope Bridge Beacon",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dda21c3f-645f-481d-88ab-bc72032a00fb",
+  "revision": 4,
+  "name": "Mesa Rope Truss",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fad5f253-d916-49b2-8811-70b945347983",
+  "revision": 4,
+  "name": "Mesa Sandstone Hoodoo",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0da2f15b-194f-42c2-b284-d75dd147f6d1",
+  "revision": 5,
+  "name": "Mesa Sheriff Office",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ccf06510-2efe-4e05-90ee-73fa3a613443",
+  "revision": 4,
+  "name": "Mesa Soaring Vulture",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b025d668-9e92-4989-adf8-47761b3eee52",
+  "revision": 4,
+  "name": "Mesa Split Plank",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fe9c9117-0997-4d72-b949-0f516e68c752",
+  "revision": 4,
+  "name": "Mesa Split Rock",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "63fe9fbb-c923-47ba-8cb0-d6259e201dd9",
+  "revision": 5,
+  "name": "Mesa Sunset Hotel",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ff41655e-d3f1-4413-aef0-97772593cd41",
+  "revision": 4,
+  "name": "Mesa Track Panel",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "07870853-e5f4-4377-9d69-e617e06ae61b",
+  "revision": 4,
+  "name": "Mesa Tumbleweed",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9de865af-f2f0-47e0-a7fa-66bc04786a43",
+  "revision": 5,
+  "name": "Mesa Unloading Shelter",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c9a8e18a-99e1-4287-b6a0-697d2adb2b1c",
+  "revision": 4,
+  "name": "Red Mesa Table Butte",
+  "course": "mesa",
+  "courses": [
+   "mesa"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2dbb0234-8e4e-4419-93e7-e206560090f0",
+  "revision": 4,
+  "name": "Dock 07 Lift Header",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2e5e6e79-4a70-4ba3-93e2-5c1f0df1ae86",
+  "revision": 5,
+  "name": "Dock Banded Freight",
+  "course": "port",
+  "courses": [
+   "port",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b8eebe22-e110-46e4-a85a-009debfc5ab6",
+  "revision": 4,
+  "name": "Dock Breakaway Stack",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1a41efc0-6f79-4559-8071-11751ef9eb53",
+  "revision": 4,
+  "name": "Dock Bypass Cargo Pier",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ba041424-5d1d-4660-9e47-1d7384c4cdf8",
+  "revision": 4,
+  "name": "Dock Cantilever Crane",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "15f691fa-e8d5-48f9-953a-5b0d18a58139",
+  "revision": 5,
+  "name": "Dock Cargo Forklift",
+  "course": "port",
+  "courses": [
+   "port",
+   "dubai"
+  ],
+  "rig": true
+ },
+ {
+  "id": "984e8c64-32d4-41de-8369-acb4d63e76e2",
+  "revision": 5,
+  "name": "Dock Cold Store",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1ca4e47d-915b-4c3f-a708-2ff640366829",
+  "revision": 4,
+  "name": "Dock Crane Pier",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d18ea266-ba44-4ce8-a5be-66b03262fa9d",
+  "revision": 4,
+  "name": "Dock Customs Bay",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "88890bf0-19ae-4394-b720-1594f0be3d5e",
+  "revision": 4,
+  "name": "Dock Express Viaduct",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3a652a20-a08d-4724-a6f8-53f23138ef02",
+  "revision": 4,
+  "name": "Dock Floating Crane",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a9e06e1d-170d-41fe-9511-a2f8d0daa8d0",
+  "revision": 4,
+  "name": "Dock Freight Container",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "143176fb-d651-42ea-9737-f5667e582e51",
+  "revision": 4,
+  "name": "Dock Lane Stop",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dd0a8e74-335b-40fd-b4c5-966b82759ee5",
+  "revision": 4,
+  "name": "Dock Lattice Girder",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "55605d18-424e-49dc-bf0d-552b04fffee8",
+  "revision": 4,
+  "name": "Dock Lift Crash Rail",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ab6ff1e5-a0fb-4fcc-a798-d909f6a68a01",
+  "revision": 5,
+  "name": "Dock Lift Operator Cab",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9a86122f-01a2-44f9-b724-c11fd8b87e95",
+  "revision": 5,
+  "name": "Dock Lift Tower",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "20fe63c0-0f23-4399-b3b7-b56800d385f3",
+  "revision": 5,
+  "name": "Dock Night Offices",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d9734fcc-2b3b-443f-9dd8-ae9e695263b2",
+  "revision": 4,
+  "name": "Dock Overhead Crane Beam",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": true
+ },
+ {
+  "id": "56bfc106-d411-45a4-8867-adca29387b4c",
+  "revision": 4,
+  "name": "Dock Parcel Conveyor",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7ca05782-6095-4f74-b96f-ef5565784c52",
+  "revision": 4,
+  "name": "Dock Parcel Picker",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f000e5ec-dac8-4450-aa6f-4f8f4bcf9e3e",
+  "revision": 5,
+  "name": "Dock Pipe Trestle",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "48e24b82-2b93-4aed-909d-662933873267",
+  "revision": 4,
+  "name": "Dock Rail Terminal",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "100071be-817e-4e09-8cdb-e4398d51ec2d",
+  "revision": 3,
+  "name": "Dock Tank Farm",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cc655635-7cb9-4475-820b-7dd2d0bdac24",
+  "revision": 4,
+  "name": "Dock Transfer Crane",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "36893036-12c2-4644-a320-bea187c956fc",
+  "revision": 4,
+  "name": "Dock Warning Deck",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3cffcc40-0727-48f4-949d-61c246f31f11",
+  "revision": 5,
+  "name": "Dock Yard Freight Block",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "92c9a10a-7e97-408c-9af3-5c5e6cd5f101",
+  "revision": 5,
+  "name": "Docklands Cargo Overpass",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ffb18c44-dc47-477e-bbbd-7afe90af710c",
+  "revision": 4,
+  "name": "Docklands Elevated Commuter",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b0b24aad-9cbd-4c75-b3db-54081d55c6ae",
+  "revision": 4,
+  "name": "Docklands Metro Coach",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "52bff7c8-9ee8-4e5f-b7ef-7cda94899727",
+  "revision": 4,
+  "name": "Docklands Platform Edge",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1ae2869f-994b-490d-acd1-a01453ae0067",
+  "revision": 5,
+  "name": "Harbour Container Ship",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "bd297aca-29e5-41ed-ae60-1700ee285ab9",
+  "revision": 5,
+  "name": "Metro Cut Retaining Wall",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fd1d35e1-d8bb-40fb-ab87-bd2d77cb6fd2",
+  "revision": 4,
+  "name": "Midnight Harbour Highrise",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dc400498-766c-4616-8128-cc202fd77004",
+  "revision": 4,
+  "name": "Port Cargo Box",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "92177571-98de-41e2-95d0-8c104b03b39c",
+  "revision": 4,
+  "name": "Port Crane Trolley",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9983cbc1-bbe2-491e-a212-e9cfd657c4e9",
+  "revision": 5,
+  "name": "Port Cut Gallery",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1db8c382-0742-4a92-acc1-7e48b4d0338e",
+  "revision": 4,
+  "name": "Port Inspection Arm",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "55a359ce-2787-454d-9920-e226fda020d7",
+  "revision": 4,
+  "name": "Port Mast Light",
+  "course": "port",
+  "courses": [
+   "port",
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e09eab0b-f25e-447a-a3fe-7bd1a747a798",
+  "revision": 5,
+  "name": "Port Pilot Launch",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "109aaa83-2134-4d18-a49a-ca71baee0814",
+  "revision": 4,
+  "name": "Quay Rubber Fender",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6673ed67-ba9c-4cb6-aea9-4e24589e888a",
+  "revision": 4,
+  "name": "Quay Two Platform Marker",
+  "course": "port",
+  "courses": [
+   "port"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fb9d5c4e-9392-4110-a471-9acd8aac699d",
+  "revision": 4,
+  "name": "Cairo Bunting",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "066ef299-0702-49f2-a8c5-35d0c25670e7",
+  "revision": 5,
+  "name": "Cairo Cafe",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a36d3d9c-b129-4002-8077-3c6c0715bac1",
+  "revision": 5,
+  "name": "Cairo Carpet Shop",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "256eb148-03c8-4d79-83f4-bbb9d79d8c3b",
+  "revision": 4,
+  "name": "Cairo Clay Jars",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6b348fd2-1dff-4dc4-b09c-12c2982a083f",
+  "revision": 3,
+  "name": "Cairo Date Palm",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c3db034f-47e2-4a45-bb0f-ca3aad85b6fa",
+  "revision": 5,
+  "name": "Cairo Desert Standard",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e2338573-617e-4430-961f-7c0944d38b9f",
+  "revision": 4,
+  "name": "Cairo Dromedary",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "61ba39a7-3430-4731-82b1-f6889d6e67e7",
+  "revision": 4,
+  "name": "Cairo Lantern",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "983e1530-1f81-4fd6-be6e-cfc22c02399b",
+  "revision": 3,
+  "name": "Cairo Palm Planter",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2b6666f0-cb33-4b5f-a45c-380dfa2ab398",
+  "revision": 3,
+  "name": "Cairo Pigeon",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "78ba5e08-dd71-4439-8bfa-5bd7807fb8be",
+  "revision": 4,
+  "name": "Cairo Rope Barrier",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "33b683d5-8164-407c-99bc-3d9cdd10b2da",
+  "revision": 4,
+  "name": "Cairo Spectator",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b4845e4a-1ade-4623-9c2d-f305a45590fb",
+  "revision": 5,
+  "name": "Cairo Spice Stall",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "96ea2f5d-5e71-4599-aeb3-da611ed82d9f",
+  "revision": 5,
+  "name": "Cairo Sunrise Balloon",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "bf3be074-5156-447a-b607-98fd3df0f080",
+  "revision": 3,
+  "name": "Cairo Taxi",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "383700d4-1356-4249-937b-4d25fa982a1c",
+  "revision": 4,
+  "name": "Cairo Vendor",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6397387a-8162-48a8-83f6-f4ad412ad99f",
+  "revision": 4,
+  "name": "Cairo Visitors",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6b6f735b-9e5f-4db3-bc15-34c516075007",
+  "revision": 4,
+  "name": "Clara Regatta Buoy",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9187ce23-c43d-45ef-b6ca-3480692aad9f",
+  "revision": 5,
+  "name": "Creek Courtyard Villa",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a1442754-eb0f-461c-96f8-51e8035ac22f",
+  "revision": 4,
+  "name": "Creek Island Platform",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "52f08b0e-77a0-4470-88fc-02f6ed383e4b",
+  "revision": 3,
+  "name": "Dubai Arrivals Concourse",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "af298628-2d6e-4e2e-930a-5c6d5aaa7c05",
+  "revision": 3,
+  "name": "Dubai Avenue Palm",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "29b73b95-36a7-4723-a30d-26d208256985",
+  "revision": 4,
+  "name": "Dubai Boarding Bridge",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6e2312ea-d9d4-47b7-9657-d19bc876bafc",
+  "revision": 4,
+  "name": "Dubai Boulevard Shade",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "70eb06ea-4dfa-4662-a2aa-69fe83af03dd",
+  "revision": 4,
+  "name": "Dubai Broadcast Spire",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1e14ca76-2641-453b-a2a4-f75c1414f3ee",
+  "revision": 5,
+  "name": "Dubai Case",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c93e78e8-6e58-4c56-8b10-462c0c15e21a",
+  "revision": 6,
+  "name": "Dubai Creek Ferry",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4447a18a-8428-4357-a215-e9945fb13022",
+  "revision": 4,
+  "name": "Dubai Frame",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3c2d74f5-d4bb-4b4d-9dbb-6f49e984794e",
+  "revision": 4,
+  "name": "Dubai Museum of the Future",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "434c415e-4ced-4782-bb7e-383e1d65199c",
+  "revision": 5,
+  "name": "Dubai Office Crown",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ccdbc1d0-6355-4540-a598-1cd8811b09d1",
+  "revision": 5,
+  "name": "Dubai Palm Jumeirah",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7ea1e920-7bf8-47db-abec-adc7a6b819c1",
+  "revision": 4,
+  "name": "Dubai Passenger Jet",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f1a30ef9-cd5a-4af1-b582-b18a4ba56b2e",
+  "revision": 4,
+  "name": "Dubai Runway Bent",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4b404283-4bff-46cd-89fd-0f879da72322",
+  "revision": 5,
+  "name": "Dubai Sail Resort",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "de6f3c96-3972-4e3c-b91d-e3b0dafce81b",
+  "revision": 4,
+  "name": "Dubai Sky Lobby",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9581dde3-5076-4c33-8d10-21686e371a4c",
+  "revision": 4,
+  "name": "Dubai Spiral Pinnacle",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2158d107-fe2c-4cd4-81ae-cce4144f0cac",
+  "revision": 3,
+  "name": "Dune Souk Canvas Roof",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8ec415ed-30ea-448b-b01c-55ca527b13ba",
+  "revision": 5,
+  "name": "Dune Souk Spice Counter",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "37f6a9e7-4aab-4091-8f8b-f1bba5fd2e2a",
+  "revision": 4,
+  "name": "Harbour Gull",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "64f52bfe-09fc-4ede-8185-b26c5bcb67a5",
+  "revision": 4,
+  "name": "Leipzig Boulevard Compact",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4a2cec22-cd30-4d3e-8074-568cb93f44e1",
+  "revision": 5,
+  "name": "Leipzig Traffic Cone",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "faac9b36-d0c9-40d5-acf8-19fb54f368fb",
+  "revision": 4,
+  "name": "Messe Cheering Visitor",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7e01d9b1-cf7c-43b5-87cd-9216f93e23ce",
+  "revision": 4,
+  "name": "Rio Bus Passenger",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "71a8b922-33eb-42f0-853a-973f062a1974",
+  "revision": 5,
+  "name": "Rio Flower Bed",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e41b94f0-2ce3-4325-8015-3a781d64c895",
+  "revision": 5,
+  "name": "Rio Fruit Crate",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ae7ce9b1-6f5d-4885-839e-2b66a57aea4e",
+  "revision": 4,
+  "name": "Rio Juice Kiosk",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dc34905f-60a7-4d95-b877-1b790a64515b",
+  "revision": 5,
+  "name": "Rio Promenade Bench",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ead12e4d-fe16-496b-b393-f1fde9b7f5a9",
+  "revision": 3,
+  "name": "Rio Promenade Blossom Tree",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "21aa8fed-9ed6-4511-bdec-a7dbd5d5583d",
+  "revision": 5,
+  "name": "Rio Shrub Pot",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7284dd6e-7809-44f5-8887-15ae40f6bb80",
+  "revision": 4,
+  "name": "Rio Taxi",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2e924560-ef2b-46da-96c6-bf13cc660a3a",
+  "revision": 5,
+  "name": "Rio Taxi Bay",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7c2e5da8-7074-4bd7-bfc9-f3511b3dc469",
+  "revision": 4,
+  "name": "Rio Ticket Queue",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6a6adeaa-098e-4c32-9d90-44db608dc3f7",
+  "revision": 4,
+  "name": "Sky Lobby Approach Deck",
+  "course": "dubai",
+  "courses": [
+   "dubai"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75",
+  "revision": 4,
+  "name": "Sole Produce Cart",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2fe22fdf-b645-4512-8cb7-0d39be8eba21",
+  "revision": 3,
+  "name": "Sole Scooter Courier",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37",
+  "revision": 4,
+  "name": "Strip Taxi Sedan",
+  "course": "dubai",
+  "courses": [
+   "dubai",
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c8d645a3-a1fe-415f-888c-7dc5bbc67446",
+  "revision": 5,
+  "name": "Old Town Tram",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "655f2f6a-0a35-4dde-8505-25c7efbfc177",
+  "revision": 4,
+  "name": "Sakura Bamboo Grove",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8c8117aa-6053-4ca8-812e-a7f8129946d9",
+  "revision": 4,
+  "name": "Sakura Blossom Tree",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "77c68f8b-43ba-4cd2-8ab7-8fc09509205e",
+  "revision": 4,
+  "name": "Sakura Breakaway Shoji",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d039c801-a5f1-4ac8-bfe0-1ab75c5818a7",
+  "revision": 5,
+  "name": "Sakura Bridge Lantern",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4e5f3119-bd26-43e0-a3cd-a1ca2f460553",
+  "revision": 4,
+  "name": "Sakura Bullet Cab",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "85706966-fe6d-4a2a-94e9-1cf63a0c2458",
+  "revision": 3,
+  "name": "Sakura Covered Fork Gate",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dbccd909-5cfc-4f91-bca9-820f014642a4",
+  "revision": 3,
+  "name": "Sakura Festival Lantern Cable",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7b75ebfc-5df2-44ed-8366-b30935f5d6cf",
+  "revision": 5,
+  "name": "Sakura Five Tier Pagoda",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c0156e74-d89d-4e92-b3f8-e8062bae55ff",
+  "revision": 5,
+  "name": "Sakura Fruit Crate",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "58580500-ed53-49b9-a11d-a42740e282ed",
+  "revision": 5,
+  "name": "Sakura Lantern Row Shop",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6a7b87bf-e2a8-4461-9f1f-d5524d1bb4f8",
+  "revision": 3,
+  "name": "Sakura Lantern Torii",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6f5b8aae-fbac-4dc1-ae43-b2a66921ff7b",
+  "revision": 4,
+  "name": "Sakura Lattice Screen",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "134addfb-c7a8-4ab2-b1e4-225367dfe844",
+  "revision": 5,
+  "name": "Sakura Merchant Hall",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "49f93485-52d6-4f04-91d8-89e06267df37",
+  "revision": 5,
+  "name": "Sakura Pagoda Eaves",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "82e58ac4-8d96-4b55-b006-d47dbe6984ff",
+  "revision": 4,
+  "name": "Sakura Pavilion Lantern",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "321a841d-7755-43ad-90c4-9515f0f69536",
+  "revision": 4,
+  "name": "Sakura Pond Koi",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e9ac1d7a-4091-4563-9530-880fa77fdf09",
+  "revision": 3,
+  "name": "Sakura Pond Rock",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2761d976-cacf-4290-8d49-9d5ecd24a3ea",
+  "revision": 4,
+  "name": "Sakura Shrine Window",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4756cfd1-94c2-4a3c-aea2-493bb9047c24",
+  "revision": 4,
+  "name": "Sakura Sky Lantern",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e80bd9aa-4231-42fd-bead-caad734fe810",
+  "revision": 4,
+  "name": "Sakura Spring Basin",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7db257fc-bf03-4bcb-b541-d5e5449fbc76",
+  "revision": 3,
+  "name": "Sakura Street Beacon",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2502b134-7d17-450f-8026-e15a60a936a0",
+  "revision": 3,
+  "name": "Sakura Tea Bench",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "366c08d1-570a-420c-8886-e5e49bc40749",
+  "revision": 5,
+  "name": "Sakura Tea Pavilion",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "edbad041-9722-4725-8e55-467af567c630",
+  "revision": 4,
+  "name": "Sakura Vermilion Gate",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c2e344f0-d87d-49ab-8588-ee4005ca7511",
+  "revision": 4,
+  "name": "Sakura Water Lily",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "50dd2b8c-0498-4247-815e-26b4d5e209d0",
+  "revision": 5,
+  "name": "Tram Wire Mast",
+  "course": "sakura",
+  "courses": [
+   "sakura"
+  ],
+  "rig": false
+ },
+ {
+  "id": "69556560-0e89-493e-9cbc-81fe7c029b5d",
+  "revision": 4,
+  "name": "Caldera Basalt Chimneys",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e7eedce1-902f-403d-b767-f3ac91870c41",
+  "revision": 4,
+  "name": "Caldera Cave Light Rib",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "98725606-c744-4b00-be89-8c2c5929153f",
+  "revision": 4,
+  "name": "Caldera Drop Piston",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "447031fa-cd2b-40e2-81b9-b4ea25f06513",
+  "revision": 4,
+  "name": "Caldera Ember Monolith",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "689576dc-05be-42e2-851d-cb7ce4e2d643",
+  "revision": 3,
+  "name": "Caldera Ember Rock",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cb446e3c-9c70-4266-b017-c53fea58596e",
+  "revision": 4,
+  "name": "Caldera Fracture Screen",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "df1d513c-301e-44d3-bd06-b4ac99e0ba16",
+  "revision": 4,
+  "name": "Caldera Junction Elbow",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5bdca0b5-1ed7-40ec-8d53-ea084c6578f9",
+  "revision": 4,
+  "name": "Caldera Lava Vent",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "09bdf2cd-c55e-4b4b-9ad6-b9137b342516",
+  "revision": 4,
+  "name": "Caldera Pipe Saddle",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "84723d8b-e612-4a83-a882-5e5cd1b7904a",
+  "revision": 3,
+  "name": "Caldera Rift Edge",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ea337600-968d-4879-bcb5-7f4115e0f1ff",
+  "revision": 4,
+  "name": "Caldera Service Viaduct",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ad08c949-7fdb-4cb0-97b7-7c76746dff52",
+  "revision": 4,
+  "name": "Caldera Summit Volcano",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ade450f4-619b-424b-9dc0-e24bc4b108b6",
+  "revision": 5,
+  "name": "Caldera Turbine Hall",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0be49a17-eccb-4bf1-ad3f-d0f0bfb40df2",
+  "revision": 4,
+  "name": "Geothermal Condenser",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a594c0c3-8768-4a68-8c3c-c0ac47f7440d",
+  "revision": 4,
+  "name": "Geothermal Surge Tank",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cd8b1c8b-d75c-49e4-8e36-fbf3b196baa8",
+  "revision": 4,
+  "name": "Geothermal Twin Pipe",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c8bf6b62-47a8-410b-aaf4-051a178f8b65",
+  "revision": 5,
+  "name": "Lava Ore Crate",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4bdd9bd7-dda9-42be-b228-5fb256fc060e",
+  "revision": 5,
+  "name": "Smelter Chimney",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "763e3063-f050-4dab-9e43-fdcebb209276",
+  "revision": 5,
+  "name": "Smelter Return Pipe",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "99f86ffa-516d-4fa9-ab37-8cdf37731c80",
+  "revision": 4,
+  "name": "Smelter Thermal Stanchion",
+  "course": "lava",
+  "courses": [
+   "lava"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5cee9d0c-40e1-4998-9ec4-03851441abbe",
+  "revision": 4,
+  "name": "Breakers Beach Veranda",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2c38c118-15ae-44bb-b667-a64e84c185af",
+  "revision": 3,
+  "name": "Breakers Blue Whale",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ffae523e-f0cf-45bb-a755-88a945863885",
+  "revision": 4,
+  "name": "Breakers Board Stand",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ae8f5623-2be0-4f21-bd6f-b77bd26cd96d",
+  "revision": 4,
+  "name": "Breakers Canoe Rack",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b20e0aa6-fd56-4187-a8ac-220483955ac7",
+  "revision": 5,
+  "name": "Breakers Canoe Shed",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a66f898b-ea38-4c16-a2a7-8de139cc515d",
+  "revision": 3,
+  "name": "Breakers Cliff Falls",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9fd3915f-74dd-4e30-aa6a-3bb8fda4daf5",
+  "revision": 4,
+  "name": "Breakers Dolphin",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dee4bbf3-5198-4e06-9145-ef81f538db12",
+  "revision": 3,
+  "name": "Breakers Hillside Broadleaf",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f3bfab08-4c41-4574-b7f3-eaa587bf5cda",
+  "revision": 4,
+  "name": "Breakers Offshore Reef",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "89a03d81-a4eb-44aa-9672-1fa4f7a7c776",
+  "revision": 4,
+  "name": "Breakers Pier Rail",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "95b345d5-d75c-413b-b289-39fa79e532dd",
+  "revision": 4,
+  "name": "Breakers Plank Deck",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0cc3fae9-521a-4ed6-80f7-ca4eef71a0d8",
+  "revision": 4,
+  "name": "Breakers Racing Catamaran",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ce9a1651-42e7-4087-b3f5-f73b3a729cfc",
+  "revision": 4,
+  "name": "Breakers Stilt Platform",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8e1078b6-e0e9-445d-9db0-59686871338b",
+  "revision": 5,
+  "name": "Breakers Surf Hut",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c5eebf31-8a8c-4b6c-9b3a-27b43e96feae",
+  "revision": 4,
+  "name": "Breakers Surfboard Screen",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9286fdfb-df14-4c74-8fa1-3abff3f61d0f",
+  "revision": 4,
+  "name": "Coast Surfboard",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b462f268-7c95-4d6c-815d-620e258af816",
+  "revision": 4,
+  "name": "Hawaii Beach Cottage",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "25eb9ad2-6dbd-4350-b596-48d09ec6e80d",
+  "revision": 5,
+  "name": "Hawaii Fruit Crate",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c150e559-378f-419b-93ac-ea70bab242f7",
+  "revision": 4,
+  "name": "Lagoon Floatplane",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "65a46bd0-01c1-47ee-b77c-0bf10a1ae29b",
+  "revision": 4,
+  "name": "Surf Pier Finger Dock",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "64014cc2-ee10-4835-bc20-cd3581a6a7ce",
+  "revision": 4,
+  "name": "Surf Pier Outrigger",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "713ff048-84d7-4b7b-a9c6-4fb8fc46a8cf",
+  "revision": 4,
+  "name": "Surf Pier Race Flag",
+  "course": "hawaii",
+  "courses": [
+   "hawaii"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b7354965-6577-4043-ba55-795249663383",
+  "revision": 4,
+  "name": "Acacia Giraffe",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "95791539-8cc9-4024-9dc7-b8ebc71f4597",
+  "revision": 3,
+  "name": "African Fish Eagle",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "db4f7186-06eb-441e-81c7-790e8c1b10fe",
+  "revision": 4,
+  "name": "Kalahari Springbok",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1efa54fe-65f7-497e-9a99-94f826ce2cab",
+  "revision": 4,
+  "name": "Lagoon Flamingo",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cb633059-0f78-4408-b62d-bb994b4c2609",
+  "revision": 4,
+  "name": "Lake Jetty Section",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0294359e-3f0b-46e3-a37f-5a16d2d63376",
+  "revision": 4,
+  "name": "Safari Aloe",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8172d614-0b4f-4d23-8294-785abf60b556",
+  "revision": 5,
+  "name": "Safari Cargo Box",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "44340777-16ea-4cf4-8dcc-e1156ef88cca",
+  "revision": 4,
+  "name": "Safari Checkpoint Gate",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4acbcd9b-d255-49a0-94f6-c8d9ef96d410",
+  "revision": 5,
+  "name": "Safari Fruit Stall",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6ee47c60-5c9b-4bd4-8c09-b9df766fa2cb",
+  "revision": 3,
+  "name": "Safari Golden Grass",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f563f98d-b36f-4c7c-a9c9-bba1ee6be553",
+  "revision": 4,
+  "name": "Safari Jetty Visitor",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "79a834ee-cc04-4c8e-aa86-385f3d9e62b0",
+  "revision": 3,
+  "name": "Safari King Protea",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "246f8d6e-95fa-40b7-a782-e6f102633937",
+  "revision": 4,
+  "name": "Safari Lake Dinghy",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "38bbd072-de19-42c8-ba6b-49d89cff1869",
+  "revision": 4,
+  "name": "Safari River Reeds",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6d60309e-5e04-49c8-a7ee-f211d1bd76e0",
+  "revision": 4,
+  "name": "Safari Rondavel",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c16597f2-82c2-495f-ad0b-a870c54fe192",
+  "revision": 4,
+  "name": "Safari Tunnel Brace",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8c3cedbe-b0c6-4d67-ac17-d3ea24492acf",
+  "revision": 3,
+  "name": "Savanna Acacia",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3774f0bf-8ec0-4ff2-93dd-1eb7936ce1e6",
+  "revision": 3,
+  "name": "Savanna Acacia Overlook",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f44853ec-17a4-46f2-a52b-0e535cccce83",
+  "revision": 4,
+  "name": "Savanna Bull Elephant",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2178e938-9a50-49f9-9858-5a0cdb190487",
+  "revision": 4,
+  "name": "Savanna Lake Islet",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4cd9a63f-4035-4cc6-b7f1-6d3865f8e02c",
+  "revision": 4,
+  "name": "Savanna Lion",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8c5c494d-12db-4d8e-82c2-f1726e84767a",
+  "revision": 4,
+  "name": "Savanna Lodge",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2e4f969b-e3a4-4d80-b1c0-68c34df17181",
+  "revision": 5,
+  "name": "Savanna Lookout",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "03cd64ec-548e-4368-ab49-b191581ebbd2",
+  "revision": 4,
+  "name": "Savanna Ochre Scrub",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "054ffc40-4dd8-4b1f-9a54-9217a76c05e6",
+  "revision": 4,
+  "name": "Savanna Reed Canopy",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4bdabc33-4a0c-480e-b5c9-12472b4c251b",
+  "revision": 4,
+  "name": "Savanna Shallow Ford",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "124c0c1f-095b-4ba7-ac34-5daaa7c30b30",
+  "revision": 4,
+  "name": "Savanna Spear Grass",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "53454624-7260-4107-b82b-1d25d3763bfd",
+  "revision": 4,
+  "name": "Savanna Split Reed Fence",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0f357c63-d4e7-4c85-aaa6-48b5e9809a93",
+  "revision": 4,
+  "name": "Savanna Trail Reflector",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "686068fc-1f5a-489b-95e6-3e052765f75d",
+  "revision": 4,
+  "name": "Savanna Zebra",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7599528d-ee5c-49d4-a5e9-75aae4183e93",
+  "revision": 4,
+  "name": "Table Mountain Ridge",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d87c3915-c863-4069-be20-0c09ee09c85c",
+  "revision": 4,
+  "name": "Waterhole Hippo",
+  "course": "savanna",
+  "courses": [
+   "savanna"
+  ],
+  "rig": false
+ },
+ {
+  "id": "67650d29-8dff-4e83-92fb-c75a442e84c5",
+  "revision": 4,
+  "name": "Lunar Hydroponics",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b621d842-a14b-45ab-af06-8fad1eca9845",
+  "revision": 4,
+  "name": "Lunar Solar Observatory",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ff40e54f-7f59-4309-ad15-81f109446237",
+  "revision": 5,
+  "name": "Lunar Surface Rover",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2360a319-02d3-4b86-9454-77de81b86956",
+  "revision": 4,
+  "name": "Lunar Tank Station",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "376e1542-6386-4402-92f9-67146d928928",
+  "revision": 4,
+  "name": "Lunar Transfer Span",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6a56242f-a71e-49cc-96d5-9b8f6e653bca",
+  "revision": 4,
+  "name": "Lunar Transit Pod",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "67db70ff-fb9d-44a9-9425-7266885f60c4",
+  "revision": 5,
+  "name": "Moon Case",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a5999bab-bf38-489b-81e1-e438a07a9b7f",
+  "revision": 4,
+  "name": "Moon Lab Airlock",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "176c1699-9e90-4455-a798-3409603a831d",
+  "revision": 4,
+  "name": "Moon Landing Pod",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "31381294-0e0b-42e2-95cb-22522175f4ad",
+  "revision": 5,
+  "name": "Moon Maglev Gallery",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "19315ade-2907-4bd8-b919-f38911fae59c",
+  "revision": 4,
+  "name": "Moon Retracting Deck",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f4d3c701-544d-4083-a108-14e60d21f032",
+  "revision": 3,
+  "name": "Orbit Bypass Loop",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "59dd0198-963d-41bf-b20a-88a4cd29c3d4",
+  "revision": 4,
+  "name": "Orbit Drift Slab",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "825a45ce-e8dc-44c4-8ecc-d4ced25b7734",
+  "revision": 4,
+  "name": "Orbit Fork Cantilever",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dec37605-f664-42af-b6ee-be2419590757",
+  "revision": 3,
+  "name": "Orbit Launch Dais",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "01483306-96f0-49c7-8325-ffab56246b93",
+  "revision": 4,
+  "name": "Orbit Launch Vehicle",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "834d2e60-1d54-4545-b614-7e5aef08bba9",
+  "revision": 5,
+  "name": "Orbit Research Satellite",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "217abc50-e98c-45d9-a30c-c3b3053483be",
+  "revision": 4,
+  "name": "Orbit Service Arch",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "575415e1-feda-4848-a38e-f7adea78440b",
+  "revision": 4,
+  "name": "Orbit Service Mast",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "df5f0fa6-ab39-409f-8746-2999a6e26f97",
+  "revision": 5,
+  "name": "Orbit Signal Dome",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e131412c-2232-4508-b65f-d0679d27829a",
+  "revision": 5,
+  "name": "Orbit Solar Tracker",
+  "course": "moon",
+  "courses": [
+   "moon"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ce15ec6c-0305-40eb-976b-e6215cd95135",
+  "revision": 4,
+  "name": "Mercato Entrance Lettering",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "84abf237-e63a-4b50-ada2-c838ed1832bc",
+  "revision": 3,
+  "name": "Mercato Hanging Lantern",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7020f443-1fe7-4d31-b6a6-e2d871e6e6f8",
+  "revision": 4,
+  "name": "Mercato Produce Counter",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "433f36fa-20f2-40e9-ba5a-fec6b9b01f27",
+  "revision": 3,
+  "name": "Mercato Roof Truss",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3d3b1920-3f7f-4bff-a85b-ae9133ffe880",
+  "revision": 4,
+  "name": "Mesa Steam Engine",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "aeae9a84-1302-4cc0-ad5e-f851a63e3116",
+  "revision": 4,
+  "name": "Mesa Trestle Pier",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8ae42f6d-4da3-4cbf-b693-b9917e3eac2e",
+  "revision": 3,
+  "name": "Orchard Tractor",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "81588a28-4067-4096-b0db-8b61482869fb",
+  "revision": 4,
+  "name": "Sole Aerial Tram",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2a2fa2cd-5b9b-4a23-bf1e-43e6cdd42298",
+  "revision": 3,
+  "name": "Sole Cable Tower",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0568cdf7-f0f1-4929-a2a5-de3e522f46ad",
+  "revision": 5,
+  "name": "Sole Cafe Set",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4f4b8334-200d-4f80-8921-1b13aa6215a8",
+  "revision": 4,
+  "name": "Sole Farm Cypress",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "25f2382d-efb4-4bb8-90c1-ed795b110431",
+  "revision": 4,
+  "name": "Sole Festival Fountain",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3571c151-3b93-4701-91bb-8b9789e6bbd6",
+  "revision": 5,
+  "name": "Sole Flower Box",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e58ecac5-cb22-4069-814b-86dc48c54d00",
+  "revision": 5,
+  "name": "Sole Fruit Crate",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1bfdeaaf-e9ea-4d44-aaa9-3d66f2a33c48",
+  "revision": 3,
+  "name": "Sole Hillside Parapet",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4ba0e36a-55e1-459a-8c1e-dbe0fc289791",
+  "revision": 3,
+  "name": "Sole Lower Arcade",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "95019173-de2b-43cb-a29a-2601ad829c8c",
+  "revision": 4,
+  "name": "Sole Outskirts Apartments",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "76e551ed-9a6f-4970-a6e5-4f8e9ed1596a",
+  "revision": 3,
+  "name": "Sole Pass Rockfall",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a6912822-3d3f-4ed6-8aee-8588af4b205c",
+  "revision": 5,
+  "name": "Sole Piazza Bench",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7f8d07d2-6ce6-488d-a9b3-bd0f39d495be",
+  "revision": 3,
+  "name": "Sole Piazza Bollard",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "86a048e8-2173-46e8-b1f9-38fbe833a7dd",
+  "revision": 4,
+  "name": "Sole Piazza Lamp",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dab82e1e-28be-44a9-81fb-3ff9ac02c77b",
+  "revision": 3,
+  "name": "Sole Plaza Lift",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1e3bee55-9289-4c7b-8c7e-b97dd13ed25d",
+  "revision": 5,
+  "name": "Sole Road Chevron",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed",
+  "revision": 4,
+  "name": "Sole Scooter",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7ecbc029-6b78-47f2-b299-d7db9442a6d7",
+  "revision": 4,
+  "name": "Sole Summit Campanile",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ac32c321-4f77-4299-a60b-0221394581af",
+  "revision": 4,
+  "name": "Sole Terracotta Villa",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "129d4549-50a1-4c28-96b5-3df0dc951025",
+  "revision": 3,
+  "name": "Sole Tricolore Pennants",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d2fa44ac-17cc-49e0-919b-da776a3034a5",
+  "revision": 4,
+  "name": "Sole Valley Station",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ca5b6fe7-be40-425b-b930-78b3efc1a564",
+  "revision": 3,
+  "name": "Sole Vineyard Row",
+  "course": "sole",
+  "courses": [
+   "sole"
+  ],
+  "rig": false
+ },
+ {
+  "id": "31f98776-2870-4135-82a6-5e08de8f4bca",
+  "revision": 5,
+  "name": "Aegean Bell",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7968a274-7df5-4888-9233-cae4a2fe3c19",
+  "revision": 5,
+  "name": "Aegean Chapel",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "84d29810-de9b-4d56-b069-9e508627de07",
+  "revision": 5,
+  "name": "Aegean Ferry Quay",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a21c36a3-9afa-43a4-aece-279af1d2cf4b",
+  "revision": 4,
+  "name": "Aegean Fishing Tavern",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8f8a557d-dc90-414f-ac58-a91b45177796",
+  "revision": 5,
+  "name": "Assyrtiko Storehouse",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6fc3a986-23ea-457a-9362-dd6a3d6c007c",
+  "revision": 4,
+  "name": "Assyrtiko Vine Passage",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e90a0708-e082-4c81-81a6-3e30abbc46d6",
+  "revision": 3,
+  "name": "Assyrtiko Wine Cask",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9830d29b-b36a-449e-b641-7be020ac4cfa",
+  "revision": 5,
+  "name": "Caldera Cable Car",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d63fde5e-9e71-46e8-aa69-4e59fbf7302b",
+  "revision": 5,
+  "name": "Caldera Cable Pavilion",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7fe06ed5-d83e-4716-8eed-1605d0db4dd8",
+  "revision": 4,
+  "name": "Caldera Cypress",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6fa2e301-4162-45aa-b032-46241a868f46",
+  "revision": 4,
+  "name": "Caldera Quay Shelter",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f71b7df3-ad52-482d-ad50-3a934480a7c9",
+  "revision": 5,
+  "name": "Cyclades Roof House",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7797b49c-9ae3-4efd-ab44-7f0fa4c266cb",
+  "revision": 4,
+  "name": "Cyclades Shutter",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "576005ac-b267-41ac-9d18-5add5d579262",
+  "revision": 4,
+  "name": "Oia Alley Stairs",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3e314980-6b79-4d57-9dfb-bf79f493ce8a",
+  "revision": 3,
+  "name": "Oia Bell Arcade",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6e31510d-ccb4-4164-a204-51c9df054aa2",
+  "revision": 3,
+  "name": "Oia Blossom Post",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e1a0c595-9827-4a24-9592-25e6bbdb12e9",
+  "revision": 5,
+  "name": "Oia Blue Door",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "247c6c12-1957-4b4b-b3c6-0058e8b3e3c5",
+  "revision": 3,
+  "name": "Oia Bougainvillea",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7251ecf3-063b-4f9c-8b41-b0afd0605d2a",
+  "revision": 4,
+  "name": "Oia Eight Sail Rotor",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "aad098df-2eaf-4162-bd68-e5119f3c8128",
+  "revision": 4,
+  "name": "Oia Floral Gateway",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0925f2ea-4f0b-48b8-8571-07a2589188f0",
+  "revision": 5,
+  "name": "Oia Harbour Sloop",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ff76cf49-f4c2-422a-a74d-4c12f1c5a3c2",
+  "revision": 5,
+  "name": "Oia Hillside Bakery",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "49d753cd-0f9d-4a8e-8aeb-b3a5f5a5463d",
+  "revision": 3,
+  "name": "Oia Narrow Timber Pier",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1227142d-0e11-4e26-8564-3ad0102ed0c4",
+  "revision": 4,
+  "name": "Oia Produce Stand",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "65bd5f66-1a70-472d-b775-0912e62d6c78",
+  "revision": 4,
+  "name": "Plaka Blue Cafe Chair",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d85f91d2-6e87-430e-8f0e-fff27f6a7ede",
+  "revision": 4,
+  "name": "Plaka Cafe Patron",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4af1f2a5-89fc-4d4d-adc5-4492f95ca10f",
+  "revision": 3,
+  "name": "Plaka Parasol Table",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6d8ca805-3683-4d44-a3a9-d93366b0d583",
+  "revision": 5,
+  "name": "Santorini Island Ferry",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f5550b09-2a98-4ef0-943a-088914fbc295",
+  "revision": 5,
+  "name": "Santorini Jar",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d7acb67f-485b-4633-a715-7d06904d5a50",
+  "revision": 4,
+  "name": "Santorini Olive",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "70aa49ac-1bba-4fb7-a69f-d55d7ff3d33e",
+  "revision": 4,
+  "name": "Santorini Saffron Canopy",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "37312d66-3218-470d-95aa-2c18e2a42bfc",
+  "revision": 4,
+  "name": "Volcanic Vineyard Wall",
+  "course": "santorini",
+  "courses": [
+   "santorini"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4fa80bc5-f9db-43ee-8d80-6c358b43b90f",
+  "revision": 3,
+  "name": "Brass Lounge Table",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "36e1a977-56f6-4c33-a641-f1e00167c09e",
+  "revision": 5,
+  "name": "Casino Velvet Stool",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "085e3acd-cf61-4eb1-b374-087f477ee6e1",
+  "revision": 5,
+  "name": "Drive In Roof Sign",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "121a6b4f-0641-4b27-96c6-07b2e0b91b77",
+  "revision": 5,
+  "name": "Emerald Gaming Table",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5c11679a-2ba0-4738-a507-82221cecbf13",
+  "revision": 5,
+  "name": "Grand Hotel Pendant",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4cb6dc51-dec5-43cb-87d1-3f2164652386",
+  "revision": 4,
+  "name": "Hotel Lounge Sofa",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "79014d31-a8dd-4438-bb0e-d4d66ee28cca",
+  "revision": 3,
+  "name": "Neon Supper Counter",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "79dd1810-7855-48d8-afce-57f8e21b25af",
+  "revision": 4,
+  "name": "Strip Amphitheatre",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c6010c96-cb6f-4420-a7f0-4364cbfa6863",
+  "revision": 4,
+  "name": "Strip Casino Ceiling",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "761f060b-287f-4f85-8af0-c79793be4346",
+  "revision": 5,
+  "name": "Strip Casino Column",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "bcd7395a-c5e7-4795-b806-f84230eb15e0",
+  "revision": 4,
+  "name": "Strip Check In Desk",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3265ac70-89f0-4ff2-8e7a-8bb93bfd890e",
+  "revision": 3,
+  "name": "Strip Cinema Parking Pad",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "92928d44-13ac-478c-864f-63edcff5e821",
+  "revision": 3,
+  "name": "Strip Fan Palm",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e766fa88-bbed-4f81-8df4-4bbeb7ca4776",
+  "revision": 5,
+  "name": "Strip Food Market Canopy",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b948e2d3-0712-4233-a6ce-205a415d5c4b",
+  "revision": 4,
+  "name": "Strip Fountain Terrace",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "bccf5fd5-405f-4f88-98a2-8234d4ef06ab",
+  "revision": 5,
+  "name": "Strip Gaming Arcade",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "34e97a05-aea0-44bf-afce-80276f046451",
+  "revision": 4,
+  "name": "Strip Grand Hotel Arcade",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0cb42462-ee26-47ac-8bce-21bf1fea2fc6",
+  "revision": 4,
+  "name": "Strip Jackpot Portal",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9295490e-b783-4c00-a20c-a9eaa9dafa75",
+  "revision": 5,
+  "name": "Strip Monorail Coach",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "28fb0359-0181-4dc1-bc70-50f22ba70e0e",
+  "revision": 4,
+  "name": "Strip Monorail Deck",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f9ddbf93-68b5-4318-b2be-e7c291464e46",
+  "revision": 4,
+  "name": "Strip Monorail Pier",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "be582a39-9d1c-4907-8e98-512fe7ae68ac",
+  "revision": 5,
+  "name": "Strip Monorail Station",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "34fdbcb1-1949-4ab3-b1ca-e2c25b91eac2",
+  "revision": 4,
+  "name": "Strip Night Market Sign",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a4b3f39b-bcf0-4c29-a34c-213410ef67ba",
+  "revision": 5,
+  "name": "Strip Parking Stack",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ca163d07-b448-4835-b7e6-7a6ed8922d5a",
+  "revision": 5,
+  "name": "Strip Pyramid Hotel",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2d43cb04-de33-4d17-b06f-ff766c26630a",
+  "revision": 4,
+  "name": "Strip Rose Needle Hotel",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "25faf544-f2a3-4998-8f8a-b6b534aecaad",
+  "revision": 4,
+  "name": "Strip Show Guest",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a6545a80-c1d0-4205-aeb8-09d787fa1485",
+  "revision": 4,
+  "name": "Strip Sunset Cinema",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1582e377-0810-4b41-b278-9c161b66639c",
+  "revision": 4,
+  "name": "Strip Sunset Sphere",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "95674b9c-9648-4703-a33d-58964c03f7a5",
+  "revision": 5,
+  "name": "Strip Taxi Beacon",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "113febfc-11fc-4e0b-8ee7-b3fba3112464",
+  "revision": 5,
+  "name": "Strip Triple Seven",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4593df01-c969-42e7-9287-f9172d22b9a8",
+  "revision": 4,
+  "name": "Strip Valet Canopy",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "536d0a9f-3372-49e7-b5af-dc4ebbc88c4f",
+  "revision": 4,
+  "name": "Strip Valet Coupe",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f339c640-e7c0-48c5-8b34-aae6de01bbf3",
+  "revision": 4,
+  "name": "Strip Valet Fascia",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e6859be5-7272-49c1-92b8-96372616faa5",
+  "revision": 4,
+  "name": "Strip Violet Rotunda",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d59a7a40-acb4-4e29-92dc-268625514857",
+  "revision": 6,
+  "name": "Vegas Chip Stack",
+  "course": "vegas",
+  "courses": [
+   "vegas"
+  ],
+  "rig": false
+ },
+ {
+  "id": "869e43a3-51b2-4112-a1cd-98adf9e33caa",
+  "revision": 4,
+  "name": "Angkor Processional Pier",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b52ffd09-b3cc-487e-b479-a99ca46bdf6e",
+  "revision": 4,
+  "name": "Angkor Sanctuary",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fcd4b744-a100-4a0f-a943-967617a7e8f4",
+  "revision": 4,
+  "name": "Angkor Vine Lintel",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c656d40a-f25f-44fd-9a09-596721d6339c",
+  "revision": 4,
+  "name": "Bamboo Bridge Post",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9f9a3600-7f15-46b5-bda8-87ef7b33cc64",
+  "revision": 4,
+  "name": "Banyan Living Arch",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a0217195-7d9e-4aba-92ad-fa5a9ed2ffdc",
+  "revision": 4,
+  "name": "Canal Bamboo Wheel",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cc53362d-1671-4482-9801-b761f281ad25",
+  "revision": 5,
+  "name": "Canal Fruit Display",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3febc524-a472-4cdb-a953-3b82e73a9266",
+  "revision": 5,
+  "name": "Canal Lime Cargo",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "14118960-da04-489e-95ec-6e8fbd26a536",
+  "revision": 4,
+  "name": "Canal Lobster Claw Plant",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a83a053b-7d99-4e51-8c09-f749823e0d4f",
+  "revision": 4,
+  "name": "Canal Mill Spillway",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ca8b8335-d123-433c-8403-e451f0323312",
+  "revision": 5,
+  "name": "Canal Produce Canoe",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0029352b-3dd1-4080-8439-f0ea533c3507",
+  "revision": 3,
+  "name": "Canal Scarlet Macaw",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "486311be-f93e-4529-afd9-1e01e242979e",
+  "revision": 4,
+  "name": "Canal Stilt House",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6fb35085-983c-49fd-bb45-e8f79c147d79",
+  "revision": 4,
+  "name": "Canal Torch",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3ad7b38a-20d9-4a32-85e4-8c023c772766",
+  "revision": 5,
+  "name": "Exchange Store Hut",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "804b11e8-69aa-46b4-99ed-fcaf5c0afa2a",
+  "revision": 5,
+  "name": "Floating Market Canopy",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ead3f57b-8352-4956-9301-203faa1bf67f",
+  "revision": 4,
+  "name": "Floating Market Vendor",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3cb0ee4d-271d-4790-b12a-56b328e35fbf",
+  "revision": 5,
+  "name": "Fruit Exchange Lamp",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "814245ca-3430-42f4-bc05-f5b0daca9d41",
+  "revision": 5,
+  "name": "Hanging Jungle Vines",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "50d2668b-2744-4a2d-b523-e7d1bd7b39f9",
+  "revision": 4,
+  "name": "Jungle Elephant",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a31a445e-929e-48b0-b4b9-30fddb799ab7",
+  "revision": 5,
+  "name": "Jungle Fruit Crate",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8f336bbe-6b60-44d3-9a65-6239c0c109ba",
+  "revision": 5,
+  "name": "Jungle Fruit Exchange",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b6d7ca1f-3e0f-4c7a-ad9a-b21ac9b2dae0",
+  "revision": 3,
+  "name": "Karst Moss Spire",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f8e686cf-15c5-4a56-852a-a20b4fc9c8fb",
+  "revision": 3,
+  "name": "River Banyan",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ae48e45d-86f8-4dbb-a718-9f558cf9cd6a",
+  "revision": 4,
+  "name": "Temple Guardian Mask",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c78fb473-fe65-4b11-94fb-246dce0f873b",
+  "revision": 3,
+  "name": "Tropical Spring Falls",
+  "course": "jungle",
+  "courses": [
+   "jungle"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dcff0cca-5d17-49ab-949c-8ecaf525b6a4",
+  "revision": 4,
+  "name": "Amber Shoal Fish",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7899b284-06de-49ab-85d9-cc5904d388ac",
+  "revision": 4,
+  "name": "Atlantis Avenue Beacon",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1274bb87-0944-4415-86f5-b99fb13c7754",
+  "revision": 4,
+  "name": "Atlantis Fluted Column",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a8caacd4-3b46-46a0-b29b-a74110996d86",
+  "revision": 4,
+  "name": "Atlantis Gallery Marker",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6121b484-3b23-4671-960b-c18fbc15f951",
+  "revision": 5,
+  "name": "Atlantis Jar",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a0a78aa1-2900-4f58-b698-8a967b73e932",
+  "revision": 4,
+  "name": "Atlantis Liner Drum Row",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5850574c-9f4f-495a-a238-d3600f64e5f0",
+  "revision": 4,
+  "name": "Atlantis Liner Funnel",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3a14715f-9a3d-411a-bd8d-339a8b1d7576",
+  "revision": 5,
+  "name": "Atlantis Liner Lifeboat",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "75d545d9-9ce6-4435-bb9e-6551e2a69f85",
+  "revision": 3,
+  "name": "Atlantis Liner Light Beam",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1102077e-d9fe-4375-9b77-4d1ffa0e9f3d",
+  "revision": 3,
+  "name": "Atlantis Liner Porthole",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "02917037-4b28-4b9b-b9d5-4ff4a4647dd0",
+  "revision": 3,
+  "name": "Atlantis Liner Rib",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7d867380-6c43-4f0b-8051-1db05666dfb1",
+  "revision": 5,
+  "name": "Atlantis Palace Colonnade",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b0d2c835-9995-470f-a4b8-ffc19efe3706",
+  "revision": 4,
+  "name": "Atlantis Pearl Shrine",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0e062be9-b112-4032-9959-0b7feec19f00",
+  "revision": 4,
+  "name": "Atlantis Pressure Lock",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "df860b4d-e4af-4eb6-96e5-2713ba6c653f",
+  "revision": 4,
+  "name": "Atlantis Processional Steps",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8281b2c6-ebc1-4653-8ff1-8ceb7da11fd6",
+  "revision": 4,
+  "name": "Atlantis Reef Arch",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "490e7012-f0c0-4521-a8c4-7e4d9b34788a",
+  "revision": 4,
+  "name": "Atlantis Reef Fan",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9d504842-a0a0-4118-b476-c32cba0147ca",
+  "revision": 4,
+  "name": "Atlantis Research Drum",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "db046db3-6095-4329-b9c6-dfba9079a84d",
+  "revision": 4,
+  "name": "Atlantis Seal Wheel",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "82fdea78-63a9-4d90-96c9-7e477d9502db",
+  "revision": 3,
+  "name": "Atlantis Shell Palace",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3ca08bac-31e6-40b1-96b4-411348a939ab",
+  "revision": 5,
+  "name": "Atlantis Survey Sub",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0e85b556-7e11-453b-aaa9-c75b2623e0d7",
+  "revision": 4,
+  "name": "Atlantis Transfer Tube",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "09fe1bdd-9694-4098-954d-261cfcfd5698",
+  "revision": 4,
+  "name": "Atlantis Upper Cabin Bay",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9236ec01-ff88-4a3f-b2cf-17c17a19aed0",
+  "revision": 4,
+  "name": "Grotto Kraken",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0af22dd7-90d8-4901-b404-d482ec8a0715",
+  "revision": 4,
+  "name": "Ivory Tip Coral",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9eb9df5f-8de5-47f1-97dd-788fc07fb876",
+  "revision": 4,
+  "name": "Lagoon Manta",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "65682639-b5fb-4e1a-93fd-9e5ca2b1b194",
+  "revision": 3,
+  "name": "Reef Shark",
+  "course": "atlantis",
+  "courses": [
+   "atlantis"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5",
+  "revision": 3,
+  "name": "Cove Bush Palm",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0231952b-3f36-4efc-829f-0f2b0864a1ad",
+  "revision": 4,
+  "name": "Cove Prism Cluster",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d29769a0-e41e-4994-9a7b-45a69bd9d46c",
+  "revision": 3,
+  "name": "Dockside Sling Load",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1192039b-ccbb-4efd-915d-995a19e62886",
+  "revision": 5,
+  "name": "Fort Sea Wall",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "139bd936-3e75-4ded-9e3e-296241822725",
+  "revision": 3,
+  "name": "Galleon Bulwark",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "91bef49e-417f-4b30-8e49-4b4e187116c9",
+  "revision": 4,
+  "name": "Galleon Keel Section",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "961d90e8-f35d-4f0d-b267-23206a01070f",
+  "revision": 3,
+  "name": "Galleon Lookout Basket",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7bd5c223-9c31-496f-9e73-9baeb940957e",
+  "revision": 3,
+  "name": "Grotto Crystal Outcrop",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c426964c-f024-40d4-97a6-c4792d289142",
+  "revision": 4,
+  "name": "Grotto Doubloon Chest",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1c362237-92bc-4f20-8632-5e90009a192c",
+  "revision": 3,
+  "name": "Grotto Stalactites",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "628c8811-c2a8-4e14-b4b5-a57b8369e51a",
+  "revision": 4,
+  "name": "Headland Court Gate",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1993eff5-0960-4835-afee-8b609595d5b8",
+  "revision": 3,
+  "name": "Headland Lighthouse",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7c809be1-13e2-4213-9b6a-944ef48ba2ef",
+  "revision": 5,
+  "name": "Headland Round Tower",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "accbe669-0f5f-4995-abd7-b4341b06ea7b",
+  "revision": 5,
+  "name": "Lagoon Merchant Ship",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "df00b994-3ed4-47e6-95c4-6b80ec40244d",
+  "revision": 5,
+  "name": "Muster Court Wall",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a515ca7e-7137-449a-aa0f-0273a33b2224",
+  "revision": 5,
+  "name": "Pirate Barrel",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3c9c5284-fab8-491c-8b9c-86f1ec40bf13",
+  "revision": 4,
+  "name": "Quay Fruit Counter",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b78ae8cc-716d-4fb8-9cdf-87aaeba36fb6",
+  "revision": 5,
+  "name": "Quay Hoist Carriage",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "53788eae-6c58-4568-bf58-0da0db5d071a",
+  "revision": 4,
+  "name": "Quay Merchant House",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3e33d42d-f3ef-40de-8f5c-3451fb800ff7",
+  "revision": 4,
+  "name": "Quay Timber Hoist",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "830cfd95-98da-4006-8ec2-538558f7ca4c",
+  "revision": 4,
+  "name": "Quay Trader",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "740bd3f8-cc84-45b7-93bd-b6ff220f8ec8",
+  "revision": 5,
+  "name": "Red Stripe Topsail",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "18c6d52d-667b-4749-ac19-4ff3a64b2471",
+  "revision": 4,
+  "name": "Shipwreck Rib Hull",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "970d0f87-b38d-4bb4-a238-ab49472b5e3a",
+  "revision": 5,
+  "name": "Shipyard Keel Cradle",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "52447b6d-7974-4ede-ba14-c0e02ddbde20",
+  "revision": 4,
+  "name": "Warehouse Wharf Steps",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "30c12004-6f4b-4b93-a4a0-463cd2c80fb0",
+  "revision": 5,
+  "name": "Wharf Goods Warehouse",
+  "course": "pirate",
+  "courses": [
+   "pirate"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5db2295e-7cd3-43a3-bc79-201397efac9d",
+  "revision": 3,
+  "name": "Assembly Line Coupe",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5929a1b7-f6e1-40b7-ae15-036c4678cb26",
+  "revision": 4,
+  "name": "Carrier Line Viaduct Pier",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8e782b99-3368-4bbb-949a-7338776c8140",
+  "revision": 5,
+  "name": "Factory Assembly Hall Bay",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "04e43447-ef37-4228-bbe3-8bb1fd7745ca",
+  "revision": 4,
+  "name": "Factory Auto Carrier",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8afaf13d-3a2e-449b-8fd9-6a109066e8de",
+  "revision": 3,
+  "name": "Factory Carrier Track",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "02546bbf-9ee7-4aa1-97ff-a14da2e03e89",
+  "revision": 4,
+  "name": "Factory Catenary Mast",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6078f14f-567e-408c-b6af-821510e0d030",
+  "revision": 4,
+  "name": "Factory Freight Terminal",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "77ebd0ec-b5bb-4558-9b19-2e5ddadfbfb9",
+  "revision": 3,
+  "name": "Factory Inspection Hoop",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a2387e72-47fb-4b52-9a55-0aff001de847",
+  "revision": 4,
+  "name": "Factory Lift Truck",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6849f418-309c-42ed-bc5b-d4e6d8f5942a",
+  "revision": 3,
+  "name": "Factory Machine Room",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8f0ee883-77f5-4ff2-ab88-fea0ee0e8069",
+  "revision": 5,
+  "name": "Factory Outbound Lift Hall",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f4975e61-dafd-4383-8a1f-9788cad4e9b4",
+  "revision": 4,
+  "name": "Factory Paint Curtain Gate",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6636b8c3-9575-490a-9e2f-24622df31ae8",
+  "revision": 4,
+  "name": "Factory Paint Tin",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "841145fd-c406-44c6-aa17-8a181a3edbf7",
+  "revision": 3,
+  "name": "Factory Powder Silo",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "585fbe40-3588-4fde-b6d0-130a7b36de9f",
+  "revision": 4,
+  "name": "Factory Press Gallery",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3aa1bd3d-9181-4248-859c-c89b6ceda9bd",
+  "revision": 3,
+  "name": "Factory Roller Belt",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8f99e126-235e-4ff1-8f1a-406188c6fc6f",
+  "revision": 4,
+  "name": "Factory Sawtooth Works",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ba3504ba-3d4d-4246-ad10-e9152065aa94",
+  "revision": 3,
+  "name": "Factory Siding Gantry",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f273e680-b4f1-418c-8ab4-4519e7d0b242",
+  "revision": 4,
+  "name": "Factory Spray Booth Wall",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ae8ed254-9e02-4b5a-94c9-5e84ad8d9d02",
+  "revision": 4,
+  "name": "Factory Striped Stack",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "056f1959-a9dd-476c-a818-533e1d631345",
+  "revision": 3,
+  "name": "Factory Transfer Skywalk",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4fbb2ba0-51a1-483a-b54f-4cacdba9703e",
+  "revision": 3,
+  "name": "Factory Vehicle Pallet",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "85bb1c69-a046-4f49-a717-413cb99a6e28",
+  "revision": 3,
+  "name": "Factory West Rail Shed",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a37bf7ef-4a14-447a-ac17-3cf61867626b",
+  "revision": 4,
+  "name": "Factory Yard Bin",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "04e6a2e7-8001-44a8-8d0f-1c057b184bdf",
+  "revision": 4,
+  "name": "Factory Yard Bridge Crane",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c97d7812-bf36-416c-832b-42b261b86518",
+  "revision": 5,
+  "name": "Lift Truck Pallet Load",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a80dc7b3-0c10-4fea-bb57-7755eb65b361",
+  "revision": 4,
+  "name": "Optical Inspection Rail",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c30c96f9-9def-4ad4-8625-117bed78be65",
+  "revision": 3,
+  "name": "Paint Cell Ceiling Rail",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "48bba18f-ff72-4f2a-b118-3f31f8c2b675",
+  "revision": 4,
+  "name": "Paint Cell Robot",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b558a587-0a41-406c-b47c-1fa7bcbdfe64",
+  "revision": 3,
+  "name": "Press Line Crossbeam",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "555cd312-cd2c-4b33-a3d3-e582b5de63c0",
+  "revision": 3,
+  "name": "Press Lower Platen",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "897c3308-0f05-42b6-83cd-ad201d733a4f",
+  "revision": 4,
+  "name": "Press Moving Die",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d017d3e7-db9b-4e46-bb33-b6a10dcb4488",
+  "revision": 5,
+  "name": "West Gate Loaded Carrier",
+  "course": "factory",
+  "courses": [
+   "factory"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cc4ee050-eab1-4def-9950-ff63dab18316",
+  "revision": 4,
+  "name": "Canal Timber Span",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "71fcafc4-c758-44ad-b4e1-91a08b670eaf",
+  "revision": 4,
+  "name": "Castle Battlement Crown",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e5007774-f6ff-41be-9153-8b242424c58a",
+  "revision": 4,
+  "name": "Castle Draft Horse",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a7cc383b-d02a-407e-91f5-1b77f42d58eb",
+  "revision": 4,
+  "name": "Castle Pennant Spire",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4ed8b299-46ae-4e2f-88c2-550e157a399e",
+  "revision": 4,
+  "name": "Castle Rampart",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c9db9305-221c-4932-b262-258d395ff55e",
+  "revision": 4,
+  "name": "Castle Woodland Spruce",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "94f7504e-e966-43a4-886e-0782827bce9c",
+  "revision": 4,
+  "name": "Guild Arcade",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d483e0ea-5ced-4e5f-b6d0-f0f7bc156b92",
+  "revision": 4,
+  "name": "Guild Town Hall",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "762dec2b-aecc-47c8-984f-d577fdc20d71",
+  "revision": 4,
+  "name": "Hamlet Cottage",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2cb67718-210d-4b77-9793-83863334dc73",
+  "revision": 4,
+  "name": "Harvest Sheaves",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d989464f-c63c-4626-b792-8ca341432d22",
+  "revision": 5,
+  "name": "Jousting Gallery",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "be8ef784-974d-4046-99e9-97038e6718c0",
+  "revision": 4,
+  "name": "Jousting Pennant",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d5fa061b-f63c-43af-a608-d672da3d192d",
+  "revision": 4,
+  "name": "Jousting Pony Rider",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3d984ae6-004c-4bd7-8874-5195283fac7d",
+  "revision": 5,
+  "name": "Keep Candle Crown",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d9abc5fc-be05-4206-9986-6d0cdd79d093",
+  "revision": 5,
+  "name": "Keep Gatehouse",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c81a1b21-dc2f-4ffb-bdd7-77ca5020d33f",
+  "revision": 4,
+  "name": "Keep Lancet Window",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "454ce48a-c856-4df1-9fb6-a9a7a14f89df",
+  "revision": 4,
+  "name": "Keep Portcullis",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5e83619e-f998-4176-890e-0ad3064e811e",
+  "revision": 4,
+  "name": "Keep Rib Vault",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fe84d10e-f5b0-4e58-addc-f4eb8b3e1400",
+  "revision": 5,
+  "name": "Keep Sconce",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "79e53ce8-9ea8-45f0-916f-f065311e1847",
+  "revision": 6,
+  "name": "Medieval Barrel",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3149cd45-bda4-4f44-8249-6377a6b25fc4",
+  "revision": 4,
+  "name": "Millrace Paddle Wheel",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "029bb1c0-34eb-47c6-9239-4bbdf0aeb266",
+  "revision": 4,
+  "name": "Millrace Water Channel",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1bb0c2f4-71c6-40ab-8941-0b44f7de4445",
+  "revision": 5,
+  "name": "Old Town Apple Booth",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ea56a566-9ee5-4931-8eeb-685f32ab7cf9",
+  "revision": 4,
+  "name": "Rampart Store Cottage",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "59a6d03e-b507-4028-b53b-8d9001c81c7e",
+  "revision": 3,
+  "name": "River Timber Mill",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "114d7d3b-b644-4619-920a-737ddbd958d8",
+  "revision": 3,
+  "name": "Sawmill Loading Bay",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dce2421d-9052-4697-8ab3-0f5cca52c74f",
+  "revision": 4,
+  "name": "Sawmill Log Rack",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e61a8e94-f313-46ba-9790-a0d98e0d7237",
+  "revision": 3,
+  "name": "Sawmill Timber Shed",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "837edbb0-f7ad-401f-9a52-902be8723ccf",
+  "revision": 4,
+  "name": "Summit Dragon",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0faede29-b95f-4f04-b786-3aa855729cda",
+  "revision": 5,
+  "name": "Village Hay Wagon",
+  "course": "medieval",
+  "courses": [
+   "medieval"
+  ],
+  "rig": false
+ },
+ {
+  "id": "48ee07f9-fb0c-4998-850c-50b46d3aab5e",
+  "revision": 4,
+  "name": "Arena Mown Pitch",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fddff781-d934-4bf2-88c8-0f53cd59fcc2",
+  "revision": 4,
+  "name": "Arena Player Tunnel",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "783bdb13-069d-4e69-99e6-9a5782972290",
+  "revision": 4,
+  "name": "Arena Twin Floodlight Pylon",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "bef3c4dd-4817-4c5f-9b1f-ab66f7a50105",
+  "revision": 4,
+  "name": "Augustusplatz Bike Shelter",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fa3e20a8-a72d-4d68-9d4a-a57899aeee74",
+  "revision": 5,
+  "name": "Augustusplatz City Bike",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3eb0d48e-9b38-43d7-bad0-f16f2c18bf4c",
+  "revision": 3,
+  "name": "Augustusplatz Granite Seat",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1696c47b-0eed-409d-97f3-dfe3c8773a86",
+  "revision": 4,
+  "name": "Augustusplatz Plaza Sign",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "87a297ff-1aab-4e00-aa7e-e93331497309",
+  "revision": 3,
+  "name": "Augustusplatz Rose Bed",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d4e5fb5c-0af2-40a8-a274-1f249b34f728",
+  "revision": 4,
+  "name": "Augustusplatz Visitor",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e736cdc8-edb3-4ca3-a342-4c5ec07b71e2",
+  "revision": 5,
+  "name": "Bandstand Pipe Organ",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5199e2a8-a2ad-44bd-8961-3dc3bac86a8b",
+  "revision": 4,
+  "name": "Bandstand Speaker",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f1f831b0-cceb-47be-8af5-0e25c200eda6",
+  "revision": 4,
+  "name": "Boulevard Bronze Finial",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9ec3345c-e25e-410e-b916-7c2c68fe7293",
+  "revision": 4,
+  "name": "Boulevard Cantilever Bench",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "20ac558a-1ebb-4afc-8624-9630cb98128d",
+  "revision": 3,
+  "name": "Boulevard Marigold Border",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "954f7ac9-c545-4298-9774-5f41ffd6ece5",
+  "revision": 4,
+  "name": "Clara Bank Sedges",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "65522fcf-c733-4435-b170-85ad38c0ce9a",
+  "revision": 4,
+  "name": "Clara Boathouse Nameboard",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7172588d-cadf-431f-9097-5445a0633f6f",
+  "revision": 3,
+  "name": "Clara Bridge Finial",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "38ea4ca2-351e-4230-bfd4-59c292c987e0",
+  "revision": 4,
+  "name": "Clara Fair Pennants",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "88b20e9a-8274-4125-8b5d-7ce6b9945209",
+  "revision": 4,
+  "name": "Clara Fair Visitor",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8efddd84-5454-4343-aad2-0cc52d833e36",
+  "revision": 3,
+  "name": "Clara Festival Balloon",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "433ef2dd-4d48-4a90-ab06-99c378af1d0a",
+  "revision": 4,
+  "name": "Clara Floating Landing",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2e2336ba-370f-48bd-8606-6be038b99bc5",
+  "revision": 4,
+  "name": "Clara Flower Ribbon",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4ce7cb41-9c0b-45e2-9227-af8cc43224b6",
+  "revision": 5,
+  "name": "Clara Gate Lodge",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fea48e95-1715-4c04-b27c-45fe08b4cf68",
+  "revision": 4,
+  "name": "Clara Gilded Entrance",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ce658260-6456-4cfe-9492-f9104bfb57d8",
+  "revision": 4,
+  "name": "Clara Lake Double",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6db95312-2889-499b-9af3-6392d258c35b",
+  "revision": 5,
+  "name": "Clara Lake Sailboat",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d93cfe0f-4c23-4bd0-a694-ca13c6d4ffc3",
+  "revision": 4,
+  "name": "Clara Lakeside Pier",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "29c4652a-9261-480d-ae09-7615a691e736",
+  "revision": 4,
+  "name": "Clara Music Pavilion",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7a15735b-5cb2-477d-bfc0-e833bc4119a9",
+  "revision": 3,
+  "name": "Clara Ornamental Tree",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "072b201f-e963-4f0a-b7e6-82c978658fb1",
+  "revision": 4,
+  "name": "Clara Park Lantern",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ef39e736-798c-4e9d-9807-cab621826a34",
+  "revision": 5,
+  "name": "Clara Rental Canoe",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f9495622-e1d5-435c-b47c-5a9b29b904b7",
+  "revision": 3,
+  "name": "Clara Rose Topiary",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cd74f9e0-99c2-40b1-9889-48359fb37de3",
+  "revision": 4,
+  "name": "Clara Timber Boathouse",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "83f1499e-157d-494e-af89-0c285161fec5",
+  "revision": 4,
+  "name": "Cycle Hire Terminal",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b042be44-b75a-4ac5-804e-6e979c346c5a",
+  "revision": 4,
+  "name": "Elster Brick Warehouse",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1e2d5ec9-5013-4ca1-aaa6-0ac564607c22",
+  "revision": 5,
+  "name": "Elster Canal Banner",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2507e91c-ea01-44aa-966f-cd2ec78b2177",
+  "revision": 4,
+  "name": "Elster Canal Lighter",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "903a388e-93ab-40d3-80b2-c69d81f76c9c",
+  "revision": 4,
+  "name": "Elster Launch Ramp Deck",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "716b756d-6fc2-4e6d-9c9a-f1594e050b2e",
+  "revision": 4,
+  "name": "Elster Passenger Launch",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "31be6d96-b8cd-44ba-9ad8-688b250389ca",
+  "revision": 3,
+  "name": "Elster Quay Post",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "603f54a1-7bb9-4254-9757-0121d30ed349",
+  "revision": 5,
+  "name": "Elster Racing Four",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dabb789b-868a-4483-b038-59ccd59efaf9",
+  "revision": 3,
+  "name": "Elster Red Handrail",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b12adc2e-7286-40ee-98b3-2e063500fd43",
+  "revision": 4,
+  "name": "Elster Tram Crossing",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "bd960564-cb07-4167-843c-27ca19804068",
+  "revision": 3,
+  "name": "Elster Viaduct Bearing",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "efc9e8a4-f476-4727-909d-44b4e28b264f",
+  "revision": 4,
+  "name": "Elsterkai Timber Landing",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1a793d46-8446-42bc-abde-9724a9537103",
+  "revision": 4,
+  "name": "Elsterkai Warehouse Crest",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3010767c-6b1f-4bf7-a6c1-37a561f63522",
+  "revision": 4,
+  "name": "Gewandhaus Cornice Sign",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c4f826a0-4bd6-448b-86f5-a7981dc4427f",
+  "revision": 4,
+  "name": "Leipzig Articulated Tram",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9dfc46d7-2dcf-4182-a47b-08dff332201c",
+  "revision": 3,
+  "name": "Leipzig Battle Monument",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3dd2e6dc-8abc-4d37-83c2-9d94164e68cc",
+  "revision": 4,
+  "name": "Leipzig Boulevard Lantern",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "74667234-736a-4b64-83cd-ef73a4a5e67e",
+  "revision": 5,
+  "name": "Leipzig Cafe Pair",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "db8fa3b8-7101-49b5-b9da-c0c66ee766a9",
+  "revision": 4,
+  "name": "Leipzig Central Train Hall",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f369db20-3d36-420c-8f1d-53268c154fab",
+  "revision": 4,
+  "name": "Leipzig City Tower",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "71fcf0b3-641b-4a70-99a1-f5fbbc64c317",
+  "revision": 4,
+  "name": "Leipzig Corner Flag",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b170d32e-99fe-46b1-9bb7-faf84cf5b241",
+  "revision": 4,
+  "name": "Leipzig Double Decker",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c20590a5-1801-4eac-aade-8b7c11b8c75d",
+  "revision": 4,
+  "name": "Leipzig Double M Pylon",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "618f739f-56d7-4fb0-aaf8-546586f767ca",
+  "revision": 4,
+  "name": "Leipzig Flower Stall",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "45208ce2-7501-4d01-9014-905fb506c4f9",
+  "revision": 4,
+  "name": "Leipzig Formal Parterre",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "795864a5-d5a3-4a90-bb77-ede680bb3d1d",
+  "revision": 4,
+  "name": "Leipzig Fruit Kiosk",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9dc7d55e-9cc1-4d42-a90f-3fd5a13500e4",
+  "revision": 4,
+  "name": "Leipzig Garden Terrace",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9d2de5e6-c1db-4f27-bce3-1891ba3e1028",
+  "revision": 3,
+  "name": "Leipzig Gewandhaus",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0c28a8e7-e2c8-4e41-9423-4be990e62d9a",
+  "revision": 4,
+  "name": "Leipzig HBF Rail Sign",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "00292bb1-44e9-4fef-808c-efee1ae65f70",
+  "revision": 5,
+  "name": "Leipzig Inlaid Tramway",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "64d97280-acfa-4764-ba9a-82278d53315f",
+  "revision": 3,
+  "name": "Leipzig Lecture Wing",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "db3f2875-6465-475f-9584-e591a2725a07",
+  "revision": 3,
+  "name": "Leipzig Lime Walk Arbor",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d503f713-3d25-4734-abde-b4db70aad397",
+  "revision": 4,
+  "name": "Leipzig Market Arcade",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e0540e8c-c3d7-4d1e-a9e7-de8b804ec951",
+  "revision": 5,
+  "name": "Leipzig Opera",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3e3a6c30-a63d-4ab8-92eb-d9a204c0cecd",
+  "revision": 5,
+  "name": "Leipzig Park Bench",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "48a0bb1d-c10b-4dd3-a611-2531d78cefc3",
+  "revision": 4,
+  "name": "Leipzig Paulinum",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a5a41458-c4e7-47d5-916e-eb517ddfd92c",
+  "revision": 4,
+  "name": "Leipzig Regional Coach",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4a780b23-b81a-4d68-8bd3-c4f2628f17b1",
+  "revision": 4,
+  "name": "Leipzig Street Lantern",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "524fc6b2-2357-4c84-b9bb-3f54f438b30a",
+  "revision": 3,
+  "name": "Leipzig Street Lime",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c788e03e-97bd-463f-b689-a1f2d67a6090",
+  "revision": 5,
+  "name": "Leipzig Tram Shelter",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1742f5f2-29e2-4e4e-bc55-5098580d7403",
+  "revision": 4,
+  "name": "Leipzig Tram Stop Sign",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9fffd4d2-0224-4ef7-a315-eb0a95d8c95f",
+  "revision": 4,
+  "name": "Leipzig Wilhelminian Block",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8beacb43-b5dd-4208-9f4a-2921b51bd064",
+  "revision": 4,
+  "name": "Leipzig Zebra Crossing",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "89942007-7de7-4257-a64b-57c51f4a9bdd",
+  "revision": 3,
+  "name": "Maedler Passage Entrance",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c470b01a-f075-4dba-8d64-7838bb472d10",
+  "revision": 4,
+  "name": "Mende Bronze Hippocamp",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3fabeb02-7953-4722-a5dd-a5f7f2cf5059",
+  "revision": 4,
+  "name": "Mende Obelisk",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f5747ba0-04c9-4989-9f4b-f7cc2c123205",
+  "revision": 4,
+  "name": "Mende Quatrefoil Pool",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c435ab66-50e6-47c1-abcb-f714282104ec",
+  "revision": 5,
+  "name": "Messe Entrance Bay",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0bb9df74-7d5d-494f-96a2-4584872ff45a",
+  "revision": 5,
+  "name": "Messe Glass Hall",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "28af7e9a-133e-48cf-8c86-d3f01fe350fd",
+  "revision": 3,
+  "name": "Messe Light Portal",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8fff4e3e-74ea-4976-a787-3e0279649ed7",
+  "revision": 4,
+  "name": "Monument Bronze Portal",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "77ebab2c-e74d-4914-a8a5-e5dd904922f9",
+  "revision": 5,
+  "name": "Monument Exhibition Hall",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "df478668-30a1-4f1d-8ac2-41dfdd504bdd",
+  "revision": 4,
+  "name": "Monument Garden Visitors",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2fae17c9-238c-4e76-b2f9-86d214c0f025",
+  "revision": 4,
+  "name": "Monument Grand Stair",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b1cee556-ea8d-439b-8c08-25049574251c",
+  "revision": 4,
+  "name": "Monument Michael Relief",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "705819bf-5b6c-47c1-b883-cd0fe7921403",
+  "revision": 4,
+  "name": "Monument Reflecting Pool",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "44f46095-1ef5-4609-bd51-d7562c1cea1c",
+  "revision": 4,
+  "name": "Monument Stair Sphinx",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f27cdd7b-0bb7-40ca-a548-1eff3dc615db",
+  "revision": 5,
+  "name": "Monument Stone Procession",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ef464492-9358-4f47-b3c0-adf7a41a9a4f",
+  "revision": 5,
+  "name": "Old Town Hall Clocktower",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "11cf702a-0e75-43e0-b1ee-694b939c2e2b",
+  "revision": 3,
+  "name": "Old Town Hall Frontage",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b804a5bf-ceb9-4844-b36e-263239cd6ac0",
+  "revision": 4,
+  "name": "Opera Bistro Chair",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b8576ee3-50fe-4498-b706-6c60dfc02db5",
+  "revision": 4,
+  "name": "Opera Bistro Table",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "66422c18-4e49-4fd2-809b-162b446338bd",
+  "revision": 4,
+  "name": "Opera Coffee Cup",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8aa462c1-70aa-489b-a27d-e2bb21118a2f",
+  "revision": 4,
+  "name": "Opera Leipzig Nameplate",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "77d5cf18-38ea-4e32-a9bf-9e3858f663f2",
+  "revision": 4,
+  "name": "Opera Terrace Parasol",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8774771b-8462-4937-81db-c37ef0188568",
+  "revision": 3,
+  "name": "Panorama Portico",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d7a17fb3-bfce-4e7b-bc77-5d29cc4997d7",
+  "revision": 4,
+  "name": "Panorama Restaurant Header",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9ef77a64-7cdb-40d5-98a2-7d039c12ff2c",
+  "revision": 5,
+  "name": "Park Brass Trumpet",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "242084a8-1f16-46f3-9f9a-0c266eb52a39",
+  "revision": 4,
+  "name": "Passage Chandelier",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "aca4de0b-0644-4877-803b-4f770bfc0930",
+  "revision": 3,
+  "name": "Passage Shopfront",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "62012a48-44f7-43af-b304-640cf5521833",
+  "revision": 4,
+  "name": "Passage Wall Lantern",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "92ee173e-35e8-4349-bd4e-f15f656c69d9",
+  "revision": 4,
+  "name": "Paulinum Entrance Lettering",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f69a4848-c281-4ca3-bc54-6b400f99d7c9",
+  "revision": 3,
+  "name": "Riverside Fair Tent",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a9500f00-e856-4bef-b564-5fd363b0d824",
+  "revision": 4,
+  "name": "Saxon Arcade House",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a5b2ffe6-ecc2-41a3-be64-871768b30011",
+  "revision": 4,
+  "name": "Saxon Market Awning",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dd1f3d72-640a-43f2-9f78-f5ac434a71a4",
+  "revision": 4,
+  "name": "Saxon Street Bunting",
+  "course": "leipzig",
+  "courses": [
+   "leipzig"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3afc8f82-8034-4b2d-8443-8089931e3952",
+  "revision": 4,
+  "name": "Arara Parade Float",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "410d18a4-a748-4939-bfa2-ad11c326813a",
+  "revision": 4,
+  "name": "Copacabana Beach Towel",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "de37f624-8a26-4429-a8f8-7a2a2ea3cba8",
+  "revision": 5,
+  "name": "Copacabana Parasol",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "3dfb226a-ad06-4844-be97-5d170f87e58c",
+  "revision": 4,
+  "name": "Copacabana Wave Paving",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4f365644-1fea-4c49-ad52-4c5e23fa411f",
+  "revision": 4,
+  "name": "Corcovado Cristo",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8327f229-b0cb-498e-9b91-69fc64c52115",
+  "revision": 4,
+  "name": "Favela Hillside House",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0ece19a2-9db7-4df7-a795-29be15a3d1e8",
+  "revision": 4,
+  "name": "Favela Laundry",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b211d927-f8b8-4e83-a629-e12482ddbd2b",
+  "revision": 4,
+  "name": "Favela Roof Cistern",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "176a9fc1-1714-4e92-aa8f-e33806008b87",
+  "revision": 5,
+  "name": "Guanabara Twin Sail",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "36b54da1-f504-47c5-bdc5-36d439c480a7",
+  "revision": 3,
+  "name": "Rio Arena Blue Bleachers",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4def4fc5-b453-43ef-8ab1-c74335e125cd",
+  "revision": 4,
+  "name": "Rio Arena Brazil Flag",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b86cf764-14ef-4134-a035-779e50e4eb88",
+  "revision": 3,
+  "name": "Rio Arena Fan Palm",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "db0913b5-7a6b-466b-8e4b-fe4e544b2bc8",
+  "revision": 3,
+  "name": "Rio Arena Golden Football",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d50fdd07-24ce-4110-8860-7e54e9bf8f35",
+  "revision": 3,
+  "name": "Rio Arena Grove Tree",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "48733409-69e3-41ae-9593-e8e27964b375",
+  "revision": 4,
+  "name": "Rio Arena Shade Canopy",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fa8c3ba7-0f63-4aa0-b1cb-56f4bfc10fd4",
+  "revision": 5,
+  "name": "Rio Banner Lamp",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fe22d222-9926-498a-8255-cf9c13149354",
+  "revision": 4,
+  "name": "Rio Bateria Drummer",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f2ab665c-af8b-4b49-bd1b-a639b4b33c64",
+  "revision": 5,
+  "name": "Rio Beach Chair",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b3ed3f73-9570-4a38-926e-848aae6e4f1d",
+  "revision": 6,
+  "name": "Rio Beach Table",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "72b3b17e-2185-4d13-b7b1-2a4be1e6f0ee",
+  "revision": 3,
+  "name": "Rio Blue Gold Macaw",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ebcdf215-b86e-4f27-aa83-b7886499daf9",
+  "revision": 4,
+  "name": "Rio Brick Lofts",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9751485b-aa56-4dc0-8ab0-97068ead1efe",
+  "revision": 5,
+  "name": "Rio Bus Stop",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "256d0aa5-969d-45ea-a265-e6fee661a3cf",
+  "revision": 5,
+  "name": "Rio Canopy Door",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "6968503f-fb35-42ab-847b-80c670a6585e",
+  "revision": 3,
+  "name": "Rio Channel Bloom Shrub",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "198721aa-8bb9-498e-8df7-8a3a2341cf57",
+  "revision": 4,
+  "name": "Rio Channel Boulder",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "fcc7aa54-b795-4805-ad22-ed036fd022fa",
+  "revision": 4,
+  "name": "Rio Coconut Palm",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "16ad1eea-9b5d-499c-a083-32c2b73299c7",
+  "revision": 4,
+  "name": "Rio Coral Fins",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0a07c586-3864-4ff3-8ba2-1628b1aec067",
+  "revision": 5,
+  "name": "Rio Deco Palace",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4ce158d5-08f0-4a56-8703-227fafcd7d6f",
+  "revision": 3,
+  "name": "Rio Festival Cantilever",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "db1da371-ebc8-40b6-9d10-781223638f94",
+  "revision": 4,
+  "name": "Rio Festival Line",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8183c0cc-a1e4-46db-8bea-5bb701ec4722",
+  "revision": 3,
+  "name": "Rio Flamboyant",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9ad55c1d-5f63-4664-b3fa-1e0e907f7b41",
+  "revision": 4,
+  "name": "Rio Futsal Boundary Wall",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1b6f44e3-faf7-4b34-b8de-255f2048d0b5",
+  "revision": 5,
+  "name": "Rio Futsal Court",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c93eb5e4-2fe5-441e-96da-18dd26b0f543",
+  "revision": 5,
+  "name": "Rio Futsal Goal",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dd8a11db-610b-442f-ad2f-005946917522",
+  "revision": 4,
+  "name": "Rio Golden Ipe",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e829b5cd-41d2-4f37-8850-df7fcaad8e22",
+  "revision": 4,
+  "name": "Rio Hanging Gardens",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8bc3548e-7d8e-42cd-9a20-05bf1df8f172",
+  "revision": 3,
+  "name": "Rio Heliconia",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e245ae42-ca5a-4ace-9b53-5f8dd550bcba",
+  "revision": 4,
+  "name": "Rio Hillside Steps",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cf6ffe2c-9a44-431e-aaa8-d2b1d89cbfc7",
+  "revision": 4,
+  "name": "Rio Lookout Floral Hedge",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "265973a8-75ba-4ce3-a25d-3b0097cc028e",
+  "revision": 3,
+  "name": "Rio Lookout Rock Portal",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "61b4c5df-a349-466b-ba1c-bb9cb7a7a0ac",
+  "revision": 4,
+  "name": "Rio Match Ball",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2233fc5d-36a0-4e37-a96d-bd4741919529",
+  "revision": 4,
+  "name": "Rio Open Arena",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2fe40b2a-f2dd-40a5-9aa8-c05c64206514",
+  "revision": 3,
+  "name": "Rio Panorama Spire",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9e63f578-ab27-43dc-ac33-44d84006d881",
+  "revision": 4,
+  "name": "Rio Passista",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "baf2fc58-d7ee-493b-98f3-1a1c17df403a",
+  "revision": 3,
+  "name": "Rio Quaresmeira",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "91afcbaa-c18e-4895-bc9f-4f8b504026a1",
+  "revision": 5,
+  "name": "Rio Sail Tower",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4cb1d820-6edf-4c3e-b626-385090652ac0",
+  "revision": 4,
+  "name": "Rio Side Street Block",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "852edeef-cb67-449b-9bb2-3a36de28b648",
+  "revision": 4,
+  "name": "Rio Stadium Hedge Planter",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9ba5a161-830d-41d4-9037-b9388746a88e",
+  "revision": 5,
+  "name": "Rio Stadium Ticket Gate",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "bb9fa273-d4df-4c32-ba2a-a235b2d9c352",
+  "revision": 4,
+  "name": "Rio Twin Link",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "dce61b8a-0f7e-4f59-b394-55ba5101d4f2",
+  "revision": 3,
+  "name": "Rio Varanda Bay",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "320868f0-264a-4131-b4bb-7d857cbc4d48",
+  "revision": 4,
+  "name": "Samba Lantern Strand",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4fe0bf01-1e54-4c06-a9e9-32020cafc1ec",
+  "revision": 4,
+  "name": "Samba Parade Bleachers",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "50d551ec-31bf-4be0-8044-5ca52059db4d",
+  "revision": 4,
+  "name": "Sol Parade Float",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cd5d347d-5168-4e72-8703-1184fa4c3e37",
+  "revision": 4,
+  "name": "Sugarloaf Gondola",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "da8478dc-ab6b-49d5-8451-a7cf9e5e2fc4",
+  "revision": 3,
+  "name": "Tijuca Abutment",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1905afdf-6a4d-48fc-b20a-500f96a4f337",
+  "revision": 4,
+  "name": "Tijuca Bridge Deck",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5cd8e3ab-6c65-47f4-9e16-eddd1ca9f4e9",
+  "revision": 3,
+  "name": "Tijuca Liana Tree",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e95deb9b-6b2c-473a-85eb-7c0ad7371981",
+  "revision": 3,
+  "name": "Tijuca Moss Rocks",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "85332ef0-5d0b-4509-ab60-50f7dcbe112f",
+  "revision": 5,
+  "name": "Urca Cable Station",
+  "course": "rio",
+  "courses": [
+   "rio"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1d67119f-c701-47b2-9905-c1813d6ece98",
+  "revision": 5,
+  "name": "Cairo Citadel Mosque",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d4cfacd0-02b1-4e8d-afb1-65f0ec134cd3",
+  "revision": 3,
+  "name": "Cairo Desert Falcon",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0d129f8a-a214-4cb4-8d4e-b123049309a7",
+  "revision": 3,
+  "name": "Cairo Desert Grass",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "48b2802b-e17c-4a8d-9b08-5ef851a6e0ba",
+  "revision": 5,
+  "name": "Cairo Desert Pavilion",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "806ee517-1470-4eba-817a-742e91122ef0",
+  "revision": 5,
+  "name": "Cairo Desert Rover",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "5d847ff4-3e09-42b9-b1da-60728cde08d1",
+  "revision": 4,
+  "name": "Cairo Dovecote",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "50861c6d-39d8-4ab7-b8ab-6d1ff669fb27",
+  "revision": 4,
+  "name": "Cairo Downtown",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c38fbf32-287b-471b-bdbf-f46ac7fcbd2e",
+  "revision": 4,
+  "name": "Cairo Felucca",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d0b3533a-fba9-453d-95d1-c607d43ec542",
+  "revision": 4,
+  "name": "Cairo Fishing Jetty",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c644047b-0742-43b1-b309-4fe21c40f79d",
+  "revision": 4,
+  "name": "Cairo Fishing Skiff",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0e734ea0-bd19-4196-9d1a-61dfb1767e41",
+  "revision": 4,
+  "name": "Cairo Giza Pyramid",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ccaf9271-0f62-431a-94f3-d7d7a200a547",
+  "revision": 4,
+  "name": "Cairo Great Sphinx",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2618071b-8b61-422f-a376-4e38264aa522",
+  "revision": 4,
+  "name": "Cairo Lotus",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "df98299d-0295-4855-ac52-1ae7da6190fe",
+  "revision": 4,
+  "name": "Cairo Lotus Gate",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b9399bfd-b007-4024-9224-b6d3e75d7ad9",
+  "revision": 4,
+  "name": "Cairo Metro",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "affd3410-4151-4950-8cd6-f00b14c9f818",
+  "revision": 4,
+  "name": "Cairo Metro Pier",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0151a12a-90cb-45ba-b205-b9f100615a0e",
+  "revision": 5,
+  "name": "Cairo Nile Angler",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0ea92adb-2ea7-46b3-8469-9785f0fc63b4",
+  "revision": 3,
+  "name": "Cairo Nile Fig",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "244a4b2d-6a77-4dea-bb66-3b2688d55856",
+  "revision": 4,
+  "name": "Cairo Nile Heron",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b1b96b2e-8ff6-4012-bf95-21930b9bbe97",
+  "revision": 5,
+  "name": "Cairo Nile Houseboat",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "711d4cf2-1e96-48c9-8eca-45d7794bb2fc",
+  "revision": 4,
+  "name": "Cairo Nubian House",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4fc2e528-101e-4a4d-8944-87e2e2ae49c2",
+  "revision": 4,
+  "name": "Cairo Oasis Spring",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f873c260-528a-4e46-a1db-8d3db00f401e",
+  "revision": 4,
+  "name": "Cairo Obelisk",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "39bc4a39-bfb9-450e-b19e-0aa7fe6aacc6",
+  "revision": 4,
+  "name": "Cairo Papyrus",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "53008d45-551b-4f3d-a98a-ddccc6577f8b",
+  "revision": 4,
+  "name": "Cairo Reed Bed",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b6f7b8a0-12bc-419b-9401-0a6e3242e11e",
+  "revision": 4,
+  "name": "Cairo Rug",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "74cb1bc6-b83f-44e8-9feb-0089954ed6f6",
+  "revision": 4,
+  "name": "Cairo Ruined Wall",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "719c5a15-2ce3-4a2d-bee2-3720e9db307d",
+  "revision": 4,
+  "name": "Cairo Sandstone Stack",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "085d9f68-fe47-4c57-8d45-1ab8b8ce3758",
+  "revision": 5,
+  "name": "Cairo Terrace",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "357d7cdc-830a-43db-96a0-eaffedb26b08",
+  "revision": 5,
+  "name": "Cairo Tower",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cb4a6c84-9f1d-438d-baa7-c8aee3b21252",
+  "revision": 4,
+  "name": "Cairo Viaduct",
+  "course": "cairo",
+  "courses": [
+   "cairo"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b6025ce6-49b3-4132-ba99-007dd81d0d7c",
+  "revision": 4,
+  "name": "Arcade Bonus Star",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0fa1fb76-10a2-4114-b486-92db0380fb68",
+  "revision": 3,
+  "name": "Arcade Bounce Ball",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "58f4e48b-c6a4-486d-943b-7b312086e8fc",
+  "revision": 4,
+  "name": "Arcade Comet Pickup",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7e4917b8-8c67-40ca-8149-8859308fe799",
+  "revision": 4,
+  "name": "Arcade Mystery Cube",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e1a955ab-77f5-451f-a1a0-260e3dad5277",
+  "revision": 4,
+  "name": "Arcade Paint Splash",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "9cb4cf8c-7cb5-4222-a175-99bb6fe3f95d",
+  "revision": 4,
+  "name": "Arcade Time Bubble",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b995ef53-6a8b-4b4c-8f23-29a0ebbf87ef",
+  "revision": 4,
+  "name": "Circuit Boost Pad",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "62ec27ef-3521-421a-9419-c429d9e2efb6",
+  "revision": 3,
+  "name": "Circuit Finish Gantry",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ea72f61e-eb8b-4954-b34d-415c39012940",
+  "revision": 4,
+  "name": "Circuit Marshal",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b5b01ada-7dae-42c2-b1a1-91af7d93658b",
+  "revision": 4,
+  "name": "Circuit Pickup Crystal",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f7b5202f-4779-4c19-88ea-b6af61ff0d66",
+  "revision": 3,
+  "name": "Circuit Pickup Halo",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "57f4fc55-0416-493d-bf62-4d6d4cab5462",
+  "revision": 3,
+  "name": "Circuit Sector Portal",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7b58687d-6c81-4d3a-bbb1-14460202c8f8",
+  "revision": 4,
+  "name": "Circuit Slow Pad",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1e54f350-6756-4834-a593-a9703815aa58",
+  "revision": 3,
+  "name": "Circuit Tunnel Section",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f39ceb6a-6197-41b7-bdf1-e56a0f1c347a",
+  "revision": 5,
+  "name": "Express Lane Gate",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "c2bc2102-aa78-4d99-a92c-b21c122af658",
+  "revision": 3,
+  "name": "Express Mint Divider",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ca12a2be-9935-4f98-9982-400fe8b83639",
+  "revision": 5,
+  "name": "Express Rail Coach",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "244ad2ff-31e8-46f8-8b3b-d73ef14786d4",
+  "revision": 4,
+  "name": "Fork Direction Arrow",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f47173b6-3c3c-438d-beb6-4e903d808f7f",
+  "revision": 4,
+  "name": "Grandstand Fan",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "0c313a79-0995-4515-b737-0d16f89a8f0c",
+  "revision": 5,
+  "name": "Home Straight Bleachers",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "d7bbbce3-c404-4156-893f-41e1c1fa8954",
+  "revision": 4,
+  "name": "Podium Runner Up",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7a3ee7a1-9159-4468-8926-ecca878b3dd1",
+  "revision": 4,
+  "name": "Podium Third Place",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "f555e777-5f5b-4602-80ed-365630d7fb63",
+  "revision": 4,
+  "name": "Podium Winner",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "db03b3c8-0578-410d-aa1e-28c6ab1d037a",
+  "revision": 3,
+  "name": "Race Barricade",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "887ea0b5-804c-4c9a-826b-c32cbe7c48ad",
+  "revision": 4,
+  "name": "Riviera Balloon",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "e64bd164-3aa8-4d8a-949b-3e152f511c59",
+  "revision": 3,
+  "name": "Shortcut Edge Beacon",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cadcce7e-5f07-48fd-a2dd-4e61bac965b1",
+  "revision": 3,
+  "name": "Trackside Camera",
+  "course": "specials",
+  "courses": [
+   "specials"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7fb4c341-7592-4bc9-9fb9-5a64bd7fb579",
+  "revision": 2,
+  "name": "Alpine Rally Hatch",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "81dc6610-97f6-483a-92e3-24ff4407a27b",
+  "revision": 1,
+  "name": "Apex Club Roll Cage",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "8589fc8d-ccda-4063-8c73-d67ef146eeda",
+  "revision": 2,
+  "name": "Apex GT Coupe",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "a5902bdb-771e-4ce3-9103-be3a508eda6b",
+  "revision": 2,
+  "name": "Breakers Surf Van",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "a8d68db1-385a-477e-a23c-d039d1461245",
+  "revision": 1,
+  "name": "GT Twin Plane Wing",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "d25bfc45-8039-4b12-bb49-73ba40d1f0c9",
+  "revision": 1,
+  "name": "Garage Aero Wheel",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "7d83dd11-b281-4ae7-8728-725d8ee5b9cb",
+  "revision": 1,
+  "name": "Garage Classic Wheel",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "87c2f5cf-6253-4d6a-bf76-c6b71dc3f8f3",
+  "revision": 1,
+  "name": "Garage Cross Wheel",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "8424a549-91b7-43ca-9d70-e8e940639f32",
+  "revision": 1,
+  "name": "Garage LM Wheel",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "4281b409-8850-4f83-9295-416c28593ffb",
+  "revision": 1,
+  "name": "Garage Mesh Wheel",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "1ae083b9-d316-4d4b-8b6c-7a61cc2791ee",
+  "revision": 1,
+  "name": "Garage Rally Wheel",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "5f65e59c-55cd-45e3-b73b-c47e18345e0b",
+  "revision": 1,
+  "name": "Garage Split Wheel",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "7bdb30f0-9fd3-48e8-89c0-b4d9fb9b4bda",
+  "revision": 1,
+  "name": "Garage Turbo Wheel",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "3c0e99f0-18c8-4136-992d-374b68b9bbf7",
+  "revision": 2,
+  "name": "Mesa Sport Pickup",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "f6aa2cec-612f-4d21-a25a-66c03ebf9f56",
+  "revision": 1,
+  "name": "Muscle Bonnet Scoop",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "a0bc0cdc-d74f-4254-b4d9-9f398b26bd1b",
+  "revision": 2,
+  "name": "Pulse Hypercar",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "07c6af65-6937-4835-8003-7ca2d67f32cb",
+  "revision": 1,
+  "name": "Rally Quad Light Bar",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": false
+ },
+ {
+  "id": "1bbcc54f-65ab-48ea-be4e-d111d2673cbe",
+  "revision": 2,
+  "name": "Riviera Roadster",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "bbc8988e-0f9d-4878-881e-924075c05ac5",
+  "revision": 1,
+  "name": "Roadster Bucket Seat",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "841cb28f-647f-4754-9d74-90b03097f9c4",
+  "revision": 1,
+  "name": "Roadster Roll Hoops",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": false
+ },
+ {
+  "id": "14321374-7d69-4ca9-a725-c62d95e9292b",
+  "revision": 1,
+  "name": "Roadster Sport Steering",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "65e789fe-432d-448c-88a2-f476fb591ae9",
+  "revision": 2,
+  "name": "Safari Overlander",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "537f4ba0-a816-4bac-88ff-9537b9ef7074",
+  "revision": 1,
+  "name": "Seven Fin Diffuser",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": false
+ },
+ {
+  "id": "74974627-cad8-4ced-87a8-24171cba7e3d",
+  "revision": 2,
+  "name": "V8 Muscle Fastback",
+  "course": "fleet",
+  "courses": [
+   "fleet"
+  ],
+  "rig": true
+ },
+ {
+  "id": "7bd93aee-82f5-4bf0-82ee-92e57d7f9b86",
+  "revision": 2,
+  "name": "Apex Grid Apron",
+  "course": "lobby",
+  "courses": [
+   "lobby"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b9b8db8b-fe83-451d-b833-5b5cc61be4c2",
+  "revision": 2,
+  "name": "Apex Launch Plinth",
+  "course": "lobby",
+  "courses": [
+   "lobby"
+  ],
+  "rig": false
+ },
+ {
+  "id": "b15f0ac9-fc19-4a6d-a013-7c67860e4f73",
+  "revision": 4,
+  "name": "Pit Box Sign",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "92de34ad-1148-4ed0-aee5-49710ddb1531",
+  "revision": 5,
+  "name": "Pit Drawer Chest",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "64f913ee-0e89-4a78-9474-e865526aa148",
+  "revision": 4,
+  "name": "Pit Epoxy Floor Section",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "995645d8-e86b-45a3-ba45-3b819d42c222",
+  "revision": 4,
+  "name": "Pit Inspection Light",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "67a2b5c7-a8a2-48cb-bcf8-fde6252503ed",
+  "revision": 4,
+  "name": "Pit Light Truss",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "8b99541f-5fc1-4ad1-8307-e14bc32d6f15",
+  "revision": 4,
+  "name": "Pit Overhead LED Batten",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "bd63b687-7621-43e4-a669-ff928ec934a0",
+  "revision": 3,
+  "name": "Pit Roller Door",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "461a1f02-418a-47fc-9d0b-f033b6ae8dd4",
+  "revision": 4,
+  "name": "Pit Service Bay",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "7a2ca98b-12bf-483c-83ae-6c359c7e3972",
+  "revision": 4,
+  "name": "Pit Sidewall Bay",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "4de6e8e7-ffec-432e-9aa3-a6083a3c1d85",
+  "revision": 3,
+  "name": "Pit Single Slick",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "2e9c2d8d-45b4-4180-a382-dfb7d2524fc2",
+  "revision": 4,
+  "name": "Pit Slick Stack",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "cf55c685-50ca-48f8-a2b1-dd7dd7f9bf73",
+  "revision": 4,
+  "name": "Pit Strip Light Post",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "a90209ec-3776-4b26-ae16-a37c25184cf5",
+  "revision": 4,
+  "name": "Pit Tool Board",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ },
+ {
+  "id": "ccabb8f1-d482-49eb-8006-aec045147474",
+  "revision": 4,
+  "name": "Pit Window Bank",
+  "course": "workshop",
+  "courses": [
+   "workshop"
+  ],
+  "rig": false
+ }
+]

@@ -1,0 +1,2653 @@
+[
+  {
+    "id": "dcff0cca-5d17-49ab-949c-8ecaf525b6a4",
+    "revision": 4,
+    "name": "Amber Shoal Fish",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2376,
+      "size": [
+        0.38,
+        0.48,
+        0.9
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.06000000238418579,
+        0.1003912091255188
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2740,
+        "size": [
+          0.38,
+          0.47,
+          0.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 416,
+        "size": [
+          0.38,
+          0.48,
+          0.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 416,
+        "size": [
+          0.38,
+          0.48,
+          0.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.01,
+      0.02
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "extrude",
+        "cut corner"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "7899b284-06de-49ab-85d9-cc5904d388ac",
+    "revision": 4,
+    "name": "Atlantis Avenue Beacon",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1116,
+      "size": [
+        3.81,
+        15.08,
+        3.81
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.1457672971791908e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1488,
+        "size": [
+          3.81,
+          15.08,
+          3.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          3.81,
+          15.08,
+          3.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          3.81,
+          15.08,
+          3.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "Collar",
+        "round"
+      ],
+      [
+        14,
+        "Collar",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "1274bb87-0944-4415-86f5-b99fb13c7754",
+    "revision": 4,
+    "name": "Atlantis Fluted Column",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2400,
+      "size": [
+        1.34,
+        3.95,
+        1.34
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4901161415892261e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2896,
+        "size": [
+          1.34,
+          3.95,
+          1.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 716,
+        "size": [
+          1.34,
+          3.95,
+          1.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 716,
+        "size": [
+          1.34,
+          3.95,
+          1.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "Collar",
+        "post"
+      ],
+      [
+        1,
+        "post",
+        "post"
+      ],
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        19,
+        "Collar",
+        "round"
+      ],
+      [
+        20,
+        "Collar",
+        "round"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "a8caacd4-3b46-46a0-b29b-a74110996d86",
+    "revision": 4,
+    "name": "Atlantis Gallery Marker",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1092,
+      "size": [
+        3.33,
+        7.16,
+        3.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.76837147544984e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1440,
+        "size": [
+          3.33,
+          7.16,
+          3.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 508,
+        "size": [
+          3.33,
+          7.16,
+          3.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 508,
+        "size": [
+          3.33,
+          7.16,
+          3.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        13,
+        "Rim",
+        "round"
+      ],
+      [
+        15,
+        "Rim",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "6121b484-3b23-4671-960b-c18fbc15f951",
+    "revision": 5,
+    "name": "Atlantis Jar",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2998,
+      "size": [
+        1.23,
+        1.39,
+        1.03
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3366,
+        "size": [
+          1.23,
+          1.39,
+          1.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1182,
+        "size": [
+          1.22,
+          1.39,
+          1.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 480,
+        "size": [
+          1.22,
+          1.39,
+          1.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Collar",
+        "round"
+      ],
+      [
+        14,
+        "Banded rim",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "a0a78aa1-2900-4f58-b698-8a967b73e932",
+    "revision": 4,
+    "name": "Atlantis Liner Drum Row",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1844,
+      "size": [
+        5.91,
+        2.11,
+        1.89
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.3841856267026174e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2428,
+        "size": [
+          5.91,
+          2.11,
+          1.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 394,
+        "size": [
+          5.91,
+          2.03,
+          1.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 230,
+        "size": [
+          5.91,
+          2.03,
+          1.89
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "Oil stripe",
+        "round"
+      ],
+      [
+        0,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        8,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "5850574c-9f4f-495a-a238-d3600f64e5f0",
+    "revision": 4,
+    "name": "Atlantis Liner Funnel",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 952,
+      "size": [
+        14.26,
+        18.68,
+        12.32
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -1.268580675125122,
+        -2.717971803178898e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1144,
+        "size": [
+          14.26,
+          18.68,
+          12.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 468,
+        "size": [
+          14.26,
+          18.68,
+          12.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 468,
+        "size": [
+          14.26,
+          18.68,
+          12.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Stack band",
+        "round"
+      ],
+      [
+        8,
+        "Stack band",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "3a14715f-9a3d-411a-bd8d-339a8b1d7576",
+    "revision": 5,
+    "name": "Atlantis Liner Lifeboat",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 988,
+      "size": [
+        8.5,
+        2.34,
+        2.86
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.004999985918402672,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1188,
+        "size": [
+          8.5,
+          2.34,
+          2.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 228,
+        "size": [
+          8.5,
+          2.34,
+          2.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 228,
+        "size": [
+          8.5,
+          2.34,
+          2.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        9,
+        "Cleats",
+        "column"
+      ],
+      [
+        10,
+        "Cleats",
+        "column"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "Gunwale",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "75d545d9-9ce6-4435-bb9e-6551e2a69f85",
+    "revision": 3,
+    "name": "Atlantis Liner Light Beam",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1264,
+      "size": [
+        31.2,
+        1.48,
+        1.65
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.1525572131747595e-9,
+        -0.0030501484870910645
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1368,
+        "size": [
+          31.2,
+          1.48,
+          1.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 302,
+        "size": [
+          31.2,
+          1.48,
+          1.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 122,
+        "size": [
+          31.2,
+          1.48,
+          1.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "Shadow line",
+        "beam"
+      ],
+      [
+        9,
+        "Shadow line",
+        "beam"
+      ],
+      [
+        6,
+        "Edge flashing",
+        "beam"
+      ],
+      [
+        8,
+        "Edge flashing",
+        "beam"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "1102077e-d9fe-4375-9b77-4d1ffa0e9f3d",
+    "revision": 3,
+    "name": "Atlantis Liner Porthole",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1104,
+      "size": [
+        2.32,
+        2.44,
+        0.91
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.2200006246566772,
+        -0.02699783444404602
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1200,
+        "size": [
+          2.32,
+          2.44,
+          0.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          2.32,
+          2.44,
+          0.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          2.32,
+          2.44,
+          0.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Hub",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "02917037-4b28-4b9b-b9d5-4ff4a4647dd0",
+    "revision": 3,
+    "name": "Atlantis Liner Rib",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 472,
+      "size": [
+        4.92,
+        16.41,
+        2
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.4531360864639282,
+        1.668930060816365e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 504,
+        "size": [
+          4.92,
+          16.41,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          5.05,
+          16.54,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 50,
+        "size": [
+          4.83,
+          16.54,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        8,
+        "Band",
+        "column"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "7d867380-6c43-4f0b-8051-1db05666dfb1",
+    "revision": 5,
+    "name": "Atlantis Palace Colonnade",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2476,
+      "size": [
+        16.36,
+        16.28,
+        14.32
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.1575009822845459
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2580,
+        "size": [
+          16.36,
+          16.28,
+          14.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1020,
+        "size": [
+          16.36,
+          16.28,
+          14.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 416,
+        "size": [
+          16.36,
+          16.2,
+          14.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        20,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        18,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        17,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "b0d2c835-9995-470f-a4b8-ffc19efe3706",
+    "revision": 4,
+    "name": "Atlantis Pearl Shrine",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2136,
+      "size": [
+        1.6,
+        1.67,
+        1.62
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2832,
+        "size": [
+          1.61,
+          1.67,
+          1.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 522,
+        "size": [
+          1.6,
+          1.67,
+          1.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 522,
+        "size": [
+          1.6,
+          1.67,
+          1.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        34,
+        "Bright band",
+        "round"
+      ],
+      [
+        35,
+        "Bright band",
+        "round"
+      ],
+      [
+        36,
+        "Rim",
+        "round"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "0e062be9-b112-4032-9959-0b7feec19f00",
+    "revision": 4,
+    "name": "Atlantis Pressure Lock",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 840,
+      "size": [
+        19.65,
+        13.5,
+        10.22
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.04649996757507324
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 912,
+        "size": [
+          19.65,
+          13.5,
+          10.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          19.65,
+          13.5,
+          10.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          19.65,
+          13.5,
+          10.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        12,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ],
+      [
+        18,
+        "Binding",
+        "column"
+      ],
+      [
+        1,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "df860b4d-e4af-4eb6-96e5-2713ba6c653f",
+    "revision": 4,
+    "name": "Atlantis Processional Steps",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 912,
+      "size": [
+        16.82,
+        5.63,
+        10.01
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.7683716530855236e-8,
+        -0.01510000228881836
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 976,
+        "size": [
+          16.82,
+          5.63,
+          10.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 284,
+        "size": [
+          16.82,
+          5.63,
+          10.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          16.82,
+          5.63,
+          9.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "panel",
+        "panel"
+      ],
+      [
+        12,
+        "panel",
+        "panel"
+      ],
+      [
+        9,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        21,
+        "Binding",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "8281b2c6-ebc1-4653-8ff1-8ceb7da11fd6",
+    "revision": 4,
+    "name": "Atlantis Reef Arch",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1496,
+      "size": [
+        26.15,
+        12.71,
+        3.33
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.12415983527898788,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1608,
+        "size": [
+          26.15,
+          12.74,
+          3.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          26.15,
+          12.75,
+          3.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 88,
+        "size": [
+          26.15,
+          12.75,
+          3.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.03,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        6,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        12,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "490e7012-f0c0-4521-a8c4-7e4d9b34788a",
+    "revision": 4,
+    "name": "Atlantis Reef Fan",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2680,
+      "size": [
+        6.5,
+        10.78,
+        5.42
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.594484806060791,
+        -0.15967464447021484
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2856,
+        "size": [
+          6.5,
+          10.78,
+          5.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 486,
+        "size": [
+          6.63,
+          10.86,
+          5.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 420,
+        "size": [
+          6.63,
+          10.86,
+          5.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        13,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        16,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "9d504842-a0a0-4118-b476-c32cba0147ca",
+    "revision": 4,
+    "name": "Atlantis Research Drum",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1696,
+      "size": [
+        17.29,
+        31.47,
+        18.18
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.3351440841802287e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2316,
+        "size": [
+          17.45,
+          31.47,
+          18.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 448,
+        "size": [
+          17.29,
+          31,
+          18.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 448,
+        "size": [
+          17.29,
+          31,
+          18.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.16,
+      0,
+      0
+    ],
+    "done": [
+      [
+        17,
+        "Collar",
+        "round"
+      ],
+      [
+        18,
+        "Collar",
+        "round"
+      ],
+      [
+        13,
+        "Banded rim",
+        "round"
+      ],
+      [
+        12,
+        "Banded rim",
+        "round"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "db046db3-6095-4329-b9c6-dfba9079a84d",
+    "revision": 4,
+    "name": "Atlantis Seal Wheel",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2224,
+      "size": [
+        18.85,
+        18.85,
+        1.27
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -4.76837158203125e-7,
+        9.426000595092773,
+        -0.045500338077545166
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2672,
+        "size": [
+          18.85,
+          18.85,
+          1.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 570,
+        "size": [
+          18.85,
+          18.85,
+          1.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          18.85,
+          18.85,
+          1.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        26,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        27,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        28,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        29,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        30,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        31,
+        "Hub clasp",
+        "body"
+      ],
+      [
+        32,
+        "Hub clasp",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "82fdea78-63a9-4d90-96c9-7e477d9502db",
+    "revision": 3,
+    "name": "Atlantis Shell Palace",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2724,
+      "size": [
+        25.08,
+        27.34,
+        26.37
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.907348590179936e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3012,
+        "size": [
+          25.08,
+          27.34,
+          26.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 466,
+        "size": [
+          25.08,
+          27.34,
+          26.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 190,
+        "size": [
+          25.08,
+          26.12,
+          26.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "3ca08bac-31e6-40b1-96b4-411348a939ab",
+    "revision": 5,
+    "name": "Atlantis Survey Sub",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2368,
+      "size": [
+        2.02,
+        2.48,
+        4.01
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0005000000819563866,
+        0.09709376096725464
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2880,
+        "size": [
+          2.04,
+          2.48,
+          4.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 682,
+        "size": [
+          2.05,
+          2.48,
+          4.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 682,
+        "size": [
+          2.05,
+          2.48,
+          4.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        29,
+        "Hydrofoil",
+        "moulding"
+      ],
+      [
+        31,
+        "Thruster",
+        "post"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        32,
+        "Thruster mouth",
+        "round"
+      ],
+      [
+        26,
+        "Bumper",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "0e85b556-7e11-453b-aaa9-c75b2623e0d7",
+    "revision": 4,
+    "name": "Atlantis Transfer Tube",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 788,
+      "size": [
+        20.01,
+        5.63,
+        5.92
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.8151285648345947,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1056,
+        "size": [
+          20.01,
+          5.63,
+          5.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          20.01,
+          5.63,
+          5.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          20.01,
+          5.63,
+          5.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        5,
+        "Gasket",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "09fe1bdd-9694-4098-954d-261cfcfd5698",
+    "revision": 4,
+    "name": "Atlantis Upper Cabin Bay",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 968,
+      "size": [
+        6.13,
+        6.75,
+        1.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.375,
+        -0.17500001192092896
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1032,
+        "size": [
+          6.13,
+          6.75,
+          1.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 146,
+        "size": [
+          6.02,
+          6.75,
+          1.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 58,
+        "size": [
+          6.02,
+          6.75,
+          1.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "panel",
+        "panel"
+      ],
+      [
+        21,
+        "Plate",
+        "panel"
+      ],
+      [
+        17,
+        "Frame",
+        "beam"
+      ],
+      [
+        19,
+        "Frame",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "9236ec01-ff88-4a3f-b2cf-17c17a19aed0",
+    "revision": 4,
+    "name": "Grotto Kraken",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4720,
+      "size": [
+        3.41,
+        2.04,
+        3.41
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.0024416446685791016,
+        0.012871846556663513,
+        0.0007262825965881348
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4900,
+        "size": [
+          3.41,
+          2.04,
+          3.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 950,
+        "size": [
+          3.41,
+          2.04,
+          3.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 386,
+        "size": [
+          3.4,
+          2.01,
+          3.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "0af22dd7-90d8-4901-b404-d482ec8a0715",
+    "revision": 4,
+    "name": "Ivory Tip Coral",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3840,
+      "size": [
+        1.99,
+        1.81,
+        0.65
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.05694000795483589,
+        -0.007690533995628357
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4200,
+        "size": [
+          1.99,
+          1.81,
+          0.67
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1748,
+        "size": [
+          1.99,
+          1.81,
+          0.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 712,
+        "size": [
+          1.96,
+          1.81,
+          0.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.02
+    ],
+    "done": [
+      [
+        44,
+        "Coral branch",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "9eb9df5f-8de5-47f1-97dd-788fc07fb876",
+    "revision": 4,
+    "name": "Lagoon Manta",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3320,
+      "size": [
+        3.59,
+        0.71,
+        3.63
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.25247055292129517,
+        0.7064141631126404
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3800,
+        "size": [
+          3.6,
+          0.71,
+          3.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 473,
+        "size": [
+          3.66,
+          0.71,
+          3.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 469,
+        "size": [
+          3.66,
+          0.71,
+          3.63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        7,
+        "mesh",
+        "organic"
+      ],
+      [
+        8,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "65682639-b5fb-4e1a-93fd-9e5ca2b1b194",
+    "revision": 3,
+    "name": "Reef Shark",
+    "course": "atlantis",
+    "courses": [
+      "atlantis"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1832,
+      "size": [
+        2.2,
+        1.57,
+        4.48
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.24000000953674316,
+        0.5401753783226013
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2140,
+        "size": [
+          2.21,
+          1.57,
+          4.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 418,
+        "size": [
+          2.29,
+          1.57,
+          4.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 418,
+        "size": [
+          2.29,
+          1.57,
+          4.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0.01
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "extrude",
+        "cut corner"
+      ],
+      [
+        4,
+        "extrude",
+        "cut corner"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ]
+    ]
+  }
+]

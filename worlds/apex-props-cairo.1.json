@@ -1,0 +1,938 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-cairo",
+ "name": "Apex Rush / cairo / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-fb9d5c4e-9392-4110-a471-9acd8aac699d",
+   "ref": {
+    "asset": "fb9d5c4e-9392-4110-a471-9acd8aac699d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Bunting",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.3714710252600297,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-066ef299-0702-49f2-a8c5-35d0c25670e7",
+   "ref": {
+    "asset": "066ef299-0702-49f2-a8c5-35d0c25670e7",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Cafe",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a36d3d9c-b129-4002-8077-3c6c0715bac1",
+   "ref": {
+    "asset": "a36d3d9c-b129-4002-8077-3c6c0715bac1",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Carpet Shop",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-256eb148-03c8-4d79-83f4-bbb9d79d8c3b",
+   "ref": {
+    "asset": "256eb148-03c8-4d79-83f4-bbb9d79d8c3b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Clay Jars",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6b348fd2-1dff-4dc4-b09c-12c2982a083f",
+   "ref": {
+    "asset": "6b348fd2-1dff-4dc4-b09c-12c2982a083f",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Cairo Date Palm",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.9960159362549802,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c3db034f-47e2-4a45-bb0f-ca3aad85b6fa",
+   "ref": {
+    "asset": "c3db034f-47e2-4a45-bb0f-ca3aad85b6fa",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Desert Standard",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e2338573-617e-4430-961f-7c0944d38b9f",
+   "ref": {
+    "asset": "e2338573-617e-4430-961f-7c0944d38b9f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Dromedary",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-61ba39a7-3430-4731-82b1-f6889d6e67e7",
+   "ref": {
+    "asset": "61ba39a7-3430-4731-82b1-f6889d6e67e7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Lantern",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-983e1530-1f81-4fd6-be6e-cfc22c02399b",
+   "ref": {
+    "asset": "983e1530-1f81-4fd6-be6e-cfc22c02399b",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Cairo Palm Planter",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2b6666f0-cb33-4b5f-a45c-380dfa2ab398",
+   "ref": {
+    "asset": "2b6666f0-cb33-4b5f-a45c-380dfa2ab398",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Cairo Pigeon",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-78ba5e08-dd71-4439-8bfa-5bd7807fb8be",
+   "ref": {
+    "asset": "78ba5e08-dd71-4439-8bfa-5bd7807fb8be",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Rope Barrier",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-33b683d5-8164-407c-99bc-3d9cdd10b2da",
+   "ref": {
+    "asset": "33b683d5-8164-407c-99bc-3d9cdd10b2da",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Spectator",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b4845e4a-1ade-4623-9c2d-f305a45590fb",
+   "ref": {
+    "asset": "b4845e4a-1ade-4623-9c2d-f305a45590fb",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Spice Stall",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-96ea2f5d-5e71-4599-aeb3-da611ed82d9f",
+   "ref": {
+    "asset": "96ea2f5d-5e71-4599-aeb3-da611ed82d9f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Sunrise Balloon",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3838771593090211,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-bf3be074-5156-447a-b607-98fd3df0f080",
+   "ref": {
+    "asset": "bf3be074-5156-447a-b607-98fd3df0f080",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Cairo Taxi",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-383700d4-1356-4249-937b-4d25fa982a1c",
+   "ref": {
+    "asset": "383700d4-1356-4249-937b-4d25fa982a1c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Vendor",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6397387a-8162-48a8-83f6-f4ad412ad99f",
+   "ref": {
+    "asset": "6397387a-8162-48a8-83f6-f4ad412ad99f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Visitors",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-1d67119f-c701-47b2-9905-c1813d6ece98",
+   "ref": {
+    "asset": "1d67119f-c701-47b2-9905-c1813d6ece98",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Citadel Mosque",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.2710027100271003,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d4cfacd0-02b1-4e8d-afb1-65f0ec134cd3",
+   "ref": {
+    "asset": "d4cfacd0-02b1-4e8d-afb1-65f0ec134cd3",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Cairo Desert Falcon",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0d129f8a-a214-4cb4-8d4e-b123049309a7",
+   "ref": {
+    "asset": "0d129f8a-a214-4cb4-8d4e-b123049309a7",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Cairo Desert Grass",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-48b2802b-e17c-4a8d-9b08-5ef851a6e0ba",
+   "ref": {
+    "asset": "48b2802b-e17c-4a8d-9b08-5ef851a6e0ba",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Desert Pavilion",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.9157509157509157,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-806ee517-1470-4eba-817a-742e91122ef0",
+   "ref": {
+    "asset": "806ee517-1470-4eba-817a-742e91122ef0",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Desert Rover",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5d847ff4-3e09-42b9-b1da-60728cde08d1",
+   "ref": {
+    "asset": "5d847ff4-3e09-42b9-b1da-60728cde08d1",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Dovecote",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.5882352941176471,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-50861c6d-39d8-4ab7-b8ab-6d1ff669fb27",
+   "ref": {
+    "asset": "50861c6d-39d8-4ab7-b8ab-6d1ff669fb27",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Downtown",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.45454545454545453,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c38fbf32-287b-471b-bdbf-f46ac7fcbd2e",
+   "ref": {
+    "asset": "c38fbf32-287b-471b-bdbf-f46ac7fcbd2e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Felucca",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.7674597083653109,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d0b3533a-fba9-453d-95d1-c607d43ec542",
+   "ref": {
+    "asset": "d0b3533a-fba9-453d-95d1-c607d43ec542",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Fishing Jetty",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.6373486297004461,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c644047b-0742-43b1-b309-4fe21c40f79d",
+   "ref": {
+    "asset": "c644047b-0742-43b1-b309-4fe21c40f79d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Fishing Skiff",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0e734ea0-bd19-4196-9d1a-61dfb1767e41",
+   "ref": {
+    "asset": "0e734ea0-bd19-4196-9d1a-61dfb1767e41",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Giza Pyramid",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.10106114199090449,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ccaf9271-0f62-431a-94f3-d7d7a200a547",
+   "ref": {
+    "asset": "ccaf9271-0f62-431a-94f3-d7d7a200a547",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Great Sphinx",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.21739130434782608,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2618071b-8b61-422f-a376-4e38264aa522",
+   "ref": {
+    "asset": "2618071b-8b61-422f-a376-4e38264aa522",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Lotus",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-df98299d-0295-4855-ac52-1ae7da6190fe",
+   "ref": {
+    "asset": "df98299d-0295-4855-ac52-1ae7da6190fe",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Lotus Gate",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.6439150032195751,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b9399bfd-b007-4024-9224-b6d3e75d7ad9",
+   "ref": {
+    "asset": "b9399bfd-b007-4024-9224-b6d3e75d7ad9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Metro",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.6195786864931846,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-affd3410-4151-4950-8cd6-f00b14c9f818",
+   "ref": {
+    "asset": "affd3410-4151-4950-8cd6-f00b14c9f818",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Metro Pier",
+   "position": [
+    -30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.5,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0151a12a-90cb-45ba-b205-b9f100615a0e",
+   "ref": {
+    "asset": "0151a12a-90cb-45ba-b205-b9f100615a0e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Nile Angler",
+   "position": [
+    -18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0ea92adb-2ea7-46b3-8469-9785f0fc63b4",
+   "ref": {
+    "asset": "0ea92adb-2ea7-46b3-8469-9785f0fc63b4",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Cairo Nile Fig",
+   "position": [
+    -6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-244a4b2d-6a77-4dea-bb66-3b2688d55856",
+   "ref": {
+    "asset": "244a4b2d-6a77-4dea-bb66-3b2688d55856",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Nile Heron",
+   "position": [
+    6,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b1b96b2e-8ff6-4012-bf95-21930b9bbe97",
+   "ref": {
+    "asset": "b1b96b2e-8ff6-4012-bf95-21930b9bbe97",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Nile Houseboat",
+   "position": [
+    18,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.43478260869565216,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-711d4cf2-1e96-48c9-8eca-45d7794bb2fc",
+   "ref": {
+    "asset": "711d4cf2-1e96-48c9-8eca-45d7794bb2fc",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Nubian House",
+   "position": [
+    30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.7674597083653109,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4fc2e528-101e-4a4d-8944-87e2e2ae49c2",
+   "ref": {
+    "asset": "4fc2e528-101e-4a4d-8944-87e2e2ae49c2",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Oasis Spring",
+   "position": [
+    42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.0616294835449279,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f873c260-528a-4e46-a1db-8d3db00f401e",
+   "ref": {
+    "asset": "f873c260-528a-4e46-a1db-8d3db00f401e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Obelisk",
+   "position": [
+    54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.5882352941176471,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-39bc4a39-bfb9-450e-b19e-0aa7fe6aacc6",
+   "ref": {
+    "asset": "39bc4a39-bfb9-450e-b19e-0aa7fe6aacc6",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Papyrus",
+   "position": [
+    -54,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-53008d45-551b-4f3d-a98a-ddccc6577f8b",
+   "ref": {
+    "asset": "53008d45-551b-4f3d-a98a-ddccc6577f8b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Reed Bed",
+   "position": [
+    -42,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b6f7b8a0-12bc-419b-9401-0a6e3242e11e",
+   "ref": {
+    "asset": "b6f7b8a0-12bc-419b-9401-0a6e3242e11e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Rug",
+   "position": [
+    -30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-74cb1bc6-b83f-44e8-9feb-0089954ed6f6",
+   "ref": {
+    "asset": "74cb1bc6-b83f-44e8-9feb-0089954ed6f6",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Ruined Wall",
+   "position": [
+    -18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.7570022710068129,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-719c5a15-2ce3-4a2d-bee2-3720e9db307d",
+   "ref": {
+    "asset": "719c5a15-2ce3-4a2d-bee2-3720e9db307d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Sandstone Stack",
+   "position": [
+    -6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.75642965204236,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-085d9f68-fe47-4c57-8d45-1ab8b8ce3758",
+   "ref": {
+    "asset": "085d9f68-fe47-4c57-8d45-1ab8b8ce3758",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Terrace",
+   "position": [
+    6,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.7547169811320755,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-357d7cdc-830a-43db-96a0-eaffedb26b08",
+   "ref": {
+    "asset": "357d7cdc-830a-43db-96a0-eaffedb26b08",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Cairo Tower",
+   "position": [
+    18,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.125,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cb4a6c84-9f1d-438d-baa7-c8aee3b21252",
+   "ref": {
+    "asset": "cb4a6c84-9f1d-438d-baa7-c8aee3b21252",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Cairo Viaduct",
+   "position": [
+    30,
+    0,
+    48
+   ],
+   "yaw": 0,
+   "scale": 0.4166666666666667,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

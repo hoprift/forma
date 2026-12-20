@@ -1,0 +1,2509 @@
+[
+  {
+    "id": "7fb4c341-7592-4bc9-9fb9-5a64bd7fb579",
+    "revision": 2,
+    "name": "Alpine Rally Hatch",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 3,
+    "before": {
+      "triangles": 3092,
+      "size": [
+        2.53,
+        1.85,
+        4.05
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.020653387531638145,
+        -0.03510016202926636
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3428,
+        "size": [
+          2.53,
+          1.85,
+          4.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2836,
+        "size": [
+          2.53,
+          1.85,
+          4.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2832,
+        "size": [
+          2.53,
+          1.85,
+          4.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        31,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "beam",
+        "beam"
+      ],
+      [
+        19,
+        "panel",
+        "panel"
+      ],
+      [
+        32,
+        "column",
+        "column"
+      ],
+      [
+        34,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "81dc6610-97f6-483a-92e3-24ff4407a27b",
+    "revision": 1,
+    "name": "Apex Club Roll Cage",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 1288,
+      "size": [
+        1.75,
+        0.99,
+        1.38
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.4703482582342247e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1600,
+        "size": [
+          1.75,
+          0.99,
+          1.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 864,
+        "size": [
+          1.75,
+          0.99,
+          1.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 352,
+        "size": [
+          1.74,
+          0.99,
+          1.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "8589fc8d-ccda-4063-8c73-d67ef146eeda",
+    "revision": 2,
+    "name": "Apex GT Coupe",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 3,
+    "before": {
+      "triangles": 2764,
+      "size": [
+        2.75,
+        1.45,
+        4.57
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.018940366804599762,
+        -0.03799998760223389
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3148,
+        "size": [
+          2.75,
+          1.45,
+          4.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2284,
+        "size": [
+          2.75,
+          1.45,
+          4.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2282,
+        "size": [
+          2.75,
+          1.45,
+          4.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        38,
+        "beam",
+        "beam"
+      ],
+      [
+        34,
+        "beam",
+        "beam"
+      ],
+      [
+        12,
+        "beam",
+        "beam"
+      ],
+      [
+        19,
+        "beam",
+        "beam"
+      ],
+      [
+        24,
+        "panel",
+        "panel"
+      ],
+      [
+        35,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "a5902bdb-771e-4ce3-9103-be3a508eda6b",
+    "revision": 2,
+    "name": "Breakers Surf Van",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 4,
+    "before": {
+      "triangles": 2796,
+      "size": [
+        2.82,
+        2.57,
+        4.5
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.019429801031947136,
+        -0.0030002593994140625
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3132,
+        "size": [
+          2.82,
+          2.57,
+          4.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1920,
+        "size": [
+          2.82,
+          2.57,
+          4.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1918,
+        "size": [
+          2.82,
+          2.57,
+          4.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        41,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        33,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "a8d68db1-385a-477e-a23c-d039d1461245",
+    "revision": 1,
+    "name": "GT Twin Plane Wing",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 340,
+      "size": [
+        2.28,
+        0.56,
+        0.6
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.01866253837943077,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 676,
+        "size": [
+          2.28,
+          0.55,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          2.28,
+          0.55,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          2.28,
+          0.55,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.01,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        8,
+        "panel",
+        "panel"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "d25bfc45-8039-4b12-bb49-73ba40d1f0c9",
+    "revision": 1,
+    "name": "Garage Aero Wheel",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 1356,
+      "size": [
+        0.75,
+        0.76,
+        0.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.38000044226646423,
+        -0.03599938750267029
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1644,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1115,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1114,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        14,
+        "round",
+        "round"
+      ],
+      [
+        15,
+        "round",
+        "round"
+      ],
+      [
+        16,
+        "round",
+        "round"
+      ],
+      [
+        22,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "7d83dd11-b281-4ae7-8728-725d8ee5b9cb",
+    "revision": 1,
+    "name": "Garage Classic Wheel",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 1272,
+      "size": [
+        0.75,
+        0.76,
+        0.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.38000044226646423,
+        -0.03599938750267029
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1560,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1043,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1042,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        13,
+        "round",
+        "round"
+      ],
+      [
+        14,
+        "round",
+        "round"
+      ],
+      [
+        15,
+        "round",
+        "round"
+      ],
+      [
+        21,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "87c2f5cf-6253-4d6a-bf76-c6b71dc3f8f3",
+    "revision": 1,
+    "name": "Garage Cross Wheel",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 1260,
+      "size": [
+        0.75,
+        0.76,
+        0.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.38000044226646423,
+        -0.03599938750267029
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1548,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1031,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1030,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        12,
+        "round",
+        "round"
+      ],
+      [
+        13,
+        "round",
+        "round"
+      ],
+      [
+        14,
+        "round",
+        "round"
+      ],
+      [
+        20,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "8424a549-91b7-43ca-9d70-e8e940639f32",
+    "revision": 1,
+    "name": "Garage LM Wheel",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 1692,
+      "size": [
+        0.75,
+        0.76,
+        0.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.38000044226646423,
+        -0.03599938750267029
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1980,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1303,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1302,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        18,
+        "round",
+        "round"
+      ],
+      [
+        19,
+        "round",
+        "round"
+      ],
+      [
+        20,
+        "round",
+        "round"
+      ],
+      [
+        26,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "4281b409-8850-4f83-9295-416c28593ffb",
+    "revision": 1,
+    "name": "Garage Mesh Wheel",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 1716,
+      "size": [
+        0.75,
+        0.76,
+        0.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.38000044226646423,
+        -0.03599938750267029
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2004,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1359,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1358,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        20,
+        "round",
+        "round"
+      ],
+      [
+        21,
+        "round",
+        "round"
+      ],
+      [
+        22,
+        "round",
+        "round"
+      ],
+      [
+        28,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "1ae083b9-d316-4d4b-8b6c-7a61cc2791ee",
+    "revision": 1,
+    "name": "Garage Rally Wheel",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 1372,
+      "size": [
+        0.75,
+        0.76,
+        0.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.38000044226646423,
+        -0.03599938750267029
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1660,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1143,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1142,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        16,
+        "round",
+        "round"
+      ],
+      [
+        17,
+        "round",
+        "round"
+      ],
+      [
+        18,
+        "round",
+        "round"
+      ],
+      [
+        24,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "5f65e59c-55cd-45e3-b73b-c47e18345e0b",
+    "revision": 1,
+    "name": "Garage Split Wheel",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 1372,
+      "size": [
+        0.75,
+        0.76,
+        0.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.38000044226646423,
+        -0.03599938750267029
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1660,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1143,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1142,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        13,
+        "round",
+        "round"
+      ],
+      [
+        14,
+        "round",
+        "round"
+      ],
+      [
+        15,
+        "round",
+        "round"
+      ],
+      [
+        21,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "7bdb30f0-9fd3-48e8-89c0-b4d9fb9b4bda",
+    "revision": 1,
+    "name": "Garage Turbo Wheel",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 1452,
+      "size": [
+        0.75,
+        0.76,
+        0.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.38000044226646423,
+        -0.03599938750267029
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1740,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1223,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1222,
+        "size": [
+          0.75,
+          0.76,
+          0.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        6,
+        "round",
+        "round"
+      ],
+      [
+        20,
+        "round",
+        "round"
+      ],
+      [
+        21,
+        "round",
+        "round"
+      ],
+      [
+        22,
+        "round",
+        "round"
+      ],
+      [
+        28,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "3c0e99f0-18c8-4136-992d-374b68b9bbf7",
+    "revision": 2,
+    "name": "Mesa Sport Pickup",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 3,
+    "before": {
+      "triangles": 2668,
+      "size": [
+        2.79,
+        1.92,
+        4.7
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02415578067302704,
+        -0.0592498779296875
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3100,
+        "size": [
+          2.79,
+          1.92,
+          4.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1928,
+        "size": [
+          2.79,
+          1.92,
+          4.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1926,
+        "size": [
+          2.79,
+          1.92,
+          4.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        33,
+        "moulding",
+        "moulding"
+      ],
+      [
+        36,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        35,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "f6aa2cec-612f-4d21-a25a-66c03ebf9f56",
+    "revision": 1,
+    "name": "Muscle Bonnet Scoop",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 188,
+      "size": [
+        0.87,
+        0.2,
+        0.64
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.98023217215615e-10,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 716,
+        "size": [
+          0.87,
+          0.2,
+          0.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 386,
+        "size": [
+          0.87,
+          0.2,
+          0.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          0.86,
+          0.2,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "a0bc0cdc-d74f-4254-b4d9-9f398b26bd1b",
+    "revision": 2,
+    "name": "Pulse Hypercar",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 3,
+    "before": {
+      "triangles": 2348,
+      "size": [
+        2.69,
+        1.22,
+        5.05
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.01748674549162388,
+        -0.03799998760223389
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2684,
+        "size": [
+          2.69,
+          1.22,
+          5.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1468,
+        "size": [
+          2.69,
+          1.19,
+          5.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1468,
+        "size": [
+          2.69,
+          1.19,
+          5.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        30,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ],
+      [
+        34,
+        "beam",
+        "beam"
+      ],
+      [
+        37,
+        "beam",
+        "beam"
+      ],
+      [
+        21,
+        "panel",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "07c6af65-6937-4835-8003-7ca2d67f32cb",
+    "revision": 1,
+    "name": "Rally Quad Light Bar",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": false,
+    "next": 2,
+    "before": {
+      "triangles": 588,
+      "size": [
+        1.74,
+        0.53,
+        0.37
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.3070000112056732,
+        0.054499998688697815
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1116,
+        "size": [
+          1.74,
+          0.53,
+          0.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 292,
+        "size": [
+          1.74,
+          0.53,
+          0.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 292,
+        "size": [
+          1.74,
+          0.53,
+          0.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "1bbcc54f-65ab-48ea-be4e-d111d2673cbe",
+    "revision": 2,
+    "name": "Riviera Roadster",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 3,
+    "before": {
+      "triangles": 3676,
+      "size": [
+        2.67,
+        1.4,
+        4.18
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.017074640840291977,
+        -0.03800010681152344
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4012,
+        "size": [
+          2.67,
+          1.4,
+          4.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 3592,
+        "size": [
+          2.67,
+          1.4,
+          4.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 3592,
+        "size": [
+          2.67,
+          1.4,
+          4.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        28,
+        "panel",
+        "panel"
+      ],
+      [
+        26,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ],
+      [
+        21,
+        "panel",
+        "panel"
+      ],
+      [
+        29,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "bbc8988e-0f9d-4878-881e-924075c05ac5",
+    "revision": 1,
+    "name": "Roadster Bucket Seat",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 208,
+      "size": [
+        0.66,
+        0.72,
+        0.75
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.005999998655170202,
+        0.007499992847442627
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 592,
+        "size": [
+          0.66,
+          0.72,
+          0.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 318,
+        "size": [
+          0.66,
+          0.72,
+          0.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 130,
+        "size": [
+          0.66,
+          0.72,
+          0.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "body",
+        "body"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "841cb28f-647f-4754-9d74-90b03097f9c4",
+    "revision": 1,
+    "name": "Roadster Roll Hoops",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": false,
+    "next": 2,
+    "before": {
+      "triangles": 1004,
+      "size": [
+        1.64,
+        0.51,
+        0.19
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.2516975234078132e-9,
+        -0.010499998927116394
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1100,
+        "size": [
+          1.64,
+          0.51,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 454,
+        "size": [
+          1.64,
+          0.51,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          1.64,
+          0.5,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "body",
+        "body"
+      ],
+      [
+        5,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "14321374-7d69-4ca9-a725-c62d95e9292b",
+    "revision": 1,
+    "name": "Roadster Sport Steering",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 2,
+    "before": {
+      "triangles": 544,
+      "size": [
+        0.33,
+        0.34,
+        0.16
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.16859999299049377,
+        0.017250053584575653
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 864,
+        "size": [
+          0.33,
+          0.34,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 466,
+        "size": [
+          0.33,
+          0.34,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 326,
+        "size": [
+          0.33,
+          0.34,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        5,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "65e789fe-432d-448c-88a2-f476fb591ae9",
+    "revision": 2,
+    "name": "Safari Overlander",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 3,
+    "before": {
+      "triangles": 3228,
+      "size": [
+        2.84,
+        2.45,
+        4.77
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02437945269048214,
+        -0.025249958038330078
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3644,
+        "size": [
+          2.84,
+          2.45,
+          4.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2686,
+        "size": [
+          2.84,
+          2.45,
+          4.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2684,
+        "size": [
+          2.84,
+          2.45,
+          4.77
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        35,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        39,
+        "round",
+        "round"
+      ],
+      [
+        40,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        33,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "537f4ba0-a816-4bac-88ff-9537b9ef7074",
+    "revision": 1,
+    "name": "Seven Fin Diffuser",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": false,
+    "next": 2,
+    "before": {
+      "triangles": 412,
+      "size": [
+        2.25,
+        0.27,
+        0.49
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0059924921952188015,
+        -0.0648237019777298
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 652,
+        "size": [
+          2.25,
+          0.27,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 222,
+        "size": [
+          2.25,
+          0.27,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 90,
+        "size": [
+          2.25,
+          0.27,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "column",
+        "column"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "74974627-cad8-4ced-87a8-24171cba7e3d",
+    "revision": 2,
+    "name": "V8 Muscle Fastback",
+    "course": "fleet",
+    "courses": [
+      "fleet"
+    ],
+    "rig": true,
+    "next": 3,
+    "before": {
+      "triangles": 3056,
+      "size": [
+        2.86,
+        1.37,
+        4.81
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.018652578815817833,
+        -0.015799999237060547
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3440,
+        "size": [
+          2.86,
+          1.37,
+          4.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 3220,
+        "size": [
+          2.86,
+          1.37,
+          4.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 3220,
+        "size": [
+          2.86,
+          1.37,
+          4.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        34,
+        "moulding",
+        "moulding"
+      ],
+      [
+        36,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "beam",
+        "beam"
+      ],
+      [
+        17,
+        "beam",
+        "beam"
+      ],
+      [
+        22,
+        "beam",
+        "beam"
+      ],
+      [
+        27,
+        "column",
+        "column"
+      ]
+    ]
+  }
+]

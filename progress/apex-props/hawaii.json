@@ -1,0 +1,2278 @@
+[
+  {
+    "id": "5cee9d0c-40e1-4998-9ec4-03851441abbe",
+    "revision": 4,
+    "name": "Breakers Beach Veranda",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2668,
+      "size": [
+        12.2,
+        3.4,
+        2.92
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.004999957047402859,
+        -0.0625573992729187
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2820,
+        "size": [
+          12.2,
+          3.4,
+          2.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 44,
+        "size": [
+          12.2,
+          3.4,
+          2.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 18,
+        "size": [
+          12,
+          3.4,
+          2.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        20,
+        "Binding",
+        "beam"
+      ],
+      [
+        22,
+        "Binding",
+        "beam"
+      ],
+      [
+        17,
+        "Apron",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "2c38c118-15ae-44bb-b667-a64e84c185af",
+    "revision": 3,
+    "name": "Breakers Blue Whale",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2040,
+      "size": [
+        4.55,
+        2.71,
+        8.41
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.31072166562080383,
+        0.5793420076370239
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2220,
+        "size": [
+          4.55,
+          2.71,
+          8.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 392,
+        "size": [
+          4.78,
+          2.71,
+          8.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 392,
+        "size": [
+          4.78,
+          2.71,
+          8.5
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "ffae523e-f0cf-45bb-a755-88a945863885",
+    "revision": 4,
+    "name": "Breakers Board Stand",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 780,
+      "size": [
+        2.97,
+        3.03,
+        1.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.00793000590056181,
+        -0.12541472911834717
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1124,
+        "size": [
+          2.97,
+          3.03,
+          1.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          2.97,
+          3.03,
+          1.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          2.91,
+          3.02,
+          1.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        17,
+        "Front lip",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        18,
+        "Bright inlay",
+        "beam"
+      ],
+      [
+        21,
+        "Front lip",
+        "beam"
+      ],
+      [
+        22,
+        "Bright inlay",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ae8f5623-2be0-4f21-bd6f-b77bd26cd96d",
+    "revision": 4,
+    "name": "Breakers Canoe Rack",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1224,
+      "size": [
+        3.6,
+        1.98,
+        1.45
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -3.218650901359865e-9,
+        -0.05224999785423279
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1448,
+        "size": [
+          3.6,
+          1.98,
+          1.45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          3.6,
+          1.98,
+          1.45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 204,
+        "size": [
+          3.6,
+          1.98,
+          1.45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Top brace",
+        "beam"
+      ],
+      [
+        15,
+        "Rack foot",
+        "body"
+      ],
+      [
+        16,
+        "Strap",
+        "panel"
+      ],
+      [
+        17,
+        "Gunwale",
+        "beam"
+      ],
+      [
+        12,
+        "Band",
+        "column"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "b20e0aa6-fd56-4187-a8ac-220483955ac7",
+    "revision": 5,
+    "name": "Breakers Canoe Shed",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2508,
+      "size": [
+        20.43,
+        9.48,
+        8.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4305114426349519e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2588,
+        "size": [
+          20.44,
+          9.48,
+          8.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 368,
+        "size": [
+          20.48,
+          9.45,
+          8.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          20.48,
+          9.45,
+          8.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        21,
+        "Copper roof",
+        "moulding"
+      ],
+      [
+        24,
+        "Copper roof",
+        "moulding"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        13,
+        "moulding",
+        "moulding"
+      ],
+      [
+        23,
+        "Eave facing",
+        "moulding"
+      ],
+      [
+        26,
+        "Eave facing",
+        "moulding"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "a66f898b-ea38-4c16-a2a7-8de139cc515d",
+    "revision": 3,
+    "name": "Breakers Cliff Falls",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 4404,
+      "size": [
+        60.67,
+        21.51,
+        23.36
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.13111400604248047,
+        1.300728678703308,
+        8.31801700592041
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4812,
+        "size": [
+          60.67,
+          21.51,
+          23.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2166,
+        "size": [
+          60.67,
+          21.51,
+          23.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2166,
+        "size": [
+          60.67,
+          21.51,
+          23.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        16,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "body",
+        "body"
+      ],
+      [
+        17,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "9fd3915f-74dd-4e30-aa6a-3bb8fda4daf5",
+    "revision": 4,
+    "name": "Breakers Dolphin",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2700,
+      "size": [
+        2.12,
+        1.28,
+        4.04
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.017136693000793457,
+        -0.07575274258852005,
+        0.13411325216293335
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2772,
+        "size": [
+          2.12,
+          1.28,
+          4.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 452,
+        "size": [
+          2.15,
+          1.28,
+          4.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 452,
+        "size": [
+          2.15,
+          1.28,
+          4.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        26,
+        "Flipper",
+        "leaf"
+      ]
+    ]
+  },
+  {
+    "id": "dee4bbf3-5198-4e06-9145-ef81f538db12",
+    "revision": 3,
+    "name": "Breakers Hillside Broadleaf",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2216,
+      "size": [
+        10.33,
+        10.72,
+        8.34
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.20931458473205566,
+        0,
+        -0.2635549306869507
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2264,
+        "size": [
+          10.33,
+          10.79,
+          8.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 258,
+        "size": [
+          9.93,
+          10.44,
+          8.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          9.93,
+          8.11,
+          8.48
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.07,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        16,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        17,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        19,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        18,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        20,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "f3bfab08-4c41-4574-b7f3-eaa587bf5cda",
+    "revision": 4,
+    "name": "Breakers Offshore Reef",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1460,
+      "size": [
+        10.62,
+        17.84,
+        10.64
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.009884357452392578,
+        2.0811824798583984,
+        -0.21555042266845703
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1580,
+        "size": [
+          10.62,
+          17.83,
+          10.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 502,
+        "size": [
+          10.66,
+          17.84,
+          10.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 502,
+        "size": [
+          10.66,
+          17.84,
+          10.64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      -0.01,
+      -0.03
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "89a03d81-a4eb-44aa-9672-1fa4f7a7c776",
+    "revision": 4,
+    "name": "Breakers Pier Rail",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 732,
+      "size": [
+        8.35,
+        6.97,
+        0.86
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        9.536743306171047e-8,
+        -0.06160007417201996
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1164,
+        "size": [
+          8.35,
+          6.97,
+          0.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 230,
+        "size": [
+          8.35,
+          6.97,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          8.35,
+          6.97,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Binding",
+        "beam"
+      ],
+      [
+        12,
+        "Binding",
+        "beam"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "Binding",
+        "column"
+      ],
+      [
+        13,
+        "Binding",
+        "column"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "95b345d5-d75c-413b-b289-39fa79e532dd",
+    "revision": 4,
+    "name": "Breakers Plank Deck",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1676,
+      "size": [
+        9.66,
+        1.65,
+        4.01
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.38418573772492e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1804,
+        "size": [
+          9.66,
+          1.65,
+          4.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 692,
+        "size": [
+          9.66,
+          1.65,
+          4.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 692,
+        "size": [
+          9.66,
+          1.65,
+          4.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "Binding",
+        "beam"
+      ],
+      [
+        19,
+        "Binding",
+        "beam"
+      ],
+      [
+        15,
+        "End caps",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "0cc3fae9-521a-4ed6-80f7-ca4eef71a0d8",
+    "revision": 4,
+    "name": "Breakers Racing Catamaran",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 704,
+      "size": [
+        7.99,
+        10.44,
+        4.59
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.08100306987762451,
+        -0.1013302430510521,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 956,
+        "size": [
+          7.99,
+          10.44,
+          4.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          7.99,
+          10.44,
+          4.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          7.99,
+          10.44,
+          4.59
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        21,
+        "Binding",
+        "beam"
+      ],
+      [
+        12,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "post",
+        "post"
+      ],
+      [
+        20,
+        "Binding",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "ce9a1651-42e7-4087-b3f5-f73b3a729cfc",
+    "revision": 4,
+    "name": "Breakers Stilt Platform",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2204,
+      "size": [
+        18,
+        7.77,
+        16.08
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.76837147544984e-9,
+        -0.0421299934387207
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2340,
+        "size": [
+          18,
+          7.77,
+          16.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 316,
+        "size": [
+          18,
+          7.77,
+          16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          18,
+          7.77,
+          16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        21,
+        "Binding",
+        "beam"
+      ],
+      [
+        23,
+        "Binding",
+        "beam"
+      ],
+      [
+        26,
+        "Binding",
+        "beam"
+      ],
+      [
+        28,
+        "Binding",
+        "beam"
+      ],
+      [
+        18,
+        "Apron",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "8e1078b6-e0e9-445d-9db0-59686871338b",
+    "revision": 5,
+    "name": "Breakers Surf Hut",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1516,
+      "size": [
+        7.24,
+        5.95,
+        7.26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.03499998152256012,
+        -0.007582306861877441
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2060,
+        "size": [
+          7.24,
+          5.95,
+          7.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 190,
+        "size": [
+          7.24,
+          5.95,
+          7.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 76,
+        "size": [
+          7.24,
+          5.95,
+          7.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        35,
+        "Glazing",
+        "glass"
+      ],
+      [
+        42,
+        "Glazing",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "c5eebf31-8a8c-4b6c-9b3a-27b43e96feae",
+    "revision": 4,
+    "name": "Breakers Surfboard Screen",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 756,
+      "size": [
+        1.58,
+        2.19,
+        0.39
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0.03525000065565109
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 996,
+        "size": [
+          1.58,
+          2.19,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 252,
+        "size": [
+          1.58,
+          2.19,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 102,
+        "size": [
+          1.58,
+          2.19,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "beam",
+        "beam"
+      ],
+      [
+        18,
+        "Inlay",
+        "panel"
+      ],
+      [
+        21,
+        "Inlay",
+        "panel"
+      ],
+      [
+        24,
+        "Inlay",
+        "panel"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "9286fdfb-df14-4c74-8fa1-3abff3f61d0f",
+    "revision": 4,
+    "name": "Coast Surfboard",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 484,
+      "size": [
+        4.78,
+        0.35,
+        1.26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.061750054359436035,
+        0,
+        -0.046420663595199585
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 636,
+        "size": [
+          4.78,
+          0.35,
+          1.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 146,
+        "size": [
+          4.78,
+          0.35,
+          1.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 146,
+        "size": [
+          4.78,
+          0.35,
+          1.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.01
+    ],
+    "done": [
+      [
+        13,
+        "Binding",
+        "moulding"
+      ],
+      [
+        14,
+        "Binding",
+        "moulding"
+      ],
+      [
+        15,
+        "Binding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "b462f268-7c95-4d6c-815d-620e258af816",
+    "revision": 4,
+    "name": "Hawaii Beach Cottage",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1684,
+      "size": [
+        5.97,
+        3.83,
+        5.2
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.0265580324974053e-9,
+        -0.33889245986938477
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1892,
+        "size": [
+          5.97,
+          3.83,
+          5.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 182,
+        "size": [
+          5.97,
+          3.81,
+          5.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 76,
+        "size": [
+          5.97,
+          3.81,
+          5.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "glass",
+        "glass"
+      ],
+      [
+        15,
+        "glass",
+        "glass"
+      ],
+      [
+        18,
+        "column",
+        "column"
+      ],
+      [
+        17,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "25eb9ad2-6dbd-4350-b596-48d09ec6e80d",
+    "revision": 5,
+    "name": "Hawaii Fruit Crate",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3760,
+      "size": [
+        1.58,
+        1.1,
+        1.13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.76837147544984e-9,
+        -0.011752933263778687
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4016,
+        "size": [
+          1.58,
+          1.1,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 772,
+        "size": [
+          1.49,
+          1.1,
+          1.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 772,
+        "size": [
+          1.49,
+          1.1,
+          1.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        36,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        37,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        16,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "c150e559-378f-419b-93ac-ea70bab242f7",
+    "revision": 4,
+    "name": "Lagoon Floatplane",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1440,
+      "size": [
+        7.82,
+        2.55,
+        7.81
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.018181554973125458,
+        -0.2507210969924927
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1520,
+        "size": [
+          7.83,
+          2.55,
+          7.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          7.83,
+          2.57,
+          7.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          7.83,
+          2.57,
+          7.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      -0.01
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "moulding",
+        "moulding"
+      ],
+      [
+        28,
+        "column",
+        "column"
+      ],
+      [
+        34,
+        "Binding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "moulding",
+        "moulding"
+      ],
+      [
+        36,
+        "Binding",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "65a46bd0-01c1-47ee-b77c-0bf10a1ae29b",
+    "revision": 4,
+    "name": "Surf Pier Finger Dock",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1288,
+      "size": [
+        1.71,
+        0.99,
+        4.01
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0004999887896701694,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1448,
+        "size": [
+          1.71,
+          0.99,
+          4.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 452,
+        "size": [
+          1.71,
+          0.99,
+          4.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          1.71,
+          0.99,
+          4.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Binding",
+        "beam"
+      ],
+      [
+        12,
+        "Binding",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "Bracket",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "64014cc2-ee10-4835-bc20-cd3581a6a7ce",
+    "revision": 4,
+    "name": "Surf Pier Outrigger",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 756,
+      "size": [
+        2.03,
+        0.73,
+        4.47
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.4350000023841858,
+        0.007497243583202362,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1060,
+        "size": [
+          2.03,
+          0.73,
+          4.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          2.03,
+          0.73,
+          4.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 78,
+        "size": [
+          1.91,
+          0.67,
+          4.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        13,
+        "Binding",
+        "beam"
+      ],
+      [
+        15,
+        "Binding",
+        "beam"
+      ],
+      [
+        12,
+        "Seat",
+        "cushion"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "713ff048-84d7-4b7b-a9c6-4fb8fc46a8cf",
+    "revision": 4,
+    "name": "Surf Pier Race Flag",
+    "course": "hawaii",
+    "courses": [
+      "hawaii"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1612,
+      "size": [
+        2.53,
+        4.17,
+        0.31
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.9804366230964661,
+        2.9802322831784522e-9,
+        -0.00689300149679184
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1996,
+        "size": [
+          2.53,
+          4.17,
+          0.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 132,
+        "size": [
+          2.53,
+          4,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 70,
+        "size": [
+          2.53,
+          4,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        6,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        10,
+        "column",
+        "column"
+      ],
+      [
+        31,
+        "Painted spar",
+        "post"
+      ],
+      [
+        0,
+        "post",
+        "post"
+      ],
+      [
+        22,
+        "Racing checks",
+        "panel"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-alpine",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 20,
+      "world": 0,
+      "props": 20,
+      "triangles": 32792,
+      "materials": 20,
+      "instances": 20,
+      "textures": 0,
+      "gpuMB": 3
+    },
+    "measured": {
+      "drawCalls": 20,
+      "triangles": 32792,
+      "materials": 20,
+      "instances": 20,
+      "textures": 0,
+      "gpuMB": 3.4
+    },
+    "budget": [
+      "20/400",
+      "32792/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Glacier Snow Fir@5",
+        1,
+        3596,
+        1
+      ],
+      [
+        "prop",
+        "Glacier Snowplow@6",
+        1,
+        3068,
+        1
+      ],
+      [
+        "prop",
+        "Alpine Rail Fence@5",
+        1,
+        2540,
+        1
+      ],
+      [
+        "prop",
+        "Glacier Downhill Racer@5",
+        1,
+        2432,
+        1
+      ],
+      [
+        "prop",
+        "Alpine Lift Terminal@5",
+        1,
+        2240,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 15,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-alpine",
+    "world": "apex-props-alpine",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-4cf84531-ddb7-41bc-b0e0-f2b0178509ad",
+          "model-fa43b680-cded-49eb-a492-aa73daeeecc2",
+          "model-e50d2842-af46-4fec-b6c3-f5f26edc51fa",
+          "model-a055316e-dc16-4201-b5f5-f95af9e57557",
+          "model-210b894a-e6f8-4ba7-a17b-b01f4d79c0cb",
+          "model-2476c191-7a46-4f73-9e3b-1cd7b72e1198",
+          "+14"
+        ]
+      }
+    },
+    "assets": [
+      "4cf84531-ddb7-41bc-b0e0-f2b0178509ad: 5 → 6",
+      "fa43b680-cded-49eb-a492-aa73daeeecc2: 4 → 5",
+      "e50d2842-af46-4fec-b6c3-f5f26edc51fa: 5 → 6",
+      "a055316e-dc16-4201-b5f5-f95af9e57557: 4 → 5",
+      "210b894a-e6f8-4ba7-a17b-b01f4d79c0cb: 4 → 5",
+      "2476c191-7a46-4f73-9e3b-1cd7b72e1198: 3 → 4",
+      "+14"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-alpine",
+    "world": "apex-props-alpine",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

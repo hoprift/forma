@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-fleet",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 24,
+      "world": 0,
+      "props": 24,
+      "triangles": 47796,
+      "materials": 24,
+      "instances": 24,
+      "textures": 0,
+      "gpuMB": 4.4
+    },
+    "measured": {
+      "drawCalls": 24,
+      "triangles": 47796,
+      "materials": 24,
+      "instances": 24,
+      "textures": 0,
+      "gpuMB": 4.9
+    },
+    "budget": [
+      "24/400",
+      "47796/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Riviera Roadster@3",
+        1,
+        4012,
+        1
+      ],
+      [
+        "prop",
+        "Safari Overlander@3",
+        1,
+        3644,
+        1
+      ],
+      [
+        "prop",
+        "V8 Muscle Fastback@3",
+        1,
+        3440,
+        1
+      ],
+      [
+        "prop",
+        "Alpine Rally Hatch@3",
+        1,
+        3428,
+        1
+      ],
+      [
+        "prop",
+        "Breakers Surf Van@3",
+        1,
+        3228,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 19,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-fleet",
+    "world": "apex-props-fleet",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-7fb4c341-7592-4bc9-9fb9-5a64bd7fb579",
+          "model-81dc6610-97f6-483a-92e3-24ff4407a27b",
+          "model-8589fc8d-ccda-4063-8c73-d67ef146eeda",
+          "model-a5902bdb-771e-4ce3-9103-be3a508eda6b",
+          "model-a8d68db1-385a-477e-a23c-d039d1461245",
+          "model-d25bfc45-8039-4b12-bb49-73ba40d1f0c9",
+          "+18"
+        ]
+      }
+    },
+    "assets": [
+      "7fb4c341-7592-4bc9-9fb9-5a64bd7fb579: 2 → 3",
+      "81dc6610-97f6-483a-92e3-24ff4407a27b: 1 → 2",
+      "8589fc8d-ccda-4063-8c73-d67ef146eeda: 2 → 3",
+      "a5902bdb-771e-4ce3-9103-be3a508eda6b: 2 → 3",
+      "a8d68db1-385a-477e-a23c-d039d1461245: 1 → 2",
+      "d25bfc45-8039-4b12-bb49-73ba40d1f0c9: 1 → 2",
+      "+18"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-fleet",
+    "world": "apex-props-fleet",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

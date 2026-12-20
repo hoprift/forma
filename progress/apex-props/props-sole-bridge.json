@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-sole",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 31,
+      "world": 0,
+      "props": 31,
+      "triangles": 97536,
+      "materials": 31,
+      "instances": 31,
+      "textures": 0,
+      "gpuMB": 8.9
+    },
+    "measured": {
+      "drawCalls": 31,
+      "triangles": 97536,
+      "materials": 31,
+      "instances": 31,
+      "textures": 0,
+      "gpuMB": 10
+    },
+    "budget": [
+      "31/400",
+      "97536/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Sole Terracotta Villa@5",
+        1,
+        4976,
+        1
+      ],
+      [
+        "prop",
+        "Sole Festival Fountain@5",
+        1,
+        4960,
+        1
+      ],
+      [
+        "prop",
+        "Sole Outskirts Apartments@5",
+        1,
+        4932,
+        1
+      ],
+      [
+        "prop",
+        "Sole Produce Cart@6",
+        1,
+        4772,
+        1
+      ],
+      [
+        "prop",
+        "Sole Farm Cypress@6",
+        1,
+        4660,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 26,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-sole",
+    "world": "apex-props-sole",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-c1208e3f-0af3-4c58-b45d-0e40d1cb4d75",
+          "model-2fe22fdf-b645-4512-8cb7-0d39be8eba21",
+          "model-ce15ec6c-0305-40eb-976b-e6215cd95135",
+          "model-84abf237-e63a-4b50-ada2-c838ed1832bc",
+          "model-7020f443-1fe7-4d31-b6a6-e2d871e6e6f8",
+          "model-433f36fa-20f2-40e9-ba5a-fec6b9b01f27",
+          "+25"
+        ]
+      }
+    },
+    "assets": [
+      "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75: 4 → 6",
+      "2fe22fdf-b645-4512-8cb7-0d39be8eba21: 3 → 4",
+      "ce15ec6c-0305-40eb-976b-e6215cd95135: 4 → 5",
+      "84abf237-e63a-4b50-ada2-c838ed1832bc: 3 → 4",
+      "7020f443-1fe7-4d31-b6a6-e2d871e6e6f8: 4 → 5",
+      "433f36fa-20f2-40e9-ba5a-fec6b9b01f27: 3 → 4",
+      "+25"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-sole",
+    "world": "apex-props-sole",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

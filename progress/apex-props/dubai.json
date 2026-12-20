@@ -1,0 +1,5870 @@
+[
+  {
+    "id": "fb9d5c4e-9392-4110-a471-9acd8aac699d",
+    "revision": 4,
+    "name": "Cairo Bunting",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1524,
+      "size": [
+        26.92,
+        9.17,
+        0.83
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        9.536743306171047e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2036,
+        "size": [
+          26.92,
+          9.17,
+          0.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          26.92,
+          9.17,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 362,
+        "size": [
+          26.92,
+          9.17,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.03
+    ],
+    "done": [
+      [
+        0,
+        "Street pole",
+        "beam"
+      ],
+      [
+        4,
+        "Street pole",
+        "beam"
+      ],
+      [
+        35,
+        "Braces",
+        "beam"
+      ],
+      [
+        33,
+        "Gilt bead",
+        "round"
+      ],
+      [
+        34,
+        "Flange",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "066ef299-0702-49f2-a8c5-35d0c25670e7",
+    "revision": 5,
+    "name": "Cairo Cafe",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3632,
+      "size": [
+        7.07,
+        3.51,
+        3.36
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        1.1920928955078125e-7,
+        1.907348590179936e-8,
+        5.960464477539063e-8
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4080,
+        "size": [
+          7.07,
+          3.51,
+          3.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 470,
+        "size": [
+          6.84,
+          3.34,
+          3.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 466,
+        "size": [
+          6.84,
+          3.34,
+          3.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "Border",
+        "round"
+      ],
+      [
+        8,
+        "Border",
+        "round"
+      ],
+      [
+        1,
+        "Table",
+        "round"
+      ],
+      [
+        11,
+        "Back",
+        "panel"
+      ],
+      [
+        17,
+        "Back",
+        "panel"
+      ],
+      [
+        10,
+        "Seat",
+        "cushion"
+      ],
+      [
+        16,
+        "Seat",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "a36d3d9c-b129-4002-8077-3c6c0715bac1",
+    "revision": 5,
+    "name": "Cairo Carpet Shop",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 4728,
+      "size": [
+        7.09,
+        9.9,
+        6.03
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.01699995994567871
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 5000,
+        "size": [
+          7.09,
+          9.9,
+          6.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1542,
+        "size": [
+          7.09,
+          9.9,
+          6.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 628,
+        "size": [
+          7.09,
+          9.9,
+          6.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Adobe",
+        "body"
+      ],
+      [
+        1,
+        "Coping",
+        "moulding"
+      ],
+      [
+        2,
+        "Roof trim",
+        "moulding"
+      ],
+      [
+        3,
+        "Store",
+        "panel"
+      ],
+      [
+        4,
+        "Door",
+        "glass"
+      ],
+      [
+        5,
+        "Lintel",
+        "beam"
+      ],
+      [
+        8,
+        "Dark glass",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "256eb148-03c8-4d79-83f4-bbb9d79d8c3b",
+    "revision": 4,
+    "name": "Cairo Clay Jars",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1536,
+      "size": [
+        1.75,
+        1.42,
+        1.32
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.06629043817520142,
+        0,
+        -0.11713200807571411
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2216,
+        "size": [
+          1.79,
+          1.42,
+          1.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 953,
+        "size": [
+          1.74,
+          1.42,
+          1.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 951,
+        "size": [
+          1.74,
+          1.42,
+          1.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.04,
+      0,
+      -0.02
+    ],
+    "done": [
+      [
+        25,
+        "Band",
+        "round"
+      ],
+      [
+        24,
+        "Band",
+        "round"
+      ],
+      [
+        26,
+        "Band",
+        "round"
+      ],
+      [
+        28,
+        "Band",
+        "round"
+      ],
+      [
+        27,
+        "Band",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "6b348fd2-1dff-4dc4-b09c-12c2982a083f",
+    "revision": 3,
+    "name": "Cairo Date Palm",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1380,
+      "size": [
+        8.12,
+        10.04,
+        8.26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.5426485538482666,
+        0,
+        -0.15698301792144775
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1380,
+        "size": [
+          8.12,
+          10.04,
+          8.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 572,
+        "size": [
+          8.34,
+          10.53,
+          7.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 233,
+        "size": [
+          8.34,
+          10.28,
+          7.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Leaf scars",
+        "leaf"
+      ],
+      [
+        2,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        3,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        4,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        5,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        6,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        7,
+        "Outer frond",
+        "leaf"
+      ]
+    ]
+  },
+  {
+    "id": "c3db034f-47e2-4a45-bb0f-ca3aad85b6fa",
+    "revision": 5,
+    "name": "Cairo Desert Standard",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1072,
+      "size": [
+        2.18,
+        8.54,
+        0.84
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.629394360719743e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1600,
+        "size": [
+          2.18,
+          8.54,
+          0.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 204,
+        "size": [
+          2.18,
+          8.54,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 204,
+        "size": [
+          2.18,
+          8.54,
+          0.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.03
+    ],
+    "done": [
+      [
+        4,
+        "Cloth",
+        "column"
+      ],
+      [
+        1,
+        "Staff",
+        "post"
+      ],
+      [
+        7,
+        "Sun",
+        "round"
+      ],
+      [
+        9,
+        "Sun",
+        "round"
+      ],
+      [
+        0,
+        "Socket",
+        "post"
+      ],
+      [
+        5,
+        "Edging",
+        "beam"
+      ],
+      [
+        6,
+        "Braid",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "e2338573-617e-4430-961f-7c0944d38b9f",
+    "revision": 4,
+    "name": "Cairo Dromedary",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4792,
+      "size": [
+        1.2,
+        2.64,
+        3.27
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.002934918273240328,
+        -0.3371063470840454
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4824,
+        "size": [
+          1.2,
+          2.64,
+          3.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1224,
+        "size": [
+          1.21,
+          2.65,
+          3.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1224,
+        "size": [
+          1.21,
+          2.65,
+          3.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        33,
+        "Saddle cloth",
+        "panel"
+      ],
+      [
+        34,
+        "Woven border",
+        "beam"
+      ],
+      [
+        35,
+        "Diamond",
+        "panel"
+      ],
+      [
+        37,
+        "Diamond",
+        "panel"
+      ],
+      [
+        39,
+        "Diamond",
+        "panel"
+      ],
+      [
+        41,
+        "Diamond",
+        "panel"
+      ],
+      [
+        43,
+        "Diamond",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "61ba39a7-3430-4731-82b1-f6889d6e67e7",
+    "revision": 4,
+    "name": "Cairo Lantern",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1040,
+      "size": [
+        0.83,
+        4.01,
+        0.87
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -4.76837147544984e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1408,
+        "size": [
+          0.83,
+          4.01,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 210,
+        "size": [
+          0.83,
+          3.98,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 85,
+        "size": [
+          0.83,
+          3.94,
+          0.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "Collar",
+        "round"
+      ],
+      [
+        10,
+        "Collar",
+        "round"
+      ],
+      [
+        4,
+        "Tray",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "983e1530-1f81-4fd6-be6e-cfc22c02399b",
+    "revision": 3,
+    "name": "Cairo Palm Planter",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1576,
+      "size": [
+        4,
+        5.16,
+        3.65
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4901161415892261e-9,
+        -0.0974581241607666
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1616,
+        "size": [
+          4,
+          5.16,
+          3.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 473,
+        "size": [
+          4,
+          5.16,
+          3.47
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          4,
+          4.95,
+          2.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "Rim",
+        "moulding"
+      ],
+      [
+        2,
+        "Turquoise band",
+        "moulding"
+      ],
+      [
+        1,
+        "Terracotta trough",
+        "moulding"
+      ],
+      [
+        0,
+        "Pedestal",
+        "moulding"
+      ],
+      [
+        4,
+        "Soil",
+        "moulding"
+      ],
+      [
+        16,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        17,
+        "Outer frond",
+        "leaf"
+      ]
+    ]
+  },
+  {
+    "id": "2b6666f0-cb33-4b5f-a45c-380dfa2ab398",
+    "revision": 3,
+    "name": "Cairo Pigeon",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1840,
+      "size": [
+        0.73,
+        0.21,
+        0.41
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.029259443283081055,
+        -0.0072926729917526245
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2260,
+        "size": [
+          0.73,
+          0.21,
+          0.4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 572,
+        "size": [
+          0.73,
+          0.21,
+          0.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 572,
+        "size": [
+          0.73,
+          0.21,
+          0.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.01
+    ],
+    "done": [
+      [
+        0,
+        "Body",
+        "organic"
+      ],
+      [
+        1,
+        "Neck",
+        "organic"
+      ],
+      [
+        2,
+        "Head",
+        "organic"
+      ],
+      [
+        4,
+        "Tail",
+        "organic"
+      ],
+      [
+        5,
+        "Eye",
+        "organic"
+      ],
+      [
+        6,
+        "Wing",
+        "organic"
+      ],
+      [
+        7,
+        "Primaries",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "78ba5e08-dd71-4439-8bfa-5bd7807fb8be",
+    "revision": 4,
+    "name": "Cairo Rope Barrier",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 876,
+      "size": [
+        6.24,
+        1.55,
+        0.25
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -2.1457672971791908e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1240,
+        "size": [
+          6.24,
+          1.55,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 122,
+        "size": [
+          6.24,
+          1.55,
+          0.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 102,
+        "size": [
+          6.24,
+          1.55,
+          0.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "Stanchions",
+        "post"
+      ],
+      [
+        2,
+        "Cord",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "33b683d5-8164-407c-99bc-3d9cdd10b2da",
+    "revision": 4,
+    "name": "Cairo Spectator",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1904,
+      "size": [
+        1.01,
+        2.08,
+        0.61
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.03688746690750122,
+        -0.0010000023758038878,
+        -0.04987896978855133
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2120,
+        "size": [
+          1.01,
+          2.08,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 358,
+        "size": [
+          1,
+          2.08,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 356,
+        "size": [
+          0.99,
+          2.08,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Trousers",
+        "column"
+      ],
+      [
+        5,
+        "Trousers",
+        "column"
+      ],
+      [
+        8,
+        "Tunic",
+        "round"
+      ],
+      [
+        32,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        33,
+        "Hood",
+        "cushion"
+      ],
+      [
+        16,
+        "Scarf end",
+        "column"
+      ],
+      [
+        22,
+        "Jacket front",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "b4845e4a-1ade-4623-9c2d-f305a45590fb",
+    "revision": 5,
+    "name": "Cairo Spice Stall",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 4840,
+      "size": [
+        5.08,
+        3.6,
+        3.13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.7683716530855236e-8,
+        -0.052039504051208496
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4904,
+        "size": [
+          5.08,
+          3.6,
+          3.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 226,
+        "size": [
+          5.08,
+          3.6,
+          3.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          5.08,
+          3.6,
+          3.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "Back shelves",
+        "panel"
+      ],
+      [
+        11,
+        "Tent canvas",
+        "moulding"
+      ],
+      [
+        15,
+        "Tent canvas",
+        "moulding"
+      ],
+      [
+        0,
+        "Counter",
+        "panel"
+      ],
+      [
+        6,
+        "Shelves",
+        "beam"
+      ],
+      [
+        13,
+        "Trim",
+        "beam"
+      ],
+      [
+        17,
+        "Trim",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "96ea2f5d-5e71-4599-aeb3-da611ed82d9f",
+    "revision": 5,
+    "name": "Cairo Sunrise Balloon",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1640,
+      "size": [
+        19.1,
+        26.05,
+        19.29
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.3841858265427618e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2352,
+        "size": [
+          19.29,
+          26.05,
+          19.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 504,
+        "size": [
+          19.1,
+          26.05,
+          19.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 288,
+        "size": [
+          19.1,
+          26,
+          19.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.19,
+      0,
+      -0.19
+    ],
+    "done": [
+      [
+        28,
+        "Band",
+        "round"
+      ],
+      [
+        29,
+        "Band",
+        "round"
+      ],
+      [
+        26,
+        "Band",
+        "round"
+      ],
+      [
+        27,
+        "Band",
+        "round"
+      ],
+      [
+        20,
+        "Burner throat",
+        "round"
+      ],
+      [
+        1,
+        "Rim",
+        "moulding"
+      ],
+      [
+        0,
+        "Basket",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "bf3be074-5156-447a-b607-98fd3df0f080",
+    "revision": 3,
+    "name": "Cairo Taxi",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2724,
+      "size": [
+        2.31,
+        1.82,
+        4.7
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.017130201682448387,
+        -0.04825007915496826
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3092,
+        "size": [
+          2.31,
+          1.84,
+          4.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 688,
+        "size": [
+          2.24,
+          1.82,
+          4.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 688,
+        "size": [
+          2.24,
+          1.82,
+          4.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.02,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "Glazing",
+        "glass"
+      ],
+      [
+        0,
+        "Cab",
+        "moulding"
+      ],
+      [
+        2,
+        "Roof",
+        "moulding"
+      ],
+      [
+        8,
+        "Grille",
+        "glass"
+      ],
+      [
+        9,
+        "Tyre",
+        "round"
+      ],
+      [
+        11,
+        "Tyre",
+        "round"
+      ],
+      [
+        21,
+        "Sill",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "383700d4-1356-4249-937b-4d25fa982a1c",
+    "revision": 4,
+    "name": "Cairo Vendor",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2340,
+      "size": [
+        0.88,
+        1.92,
+        0.92
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0010000023758038878,
+        -0.20444051921367645
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2728,
+        "size": [
+          0.88,
+          1.92,
+          0.91
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 444,
+        "size": [
+          0.87,
+          1.94,
+          0.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 444,
+        "size": [
+          0.87,
+          1.94,
+          0.92
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      -0.01
+    ],
+    "done": [
+      [
+        6,
+        "Tunic",
+        "post"
+      ],
+      [
+        16,
+        "Tray",
+        "round"
+      ],
+      [
+        28,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        32,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        38,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        15,
+        "Belt",
+        "round"
+      ],
+      [
+        14,
+        "Embroidered seam",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "6397387a-8162-48a8-83f6-f4ad412ad99f",
+    "revision": 4,
+    "name": "Cairo Visitors",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "cairo"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3240,
+      "size": [
+        3.22,
+        2.08,
+        0.88
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.041241466999053955,
+        -0.0007999989320524037,
+        0.007626831531524658
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3592,
+        "size": [
+          3.22,
+          2.08,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 768,
+        "size": [
+          3.21,
+          2.08,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 712,
+        "size": [
+          3.18,
+          2.08,
+          0.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        39,
+        "Tunic",
+        "round"
+      ],
+      [
+        32,
+        "Trousers",
+        "column"
+      ],
+      [
+        36,
+        "Trousers",
+        "column"
+      ],
+      [
+        8,
+        "Tunic",
+        "round"
+      ],
+      [
+        1,
+        "Trousers",
+        "column"
+      ],
+      [
+        5,
+        "Trousers",
+        "column"
+      ],
+      [
+        23,
+        "Tunic",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "6b6f735b-9e5f-4db3-bc15-34c516075007",
+    "revision": 4,
+    "name": "Clara Regatta Buoy",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1080,
+      "size": [
+        1.88,
+        1.83,
+        1.96
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1216,
+        "size": [
+          1.91,
+          1.83,
+          1.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 758,
+        "size": [
+          1.88,
+          1.83,
+          1.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 756,
+        "size": [
+          1.88,
+          1.83,
+          1.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.03,
+      0,
+      0
+    ],
+    "done": [
+      [
+        7,
+        "Band",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "9187ce23-c43d-45ef-b6ca-3480692aad9f",
+    "revision": 5,
+    "name": "Creek Courtyard Villa",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1644,
+      "size": [
+        25,
+        14.68,
+        26
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        5.7220457705398076e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1868,
+        "size": [
+          25,
+          14.68,
+          26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 196,
+        "size": [
+          25,
+          14.68,
+          26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          25,
+          14.68,
+          26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ],
+      [
+        16,
+        "moulding",
+        "moulding"
+      ],
+      [
+        8,
+        "body",
+        "body"
+      ],
+      [
+        15,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "a1442754-eb0f-461c-96f8-51e8035ac22f",
+    "revision": 4,
+    "name": "Creek Island Platform",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1104,
+      "size": [
+        20.41,
+        13.49,
+        11.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4781951662712345e-8,
+        -0.5450000762939453
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1288,
+        "size": [
+          20.41,
+          13.49,
+          11.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 440,
+        "size": [
+          20.41,
+          13.49,
+          11.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 178,
+        "size": [
+          20.41,
+          13.49,
+          11.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        17,
+        "Screens",
+        "glass"
+      ],
+      [
+        16,
+        "Light",
+        "moulding"
+      ],
+      [
+        15,
+        "Sunblind",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "52f08b0e-77a0-4470-88fc-02f6ed383e4b",
+    "revision": 3,
+    "name": "Dubai Arrivals Concourse",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 980,
+      "size": [
+        11.33,
+        11.35,
+        29
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1196,
+        "size": [
+          11.33,
+          11.35,
+          29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 356,
+        "size": [
+          11.33,
+          11.35,
+          29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          11.1,
+          11.35,
+          29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        18,
+        "Rail",
+        "beam"
+      ],
+      [
+        22,
+        "Rail",
+        "beam"
+      ],
+      [
+        21,
+        "Skirt",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "af298628-2d6e-4e2e-930a-5c6d5aaa7c05",
+    "revision": 3,
+    "name": "Dubai Avenue Palm",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1236,
+      "size": [
+        8.89,
+        8.3,
+        8.86
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.03197312355041504,
+        0,
+        -0.10987377166748047
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1236,
+        "size": [
+          8.89,
+          8.3,
+          8.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 582,
+        "size": [
+          8.89,
+          8.3,
+          8.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 581,
+        "size": [
+          8.89,
+          8.3,
+          8.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        6,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        7,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        8,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        9,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        10,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        11,
+        "Outer frond",
+        "leaf"
+      ],
+      [
+        12,
+        "Outer frond",
+        "leaf"
+      ]
+    ]
+  },
+  {
+    "id": "29b73b95-36a7-4723-a30d-26d208256985",
+    "revision": 4,
+    "name": "Dubai Boarding Bridge",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1488,
+      "size": [
+        4.72,
+        2.96,
+        2.28
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.055500030517578125,
+        -2.7418136649970393e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1840,
+        "size": [
+          4.72,
+          2.96,
+          2.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 456,
+        "size": [
+          4.72,
+          2.96,
+          2.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 186,
+        "size": [
+          4.67,
+          2.96,
+          2.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        20,
+        "Toe plate",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "6e2312ea-d9d4-47b7-9657-d19bc876bafc",
+    "revision": 4,
+    "name": "Dubai Boulevard Shade",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1656,
+      "size": [
+        4.82,
+        3.17,
+        2.86
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.019250035285949707,
+        -4.76837147544984e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1792,
+        "size": [
+          4.82,
+          3.17,
+          2.86
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          4.82,
+          3.17,
+          2.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 68,
+        "size": [
+          4.79,
+          3.17,
+          2.75
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        18,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        21,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "70eb06ea-4dfa-4662-a2aa-69fe83af03dd",
+    "revision": 4,
+    "name": "Dubai Broadcast Spire",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1156,
+      "size": [
+        13.86,
+        66.08,
+        16.87
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.3587498664855957
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1668,
+        "size": [
+          13.86,
+          66.08,
+          16.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          13.65,
+          66.08,
+          16.65
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 94,
+        "size": [
+          13.65,
+          55.5,
+          15.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        24,
+        "Rib",
+        "column"
+      ],
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        21,
+        "Trim",
+        "moulding"
+      ],
+      [
+        23,
+        "Trim",
+        "moulding"
+      ],
+      [
+        20,
+        "Boot",
+        "cushion"
+      ],
+      [
+        22,
+        "Boot",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "1e14ca76-2641-453b-a2a4-f75c1414f3ee",
+    "revision": 5,
+    "name": "Dubai Case",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2196,
+      "size": [
+        1.77,
+        1.31,
+        1.29
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.003999999258667231,
+        -0.012250006198883057
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2156,
+        "size": [
+          1.77,
+          1.31,
+          1.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 436,
+        "size": [
+          1.68,
+          1.28,
+          1.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 436,
+        "size": [
+          1.68,
+          1.28,
+          1.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        34,
+        "Spine",
+        "moulding"
+      ],
+      [
+        35,
+        "Lid accent",
+        "panel"
+      ],
+      [
+        36,
+        "Shield",
+        "panel"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        14,
+        "panel",
+        "panel"
+      ],
+      [
+        39,
+        "Lid X",
+        "panel"
+      ],
+      [
+        40,
+        "Lid X",
+        "panel"
+      ]
+    ]
+  },
+  {
+    "id": "c93e78e8-6e58-4c56-8b10-462c0c15e21a",
+    "revision": 6,
+    "name": "Dubai Creek Ferry",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 7,
+    "before": {
+      "triangles": 1800,
+      "size": [
+        2.57,
+        1.99,
+        6.69
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0055000027641654015,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2088,
+        "size": [
+          2.57,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 440,
+        "size": [
+          2.57,
+          1.99,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 188,
+        "size": [
+          2.57,
+          1.98,
+          6.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "panel",
+        "panel"
+      ],
+      [
+        13,
+        "Awning",
+        "beam"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        19,
+        "Side skirting",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "4447a18a-8428-4357-a215-e9945fb13022",
+    "revision": 4,
+    "name": "Dubai Frame",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4464,
+      "size": [
+        84,
+        107.93,
+        16
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4736,
+        "size": [
+          84,
+          107.93,
+          16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1632,
+        "size": [
+          84,
+          107.93,
+          16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 664,
+        "size": [
+          84,
+          107.93,
+          16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "Gilded pillar",
+        "column"
+      ],
+      [
+        23,
+        "Gilded pillar",
+        "column"
+      ],
+      [
+        10,
+        "Lift glazing",
+        "glass"
+      ],
+      [
+        16,
+        "Lift glazing",
+        "glass"
+      ],
+      [
+        29,
+        "Lift glazing",
+        "glass"
+      ],
+      [
+        35,
+        "Lift glazing",
+        "glass"
+      ],
+      [
+        9,
+        "Champagne trim",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "3c2d74f5-d4bb-4b4d-9dbb-6f49e984794e",
+    "revision": 4,
+    "name": "Dubai Museum of the Future",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4816,
+      "size": [
+        112,
+        81,
+        64
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4912,
+        "size": [
+          112,
+          81,
+          64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2354,
+        "size": [
+          112,
+          80.77,
+          64
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 958,
+        "size": [
+          111.5,
+          80.77,
+          63
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        10,
+        "Portico",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "434c415e-4ced-4782-bb7e-383e1d65199c",
+    "revision": 5,
+    "name": "Dubai Office Crown",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1660,
+      "size": [
+        27.28,
+        74.43,
+        25.56
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.03149999678134918,
+        -0.11999988555908203
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2052,
+        "size": [
+          27.28,
+          74.43,
+          25.56
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 166,
+        "size": [
+          27.28,
+          74.4,
+          25.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 108,
+        "size": [
+          27.28,
+          60.22,
+          25.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        23,
+        "Cornice",
+        "moulding"
+      ],
+      [
+        24,
+        "Cornice",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "ccdbc1d0-6355-4540-a598-1cd8811b09d1",
+    "revision": 5,
+    "name": "Dubai Palm Jumeirah",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 4500,
+      "size": [
+        221.97,
+        29.65,
+        237
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.4646951146678475e-14,
+        7.5
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4512,
+        "size": [
+          221.97,
+          29.75,
+          237
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 4512,
+        "size": [
+          221.97,
+          29.75,
+          237
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 4512,
+        "size": [
+          221.97,
+          29.75,
+          237
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.1,
+      0
+    ],
+    "done": [
+      [
+        9,
+        "mesh",
+        "organic"
+      ],
+      [
+        10,
+        "mesh",
+        "organic"
+      ],
+      [
+        11,
+        "mesh",
+        "organic"
+      ],
+      [
+        12,
+        "mesh",
+        "organic"
+      ],
+      [
+        13,
+        "extrude",
+        "cut corner"
+      ],
+      [
+        14,
+        "extrude",
+        "cut corner"
+      ],
+      [
+        15,
+        "extrude",
+        "cut corner"
+      ]
+    ]
+  },
+  {
+    "id": "7ea1e920-7bf8-47db-abec-adc7a6b819c1",
+    "revision": 4,
+    "name": "Dubai Passenger Jet",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2104,
+      "size": [
+        7.82,
+        2.57,
+        7.27
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.002697751857340336,
+        0.01703810691833496
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2304,
+        "size": [
+          7.83,
+          2.57,
+          7.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 162,
+        "size": [
+          7.83,
+          2.45,
+          7.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 68,
+        "size": [
+          7.83,
+          2.45,
+          7.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.01,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "moulding",
+        "moulding"
+      ],
+      [
+        34,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        19,
+        "moulding",
+        "moulding"
+      ],
+      [
+        12,
+        "post",
+        "post"
+      ],
+      [
+        27,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "f1a30ef9-cd5a-4af1-b582-b18a4ba56b2e",
+    "revision": 4,
+    "name": "Dubai Runway Bent",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 580,
+      "size": [
+        2.41,
+        78.69,
+        18.1
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1012,
+        "size": [
+          2.41,
+          78.69,
+          18.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 174,
+        "size": [
+          2.41,
+          78.15,
+          18.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 70,
+        "size": [
+          2.41,
+          78.15,
+          18.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        17,
+        "Rib",
+        "column"
+      ],
+      [
+        0,
+        "beam",
+        "beam"
+      ],
+      [
+        13,
+        "Boot",
+        "cushion"
+      ],
+      [
+        15,
+        "Boot",
+        "cushion"
+      ],
+      [
+        12,
+        "Spine",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        14,
+        "Trim",
+        "body"
+      ]
+    ]
+  },
+  {
+    "id": "4b404283-4bff-46cd-89fd-0f879da72322",
+    "revision": 5,
+    "name": "Dubai Sail Resort",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2448,
+      "size": [
+        37.42,
+        57.43,
+        38
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2928,
+        "size": [
+          37.42,
+          57.43,
+          38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 356,
+        "size": [
+          37.42,
+          57.46,
+          36.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 308,
+        "size": [
+          37.42,
+          57.46,
+          36.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        17,
+        "glass",
+        "glass"
+      ],
+      [
+        14,
+        "glass",
+        "glass"
+      ],
+      [
+        20,
+        "glass",
+        "glass"
+      ],
+      [
+        11,
+        "glass",
+        "glass"
+      ],
+      [
+        23,
+        "glass",
+        "glass"
+      ],
+      [
+        8,
+        "glass",
+        "glass"
+      ]
+    ]
+  },
+  {
+    "id": "de6f3c96-3972-4e3c-b91d-e3b0dafce81b",
+    "revision": 4,
+    "name": "Dubai Sky Lobby",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2020,
+      "size": [
+        32.4,
+        24.24,
+        22.49
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        2.7656554379973386e-8,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2156,
+        "size": [
+          32.4,
+          24.24,
+          22.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 640,
+        "size": [
+          32.4,
+          24.24,
+          22.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          32.4,
+          24.24,
+          22.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        5,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        15,
+        "Rail",
+        "beam"
+      ],
+      [
+        19,
+        "Rail",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "9581dde3-5076-4c33-8d10-21686e371a4c",
+    "revision": 4,
+    "name": "Dubai Spiral Pinnacle",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 4808,
+      "size": [
+        19.09,
+        107.68,
+        19.81
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0.5760000348091125,
+        -0.6374998092651367
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4944,
+        "size": [
+          19.09,
+          107.68,
+          19.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1554,
+        "size": [
+          18.84,
+          107.68,
+          19.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1544,
+        "size": [
+          18.84,
+          107.68,
+          19.81
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        34,
+        "Collar",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "2158d107-fe2c-4cd4-81ae-cce4144f0cac",
+    "revision": 3,
+    "name": "Dune Souk Canvas Roof",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 1444,
+      "size": [
+        7.59,
+        1.82,
+        8.97
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.04349999502301216,
+        -0.03250002861022949
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1652,
+        "size": [
+          7.61,
+          1.83,
+          8.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 452,
+        "size": [
+          7.62,
+          1.84,
+          8.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 452,
+        "size": [
+          7.62,
+          1.84,
+          8.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0.02,
+      0.01,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        8,
+        "beam",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "8ec415ed-30ea-448b-b01c-55ca527b13ba",
+    "revision": 5,
+    "name": "Dune Souk Spice Counter",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2324,
+      "size": [
+        6.23,
+        3.15,
+        1.84
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.7683716530855236e-8,
+        -0.004249989986419678
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2932,
+        "size": [
+          6.23,
+          3.15,
+          1.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 526,
+        "size": [
+          6.23,
+          3.15,
+          1.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 458,
+        "size": [
+          6.23,
+          3.15,
+          1.84
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "Urn lip",
+        "round"
+      ],
+      [
+        18,
+        "Shade",
+        "beam"
+      ],
+      [
+        5,
+        "round",
+        "round"
+      ],
+      [
+        8,
+        "round",
+        "round"
+      ],
+      [
+        11,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "37f6a9e7-4aab-4091-8f8b-f1bba5fd2e2a",
+    "revision": 4,
+    "name": "Harbour Gull",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "pirate"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2600,
+      "size": [
+        1.42,
+        0.29,
+        0.78
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.18327338993549347,
+        -0.029517531394958496
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3080,
+        "size": [
+          1.42,
+          0.29,
+          0.79
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 680,
+        "size": [
+          1.41,
+          0.29,
+          0.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 680,
+        "size": [
+          1.41,
+          0.29,
+          0.78
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0.01
+    ],
+    "done": [
+      [
+        0,
+        "mesh",
+        "organic"
+      ],
+      [
+        1,
+        "mesh",
+        "organic"
+      ],
+      [
+        2,
+        "mesh",
+        "organic"
+      ],
+      [
+        3,
+        "mesh",
+        "organic"
+      ],
+      [
+        4,
+        "mesh",
+        "organic"
+      ],
+      [
+        5,
+        "mesh",
+        "organic"
+      ],
+      [
+        6,
+        "mesh",
+        "organic"
+      ]
+    ]
+  },
+  {
+    "id": "64f52bfe-09fc-4ede-8185-b26c5bcb67a5",
+    "revision": 4,
+    "name": "Leipzig Boulevard Compact",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2356,
+      "size": [
+        2.77,
+        1.96,
+        5.38
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02055588737130165,
+        -0.030749917030334473
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2820,
+        "size": [
+          2.77,
+          1.99,
+          5.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 508,
+        "size": [
+          2.7,
+          1.96,
+          5.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 508,
+        "size": [
+          2.7,
+          1.96,
+          5.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.03,
+      0
+    ],
+    "done": [
+      [
+        11,
+        "moulding",
+        "moulding"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        10,
+        "panel",
+        "panel"
+      ],
+      [
+        30,
+        "Rear spoiler",
+        "beam"
+      ],
+      [
+        18,
+        "glass",
+        "glass"
+      ],
+      [
+        4,
+        "round",
+        "round"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "4a2cec22-cd30-4d3e-8074-568cb93f44e1",
+    "revision": 5,
+    "name": "Leipzig Traffic Cone",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 1148,
+      "size": [
+        0.87,
+        1.23,
+        0.87
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.7285346487483366e-9,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1556,
+        "size": [
+          0.87,
+          1.23,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 333,
+        "size": [
+          0.87,
+          1.2,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 137,
+        "size": [
+          0.87,
+          1.16,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        15,
+        "Band",
+        "round"
+      ],
+      [
+        13,
+        "Collar",
+        "round"
+      ],
+      [
+        16,
+        "Band",
+        "round"
+      ]
+    ]
+  },
+  {
+    "id": "faac9b36-d0c9-40d5-acf8-19fb54f368fb",
+    "revision": 4,
+    "name": "Messe Cheering Visitor",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "leipzig"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2680,
+      "size": [
+        1.62,
+        2.31,
+        0.87
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.16855621337890625,
+        -0.00200000056065619,
+        -0.07274998724460602
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2824,
+        "size": [
+          1.62,
+          2.31,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 566,
+        "size": [
+          1.6,
+          2.31,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 562,
+        "size": [
+          1.6,
+          2.31,
+          0.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        35,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        36,
+        "Daypack",
+        "cushion"
+      ],
+      [
+        25,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        29,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        7,
+        "moulding",
+        "moulding"
+      ],
+      [
+        37,
+        "Pocket",
+        "panel"
+      ],
+      [
+        28,
+        "Padded shoulder",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "7e01d9b1-cf7c-43b5-87cd-9216f93e23ce",
+    "revision": 4,
+    "name": "Rio Bus Passenger",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2440,
+      "size": [
+        0.86,
+        1.93,
+        0.52
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -1.0728835597717534e-9,
+        0.007166087627410889
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2584,
+        "size": [
+          0.86,
+          1.93,
+          0.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          0.87,
+          1.93,
+          0.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 426,
+        "size": [
+          0.87,
+          1.93,
+          0.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        29,
+        "Contrast hem",
+        "moulding"
+      ],
+      [
+        19,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        23,
+        "Jacket front",
+        "cushion"
+      ],
+      [
+        2,
+        "column",
+        "column"
+      ],
+      [
+        6,
+        "column",
+        "column"
+      ],
+      [
+        30,
+        "Hood",
+        "cushion"
+      ],
+      [
+        9,
+        "moulding",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "71a8b922-33eb-42f0-853a-973f062a1974",
+    "revision": 5,
+    "name": "Rio Flower Bed",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 4280,
+      "size": [
+        5.84,
+        1.83,
+        1.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0.01970493793487549,
+        -0.022999998182058334,
+        -0.0065059661865234375
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4584,
+        "size": [
+          5.84,
+          1.83,
+          1.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 2242,
+        "size": [
+          5.84,
+          1.83,
+          1.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1976,
+        "size": [
+          5.84,
+          1.83,
+          1.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        2,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        0,
+        "body",
+        "body"
+      ],
+      [
+        3,
+        "moulding",
+        "moulding"
+      ],
+      [
+        4,
+        "beam",
+        "beam"
+      ],
+      [
+        5,
+        "beam",
+        "beam"
+      ],
+      [
+        44,
+        "Petal cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "e41b94f0-2ce3-4325-8015-3a781d64c895",
+    "revision": 5,
+    "name": "Rio Fruit Crate",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3776,
+      "size": [
+        1.58,
+        1.04,
+        1.13
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        4.76837147544984e-9,
+        -0.011752933263778687
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4032,
+        "size": [
+          1.58,
+          1.04,
+          1.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 688,
+        "size": [
+          1.49,
+          1.04,
+          1.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 688,
+        "size": [
+          1.49,
+          1.04,
+          1.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        32,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        33,
+        "Bound edge",
+        "moulding"
+      ],
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        1,
+        "body",
+        "body"
+      ],
+      [
+        16,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ae7ce9b1-6f5d-4885-839e-2b66a57aea4e",
+    "revision": 4,
+    "name": "Rio Juice Kiosk",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1984,
+      "size": [
+        3.87,
+        2.65,
+        2.74
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        1.4305114870438729e-9,
+        -0.22299998998641968
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2072,
+        "size": [
+          3.87,
+          2.65,
+          2.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 420,
+        "size": [
+          3.87,
+          2.65,
+          2.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 420,
+        "size": [
+          3.87,
+          2.65,
+          2.74
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        2,
+        "panel",
+        "panel"
+      ],
+      [
+        3,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "panel",
+        "panel"
+      ],
+      [
+        7,
+        "beam",
+        "beam"
+      ],
+      [
+        9,
+        "beam",
+        "beam"
+      ],
+      [
+        11,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "dc34905f-60a7-4d95-b877-1b790a64515b",
+    "revision": 5,
+    "name": "Rio Promenade Bench",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 2128,
+      "size": [
+        3.8,
+        1.52,
+        1.03
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        7.450580707946131e-10,
+        0.055177241563797
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2232,
+        "size": [
+          3.8,
+          1.52,
+          1.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 304,
+        "size": [
+          3.8,
+          1.52,
+          1.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          3.8,
+          1.52,
+          0.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        18,
+        "moulding",
+        "moulding"
+      ],
+      [
+        42,
+        "Top rail",
+        "beam"
+      ],
+      [
+        43,
+        "Apron",
+        "beam"
+      ],
+      [
+        33,
+        "Rail",
+        "beam"
+      ],
+      [
+        24,
+        "beam",
+        "beam"
+      ],
+      [
+        27,
+        "beam",
+        "beam"
+      ],
+      [
+        30,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "ead12e4d-fe16-496b-b393-f1fde9b7f5a9",
+    "revision": 3,
+    "name": "Rio Promenade Blossom Tree",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2524,
+      "size": [
+        5.29,
+        7.49,
+        4.82
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.18340075016021729,
+        0.10803894698619843,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2644,
+        "size": [
+          5.29,
+          7.55,
+          4.82
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          5.1,
+          7.28,
+          4.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          5.1,
+          7.28,
+          4.88
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.06,
+      0
+    ],
+    "done": [
+      [
+        17,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        18,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        19,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        20,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        21,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        22,
+        "Sunlit foliage",
+        "lobes"
+      ],
+      [
+        24,
+        "Petal cluster",
+        "lobes"
+      ]
+    ]
+  },
+  {
+    "id": "21aa8fed-9ed6-4511-bdec-a7dbd5d5583d",
+    "revision": 5,
+    "name": "Rio Shrub Pot",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 3206,
+      "size": [
+        1.79,
+        2.13,
+        1.76
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.036998629570007324
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4810,
+        "size": [
+          1.79,
+          2.13,
+          1.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1290,
+        "size": [
+          1.79,
+          2.13,
+          1.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1256,
+        "size": [
+          1.79,
+          2.13,
+          1.76
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        39,
+        "Glazed border",
+        "round"
+      ],
+      [
+        36,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        37,
+        "Bloom",
+        "lobes"
+      ],
+      [
+        1,
+        "round",
+        "round"
+      ],
+      [
+        2,
+        "round",
+        "round"
+      ],
+      [
+        3,
+        "post",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "7284dd6e-7809-44f5-8887-15ae40f6bb80",
+    "revision": 4,
+    "name": "Rio Taxi",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3308,
+      "size": [
+        2.34,
+        2.05,
+        4.38
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02180050127208233,
+        -0.016000032424926758
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3820,
+        "size": [
+          2.34,
+          2.07,
+          4.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 922,
+        "size": [
+          2.34,
+          2.05,
+          4.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 430,
+        "size": [
+          2.25,
+          2.05,
+          4.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.02,
+      0
+    ],
+    "done": [
+      [
+        26,
+        "round",
+        "round"
+      ],
+      [
+        30,
+        "round",
+        "round"
+      ],
+      [
+        34,
+        "glass",
+        "glass"
+      ],
+      [
+        6,
+        "beam",
+        "beam"
+      ],
+      [
+        16,
+        "beam",
+        "beam"
+      ],
+      [
+        41,
+        "Splitter",
+        "beam"
+      ],
+      [
+        44,
+        "Sill",
+        "moulding"
+      ]
+    ]
+  },
+  {
+    "id": "2e924560-ef2b-46da-96c6-bf13cc660a3a",
+    "revision": 5,
+    "name": "Rio Taxi Bay",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 740,
+      "size": [
+        6.45,
+        0.17,
+        3.15
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.0005000011879019439,
+        0
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 1260,
+        "size": [
+          6.45,
+          0.17,
+          3.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          6.45,
+          0.17,
+          3.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          6.45,
+          0.17,
+          3.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        19,
+        "Bay sill",
+        "moulding"
+      ],
+      [
+        16,
+        "Reflective lane",
+        "beam"
+      ],
+      [
+        1,
+        "moulding",
+        "moulding"
+      ],
+      [
+        17,
+        "Chequer curb",
+        "moulding"
+      ],
+      [
+        6,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "7c2e5da8-7074-4bd7-bfc9-f3511b3dc469",
+    "revision": 4,
+    "name": "Rio Ticket Queue",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "rio"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 3088,
+      "size": [
+        8.8,
+        1.9,
+        0.55
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -3.1590461357922095e-9,
+        -0.0034999996423721313
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 3312,
+        "size": [
+          8.8,
+          1.9,
+          0.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 928,
+        "size": [
+          8.8,
+          1.9,
+          0.55
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 440,
+        "size": [
+          8.8,
+          1.86,
+          0.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "column",
+        "column"
+      ],
+      [
+        8,
+        "column",
+        "column"
+      ],
+      [
+        16,
+        "column",
+        "column"
+      ],
+      [
+        24,
+        "column",
+        "column"
+      ],
+      [
+        32,
+        "column",
+        "column"
+      ],
+      [
+        4,
+        "column",
+        "column"
+      ],
+      [
+        12,
+        "column",
+        "column"
+      ]
+    ]
+  },
+  {
+    "id": "6a6adeaa-098e-4c32-9d90-44db608dc3f7",
+    "revision": 4,
+    "name": "Sky Lobby Approach Deck",
+    "course": "dubai",
+    "courses": [
+      "dubai"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 1644,
+      "size": [
+        21.42,
+        2.15,
+        27.09
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        0,
+        -0.000499725341796875
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2004,
+        "size": [
+          21.42,
+          2.15,
+          27.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 628,
+        "size": [
+          21.42,
+          2.15,
+          27.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 256,
+        "size": [
+          21.04,
+          2.15,
+          27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        0,
+        "moulding",
+        "moulding"
+      ],
+      [
+        16,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        19,
+        "Toe plate",
+        "panel"
+      ],
+      [
+        8,
+        "Rail",
+        "beam"
+      ],
+      [
+        11,
+        "Rail",
+        "beam"
+      ],
+      [
+        1,
+        "beam",
+        "beam"
+      ],
+      [
+        3,
+        "beam",
+        "beam"
+      ]
+    ]
+  },
+  {
+    "id": "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75",
+    "revision": 4,
+    "name": "Sole Produce Cart",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "sole"
+    ],
+    "rig": false,
+    "next": 6,
+    "before": {
+      "triangles": 4532,
+      "size": [
+        4.18,
+        3.35,
+        2.02
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        -0.2200000286102295,
+        0.0050002955831587315,
+        -0.042079925537109375
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 4772,
+        "size": [
+          4.18,
+          3.35,
+          2.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 816,
+        "size": [
+          4.16,
+          3.24,
+          1.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 814,
+        "size": [
+          4.16,
+          3.24,
+          1.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        14,
+        "Painted side panel",
+        "panel"
+      ],
+      [
+        5,
+        "Market plaque",
+        "panel"
+      ],
+      [
+        9,
+        "Market plaque",
+        "panel"
+      ],
+      [
+        13,
+        "Fringe",
+        "beam"
+      ],
+      [
+        7,
+        "Leaf",
+        "leaf"
+      ],
+      [
+        11,
+        "Leaf",
+        "leaf"
+      ]
+    ]
+  },
+  {
+    "id": "2fe22fdf-b645-4512-8cb7-0d39be8eba21",
+    "revision": 3,
+    "name": "Sole Scooter Courier",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "sole"
+    ],
+    "rig": false,
+    "next": 4,
+    "before": {
+      "triangles": 2504,
+      "size": [
+        1.47,
+        3.38,
+        3.35
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.02755449339747429,
+        -0.04000002145767212
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2632,
+        "size": [
+          1.47,
+          3.38,
+          3.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 648,
+        "size": [
+          1.47,
+          3.38,
+          3.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 480,
+        "size": [
+          1.35,
+          3.38,
+          3.35
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "done": [
+      [
+        37,
+        "Delivery box",
+        "body"
+      ],
+      [
+        38,
+        "Insulated lid",
+        "panel"
+      ],
+      [
+        39,
+        "Leather strap",
+        "cushion"
+      ]
+    ]
+  },
+  {
+    "id": "1ccaff46-3cb3-4ff0-b8d6-d02e7401dc37",
+    "revision": 4,
+    "name": "Strip Taxi Sedan",
+    "course": "dubai",
+    "courses": [
+      "dubai",
+      "vegas"
+    ],
+    "rig": false,
+    "next": 5,
+    "before": {
+      "triangles": 2484,
+      "size": [
+        2.62,
+        2.28,
+        5.41
+      ],
+      "materials": 1,
+      "drawCalls": 1,
+      "warnings": [],
+      "withinBudget": true,
+      "frame": [
+        0,
+        -0.020311156287789345,
+        -0.018249988555908203
+      ]
+    },
+    "levels": [
+      {
+        "triangles": 2956,
+        "size": [
+          2.62,
+          2.3,
+          5.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 430,
+        "size": [
+          2.62,
+          2.28,
+          5.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 430,
+        "size": [
+          2.62,
+          2.28,
+          5.41
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ],
+    "delta": [
+      0,
+      0.02,
+      0
+    ],
+    "done": [
+      [
+        4,
+        "moulding",
+        "moulding"
+      ],
+      [
+        6,
+        "panel",
+        "panel"
+      ],
+      [
+        5,
+        "glass",
+        "glass"
+      ],
+      [
+        7,
+        "round",
+        "round"
+      ],
+      [
+        12,
+        "round",
+        "round"
+      ],
+      [
+        22,
+        "Splitter",
+        "beam"
+      ],
+      [
+        25,
+        "Sill",
+        "moulding"
+      ]
+    ]
+  }
+]

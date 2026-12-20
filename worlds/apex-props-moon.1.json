@@ -1,0 +1,452 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-moon",
+ "name": "Apex Rush / moon / Props",
+ "revision": 1,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-67650d29-8dff-4e83-92fb-c75a442e84c5",
+   "ref": {
+    "asset": "67650d29-8dff-4e83-92fb-c75a442e84c5",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Lunar Hydroponics",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.29411764705882354,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b621d842-a14b-45ab-af06-8fad1eca9845",
+   "ref": {
+    "asset": "b621d842-a14b-45ab-af06-8fad1eca9845",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Lunar Solar Observatory",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.17917935853789643,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ff40e54f-7f59-4309-ad15-81f109446237",
+   "ref": {
+    "asset": "ff40e54f-7f59-4309-ad15-81f109446237",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Lunar Surface Rover",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2360a319-02d3-4b86-9454-77de81b86956",
+   "ref": {
+    "asset": "2360a319-02d3-4b86-9454-77de81b86956",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Lunar Tank Station",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.28776978417266186,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-376e1542-6386-4402-92f9-67146d928928",
+   "ref": {
+    "asset": "376e1542-6386-4402-92f9-67146d928928",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Lunar Transfer Span",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.35714285714285715,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6a56242f-a71e-49cc-96d5-9b8f6e653bca",
+   "ref": {
+    "asset": "6a56242f-a71e-49cc-96d5-9b8f6e653bca",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Lunar Transit Pod",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-67db70ff-fb9d-44a9-9425-7266885f60c4",
+   "ref": {
+    "asset": "67db70ff-fb9d-44a9-9425-7266885f60c4",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Moon Case",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a5999bab-bf38-489b-81e1-e438a07a9b7f",
+   "ref": {
+    "asset": "a5999bab-bf38-489b-81e1-e438a07a9b7f",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Moon Lab Airlock",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.40766408479412963,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-176c1699-9e90-4455-a798-3409603a831d",
+   "ref": {
+    "asset": "176c1699-9e90-4455-a798-3409603a831d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Moon Landing Pod",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-31381294-0e0b-42e2-95cb-22522175f4ad",
+   "ref": {
+    "asset": "31381294-0e0b-42e2-95cb-22522175f4ad",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Moon Maglev Gallery",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.7886435331230284,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-19315ade-2907-4bd8-b919-f38911fae59c",
+   "ref": {
+    "asset": "19315ade-2907-4bd8-b919-f38911fae59c",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Moon Retracting Deck",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5128205128205128,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f4d3c701-544d-4083-a108-14e60d21f032",
+   "ref": {
+    "asset": "f4d3c701-544d-4083-a108-14e60d21f032",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Orbit Bypass Loop",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6313131313131313,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-59dd0198-963d-41bf-b20a-88a4cd29c3d4",
+   "ref": {
+    "asset": "59dd0198-963d-41bf-b20a-88a4cd29c3d4",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Orbit Drift Slab",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-825a45ce-e8dc-44c4-8ecc-d4ced25b7734",
+   "ref": {
+    "asset": "825a45ce-e8dc-44c4-8ecc-d4ced25b7734",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Orbit Fork Cantilever",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.9337068160597571,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dec37605-f664-42af-b6ee-be2419590757",
+   "ref": {
+    "asset": "dec37605-f664-42af-b6ee-be2419590757",
+    "mode": "pinned",
+    "revision": 3
+   },
+   "name": "Orbit Launch Dais",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.4409171075837743,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-01483306-96f0-49c7-8325-ffab56246b93",
+   "ref": {
+    "asset": "01483306-96f0-49c7-8325-ffab56246b93",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Orbit Launch Vehicle",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.32776138970829233,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-834d2e60-1d54-4545-b614-7e5aef08bba9",
+   "ref": {
+    "asset": "834d2e60-1d54-4545-b614-7e5aef08bba9",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Orbit Research Satellite",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-217abc50-e98c-45d9-a30c-c3b3053483be",
+   "ref": {
+    "asset": "217abc50-e98c-45d9-a30c-c3b3053483be",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Orbit Service Arch",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.42016806722689076,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-575415e1-feda-4848-a38e-f7adea78440b",
+   "ref": {
+    "asset": "575415e1-feda-4848-a38e-f7adea78440b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Orbit Service Mast",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.39093041438623927,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-df5f0fa6-ab39-409f-8746-2999a6e26f97",
+   "ref": {
+    "asset": "df5f0fa6-ab39-409f-8746-2999a6e26f97",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Orbit Signal Dome",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6381620931716656,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-e131412c-2232-4508-b65f-d0679d27829a",
+   "ref": {
+    "asset": "e131412c-2232-4508-b65f-d0679d27829a",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Orbit Solar Tracker",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

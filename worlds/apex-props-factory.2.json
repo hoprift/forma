@@ -1,0 +1,668 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-factory",
+ "name": "Apex Rush / factory / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-5db2295e-7cd3-43a3-bc79-201397efac9d",
+   "ref": {
+    "asset": "5db2295e-7cd3-43a3-bc79-201397efac9d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Assembly Line Coupe",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-5929a1b7-f6e1-40b7-ae15-036c4678cb26",
+   "ref": {
+    "asset": "5929a1b7-f6e1-40b7-ae15-036c4678cb26",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Carrier Line Viaduct Pier",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.7923930269413629,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8e782b99-3368-4bbb-949a-7338776c8140",
+   "ref": {
+    "asset": "8e782b99-3368-4bbb-949a-7338776c8140",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Factory Assembly Hall Bay",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.20755500207555003,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-04e43447-ef37-4228-bbe3-8bb1fd7745ca",
+   "ref": {
+    "asset": "04e43447-ef37-4228-bbe3-8bb1fd7745ca",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Auto Carrier",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.6506180871828238,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8afaf13d-3a2e-449b-8fd9-6a109066e8de",
+   "ref": {
+    "asset": "8afaf13d-3a2e-449b-8fd9-6a109066e8de",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Factory Carrier Track",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.5500550055005501,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-02546bbf-9ee7-4aa1-97ff-a14da2e03e89",
+   "ref": {
+    "asset": "02546bbf-9ee7-4aa1-97ff-a14da2e03e89",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Catenary Mast",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.6188118811881188,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6078f14f-567e-408c-b6af-821510e0d030",
+   "ref": {
+    "asset": "6078f14f-567e-408c-b6af-821510e0d030",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Freight Terminal",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.17488632388947184,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-77ebd0ec-b5bb-4558-9b19-2e5ddadfbfb9",
+   "ref": {
+    "asset": "77ebd0ec-b5bb-4558-9b19-2e5ddadfbfb9",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Factory Inspection Hoop",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.6031363088057902,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a2387e72-47fb-4b52-9a55-0aff001de847",
+   "ref": {
+    "asset": "a2387e72-47fb-4b52-9a55-0aff001de847",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Lift Truck",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6849f418-309c-42ed-bc5b-d4e6d8f5942a",
+   "ref": {
+    "asset": "6849f418-309c-42ed-bc5b-d4e6d8f5942a",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Factory Machine Room",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.48169556840077066,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8f0ee883-77f5-4ff2-ab88-fea0ee0e8069",
+   "ref": {
+    "asset": "8f0ee883-77f5-4ff2-ab88-fea0ee0e8069",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Factory Outbound Lift Hall",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.19519812609798948,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f4975e61-dafd-4383-8a1f-9788cad4e9b4",
+   "ref": {
+    "asset": "f4975e61-dafd-4383-8a1f-9788cad4e9b4",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Paint Curtain Gate",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.37750094375235943,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6636b8c3-9575-490a-9e2f-24622df31ae8",
+   "ref": {
+    "asset": "6636b8c3-9575-490a-9e2f-24622df31ae8",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Paint Tin",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-841145fd-c406-44c6-aa17-8a181a3edbf7",
+   "ref": {
+    "asset": "841145fd-c406-44c6-aa17-8a181a3edbf7",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Factory Powder Silo",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.36968576709796674,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-585fbe40-3588-4fde-b6d0-130a7b36de9f",
+   "ref": {
+    "asset": "585fbe40-3588-4fde-b6d0-130a7b36de9f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Press Gallery",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3448275862068966,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3aa1bd3d-9181-4248-859c-c89b6ceda9bd",
+   "ref": {
+    "asset": "3aa1bd3d-9181-4248-859c-c89b6ceda9bd",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Factory Roller Belt",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8f99e126-235e-4ff1-8f1a-406188c6fc6f",
+   "ref": {
+    "asset": "8f99e126-235e-4ff1-8f1a-406188c6fc6f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Sawtooth Works",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.16257519102584947,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ba3504ba-3d4d-4246-ad10-e9152065aa94",
+   "ref": {
+    "asset": "ba3504ba-3d4d-4246-ad10-e9152065aa94",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Factory Siding Gantry",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.3225806451612903,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f273e680-b4f1-418c-8ab4-4519e7d0b242",
+   "ref": {
+    "asset": "f273e680-b4f1-418c-8ab4-4519e7d0b242",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Spray Booth Wall",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.8888888888888888,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ae8ed254-9e02-4b5a-94c9-5e84ad8d9d02",
+   "ref": {
+    "asset": "ae8ed254-9e02-4b5a-94c9-5e84ad8d9d02",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Striped Stack",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.2162629757785467,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-056f1959-a9dd-476c-a818-533e1d631345",
+   "ref": {
+    "asset": "056f1959-a9dd-476c-a818-533e1d631345",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Factory Transfer Skywalk",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.16097875080489377,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-4fbb2ba0-51a1-483a-b54f-4cacdba9703e",
+   "ref": {
+    "asset": "4fbb2ba0-51a1-483a-b54f-4cacdba9703e",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Factory Vehicle Pallet",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-85bb1c69-a046-4f49-a717-413cb99a6e28",
+   "ref": {
+    "asset": "85bb1c69-a046-4f49-a717-413cb99a6e28",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Factory West Rail Shed",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.23391812865497075,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a37bf7ef-4a14-447a-ac17-3cf61867626b",
+   "ref": {
+    "asset": "a37bf7ef-4a14-447a-ac17-3cf61867626b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Yard Bin",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.7867820613690008,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-04e6a2e7-8001-44a8-8d0f-1c057b184bdf",
+   "ref": {
+    "asset": "04e6a2e7-8001-44a8-8d0f-1c057b184bdf",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Factory Yard Bridge Crane",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.3333333333333333,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c97d7812-bf36-416c-832b-42b261b86518",
+   "ref": {
+    "asset": "c97d7812-bf36-416c-832b-42b261b86518",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Lift Truck Pallet Load",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a80dc7b3-0c10-4fea-bb57-7755eb65b361",
+   "ref": {
+    "asset": "a80dc7b3-0c10-4fea-bb57-7755eb65b361",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Optical Inspection Rail",
+   "position": [
+    18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c30c96f9-9def-4ad4-8625-117bed78be65",
+   "ref": {
+    "asset": "c30c96f9-9def-4ad4-8625-117bed78be65",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Paint Cell Ceiling Rail",
+   "position": [
+    30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.3780718336483932,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-48bba18f-ff72-4f2a-b118-3f31f8c2b675",
+   "ref": {
+    "asset": "48bba18f-ff72-4f2a-b118-3f31f8c2b675",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Paint Cell Robot",
+   "position": [
+    42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b558a587-0a41-406c-b47c-1fa7bcbdfe64",
+   "ref": {
+    "asset": "b558a587-0a41-406c-b47c-1fa7bcbdfe64",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Press Line Crossbeam",
+   "position": [
+    54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.34199726402188785,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-555cd312-cd2c-4b33-a3d3-e582b5de63c0",
+   "ref": {
+    "asset": "555cd312-cd2c-4b33-a3d3-e582b5de63c0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Press Lower Platen",
+   "position": [
+    -54,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.7898894154818326,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-897c3308-0f05-42b6-83cd-ad201d733a4f",
+   "ref": {
+    "asset": "897c3308-0f05-42b6-83cd-ad201d733a4f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Press Moving Die",
+   "position": [
+    -42,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-d017d3e7-db9b-4e46-bb33-b6a10dcb4488",
+   "ref": {
+    "asset": "d017d3e7-db9b-4e46-bb33-b6a10dcb4488",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "West Gate Loaded Carrier",
+   "position": [
+    -30,
+    0,
+    36
+   ],
+   "yaw": 0,
+   "scale": 0.5341880341880342,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

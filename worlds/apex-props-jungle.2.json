@@ -1,0 +1,542 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-jungle",
+ "name": "Apex Rush / jungle / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-869e43a3-51b2-4112-a1cd-98adf9e33caa",
+   "ref": {
+    "asset": "869e43a3-51b2-4112-a1cd-98adf9e33caa",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Angkor Processional Pier",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.8583690987124464,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b52ffd09-b3cc-487e-b479-a99ca46bdf6e",
+   "ref": {
+    "asset": "b52ffd09-b3cc-487e-b479-a99ca46bdf6e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Angkor Sanctuary",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.30376670716889426,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-fcd4b744-a100-4a0f-a943-967617a7e8f4",
+   "ref": {
+    "asset": "fcd4b744-a100-4a0f-a943-967617a7e8f4",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Angkor Vine Lintel",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.3448275862068966,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c656d40a-f25f-44fd-9a09-596721d6339c",
+   "ref": {
+    "asset": "c656d40a-f25f-44fd-9a09-596721d6339c",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Bamboo Bridge Post",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9f9a3600-7f15-46b5-bda8-87ef7b33cc64",
+   "ref": {
+    "asset": "9f9a3600-7f15-46b5-bda8-87ef7b33cc64",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Banyan Living Arch",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.26490066225165565,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a0217195-7d9e-4aba-92ad-fa5a9ed2ffdc",
+   "ref": {
+    "asset": "a0217195-7d9e-4aba-92ad-fa5a9ed2ffdc",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Canal Bamboo Wheel",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-cc53362d-1671-4482-9801-b761f281ad25",
+   "ref": {
+    "asset": "cc53362d-1671-4482-9801-b761f281ad25",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Canal Fruit Display",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.9823182711198428,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3febc524-a472-4cdb-a953-3b82e73a9266",
+   "ref": {
+    "asset": "3febc524-a472-4cdb-a953-3b82e73a9266",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Canal Lime Cargo",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-14118960-da04-489e-95ec-6e8fbd26a536",
+   "ref": {
+    "asset": "14118960-da04-489e-95ec-6e8fbd26a536",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Canal Lobster Claw Plant",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a83a053b-7d99-4e51-8c09-f749823e0d4f",
+   "ref": {
+    "asset": "a83a053b-7d99-4e51-8c09-f749823e0d4f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Canal Mill Spillway",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.49751243781094523,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ca8b8335-d123-433c-8403-e451f0323312",
+   "ref": {
+    "asset": "ca8b8335-d123-433c-8403-e451f0323312",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Canal Produce Canoe",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0029352b-3dd1-4080-8439-f0ea533c3507",
+   "ref": {
+    "asset": "0029352b-3dd1-4080-8439-f0ea533c3507",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Canal Scarlet Macaw",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-486311be-f93e-4529-afd9-1e01e242979e",
+   "ref": {
+    "asset": "486311be-f93e-4529-afd9-1e01e242979e",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Canal Stilt House",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6157635467980296,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-6fb35085-983c-49fd-bb45-e8f79c147d79",
+   "ref": {
+    "asset": "6fb35085-983c-49fd-bb45-e8f79c147d79",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Canal Torch",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3ad7b38a-20d9-4a32-85e4-8c023c772766",
+   "ref": {
+    "asset": "3ad7b38a-20d9-4a32-85e4-8c023c772766",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Exchange Store Hut",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6207324643078833,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-804b11e8-69aa-46b4-99ed-fcaf5c0afa2a",
+   "ref": {
+    "asset": "804b11e8-69aa-46b4-99ed-fcaf5c0afa2a",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Floating Market Canopy",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.6944444444444444,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ead3f57b-8352-4956-9301-203faa1bf67f",
+   "ref": {
+    "asset": "ead3f57b-8352-4956-9301-203faa1bf67f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Floating Market Vendor",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-3cb0ee4d-271d-4790-b12a-56b328e35fbf",
+   "ref": {
+    "asset": "3cb0ee4d-271d-4790-b12a-56b328e35fbf",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Fruit Exchange Lamp",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-814245ca-3430-42f4-bc05-f5b0daca9d41",
+   "ref": {
+    "asset": "814245ca-3430-42f4-bc05-f5b0daca9d41",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Hanging Jungle Vines",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-50d2668b-2744-4a2d-b523-e7d1bd7b39f9",
+   "ref": {
+    "asset": "50d2668b-2744-4a2d-b523-e7d1bd7b39f9",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Jungle Elephant",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a31a445e-929e-48b0-b4b9-30fddb799ab7",
+   "ref": {
+    "asset": "a31a445e-929e-48b0-b4b9-30fddb799ab7",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Jungle Fruit Crate",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8f336bbe-6b60-44d3-9a65-6239c0c109ba",
+   "ref": {
+    "asset": "8f336bbe-6b60-44d3-9a65-6239c0c109ba",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Jungle Fruit Exchange",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.4750593824228028,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b6d7ca1f-3e0f-4c7a-ad9a-b21ac9b2dae0",
+   "ref": {
+    "asset": "b6d7ca1f-3e0f-4c7a-ad9a-b21ac9b2dae0",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Karst Moss Spire",
+   "position": [
+    -30,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f8e686cf-15c5-4a56-852a-a20b4fc9c8fb",
+   "ref": {
+    "asset": "f8e686cf-15c5-4a56-852a-a20b4fc9c8fb",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "River Banyan",
+   "position": [
+    -18,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ae48e45d-86f8-4dbb-a718-9f558cf9cd6a",
+   "ref": {
+    "asset": "ae48e45d-86f8-4dbb-a718-9f558cf9cd6a",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Temple Guardian Mask",
+   "position": [
+    -6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c78fb473-fe65-4b11-94fb-246dce0f873b",
+   "ref": {
+    "asset": "c78fb473-fe65-4b11-94fb-246dce0f873b",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Tropical Spring Falls",
+   "position": [
+    6,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 0.2748007694421544,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}

@@ -1,0 +1,139 @@
+{
+  "perf": {
+    "id": "apex-props-coast2",
+    "revision": 2,
+    "estimate": {
+      "drawCalls": 69,
+      "world": 0,
+      "props": 69,
+      "triangles": 146372,
+      "materials": 69,
+      "instances": 69,
+      "textures": 0,
+      "gpuMB": 13.4
+    },
+    "measured": {
+      "drawCalls": 69,
+      "triangles": 146372,
+      "materials": 69,
+      "instances": 69,
+      "textures": 0,
+      "gpuMB": 15.1
+    },
+    "budget": [
+      "69/400",
+      "146372/400000"
+    ],
+    "top": [
+      [
+        "prop",
+        "Coast Ocean Lagoon@6",
+        1,
+        4860,
+        1
+      ],
+      [
+        "prop",
+        "Coast Ocean Lilac@6",
+        1,
+        4400,
+        1
+      ],
+      [
+        "prop",
+        "Coast Ocean Sun@6",
+        1,
+        3780,
+        1
+      ],
+      [
+        "prop",
+        "Coast Party Yacht@6",
+        1,
+        3444,
+        1
+      ],
+      [
+        "prop",
+        "Coast Ocean Coral@6",
+        1,
+        3404,
+        1
+      ]
+    ],
+    "suggestions": [],
+    "more": {
+      "top": 64,
+      "suggestions": 0
+    }
+  },
+  "diff": {
+    "map": "props-coast2",
+    "world": "apex-props-coast2",
+    "from": 1,
+    "to": 2,
+    "head": 2,
+    "collections": {
+      "props": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "model-98384766-0e33-4c16-8f52-82ee64c0dd24",
+          "model-5ffc24e4-d60d-4965-95aa-63a257d3a8bc",
+          "model-d7576678-4f37-4206-b152-ab7f4e9357e8",
+          "model-7bbf6748-8b55-41b6-bcfc-2f96a13e0183",
+          "model-6cff0aea-c52f-4e63-8bf2-437f6a051c7c",
+          "model-f73cd7e2-54cc-4752-9d00-8baf575a32ec",
+          "+63"
+        ]
+      }
+    },
+    "assets": [
+      "98384766-0e33-4c16-8f52-82ee64c0dd24: 4 → 5",
+      "5ffc24e4-d60d-4965-95aa-63a257d3a8bc: 4 → 5",
+      "d7576678-4f37-4206-b152-ab7f4e9357e8: 3 → 4",
+      "7bbf6748-8b55-41b6-bcfc-2f96a13e0183: 4 → 5",
+      "6cff0aea-c52f-4e63-8bf2-437f6a051c7c: 4 → 5",
+      "f73cd7e2-54cc-4752-9d00-8baf575a32ec: 3 → 5",
+      "+63"
+    ],
+    "files": {
+      "changed": [
+        "world.json",
+        "world.glb",
+        "props.glb",
+        "forma-terrain.js",
+        "forma-world.js",
+        "colliders.json",
+        "markers.json",
+        "lights.json",
+        "nav.json",
+        "manifest.json"
+      ],
+      "skipped": 0,
+      "removed": []
+    }
+  },
+  "result": {
+    "map": "props-coast2",
+    "world": "apex-props-coast2",
+    "from": 1,
+    "revision": 2,
+    "changed": 10,
+    "skipped": 0,
+    "removed": 0,
+    "errors": 0,
+    "files": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-terrain.js",
+      "forma-world.js",
+      "colliders.json",
+      "markers.json",
+      "lights.json",
+      "+2"
+    ],
+    "swap": "rename"
+  }
+}

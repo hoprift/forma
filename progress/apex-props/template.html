@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Rush · Forma 3D</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px clamp(14px,4vw,60px);max-width:1480px;background:#0b141f;color:#f2f6fb;font:15px/1.5 system-ui}
+header,.row,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:22px}strong{font-size:19px;letter-spacing:-.4px}strong i{color:#55ebc7}a{color:#75ecd6;text-underline-offset:4px}small,#meta,#count,p{color:#abbfce}button,input,select{font:inherit;color:inherit;min-width:0;background:#17283a;border:1px solid #324559;border-radius:7px;padding:8px 11px}button,select{cursor:pointer}button:hover,select:hover{border-color:#55ebc7}
+select#model{flex:1;min-width:200px}#search{width:176px}h1,h2{letter-spacing:-.04em;margin:19px 0 0;line-height:1.15}h1{font-size:clamp(24px,3vw,40px)}#meta{font-size:13px;margin:6px 0 15px;overflow-wrap:anywhere}
+#stage{height:clamp(350px,51vh,680px);position:relative;background:radial-gradient(ellipse at 25% 44%,#43596a,transparent 48%),radial-gradient(ellipse at 75% 44%,#43596a,#172737 62%);border-radius:14px;overflow:hidden}
+#stage:after{content:'';position:absolute;inset:0 50% 0 auto;width:1px;background:#ffffff30;pointer-events:none}
+#stage span{position:absolute;pointer-events:none;transform:translateX(-50%);white-space:nowrap;font-weight:650}#label0,#label1{top:12px}#tri0,#tri1{bottom:12px;font-size:13px;color:#c0d0e0}
+#label0,#tri0{left:25%}#label1,#tri1{left:75%}#label1{color:#76ffe1}canvas{display:block;cursor:grab}canvas:active{cursor:grabbing}footer{margin:12px 0 22px}small{margin-left:auto}nav{margin:8px 0;gap:14px;font-size:14px}
+section{margin-top:24px;border-top:1px solid #334455}figure{position:relative;margin:18px auto 8px;max-width:960px}img{width:100%;display:block}#old{position:absolute;top:0;clip-path:inset(0 50% 0 0)}#compare{width:100%;margin:0;accent-color:#5ce4c1;cursor:ew-resize}p{max-width:90ch}.labels{display:flex;justify-content:space-between}
+@media(max-width:650px){body{font-size:13px}#stage{height:320px}#course,#search{flex:1}#count{display:none}small{margin:0}#tri0,#tri1{font-size:11px}}
+</style>
+<header><strong>APEX <i>RUSH</i>　/　FORMA</strong><nav><a href="#game">Rennbilder</a><a href="modelle.csv">856 Modelle</a><a href="strecken.csv">Streckenwerte</a></nav></header>
+<div class="row"><select id="course" aria-label="Paket"></select><input id="search" placeholder="Name oder ID" aria-label="Suche"><span id="count"></span><button id="prev" aria-label="Zurück">←</button><select id="model" aria-label="Modell"></select><button id="next" aria-label="Weiter">→</button></div>
+<h1 id="title">Modelle laden …</h1><div id="meta"></div>
+<div id="stage"><span id="label0"></span><span id="label1"></span><span id="tri0"></span><span id="tri1"></span></div>
+<footer><select id="level" aria-label="Detailstufe"><option value="0">LOD 0 · Nah</option><option value="1">LOD 1 · Mittel</option><option value="2">LOD 2 · Fern</option></select><button id="reset">Ansicht zurücksetzen</button><label><input id="wire" type="checkbox"> Drahtgitter</label><small>Ziehen zum Drehen · Mausrad zum Zoomen</small></footer>
+<nav><a id="studio" target="_blank">Studio mit Referenzen</a><span id="sheets" class="row"></span></nav>
+<section id="game"><h2>Im Rennen</h2><p id="measure"></p><figure><img id="updated" alt="Neue Modelle"><img id="old" alt="Bisherige Modelle"><input id="compare" type="range" value="50" aria-label="Bildvergleich"><div class="labels"><b>Vorher</b><b>Nachher</b></div></figure>
+<p>Medium · 960 × 540 · 56 m nach dem Start. Beide Bilder verwenden KERN 0.38 und dasselbe Umgebungsprofil. Die Dreieckszahlen gelten jeweils für das gesamte Bild. Bewegte Objekte und Schatten können variieren. Die Werte messen keine Bildrate.</p></section>
+<nav><a href="actors/port.jpg">Lotsenboot</a><a href="actors/rio.jpg">Ara in Rio</a></nav>
+<script type="application/octet-stream" id="data">DATA_HERE</script><script>SCRIPT_HERE</script></html>

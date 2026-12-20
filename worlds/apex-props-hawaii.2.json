@@ -1,0 +1,470 @@
+{
+ "format": "forma.world",
+ "version": 1,
+ "id": "apex-props-hawaii",
+ "name": "Apex Rush / hawaii / Props",
+ "revision": 2,
+ "units": "m",
+ "settings": {
+  "grid": 0.5,
+  "wall": 0.2,
+  "slab": 0.2,
+  "player": {
+   "height": 1.8,
+   "radius": 0.3,
+   "step": 0.3,
+   "slope": 40,
+   "eye": 1.65
+  },
+  "budget": {
+   "triangles": 400000,
+   "drawCalls": 400,
+   "colliders": 8000
+  },
+  "roomLights": true
+ },
+ "materials": {},
+ "ground": {
+  "size": [
+   160,
+   160
+  ],
+  "center": [
+   0,
+   0
+  ],
+  "material": "grass",
+  "visible": false
+ },
+ "environment": {
+  "preset": "day",
+  "shadows": "low",
+  "fog": {
+   "enabled": false,
+   "density": 0.006
+  },
+  "presetLights": true
+ },
+ "buildings": [],
+ "rooms": [],
+ "modules": [],
+ "blocks": [],
+ "props": [
+  {
+   "id": "model-5cee9d0c-40e1-4998-9ec4-03851441abbe",
+   "ref": {
+    "asset": "5cee9d0c-40e1-4998-9ec4-03851441abbe",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Beach Veranda",
+   "position": [
+    -54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.819672131147541,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-2c38c118-15ae-44bb-b667-a64e84c185af",
+   "ref": {
+    "asset": "2c38c118-15ae-44bb-b667-a64e84c185af",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Breakers Blue Whale",
+   "position": [
+    -42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ffae523e-f0cf-45bb-a755-88a945863885",
+   "ref": {
+    "asset": "ffae523e-f0cf-45bb-a755-88a945863885",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Board Stand",
+   "position": [
+    -30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ae8f5623-2be0-4f21-bd6f-b77bd26cd96d",
+   "ref": {
+    "asset": "ae8f5623-2be0-4f21-bd6f-b77bd26cd96d",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Canoe Rack",
+   "position": [
+    -18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b20e0aa6-fd56-4187-a8ac-220483955ac7",
+   "ref": {
+    "asset": "b20e0aa6-fd56-4187-a8ac-220483955ac7",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Breakers Canoe Shed",
+   "position": [
+    -6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.4892367906066536,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-a66f898b-ea38-4c16-a2a7-8de139cc515d",
+   "ref": {
+    "asset": "a66f898b-ea38-4c16-a2a7-8de139cc515d",
+    "mode": "pinned",
+    "revision": 4
+   },
+   "name": "Breakers Cliff Falls",
+   "position": [
+    6,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.16482610845557935,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9fd3915f-74dd-4e30-aa6a-3bb8fda4daf5",
+   "ref": {
+    "asset": "9fd3915f-74dd-4e30-aa6a-3bb8fda4daf5",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Dolphin",
+   "position": [
+    18,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-dee4bbf3-5198-4e06-9145-ef81f538db12",
+   "ref": {
+    "asset": "dee4bbf3-5198-4e06-9145-ef81f538db12",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Hillside Broadleaf",
+   "position": [
+    30,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.9267840593141798,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-f3bfab08-4c41-4574-b7f3-eaa587bf5cda",
+   "ref": {
+    "asset": "f3bfab08-4c41-4574-b7f3-eaa587bf5cda",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Offshore Reef",
+   "position": [
+    42,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 0.5608524957936063,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-89a03d81-a4eb-44aa-9672-1fa4f7a7c776",
+   "ref": {
+    "asset": "89a03d81-a4eb-44aa-9672-1fa4f7a7c776",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Pier Rail",
+   "position": [
+    54,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-95b345d5-d75c-413b-b289-39fa79e532dd",
+   "ref": {
+    "asset": "95b345d5-d75c-413b-b289-39fa79e532dd",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Plank Deck",
+   "position": [
+    -54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-0cc3fae9-521a-4ed6-80f7-ca4eef71a0d8",
+   "ref": {
+    "asset": "0cc3fae9-521a-4ed6-80f7-ca4eef71a0d8",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Racing Catamaran",
+   "position": [
+    -42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.9578544061302683,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-ce9a1651-42e7-4087-b3f5-f73b3a729cfc",
+   "ref": {
+    "asset": "ce9a1651-42e7-4087-b3f5-f73b3a729cfc",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Stilt Platform",
+   "position": [
+    -30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 0.5555555555555556,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-8e1078b6-e0e9-445d-9db0-59686871338b",
+   "ref": {
+    "asset": "8e1078b6-e0e9-445d-9db0-59686871338b",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Breakers Surf Hut",
+   "position": [
+    -18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c5eebf31-8a8c-4b6c-9b3a-27b43e96feae",
+   "ref": {
+    "asset": "c5eebf31-8a8c-4b6c-9b3a-27b43e96feae",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Breakers Surfboard Screen",
+   "position": [
+    -6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-9286fdfb-df14-4c74-8fa1-3abff3f61d0f",
+   "ref": {
+    "asset": "9286fdfb-df14-4c74-8fa1-3abff3f61d0f",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Coast Surfboard",
+   "position": [
+    6,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-b462f268-7c95-4d6c-815d-620e258af816",
+   "ref": {
+    "asset": "b462f268-7c95-4d6c-815d-620e258af816",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Hawaii Beach Cottage",
+   "position": [
+    18,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-25eb9ad2-6dbd-4350-b596-48d09ec6e80d",
+   "ref": {
+    "asset": "25eb9ad2-6dbd-4350-b596-48d09ec6e80d",
+    "mode": "pinned",
+    "revision": 6
+   },
+   "name": "Hawaii Fruit Crate",
+   "position": [
+    30,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-c150e559-378f-419b-93ac-ea70bab242f7",
+   "ref": {
+    "asset": "c150e559-378f-419b-93ac-ea70bab242f7",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Lagoon Floatplane",
+   "position": [
+    42,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-65a46bd0-01c1-47ee-b77c-0bf10a1ae29b",
+   "ref": {
+    "asset": "65a46bd0-01c1-47ee-b77c-0bf10a1ae29b",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Surf Pier Finger Dock",
+   "position": [
+    54,
+    0,
+    12
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-64014cc2-ee10-4835-bc20-cd3581a6a7ce",
+   "ref": {
+    "asset": "64014cc2-ee10-4835-bc20-cd3581a6a7ce",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Surf Pier Outrigger",
+   "position": [
+    -54,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  },
+  {
+   "id": "model-713ff048-84d7-4b7b-a9c6-4fb8fc46a8cf",
+   "ref": {
+    "asset": "713ff048-84d7-4b7b-a9c6-4fb8fc46a8cf",
+    "mode": "pinned",
+    "revision": 5
+   },
+   "name": "Surf Pier Race Flag",
+   "position": [
+    -42,
+    0,
+    24
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "collider": "none",
+   "parent": "actors"
+  }
+ ],
+ "markers": [],
+ "colliders": [],
+ "connections": [],
+ "groups": [
+  {
+   "id": "actors",
+   "name": "Runtime instances",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "yaw": 0,
+   "scale": 1,
+   "dynamic": true
+  }
+ ],
+ "meshes": [],
+ "lights": [],
+ "imports": []
+}
