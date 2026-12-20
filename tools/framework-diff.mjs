@@ -12,7 +12,7 @@ const projects = [
     ["agent-threejs-os", "95a6204", "031299f", ["src"]],
     ["gameengine", "59d8742", "00d4a6a", ["packages/engine-runtime/src"]],
     ["hoprift-sdk", "9b34fda", "ceffff1", js],
-    ["Sandbox", "b8aa7bf", "abac70f", ["worker", "src/agent.rs"]],
+    ["Sandbox", "b8aa7bf", "abac70f", ["worker", ":!worker/build.mjs", "src/agent.rs", "src/worker.rs"]],
 ]
 
 function measure([project, previous, initial, paths], cumulative) {
