@@ -1,0 +1,53 @@
+{
+  "map": "zephyr",
+  "world": "sh-zephyr",
+  "from": 8,
+  "to": 9,
+  "head": 9,
+  "collections": {
+    "props": {
+      "added": [
+        "rt-counter-1",
+        "rt-wing-1",
+        "rt-counter-2",
+        "rt-wing-2",
+        "rt-lock-1",
+        "rt-handle-1",
+        "+94"
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "meshes": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "rotor-0",
+        "rotor-1",
+        "rotor-2",
+        "rotor-3",
+        "alps-ridge-0-0",
+        "alps-ridge-0-1",
+        "+68"
+      ]
+    }
+  },
+  "assets": [
+    "1248d048-5af8-4862-a290-a27cc19ac2bd: new → 1",
+    "d303db38-aca0-431b-be6a-78717149f639: new → 1",
+    "3891e874-aa5d-4846-b522-862e8c7e1101: new → 1",
+    "7a52ffce-91f4-4fb3-919c-c4095a52f6fb: new → 1",
+    "13d261df-6f25-44d2-abf7-06d652e2639c: new → 1",
+    "c9a3a068-b624-4b83-9cd4-1e158850d609: new → 1"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "manifest.json"
+    ],
+    "skipped": 6,
+    "removed": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "97a4e892-cb01-429a-91f9-4e0c473d71ee",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.43,
+          0
+        ],
+        "size": [
+          1.65,
+          0.86,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.43,
+          0.034
+        ],
+        "size": [
+          1.452,
+          0.6880000000000001,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0.16,
+          0,
+          0
+        ],
+        "roll": -0.58,
+        "at": [
+          -0.48,
+          0.43,
+          0.075
+        ],
+        "size": [
+          0.038,
+          0.78,
+          0.043
+        ],
+        "color": 2,
+        "id": "p2",
+        "name": "Braided rope"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0.16,
+          0,
+          0
+        ],
+        "roll": 0.58,
+        "at": [
+          -0.48,
+          0.43,
+          0.075
+        ],
+        "size": [
+          0.038,
+          0.78,
+          0.043
+        ],
+        "color": 2,
+        "id": "p3",
+        "name": "Braided rope"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0.594,
+          0
+        ],
+        "at": [
+          0,
+          0.133,
+          0.093
+        ],
+        "size": [
+          1.51,
+          0.079,
+          0.047
+        ],
+        "color": 0,
+        "id": "p4",
+        "name": "Top and bottom rail"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Nordkai · rope lattice",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#815336",
+      "#192e43",
+      "#deb575"
+    ]
+  }
+}

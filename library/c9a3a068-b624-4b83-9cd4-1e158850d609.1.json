@@ -1,0 +1,126 @@
+{
+  "id": "c9a3a068-b624-4b83-9cd4-1e158850d609",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          1.07,
+          0.42,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.21,
+          0.034
+        ],
+        "size": [
+          0.9416000000000001,
+          0.336,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.21,
+          0.113
+        ],
+        "size": [
+          0.36,
+          0.15,
+          0.36
+        ],
+        "color": 0,
+        "id": "p2",
+        "name": "Socket"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.21,
+          0.193
+        ],
+        "size": [
+          0.294,
+          0.063,
+          0.294
+        ],
+        "color": 2,
+        "id": "p3",
+        "name": "Sleeve"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.21,
+          0.229
+        ],
+        "size": [
+          0.182,
+          0.034,
+          0.182
+        ],
+        "color": "#192e43",
+        "id": "p4",
+        "name": "Bore"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.39,
+          0.21,
+          0.062
+        ],
+        "size": [
+          0.1,
+          0.022,
+          0.1
+        ],
+        "color": 2,
+        "id": "p5",
+        "name": "Fastener"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Zephyr · tram hitch",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#192e43",
+      "#536e80",
+      "#eeb04c"
+    ]
+  }
+}

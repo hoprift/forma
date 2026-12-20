@@ -1,0 +1,20 @@
+{
+  "map": "hafen",
+  "revision": 6,
+  "counts": {
+    "mesh-fruit": 197,
+    "mesh-stone": 97,
+    "mesh-hill": 55,
+    "mesh-fir": 228,
+    "mesh-cloud": 144,
+    "mesh-leaf": 345,
+    "mesh-flower": 1285,
+    "shoe": 116,
+    "lamp": 30,
+    "fruit": 14,
+    "ceramic": 40
+  },
+  "blocks": 95,
+  "replaced": 30,
+  "added": 200
+}

@@ -1,0 +1,74 @@
+{
+  "id": "a67eed23-2827-4b5a-b176-956916711efd",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.215,
+          0
+        ],
+        "size": [
+          0.32,
+          0.43,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.215,
+          0.034
+        ],
+        "size": [
+          0.2816,
+          0.34400000000000003,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.215,
+          0.062
+        ],
+        "size": [
+          0.23,
+          0.14,
+          0.03
+        ],
+        "color": 2,
+        "id": "p2",
+        "name": "Reflective band",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Nordkai · quay reflector",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#192e43",
+      "#ad4525",
+      "#ffedc5"
+    ]
+  }
+}

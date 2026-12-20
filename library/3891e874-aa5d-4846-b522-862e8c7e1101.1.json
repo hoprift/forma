@@ -1,0 +1,93 @@
+{
+  "id": "3891e874-aa5d-4846-b522-862e8c7e1101",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.19,
+          0
+        ],
+        "size": [
+          1,
+          0.38,
+          0.07
+        ],
+        "color": 1,
+        "id": "p0",
+        "name": "Patch",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.36,
+          0.19,
+          0.063
+        ],
+        "size": [
+          0.159,
+          0.27,
+          0.12
+        ],
+        "color": 2,
+        "id": "p1",
+        "name": "Buckle",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.18,
+          0.126
+        ],
+        "size": [
+          0.76,
+          0.124,
+          0.12
+        ],
+        "color": 0,
+        "id": "p2",
+        "name": "Leather",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.36,
+          0.18,
+          0.185
+        ],
+        "size": [
+          0.084,
+          0.022,
+          0.084
+        ],
+        "color": 2,
+        "id": "p3",
+        "name": "Fastener"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Zephyr · luggage grip",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#994927",
+      "#582d21",
+      "#eeb04c"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "d675b58f-a844-4e7e-adf9-3e32cd55bccc",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.183,
+          0
+        ],
+        "size": [
+          0.366,
+          0.069,
+          0.366
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Glaze"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          0.183,
+          0.042
+        ],
+        "size": [
+          0.202,
+          0.202,
+          0.031
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inlay"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.183,
+          0.071
+        ],
+        "size": [
+          0.112,
+          0.043,
+          0.112
+        ],
+        "color": 2,
+        "id": "p2",
+        "name": "Heart"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cala Sol · planter rosette",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#0a8890",
+      "#ffedc5",
+      "#e7942f"
+    ]
+  }
+}

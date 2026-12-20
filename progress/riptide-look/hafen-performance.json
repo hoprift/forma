@@ -1,0 +1,79 @@
+{
+  "id": "sh-hafen",
+  "revision": 5,
+  "estimate": {
+    "drawCalls": 26,
+    "world": 19,
+    "props": 7,
+    "triangles": 236580,
+    "materials": 15,
+    "instances": 2374,
+    "textures": 1,
+    "gpuMB": 17.4
+  },
+  "measured": {
+    "drawCalls": 26,
+    "triangles": 235920,
+    "materials": 18,
+    "instances": 2374,
+    "textures": 1,
+    "gpuMB": 17.2
+  },
+  "budget": [
+    "26/400",
+    "236580/400000"
+  ],
+  "top": [
+    [
+      "blocks",
+      "L0_imp_2",
+      1,
+      41224
+    ],
+    [
+      "blocks",
+      "L0_imp_5",
+      1,
+      31236
+    ],
+    [
+      "instanced",
+      "batch:instanced:imp_7:3",
+      1,
+      27000,
+      1350
+    ],
+    [
+      "prop",
+      "Sole Piazza Lamp@5",
+      1,
+      23364,
+      6
+    ],
+    [
+      "prop",
+      "Sole Fruit Crate@6",
+      1,
+      16160,
+      5
+    ]
+  ],
+  "suggestions": [
+    [
+      "SIMILAR_MATERIALS",
+      "Materials imp_2, imp_5, imp_7 differ by at most 0.05 roughness/metalness: one slot would merge their buckets"
+    ],
+    [
+      "DRAFT_MESHES",
+      "2354 draft meshes (imported raw geometry): replace with blocks or approved library assets per the quality standard; they also cannot use LODs"
+    ],
+    [
+      "MANY_DYNAMIC",
+      "42 dynamic elements each cost a draw call; check dynamic flags and marker data.block / data.mesh"
+    ]
+  ],
+  "more": {
+    "top": 15,
+    "suggestions": 0
+  }
+}

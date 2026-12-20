@@ -1,0 +1,34 @@
+{
+  "map": "pelagos",
+  "world": "sh-pelagos",
+  "from": 4,
+  "to": 5,
+  "head": 5,
+  "collections": {
+    "props": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "reef-b",
+        "reef-a"
+      ]
+    }
+  },
+  "other": [
+    "environment"
+  ],
+  "assets": [
+    "0af22dd7-90d8-4901-b404-d482ec8a0715: 4 → 5"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "props.glb",
+      "forma-world.js",
+      "lights.json",
+      "manifest.json"
+    ],
+    "skipped": 5,
+    "removed": []
+  }
+}

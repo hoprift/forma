@@ -1,0 +1,64 @@
+{
+  "map": "hafen",
+  "world": "sh-hafen",
+  "from": 5,
+  "to": 6,
+  "head": 6,
+  "collections": {
+    "blocks": {
+      "added": [],
+      "removed": [
+        "cone-y7hghv",
+        "cone-xo2auy",
+        "cone-sjo5p0",
+        "cone-6o4tdf",
+        "cone-t8fu6v",
+        "cone-ngvbom",
+        "+24"
+      ],
+      "changed": []
+    },
+    "props": {
+      "added": [
+        "rt-shoe-1",
+        "rt-shoe-2",
+        "rt-shoe-3",
+        "rt-shoe-4",
+        "rt-shoe-5",
+        "rt-shoe-6",
+        "+194"
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "meshes": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "rock-ykru15",
+        "rock-u1d5cu",
+        "rock-2tv59q",
+        "rock-47achv",
+        "rock-sec6yg",
+        "rock-twtuxl",
+        "+2345"
+      ]
+    }
+  },
+  "assets": [
+    "af73bbf9-b392-47fc-b319-0fdcdb795261: new → 1",
+    "d675b58f-a844-4e7e-adf9-3e32cd55bccc: new → 1",
+    "44f86cb6-706d-4e9b-9bc4-c9d1ee362896: new → 1",
+    "b74048bd-233a-4e31-aee7-5752f67cc89b: new → 1"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "manifest.json"
+    ],
+    "skipped": 6,
+    "removed": []
+  }
+}

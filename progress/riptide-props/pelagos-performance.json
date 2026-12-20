@@ -1,0 +1,66 @@
+{
+  "id": "sh-pelagos",
+  "revision": 6,
+  "estimate": {
+    "drawCalls": 28,
+    "world": 22,
+    "props": 6,
+    "triangles": 73364,
+    "materials": 9,
+    "instances": 66,
+    "textures": 0,
+    "gpuMB": 5.5
+  },
+  "measured": {
+    "drawCalls": 28,
+    "triangles": 72176,
+    "materials": 9,
+    "instances": 66,
+    "textures": 0,
+    "gpuMB": 5.4
+  },
+  "budget": [
+    "28/120",
+    "73364/400000"
+  ],
+  "top": [
+    [
+      "blocks",
+      "L0_blockout",
+      3,
+      33968
+    ],
+    [
+      "prop",
+      "Ivory Tip Coral@5",
+      1,
+      7680,
+      2
+    ],
+    [
+      "prop",
+      "Pelagos · intake@1",
+      1,
+      5472,
+      24
+    ],
+    [
+      "blocks",
+      "L0_alloy",
+      1,
+      4412
+    ],
+    [
+      "prop",
+      "Pelagos · breaker bank@1",
+      1,
+      3072,
+      12
+    ]
+  ],
+  "suggestions": [],
+  "more": {
+    "top": 19,
+    "suggestions": 0
+  }
+}

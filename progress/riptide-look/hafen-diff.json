@@ -1,0 +1,54 @@
+{
+  "map": "hafen",
+  "world": "sh-hafen",
+  "from": 4,
+  "to": 5,
+  "head": 5,
+  "collections": {
+    "blocks": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "box-5ayqeh"
+      ]
+    },
+    "props": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "sole-produce-cart-l54ib1",
+        "sole-produce-cart-phy962",
+        "sole-produce-cart-jqi342",
+        "sole-fruit-crate-439pz6",
+        "sole-fruit-crate-6oghn2",
+        "sole-fruit-crate-wtm7yy",
+        "+18"
+      ]
+    }
+  },
+  "other": [
+    "environment",
+    "materials"
+  ],
+  "assets": [
+    "86a048e8-2173-46e8-b1f9-38fbe833a7dd: 4 → 5",
+    "e58ecac5-cb22-4069-814b-86dc48c54d00: 4 → 6",
+    "0568cdf7-f0f1-4929-a2a5-de3e522f46ad: 4 → 6",
+    "c1208e3f-0af3-4c58-b45d-0e40d1cb4d75: 3 → 5",
+    "97b4ac0a-39e8-4a58-916e-cd2c1b3eb2ed: 4 → 5",
+    "129d4549-50a1-4c28-96b5-3df0dc951025: 3 → 4",
+    "+1"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-world.js",
+      "lights.json",
+      "manifest.json"
+    ],
+    "skipped": 4,
+    "removed": []
+  }
+}

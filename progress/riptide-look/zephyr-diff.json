@@ -1,0 +1,36 @@
+{
+  "map": "zephyr",
+  "world": "sh-zephyr",
+  "from": 7,
+  "to": 8,
+  "head": 8,
+  "collections": {
+    "props": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "bags-595",
+        "bags-634",
+        "bags-882",
+        "bags-921"
+      ]
+    }
+  },
+  "other": [
+    "environment"
+  ],
+  "assets": [
+    "b59e4d12-9f18-4051-a159-4d94564d3aa7: 1 → 2"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "props.glb",
+      "forma-world.js",
+      "lights.json",
+      "manifest.json"
+    ],
+    "skipped": 5,
+    "removed": []
+  }
+}

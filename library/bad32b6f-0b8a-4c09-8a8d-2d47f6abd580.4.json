@@ -1,0 +1,399 @@
+{
+  "id": "bad32b6f-0b8a-4c09-8a8d-2d47f6abd580",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.62,
+    "bakedLight": 0.36,
+    "lodError": 0.065,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.35,
+          0
+        ],
+        "size": [
+          0.9,
+          0.7,
+          0.9
+        ],
+        "color": 1,
+        "id": "foot",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          7.5,
+          0
+        ],
+        "size": [
+          0.46,
+          14,
+          0.46
+        ],
+        "color": 0,
+        "id": "mast",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0,
+          2,
+          0
+        ],
+        "at": [
+          0,
+          1.96,
+          0
+        ],
+        "size": [
+          0.47,
+          1,
+          0.47
+        ],
+        "color": 2,
+        "id": "band"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          3,
+          0
+        ],
+        "at": [
+          0,
+          0.8,
+          0
+        ],
+        "size": [
+          2,
+          0.15,
+          0.4
+        ],
+        "color": "#304866",
+        "id": "bars",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          15.3,
+          0
+        ],
+        "size": [
+          0.15,
+          2,
+          0.15
+        ],
+        "color": 1,
+        "id": "wire",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          16.3,
+          0
+        ],
+        "size": [
+          0.44,
+          0.46,
+          0.44
+        ],
+        "color": "#ffac20",
+        "id": "light",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          14.45,
+          0
+        ],
+        "size": [
+          0.59,
+          0.22,
+          0.59
+        ],
+        "color": "#9db9ca",
+        "name": "Socket",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.03,
+          0
+        ],
+        "size": [
+          0.62,
+          0.48,
+          0.62
+        ],
+        "color": "#344865",
+        "name": "Anchor",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 5,
+        "step": [
+          0,
+          3,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          0.882,
+          0.82,
+          0
+        ],
+        "size": [
+          0.227,
+          0.455,
+          0.424
+        ],
+        "color": 1,
+        "name": "Terminal",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 5,
+        "step": [
+          0,
+          3,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          0.882,
+          1.118,
+          0
+        ],
+        "size": [
+          0.216,
+          0.201,
+          0.216
+        ],
+        "color": "#fff0bb",
+        "name": "Signal lens"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          16.484,
+          0
+        ],
+        "size": [
+          0.544,
+          0.124,
+          0.544
+        ],
+        "color": "#fb4d30",
+        "name": "Tip cap",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          16.071,
+          0
+        ],
+        "size": [
+          0.558,
+          0.157,
+          0.558
+        ],
+        "color": 1,
+        "name": "Lamp base",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.127,
+          0
+        ],
+        "size": [
+          1.107,
+          0.249,
+          0.903
+        ],
+        "color": "#7b97b8",
+        "name": "Anchor plate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "step": [
+          0,
+          3,
+          0
+        ],
+        "mirror": true,
+        "roll": -0.91,
+        "at": [
+          0.47,
+          3.51,
+          0
+        ],
+        "size": [
+          0.124,
+          0.99,
+          0.14
+        ],
+        "color": "#485e82",
+        "name": "Brace",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk Beacon",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#f45221",
+      "#1e2d4d",
+      "#e6f7ff"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "lodError": 0.009,
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.35,
+            0
+          ],
+          "size": [
+            0.9,
+            0.7,
+            0.9
+          ],
+          "color": 1,
+          "id": "foot"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            7.5,
+            0
+          ],
+          "size": [
+            0.46,
+            14,
+            0.46
+          ],
+          "color": 0,
+          "id": "mast"
+        },
+        {
+          "type": "box",
+          "repeat": 7,
+          "step": [
+            0,
+            2,
+            0
+          ],
+          "at": [
+            0,
+            1.96,
+            0
+          ],
+          "size": [
+            0.47,
+            1,
+            0.47
+          ],
+          "color": 2,
+          "id": "band"
+        },
+        {
+          "type": "box",
+          "repeat": 5,
+          "step": [
+            0,
+            3,
+            0
+          ],
+          "at": [
+            0,
+            0.8,
+            0
+          ],
+          "size": [
+            2,
+            0.15,
+            0.4
+          ],
+          "color": "#304866",
+          "id": "bars"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            15.3,
+            0
+          ],
+          "size": [
+            0.15,
+            2,
+            0.15
+          ],
+          "color": 1,
+          "id": "wire"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            16.3,
+            0
+          ],
+          "size": [
+            0.44,
+            0.46,
+            0.44
+          ],
+          "color": "#ffac20",
+          "id": "light"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk Beacon",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#f45221",
+        "#122239",
+        "#e6f7ff"
+      ]
+    }
+  }
+}

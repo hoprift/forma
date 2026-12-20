@@ -1,0 +1,35 @@
+{
+  "map": "hafen",
+  "world": "sh-hafen",
+  "from": 7,
+  "to": 8,
+  "head": 8,
+  "collections": {
+    "blocks": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "box-9gvl6t",
+        "box-rjgc4a"
+      ]
+    },
+    "meshes": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "merged-rest-hm46c1",
+        "merged-rest-zrdsgd",
+        "unknown-2d74d8"
+      ]
+    }
+  },
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "manifest.json"
+    ],
+    "skipped": 7,
+    "removed": []
+  }
+}

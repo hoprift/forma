@@ -1,0 +1,72 @@
+{
+  "id": "sh-sirocco",
+  "revision": 10,
+  "estimate": {
+    "drawCalls": 6,
+    "world": 1,
+    "props": 5,
+    "triangles": 77988,
+    "materials": 6,
+    "instances": 45,
+    "textures": 0,
+    "gpuMB": 2.8
+  },
+  "measured": {
+    "drawCalls": 6,
+    "triangles": 77900,
+    "materials": 6,
+    "instances": 45,
+    "textures": 0,
+    "gpuMB": 3
+  },
+  "budget": [
+    "6/400",
+    "77988/400000"
+  ],
+  "top": [
+    [
+      "prop",
+      "Sirocco crate@4",
+      1,
+      30240,
+      28
+    ],
+    [
+      "blocks",
+      "L0_blockout",
+      1,
+      16312
+    ],
+    [
+      "prop",
+      "Sirocco palm@4",
+      1,
+      11264,
+      8
+    ],
+    [
+      "prop",
+      "Sirocco stall@4",
+      1,
+      8048,
+      2
+    ],
+    [
+      "prop",
+      "Sole Tricolore Pennants@4",
+      1,
+      7176,
+      6
+    ]
+  ],
+  "suggestions": [
+    [
+      "HEAVY_PROP",
+      "Sirocco crate@4: 28 instances hold 39 % of all triangles; use a lighter revision or LOD1 for distant copies"
+    ]
+  ],
+  "more": {
+    "top": 1,
+    "suggestions": 0
+  }
+}

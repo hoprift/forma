@@ -1,0 +1,83 @@
+[
+  [
+    '5176ce17-53b0-4535-9218-50d0f332b102',
+    'Sirocco palm',
+    0.667,
+    'sh-sirocco-palm'
+  ],
+  [ 'palm', 'Palm Tree', 0.333 ],
+  [ '09cde64a-5102-4e1c-b246-5a19182af1bd', 'Lobby Fan Palm', 0.25 ],
+  [
+    '32e9482a-69c6-40e2-b749-86e7d2dd3b8c',
+    'Sirocco crate',
+    0.25,
+    'sh-sirocco-crate'
+  ],
+  [ '6b348fd2-1dff-4dc4-b09c-12c2982a083f', 'Cairo Date Palm', 0.25 ],
+  [
+    '703b72da-c41c-401e-bd0a-427d736beaea',
+    'Sirocco stall',
+    0.25,
+    'sh-sirocco-stall'
+  ],
+  [
+    '7652b1d7-0f84-41ec-bab6-f02b836a88ac',
+    'Sirocco fountain',
+    0.25,
+    'sh-sirocco-fountain'
+  ],
+  [ '8f3ea42b-2df3-4b8e-9399-b2ca9044f8c5', 'Cove Bush Palm', 0.25 ]
+]
+c1208 3 4 Sole Produce Cart 1 1 1 0.93 0.73 undefined Cart/Hardware/Tray 0/Tray 1/Tray 2/Market plaque/Orange/Leaf/Pinstripe
+e58ec 4 5 Sole Fruit Crate 1 1 1 0.93 0.73 undefined bevel/box/cylinder/sphere/Label/Orange/Corner iron/Brass rivet/Hand grip
+97b4a 4 4 Sole Scooter 1 1 1 0.93 0.73 undefined Chassis/Wheels/Trim/Spare carrier/Leather case/Lid/Straps/Clasp/Body vents
+129d4 3 3 Sole Tricolore Pennants 1 1 1 0.93 0.73 undefined cylinder/extrude/Hem/Cord fitting/Embroidered stripe
+86a04 4 4 Sole Piazza Lamp 1 1 1 0.93 0.73 undefined Lamp/Joinery/Lantern belt/Lower casting/Gold neck/Base collar/Cast diamond
+0568c 4 5 Sole Cafe Set 1 1 1 0.93 0.73 undefined cylinder/umbrella/box/Espresso crema/Porcelain lip/Handle/Pole collar/Vase/Porcelain glaze
+a6912 4 5 Sole Piazza Bench 1 1 1 0.93 0.73 undefined Bench/Joints/Central brass plaque/Plaque face/Inscription/Seat edge
+7652b 3 3 Sirocco fountain 1 1 1 0.93 0.73 undefined Glazed band/Glazed tile/Mosaic
+5176c 3 4 Sirocco palm 1 1 1 0.93 0.73 undefined Root skirt/Coconuts/Fronds/Root folds
+703b7 3 3 Sirocco stall 1 1 1 0.93 0.73 undefined Counter/Oak board/Shelving/Post/Beam/Planks/Canvas/Scallop/Tray/Lip/Produce/Slate/Chalk/Em
+32e94 3 3 Sirocco crate 1 1 0.91 0.93 0.73 undefined Iron tack/Staves/Label/Orange/Leaf/Grip
+1993e 3 3 Headland Lighthouse 1 1 1 0.93 0.73 undefined cylinder/box/lathe/cone/sphere/extrude/Portal rim/Lantern panes/Banded rim/Balustrade
+79e53 5 6 Medieval Barrel 1 1 1 0.93 0.73 undefined lathe/sphere/box/cylinder/Socket/Lens/Light catch/Turned collar
+02241 4 5 Coast Day Sailer 1 1 1 0.93 0.73 undefined extrude/box/cylinder/pipe/Boom collar/Sail reef/Mast foot/Regatta diamond
+6b6f7 3 4 Clara Regatta Buoy 1 1 1 0.93 0.73 undefined lathe/cylinder/Collar
+db304 1 1 Momiji sky 1 1 1 undefined undefined undefined sphere
+0c027 3 3 Momiji peak 1 1 1 0.93 0.73 undefined lathe/Ridgeline
+1f4da 4 4 Momiji maple 1 1 1 0.93 0.73 undefined lathe/cylinder/Ruby underside/Vermilion sprays/Sunlit tuft/Autumn flush
+3c135 3 3 Momiji tile 1 1 1 0.93 0.73 undefined box
+178c9 3 3 Momiji paver 1 1 1 0.93 0.73 undefined box/Edge stone
+6a7a2 3 3 Momiji runner 1 1 1 0.93 0.73 undefined box/Gold seal/Lacquer seal/Inset
+bca6e 4 4 Momiji wall 1 1 1 0.93 0.73 undefined box/Timber joint/Tile ribs/Ochre stripe/Diamond/Inlay
+695bc 4 4 Momiji gate 1 1 1 0.93 0.73 undefined cylinder/box/Lintel saddle/Post band/Kasagi/Black lacquer/Gilt seam/End ferrule/End cleat/
+cea16 4 4 Momiji light 1 1 0.921 0.93 0.73 undefined cylinder/lathe/Bamboo rib/Silk rib/Gold lozenge/Ink lozenge/Pearl
+e3d4b 3 3 Momiji stone 1 1 1 0.93 0.73 undefined box/Face panels/Cap trim
+29c3c 3 3 Momiji barrel 1 1 1 0.93 0.73 undefined lathe/cylinder/box/Lid inset/Cask seal/Bamboo bindings/Label frame/Crest/Gilt band/Rivet
+c6c7c 3 3 Momiji garden 1 1 1 0.93 0.73 undefined box/lathe/sphere/Spray/Azalea/Blossom/Timber curb/Timber end
+9793b 3 3 Momiji lantern 1 1 1 0.93 0.73 undefined lathe/Sill/Rice paper/Post/Lattice/Fillet/Head beam/Copper trim/Tiles/Cap/Bronze shoe
+1964f 4 4 Momiji hall 1 1 1 0.93 0.73 undefined box/Capital/Rail spindles/Cross rail/Corbel/Rafter ends
+3c0dd 3 3 Momiji roof 1 1 1 0.93 0.73 undefined box/Eave shoe/Tile ribs/Hip ridge/Gold border
+252c0 3 3 Momiji spire 1 1 1 0.93 0.73 undefined lathe/cylinder/Finial band/Copper parasol/Dew pearl
+aefc7 3 3 Momiji step 1 1 1 0.93 0.73 undefined box/Nosing/Inlaid stripe/Tile groove
+94353 4 4 Momiji shrine 1 1 1 0.93 0.73 undefined box/Capital/Screen/Screen stile/Cornice/Step/Door crest
+a8516 3 3 Momiji petal 1 1 1 0.93 0.73 undefined sphere
+d5336 3 3 Frostwerk Radome 1 1 1 0.93 0.73 undefined cylinder/sphere/Silo skirt/Footing/Strut/Strut boot/Aperture/Glass/Mullion/Polar rim/Dome
+bad32 3 3 Frostwerk Beacon 1 1 1 0.93 0.73 undefined box/cylinder/Socket/Anchor/Terminal/Signal lens/Tip cap/Lamp base/Anchor plate/Brace
+dff84 3 3 Frostwerk Barrier 1 1 1 0.93 0.73 undefined box/Inset/Panel/Diagonal tie/Post foot/Warning stripe/Lamp casing/Shield/Ice crystal
+fe2d4 3 3 Frostwerk Transit Lab 1 1 1 0.93 0.73 undefined box/cylinder/Service fascia/Fascia insert/Trail blazes/Door panel/Window louver/Side buttr
+ad59c 3 3 Frostwerk Research Lab 1 1 1 0.93 0.73 undefined box/cylinder/Roof gutter/Column/Window lip/Awning support/Port socket/Port light/Port sign
+eb829 3 3 Frostwerk Polar Cargo 0.96 1 0.97 0.93 0.73 undefined bevel/box/Pressed door/Cross brace/Door bolt/Bolt housing/Turn latch/End panel/Side brace/
+51b24 3 3 Frostwerk Polar Cargo red 0.96 1 0.97 0.93 0.73 undefined bevel/box/Pressed door/Cross brace/Door bolt/Bolt housing/Turn latch/End panel/Side brace/
+3c1cc 3 3 Frostwerk Polar Cargo yellow 0.96 1 0.97 0.93 0.73 undefined bevel/box/Pressed door/Cross brace/Door bolt/Bolt housing/Turn latch/End panel/Side brace/
+573aa 3 3 Frostwerk Relay 1 1 1 0.93 0.73 undefined box/cylinder/Corner shoe/Foot support/Canopy/Glow strip/Bracket/Upper bracket/Turret lock/
+a712b 3 3 Frostwerk Dish 1 1 1 0.93 0.73 undefined lathe/cylinder/Feed collar/Receiver socket/Polar hub/Underside rib/Receiver foot/Receiver
+2e6af 3 3 Frostwerk generator 1 1 0.926 0.93 0.73 undefined box/bevel/cylinder/Exhaust guard/Guard shoe/Bolt/Radiator brace/Meter/Charge bars/Heat shi
+8e6d6 3 3 Frostwerk cylinders 1 1 1 0.93 0.73 undefined box/lathe/cylinder/Tank boot/Shoulder hoop/End brace/Tank support/Gauge case/Gauge dial/Ne
+fbbbe 3 3 Frostwerk case 0.979 1 0.938 0.93 0.73 undefined bevel/box/Tool panel/End rib/Grip seat/Raised handle/Corner protector/Bolt/Safety catch/Ma
+1d71c 3 3 Frostwerk marker 1 1 1 0.93 0.73 undefined cylinder/Reflector/Lower socket/Sleeve/Lamp cover/Guard
+39035 3 3 Frostwerk cable 1 1 0.858 0.93 0.73 undefined cylinder/box/Pylon boot/Pole base/Support/Ladder/Rail socket/Roller/Bearing/Lens foot
+31532 1 1 Frostwerk aurora dome 1 1 1 undefined undefined undefined sphere
+51018 3 3 Frostwerk lift 1 1 1 0.93 0.73 undefined bevel/box/cylinder/Skylight reflection/Window sheen/End reflection/Gasket/Door trim/Door g
+0af22 4 4 Ivory Tip Coral 1 1 1 0.93 0.73 undefined mesh/pipe/Bud/Coral branch/Pearl
+b59e4 1 1 Lobby Luggage Trolley 1 1 1 undefined undefined undefined extrude/box/cylinder/sphere

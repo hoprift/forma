@@ -1,0 +1,16 @@
+{
+  "map": "pelagos",
+  "revision": 6,
+  "counts": {
+    "mesh-shading-school": 12,
+    "mesh-shading-manta": 3,
+    "grip": 12,
+    "vent": 24,
+    "valve": 8,
+    "meter": 8,
+    "lever": 12
+  },
+  "blocks": 36,
+  "replaced": 0,
+  "added": 64
+}

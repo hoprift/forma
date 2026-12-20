@@ -1,0 +1,195 @@
+{
+  "id": "7652b1d7-0f84-41ec-bab6-f02b836a88ac",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.71,
+    "bakedLight": 0.4,
+    "lodError": 0.065,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            3.26,
+            0
+          ],
+          [
+            3.36,
+            0.009
+          ],
+          [
+            3.36,
+            0.09
+          ],
+          [
+            3.26,
+            0.09
+          ]
+        ],
+        "at": [
+          0,
+          0.42,
+          0
+        ],
+        "color": "#33857b",
+        "name": "Glazed band"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            3.26,
+            0
+          ],
+          [
+            3.36,
+            0.009
+          ],
+          [
+            3.36,
+            0.04
+          ],
+          [
+            3.26,
+            0.04
+          ]
+        ],
+        "at": [
+          0,
+          0.56,
+          0
+        ],
+        "color": "#e6ac50",
+        "name": "Glazed band"
+      },
+      {
+        "type": "box",
+        "repeat": 16,
+        "radial": true,
+        "roll": 0.7854,
+        "at": [
+          0,
+          0.841,
+          3.463
+        ],
+        "size": [
+          0.186,
+          0.167,
+          0.046
+        ],
+        "color": "#186c86",
+        "name": "Glazed tile"
+      },
+      {
+        "type": "box",
+        "repeat": 16,
+        "radial": true,
+        "roll": 0.7854,
+        "at": [
+          0,
+          0.841,
+          3.487
+        ],
+        "size": [
+          0.124,
+          0.103,
+          0.051
+        ],
+        "color": "#ffbb36",
+        "name": "Mosaic"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.8,
+          0
+        ],
+        "size": [
+          0.69,
+          0.14,
+          0.69
+        ],
+        "color": "#14626c",
+        "name": "Turquoise neck",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.89,
+          0
+        ],
+        "size": [
+          0.71,
+          0.055,
+          0.71
+        ],
+        "color": "#ffb643",
+        "name": "Gilt lip",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.06,
+          0
+        ],
+        "size": [
+          1.58,
+          0.11,
+          1.58
+        ],
+        "color": "#126477",
+        "name": "Ceramic foot",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          3.09,
+          0
+        ],
+        "size": [
+          0.45,
+          0.12,
+          0.45
+        ],
+        "color": "#147d81",
+        "name": "Finial socket",
+        "finish": "rim"
+      }
+    ],
+    "kind": "fountain",
+    "name": "Sirocco fountain",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 42,
+    "colors": [
+      "#ecd3a2",
+      "#48cae8",
+      "#b96c45"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "lodError": 0.006,
+      "kind": "fountain",
+      "name": "Sirocco fountain",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 8,
+      "seed": 42,
+      "colors": [
+        "#ecd3a2",
+        "#48cae8",
+        "#b96c45"
+      ]
+    }
+  }
+}

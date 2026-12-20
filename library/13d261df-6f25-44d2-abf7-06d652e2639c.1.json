@@ -1,0 +1,95 @@
+{
+  "id": "13d261df-6f25-44d2-abf7-06d652e2639c",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.59,
+          0
+        ],
+        "size": [
+          1.74,
+          1.18,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.59,
+          0.034
+        ],
+        "size": [
+          1.5312,
+          0.944,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 9,
+        "step": [
+          0.172,
+          0,
+          0
+        ],
+        "at": [
+          -0.69,
+          0.59,
+          0.096
+        ],
+        "size": [
+          0.107,
+          0.93,
+          0.124
+        ],
+        "color": "#558b86",
+        "id": "p2",
+        "name": "Ribs"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.59,
+          0.167
+        ],
+        "size": [
+          1.5,
+          0.063,
+          0.029
+        ],
+        "color": 2,
+        "id": "p3",
+        "name": "Seam"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Zephyr · skylight",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#27565b",
+      "#192e43",
+      "#eeb04c"
+    ]
+  }
+}

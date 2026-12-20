@@ -1,0 +1,31 @@
+{
+  "map": "hafen",
+  "world": "sh-hafen",
+  "from": 6,
+  "to": 7,
+  "head": 7,
+  "collections": {
+    "meshes": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "rock-5iqka4",
+        "rock-06x13u",
+        "rock-okxekb",
+        "rock-1a82zy",
+        "rock-xjq1j2",
+        "rock-lkldcn",
+        "+1996"
+      ]
+    }
+  },
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "manifest.json"
+    ],
+    "skipped": 7,
+    "removed": []
+  }
+}

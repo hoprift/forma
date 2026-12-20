@@ -1,0 +1,115 @@
+{
+  "id": "b74048bd-233a-4e31-aee7-5752f67cc89b",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.2625,
+          0
+        ],
+        "size": [
+          1.14,
+          0.525,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.2625,
+          0.034
+        ],
+        "size": [
+          1.0031999999999999,
+          0.42000000000000004,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.241,
+          0.073
+        ],
+        "size": [
+          0.338,
+          0.075,
+          0.338
+        ],
+        "color": "#ffb22b",
+        "id": "p2",
+        "name": "Citrus"
+      },
+      {
+        "type": "box",
+        "roll": 0.32,
+        "at": [
+          0.101,
+          0.412,
+          0.097
+        ],
+        "size": [
+          0.171,
+          0.079,
+          0.053
+        ],
+        "color": "#6da238",
+        "id": "p3",
+        "name": "Leaf",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0.102,
+          0
+        ],
+        "mirror": true,
+        "at": [
+          0.336,
+          0.24,
+          0.055
+        ],
+        "size": [
+          0.247,
+          0.044,
+          0.03
+        ],
+        "color": 2,
+        "id": "p4",
+        "name": "Stripe"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cala Sol · orange grower",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#145962",
+      "#e57a1c",
+      "#ffedc5"
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "id": "5f8bdf3c-bfe2-4302-9753-f99f6ebb4ec6",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.05,
+          0
+        ],
+        "size": [
+          1.24,
+          2.1,
+          0.09
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Door stile",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.05,
+          0.044
+        ],
+        "size": [
+          1.1,
+          1.92,
+          0.025
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Shadow recess"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0.18,
+          0,
+          0
+        ],
+        "at": [
+          -0.45,
+          1.05,
+          0.062
+        ],
+        "size": [
+          0.174,
+          1.9,
+          0.034
+        ],
+        "color": 0,
+        "id": "p2",
+        "name": "Tongue and groove"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.21,
+          0.08
+        ],
+        "size": [
+          1.12,
+          0.15,
+          0.035
+        ],
+        "color": 1,
+        "id": "p3",
+        "name": "Lower kick rail",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.22,
+          0.102
+        ],
+        "size": [
+          1.04,
+          0.046,
+          0.017
+        ],
+        "color": 2,
+        "id": "p4",
+        "name": "Brass shoe"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.79,
+          0.084
+        ],
+        "size": [
+          1.12,
+          0.14,
+          0.036
+        ],
+        "color": 1,
+        "id": "p5",
+        "name": "Header"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0.91,
+          0
+        ],
+        "at": [
+          -0.48,
+          0.57,
+          0.08
+        ],
+        "size": [
+          0.26,
+          0.072,
+          0.036
+        ],
+        "color": 2,
+        "id": "p6",
+        "name": "Corner strap"
+      },
+      {
+        "type": "box",
+        "repeat": 2,
+        "step": [
+          0,
+          0.91,
+          0
+        ],
+        "at": [
+          -0.58,
+          0.57,
+          0.104
+        ],
+        "size": [
+          0.074,
+          0.167,
+          0.054
+        ],
+        "color": 1,
+        "id": "p7",
+        "name": "Hinge",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          1.42,
+          0.09
+        ],
+        "size": [
+          0.39,
+          0.39,
+          0.04
+        ],
+        "color": 2,
+        "id": "p8",
+        "name": "Rosette surround"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          1.42,
+          0.117
+        ],
+        "size": [
+          0.29,
+          0.29,
+          0.03
+        ],
+        "color": 1,
+        "id": "p9",
+        "name": "Enamel lozenge"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          1.42,
+          0.137
+        ],
+        "size": [
+          0.145,
+          0.145,
+          0.024
+        ],
+        "color": "#ffedc5",
+        "id": "p10",
+        "name": "Ivory centre"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.39,
+          0.94,
+          0.085
+        ],
+        "size": [
+          0.14,
+          0.28,
+          0.036
+        ],
+        "color": 1,
+        "id": "p11",
+        "name": "Escutcheon",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.39,
+          0.97,
+          0.135
+        ],
+        "size": [
+          0.11,
+          0.08,
+          0.11
+        ],
+        "color": 2,
+        "id": "p12",
+        "name": "Door knob",
+        "finish": "rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sirocco · Cedar door",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#9e4c2b",
+      "#192e43",
+      "#eeb04c"
+    ]
+  }
+}

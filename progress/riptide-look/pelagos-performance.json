@@ -1,0 +1,64 @@
+{
+  "id": "sh-pelagos",
+  "revision": 5,
+  "estimate": {
+    "drawCalls": 23,
+    "world": 22,
+    "props": 1,
+    "triangles": 58788,
+    "materials": 4,
+    "instances": 2,
+    "textures": 0,
+    "gpuMB": 5.4
+  },
+  "measured": {
+    "drawCalls": 23,
+    "triangles": 57600,
+    "materials": 4,
+    "instances": 2,
+    "textures": 0,
+    "gpuMB": 5.3
+  },
+  "budget": [
+    "23/120",
+    "58788/400000"
+  ],
+  "top": [
+    [
+      "blocks",
+      "L0_blockout",
+      3,
+      33968
+    ],
+    [
+      "prop",
+      "Ivory Tip Coral@5",
+      1,
+      7680,
+      2
+    ],
+    [
+      "blocks",
+      "L0_alloy",
+      1,
+      4412
+    ],
+    [
+      "blocks",
+      "L0_beacon",
+      1,
+      2792
+    ],
+    [
+      "mesh",
+      "manta-zenith",
+      1,
+      2632
+    ]
+  ],
+  "suggestions": [],
+  "more": {
+    "top": 14,
+    "suggestions": 0
+  }
+}

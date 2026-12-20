@@ -1,0 +1,42 @@
+{
+  "map": "zephyr",
+  "world": "sh-zephyr",
+  "from": 9,
+  "to": 10,
+  "head": 10,
+  "collections": {
+    "blocks": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "port-580",
+        "port-581",
+        "port-582",
+        "port-583",
+        "port-584",
+        "port-585",
+        "+18"
+      ]
+    },
+    "props": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "rt-wing-5",
+        "rt-wing-6",
+        "rt-wing-13",
+        "rt-wing-14"
+      ]
+    }
+  },
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "manifest.json"
+    ],
+    "skipped": 6,
+    "removed": []
+  }
+}

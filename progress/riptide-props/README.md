@@ -1,0 +1,8 @@
+# Riptide · Kartenbauteile und Hafen
+
+Die erste Serie der Bibliotheksrevisionen ist unter ../riptide-look dokumentiert. Die Skripte hier dokumentieren die einmalige Bearbeitung mit festen Ausgangsrevisionen. Sie sind kein automatischer Live-Sync.
+
+- search.mts und harbor-search.mts prüfen vorhandene Modelle. recipes.mts enthält 27 neue Baugruppen. inspect.mts überprüft die drei Detailstufen und den GLB-Rückimport. Die Freigabe mit --save ist an die vorab geprüften Daten gebunden. models.json enthält die IDs, Maße, Pins und Dreieckszahlen.
+- worlds.mts platziert die Bauteile und bearbeitet die Weltgeometrie mit forms.mts. polish.mts dokumentiert die Anpassungen an Zephyr und Cala Sol. Die Formprofile entsprechen der optimierten Hafenfassung. Die unveränderlichen Weltdateien sind die Quelle für historische Exporte.
+- harbor.mts rekonstruiert drei maßgebundene Weltmeshes aus sh-hafen.7 ohne neue Bibliotheks-IDs. merged-rest-hm46c1 enthält das Tor und die Windrose, merged-rest-zrdsgd die vier Segler und unknown-2d74d8 die Himmelskuppel. Der erste Segler verwendet zusätzlich seine drei ursprünglichen Block-IDs. harbor-sync.mts übernimmt r8 und mit --plinth die korrigierte r9. Die neue Geometrie verwendet das bestehende Batching. Es gibt keine Entwurfsmeshes mehr. Die Materialgruppen bleiben wegen Sichtprüfung und Vegetationsshader getrennt. Die 42 beweglichen Zielteile bleiben für die Spielanimation dynamisch.
+- Die Messungen und Diffs gehören jeweils zum angegebenen Pin. Die Vergleiche liegen im Shooter unter progress/riptide-props und progress/riptide-props/harbor. camera.mjs und harbor-camera.mjs verwenden dessen Spielrenderer und erwarten CHROME_PATH. Die erste Serie mit 17 Vergleichen endet bei Hafen r7. Die letzten fünf vergleichen r7 mit r9.

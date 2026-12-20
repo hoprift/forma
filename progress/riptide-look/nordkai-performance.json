@@ -1,0 +1,67 @@
+{
+  "id": "sh-nordkai",
+  "revision": 12,
+  "estimate": {
+    "drawCalls": 7,
+    "world": 3,
+    "props": 4,
+    "triangles": 73480,
+    "materials": 6,
+    "instances": 25,
+    "textures": 0,
+    "gpuMB": 3.4
+  },
+  "measured": {
+    "drawCalls": 7,
+    "triangles": 72868,
+    "materials": 6,
+    "instances": 25,
+    "textures": 0,
+    "gpuMB": 3.4
+  },
+  "budget": [
+    "7/400",
+    "73480/400000"
+  ],
+  "top": [
+    [
+      "blocks",
+      "L0_blockout",
+      2,
+      26124
+    ],
+    [
+      "prop",
+      "Medieval Barrel@7",
+      1,
+      18560,
+      8
+    ],
+    [
+      "prop",
+      "Coast Day Sailer@6",
+      1,
+      18528,
+      8
+    ],
+    [
+      "prop",
+      "Clara Regatta Buoy@5",
+      1,
+      8256,
+      8
+    ],
+    [
+      "prop",
+      "Headland Lighthouse@4",
+      1,
+      2000,
+      1
+    ]
+  ],
+  "suggestions": [],
+  "more": {
+    "top": 1,
+    "suggestions": 0
+  }
+}

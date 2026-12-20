@@ -1,0 +1,79 @@
+{
+  "id": "af73bbf9-b392-47fc-b319-0fdcdb795261",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.128,
+          0
+        ],
+        "size": [
+          0.199,
+          0.256,
+          0.068
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Angle",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.13,
+          0.033
+        ],
+        "size": [
+          0.133,
+          0.251,
+          0.04
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Strap"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0.133,
+          0
+        ],
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.062,
+          0.063
+        ],
+        "size": [
+          0.07,
+          0.029,
+          0.07
+        ],
+        "color": 2,
+        "id": "p2",
+        "name": "Rivet"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cala Sol · crate shoe",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#4d3530",
+      "#976038",
+      "#efbf7d"
+    ]
+  }
+}

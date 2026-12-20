@@ -1,0 +1,125 @@
+{
+  "id": "7a52ffce-91f4-4fb3-919c-c4095a52f6fb",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.012,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.305,
+          0
+        ],
+        "size": [
+          1.55,
+          0.61,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.305,
+          0.034
+        ],
+        "size": [
+          1.364,
+          0.488,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.337,
+          0.064
+        ],
+        "size": [
+          1.19,
+          0.206,
+          0.051
+        ],
+        "color": 2,
+        "id": "p2",
+        "name": "Brass slot",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.324,
+          0.09
+        ],
+        "size": [
+          1,
+          0.105,
+          0.025
+        ],
+        "color": 1,
+        "id": "p3",
+        "name": "Aperture"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.108,
+          0.103
+        ],
+        "size": [
+          1.4,
+          0.083,
+          0.176
+        ],
+        "color": 0,
+        "id": "p4",
+        "name": "Lip",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.652,
+          0.35,
+          0.062
+        ],
+        "size": [
+          0.066,
+          0.022,
+          0.066
+        ],
+        "color": 2,
+        "id": "p5",
+        "name": "Fastener"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Zephyr · ticket slot",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#194846",
+      "#192e43",
+      "#eeb04c"
+    ]
+  }
+}

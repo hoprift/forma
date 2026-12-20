@@ -1,0 +1,67 @@
+{
+  "id": "sh-nordkai",
+  "revision": 13,
+  "estimate": {
+    "drawCalls": 13,
+    "world": 3,
+    "props": 10,
+    "triangles": 100624,
+    "materials": 12,
+    "instances": 135,
+    "textures": 0,
+    "gpuMB": 3.6
+  },
+  "measured": {
+    "drawCalls": 13,
+    "triangles": 100012,
+    "materials": 12,
+    "instances": 135,
+    "textures": 0,
+    "gpuMB": 3.6
+  },
+  "budget": [
+    "13/400",
+    "100624/400000"
+  ],
+  "top": [
+    [
+      "blocks",
+      "L0_blockout",
+      2,
+      26124
+    ],
+    [
+      "prop",
+      "Medieval Barrel@7",
+      1,
+      18560,
+      8
+    ],
+    [
+      "prop",
+      "Coast Day Sailer@6",
+      1,
+      18528,
+      8
+    ],
+    [
+      "prop",
+      "Nordkai · cargo latch@1",
+      1,
+      9408,
+      24
+    ],
+    [
+      "prop",
+      "Clara Regatta Buoy@5",
+      1,
+      8256,
+      8
+    ]
+  ],
+  "suggestions": [],
+  "more": {
+    "top": 7,
+    "suggestions": 0
+  }
+}

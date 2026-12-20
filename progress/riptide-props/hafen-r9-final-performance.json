@@ -1,0 +1,75 @@
+{
+  "id": "sh-hafen",
+  "revision": 9,
+  "estimate": {
+    "drawCalls": 38,
+    "world": 27,
+    "props": 11,
+    "triangles": 288116,
+    "materials": 19,
+    "instances": 2574,
+    "textures": 1,
+    "gpuMB": 17.5
+  },
+  "measured": {
+    "drawCalls": 38,
+    "triangles": 287456,
+    "materials": 25,
+    "instances": 2574,
+    "textures": 1,
+    "gpuMB": 17.4
+  },
+  "budget": [
+    "38/400",
+    "288116/400000"
+  ],
+  "top": [
+    [
+      "blocks",
+      "L0_imp_2",
+      1,
+      41224
+    ],
+    [
+      "instanced",
+      "batch:instanced:imp_7:11",
+      1,
+      30000,
+      1000
+    ],
+    [
+      "blocks",
+      "L0_imp_5",
+      1,
+      29916
+    ],
+    [
+      "prop",
+      "Sole Piazza Lamp@5",
+      1,
+      23364,
+      6
+    ],
+    [
+      "prop",
+      "Sole Fruit Crate@6",
+      1,
+      16160,
+      5
+    ]
+  ],
+  "suggestions": [
+    [
+      "SIMILAR_MATERIALS",
+      "Materials imp_2, imp_5, imp_7 differ by at most 0.05 roughness/metalness: one slot would merge their buckets"
+    ],
+    [
+      "MANY_DYNAMIC",
+      "42 dynamic elements each cost a draw call; check dynamic flags and marker data.block / data.mesh"
+    ]
+  ],
+  "more": {
+    "top": 27,
+    "suggestions": 0
+  }
+}

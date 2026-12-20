@@ -1,0 +1,73 @@
+{
+  "id": "sh-momiji",
+  "revision": 9,
+  "estimate": {
+    "drawCalls": 19,
+    "world": 0,
+    "props": 19,
+    "triangles": 308640,
+    "materials": 19,
+    "instances": 974,
+    "textures": 0,
+    "gpuMB": 2
+  },
+  "measured": {
+    "drawCalls": 19,
+    "triangles": 308640,
+    "materials": 19,
+    "instances": 974,
+    "textures": 0,
+    "gpuMB": 2.3
+  },
+  "budget": [
+    "19/400",
+    "308640/400000"
+  ],
+  "top": [
+    [
+      "prop",
+      "Momiji maple@5",
+      1,
+      116100,
+      45
+    ],
+    [
+      "prop",
+      "Momiji wall@5",
+      1,
+      25600,
+      40
+    ],
+    [
+      "prop",
+      "Momiji barrel@4",
+      1,
+      22752,
+      24
+    ],
+    [
+      "prop",
+      "Momiji lantern@4",
+      1,
+      18688,
+      16
+    ],
+    [
+      "prop",
+      "Momiji petal@4",
+      1,
+      16800,
+      420
+    ]
+  ],
+  "suggestions": [
+    [
+      "HEAVY_PROP",
+      "Momiji maple@5: 45 instances hold 38 % of all triangles; use a lighter revision or LOD1 for distant copies"
+    ]
+  ],
+  "more": {
+    "top": 14,
+    "suggestions": 0
+  }
+}

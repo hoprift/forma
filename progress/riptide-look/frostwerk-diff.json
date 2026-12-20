@@ -1,0 +1,45 @@
+{
+  "map": "frostwerk",
+  "world": "sh-frostwerk",
+  "from": 7,
+  "to": 8,
+  "head": 8,
+  "collections": {
+    "props": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "tower-jn43w0",
+        "mast-1x2ukt",
+        "mast-7h6a0s",
+        "wall-6m07z6",
+        "wall-dzpsjm",
+        "wall-6hu8v3",
+        "+94"
+      ]
+    }
+  },
+  "other": [
+    "environment"
+  ],
+  "assets": [
+    "dff84d32-0a69-4fed-b52e-c394eb9d5b9b: 3 → 4",
+    "fbbbef06-157b-4f43-99b5-2c2fbb37dd77: 3 → 4",
+    "1d71c17c-4335-41de-94c9-68b1787c2e08: 3 → 4",
+    "8e6d6e06-0cfb-4bb9-843c-d2b278f83fd1: 3 → 4",
+    "bad32b6f-0b8a-4c09-8a8d-2d47f6abd580: 3 → 4",
+    "eb8294e1-c0c8-4c2d-8622-49c09b1933f4: 3 → 4",
+    "+10"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "props.glb",
+      "forma-world.js",
+      "lights.json",
+      "manifest.json"
+    ],
+    "skipped": 5,
+    "removed": []
+  }
+}

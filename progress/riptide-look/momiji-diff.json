@@ -1,0 +1,45 @@
+{
+  "map": "momiji",
+  "world": "sh-momiji",
+  "from": 8,
+  "to": 9,
+  "head": 9,
+  "collections": {
+    "props": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "peak-pqld6g",
+        "peak-u4ekzt",
+        "peak-lkriou",
+        "peak-hnyrlp",
+        "peak-cspjdh",
+        "peak-3wmog4",
+        "+967"
+      ]
+    }
+  },
+  "other": [
+    "environment"
+  ],
+  "assets": [
+    "a8516778-c199-4109-a86f-f0193dfbff90: 3 → 4",
+    "3c135898-5f85-48fc-94d9-1941f5d4ab79: 3 → 4",
+    "178c9f24-8add-4970-9116-a28c5a71f6b5: 3 → 4",
+    "1f4da6f2-19ae-4c76-8418-3aeba7257be6: 4 → 5",
+    "6a7a2707-49cb-4c42-a15c-869d0f447f1b: 3 → 4",
+    "bca6ed14-4b6f-4bfb-80a2-2ea0b21ed587: 4 → 5",
+    "+12"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "props.glb",
+      "forma-world.js",
+      "lights.json",
+      "manifest.json"
+    ],
+    "skipped": 5,
+    "removed": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "map": "frostwerk",
+  "world": "sh-frostwerk",
+  "from": 8,
+  "to": 9,
+  "head": 9,
+  "collections": {
+    "meshes": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "merged-edited-cylinder-4-0gk86t"
+      ]
+    }
+  },
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "manifest.json"
+    ],
+    "skipped": 7,
+    "removed": []
+  }
+}

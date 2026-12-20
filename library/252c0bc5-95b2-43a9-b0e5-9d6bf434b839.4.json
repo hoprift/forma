@@ -1,0 +1,292 @@
+{
+  "id": "252c0bc5-95b2-43a9-b0e5-9d6bf434b839",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.44,
+    "lodError": 0.03,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.21
+          ],
+          [
+            0.53,
+            0.54
+          ],
+          [
+            0.2,
+            1.49
+          ],
+          [
+            0.09,
+            2.8
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": 2,
+        "id": "spire",
+        "segments": 5
+      },
+      {
+        "type": "cylinder",
+        "repeat": 5,
+        "step": [
+          0,
+          0.18,
+          0
+        ],
+        "at": [
+          0,
+          0.82,
+          0
+        ],
+        "size": [
+          0.92,
+          0.09,
+          0.92
+        ],
+        "color": 1,
+        "id": "band"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.16,
+          0
+        ],
+        "size": [
+          0.71,
+          0.065,
+          0.71
+        ],
+        "color": "#e6ac50",
+        "name": "Finial band"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.394,
+          0
+        ],
+        "size": [
+          0.637,
+          0.117,
+          0.637
+        ],
+        "color": "#a85621",
+        "name": "Copper parasol",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.6389999999999998,
+          0
+        ],
+        "size": [
+          0.567,
+          0.117,
+          0.567
+        ],
+        "color": "#ffbb36",
+        "name": "Copper parasol",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.884,
+          0
+        ],
+        "size": [
+          0.497,
+          0.117,
+          0.497
+        ],
+        "color": "#a85621",
+        "name": "Copper parasol",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.129,
+          0
+        ],
+        "size": [
+          0.427,
+          0.117,
+          0.427
+        ],
+        "color": "#ffbb36",
+        "name": "Copper parasol",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.3739999999999997,
+          0
+        ],
+        "size": [
+          0.357,
+          0.117,
+          0.357
+        ],
+        "color": "#a85621",
+        "name": "Copper parasol",
+        "finish": "rim"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.739,
+          0
+        ],
+        "size": [
+          0.343,
+          0.334,
+          0.343
+        ],
+        "color": "#fff4a8",
+        "name": "Dew pearl",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          2.591,
+          0
+        ],
+        "size": [
+          0.29,
+          0.085,
+          0.29
+        ],
+        "color": "#db8733",
+        "name": "Crown ferrule",
+        "finish": "rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji spire",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e53629",
+      "#322745",
+      "#ffbb36"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "lodError": 0.012,
+      "parts": [
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.21
+            ],
+            [
+              0.53,
+              0.54
+            ],
+            [
+              0.2,
+              1.49
+            ],
+            [
+              0.09,
+              2.8
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "color": 2,
+          "id": "spire",
+          "segments": 5
+        },
+        {
+          "type": "cylinder",
+          "repeat": 5,
+          "step": [
+            0,
+            0.18,
+            0
+          ],
+          "at": [
+            0,
+            0.82,
+            0
+          ],
+          "size": [
+            0.92,
+            0.09,
+            0.92
+          ],
+          "color": 1,
+          "id": "band"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Momiji spire",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#b72f25",
+        "#1c253a",
+        "#efa949"
+      ]
+    }
+  }
+}

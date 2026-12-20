@@ -1,0 +1,112 @@
+{
+  "id": "2be35e65-808b-4483-b892-fe521de58182",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.5,
+          0
+        ],
+        "size": [
+          2,
+          1,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.5,
+          0.034
+        ],
+        "size": [
+          1.76,
+          0.8,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0.564,
+          0,
+          0
+        ],
+        "at": [
+          -0.564,
+          0.54,
+          0.055
+        ],
+        "size": [
+          0.52,
+          0.6,
+          0.038
+        ],
+        "color": "#68a9bd",
+        "id": "p2",
+        "name": "Glass"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.27,
+          0.085
+        ],
+        "size": [
+          1.87,
+          0.086,
+          0.07
+        ],
+        "color": 2,
+        "id": "p3",
+        "name": "Guard rail"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.93,
+          0.112
+        ],
+        "size": [
+          2.12,
+          0.14,
+          0.235
+        ],
+        "color": 2,
+        "id": "p4",
+        "name": "Cab visor",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Nordkai · crane cab",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#192e43",
+      "#29526a",
+      "#eeb04c"
+    ]
+  }
+}

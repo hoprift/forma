@@ -1,0 +1,142 @@
+{
+  "id": "d303db38-aca0-431b-be6a-78717149f639",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.21,
+          0
+        ],
+        "size": [
+          0.51,
+          0.42,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.21,
+          0.034
+        ],
+        "size": [
+          0.44880000000000003,
+          0.336,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.35,
+          0.063
+        ],
+        "size": [
+          0.31,
+          0.071,
+          0.061
+        ],
+        "color": 2,
+        "id": "p2",
+        "name": "Hinge",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.224,
+          0.081
+        ],
+        "size": [
+          0.177,
+          0.238,
+          0.055
+        ],
+        "color": 2,
+        "id": "p3",
+        "name": "Hasp",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.205,
+          0.117
+        ],
+        "size": [
+          0.086,
+          0.02,
+          0.086
+        ],
+        "color": "#192e43",
+        "id": "p4",
+        "name": "Keyway"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.158,
+          0.121
+        ],
+        "size": [
+          0.037,
+          0.075,
+          0.019
+        ],
+        "color": "#192e43",
+        "id": "p5",
+        "name": "Key"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.186,
+          0.202,
+          0.055
+        ],
+        "size": [
+          0.044,
+          0.022,
+          0.044
+        ],
+        "color": 2,
+        "id": "p6",
+        "name": "Fastener"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Zephyr · steamer clasp",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#623b32",
+      "#b67432",
+      "#ffd47d"
+    ]
+  }
+}

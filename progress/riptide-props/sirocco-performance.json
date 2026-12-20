@@ -1,0 +1,67 @@
+{
+  "id": "sh-sirocco",
+  "revision": 11,
+  "estimate": {
+    "drawCalls": 12,
+    "world": 1,
+    "props": 11,
+    "triangles": 126020,
+    "materials": 12,
+    "instances": 181,
+    "textures": 0,
+    "gpuMB": 3
+  },
+  "measured": {
+    "drawCalls": 12,
+    "triangles": 125932,
+    "materials": 12,
+    "instances": 181,
+    "textures": 0,
+    "gpuMB": 3.1
+  },
+  "budget": [
+    "12/400",
+    "126020/400000"
+  ],
+  "top": [
+    [
+      "prop",
+      "Sirocco crate@4",
+      1,
+      30240,
+      28
+    ],
+    [
+      "blocks",
+      "L0_blockout",
+      1,
+      15496
+    ],
+    [
+      "prop",
+      "Sirocco palm@4",
+      1,
+      11264,
+      8
+    ],
+    [
+      "prop",
+      "Sirocco · cedar shutters@1",
+      1,
+      11008,
+      32
+    ],
+    [
+      "prop",
+      "Sirocco · date chest@1",
+      1,
+      8960,
+      16
+    ]
+  ],
+  "suggestions": [],
+  "more": {
+    "top": 7,
+    "suggestions": 0
+  }
+}

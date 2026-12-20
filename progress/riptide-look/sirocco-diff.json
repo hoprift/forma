@@ -1,0 +1,43 @@
+{
+  "map": "sirocco",
+  "world": "sh-sirocco",
+  "from": 9,
+  "to": 10,
+  "head": 10,
+  "collections": {
+    "props": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "spring",
+        "palm-245",
+        "palm-247",
+        "palm-249",
+        "palm-251",
+        "bazaar-251",
+        "+39"
+      ]
+    }
+  },
+  "other": [
+    "environment"
+  ],
+  "assets": [
+    "32e9482a-69c6-40e2-b749-86e7d2dd3b8c: 3 → 4",
+    "5176ce17-53b0-4535-9218-50d0f332b102: 3 → 4",
+    "129d4549-50a1-4c28-96b5-3df0dc951025: 3 → 4",
+    "703b72da-c41c-401e-bd0a-427d736beaea: 3 → 4",
+    "7652b1d7-0f84-41ec-bab6-f02b836a88ac: 3 → 4"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "props.glb",
+      "forma-world.js",
+      "lights.json",
+      "manifest.json"
+    ],
+    "skipped": 5,
+    "removed": []
+  }
+}

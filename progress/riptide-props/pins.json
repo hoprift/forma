@@ -1,0 +1,137 @@
+{
+  "teal": {
+    "asset": "176c9f34-9861-463f-a578-9179151caa1a",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "cedar": {
+    "asset": "5f8bdf3c-bfe2-4302-9753-f99f6ebb4ec6",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "window": {
+    "asset": "f550b710-0bbd-4e5c-8578-3eb27d767aef",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "tile": {
+    "asset": "62b088ba-a808-46ac-be4f-058567438957",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "shutter": {
+    "asset": "5e389e2f-d7f4-4756-ab80-a61c6e97eda3",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "souk": {
+    "asset": "196fffa8-b01e-48b9-9ebb-d6f6d87db7a5",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "locker": {
+    "asset": "3eec840c-2436-4e0d-903e-f25bd3bf39e3",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "serial": {
+    "asset": "5a29d8ff-0b4d-4aff-a7ed-a290a454760a",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "winch": {
+    "asset": "c1537b69-1a8a-43fb-8c74-bed3a7627465",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "net": {
+    "asset": "97a4e892-cb01-429a-91f9-4e0c473d71ee",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "buoyplate": {
+    "asset": "a67eed23-2827-4b5a-b176-956916711efd",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "crane": {
+    "asset": "2be35e65-808b-4483-b892-fe521de58182",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "vent": {
+    "asset": "64520f6b-9c1c-4ec1-a7de-70561d776ad1",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "lever": {
+    "asset": "f1356e5b-25d4-45aa-a6d2-c8f6b2a2689c",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "valve": {
+    "asset": "71e2a0ef-a12e-40e8-937d-4bb607904b98",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "meter": {
+    "asset": "201f9d8e-f320-49f1-8e79-893e2bfa124e",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "grip": {
+    "asset": "81e57c09-bdaa-4fa2-9677-f35493326267",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "lock": {
+    "asset": "d303db38-aca0-431b-be6a-78717149f639",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "handle": {
+    "asset": "3891e874-aa5d-4846-b522-862e8c7e1101",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "hvac": {
+    "asset": "13d261df-6f25-44d2-abf7-06d652e2639c",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "coupler": {
+    "asset": "c9a3a068-b624-4b83-9cd4-1e158850d609",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "counter": {
+    "asset": "7a52ffce-91f4-4fb3-919c-c4095a52f6fb",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "wing": {
+    "asset": "1248d048-5af8-4862-a290-a27cc19ac2bd",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "fruit": {
+    "asset": "b74048bd-233a-4e31-aee7-5752f67cc89b",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "shoe": {
+    "asset": "af73bbf9-b392-47fc-b319-0fdcdb795261",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "ceramic": {
+    "asset": "d675b58f-a844-4e7e-adf9-3e32cd55bccc",
+    "revision": 1,
+    "mode": "pinned"
+  },
+  "lamp": {
+    "asset": "44f86cb6-706d-4e9b-9bc4-c9d1ee362896",
+    "revision": 1,
+    "mode": "pinned"
+  }
+}

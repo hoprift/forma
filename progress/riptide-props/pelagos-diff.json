@@ -1,0 +1,52 @@
+{
+  "map": "pelagos",
+  "world": "sh-pelagos",
+  "from": 5,
+  "to": 6,
+  "head": 6,
+  "collections": {
+    "props": {
+      "added": [
+        "rt-grip-1",
+        "rt-grip-2",
+        "rt-vent-1",
+        "rt-vent-2",
+        "rt-vent-3",
+        "rt-vent-4",
+        "+58"
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "meshes": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "school-0",
+        "school-1",
+        "school-2",
+        "school-3",
+        "school-4",
+        "school-5",
+        "+9"
+      ]
+    }
+  },
+  "assets": [
+    "64520f6b-9c1c-4ec1-a7de-70561d776ad1: new → 1",
+    "81e57c09-bdaa-4fa2-9677-f35493326267: new → 1",
+    "f1356e5b-25d4-45aa-a6d2-c8f6b2a2689c: new → 1",
+    "71e2a0ef-a12e-40e8-937d-4bb607904b98: new → 1",
+    "201f9d8e-f320-49f1-8e79-893e2bfa124e: new → 1"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "manifest.json"
+    ],
+    "skipped": 6,
+    "removed": []
+  }
+}

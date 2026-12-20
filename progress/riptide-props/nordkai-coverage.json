@@ -1,0 +1,15 @@
+{
+  "map": "nordkai",
+  "revision": 13,
+  "counts": {
+    "locker": 24,
+    "serial": 12,
+    "winch": 4,
+    "net": 24,
+    "buoyplate": 42,
+    "crane": 4
+  },
+  "blocks": 64,
+  "replaced": 0,
+  "added": 110
+}

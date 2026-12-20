@@ -1,0 +1,156 @@
+{
+  "id": "f1356e5b-25d4-45aa-a6d2-c8f6b2a2689c",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.185,
+          0
+        ],
+        "size": [
+          0.74,
+          0.37,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.185,
+          0.034
+        ],
+        "size": [
+          0.6512,
+          0.296,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.19,
+          0.19,
+          0.055
+        ],
+        "size": [
+          0.128,
+          0.246,
+          0.024
+        ],
+        "color": "#192e43",
+        "id": "p2",
+        "name": "Slot"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.19,
+          0.14500000000000002,
+          0.089
+        ],
+        "size": [
+          0.112,
+          0.105,
+          0.087
+        ],
+        "color": "#27c8b2",
+        "id": "p3",
+        "name": "Paddle",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.19,
+          0.055
+        ],
+        "size": [
+          0.128,
+          0.246,
+          0.024
+        ],
+        "color": "#192e43",
+        "id": "p4",
+        "name": "Slot"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.19,
+          0.089
+        ],
+        "size": [
+          0.112,
+          0.105,
+          0.087
+        ],
+        "color": "#27c8b2",
+        "id": "p5",
+        "name": "Paddle",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.19,
+          0.19,
+          0.055
+        ],
+        "size": [
+          0.128,
+          0.246,
+          0.024
+        ],
+        "color": "#192e43",
+        "id": "p6",
+        "name": "Slot"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.19,
+          0.235,
+          0.089
+        ],
+        "size": [
+          0.112,
+          0.105,
+          0.087
+        ],
+        "color": "#f05534",
+        "id": "p7",
+        "name": "Paddle",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Pelagos · breaker bank",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#192e43",
+      "#536e80",
+      "#eeb04c"
+    ]
+  }
+}

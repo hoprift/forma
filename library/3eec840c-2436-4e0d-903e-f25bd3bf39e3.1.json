@@ -1,0 +1,148 @@
+{
+  "id": "3eec840c-2436-4e0d-903e-f25bd3bf39e3",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.012,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.92,
+          0
+        ],
+        "size": [
+          0.42,
+          1.84,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.92,
+          0.034
+        ],
+        "size": [
+          0.3696,
+          1.4720000000000002,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.92,
+          0.07
+        ],
+        "size": [
+          0.082,
+          1.79,
+          0.08
+        ],
+        "color": 2,
+        "id": "p2",
+        "name": "Keeper",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 3,
+        "step": [
+          0,
+          0.74,
+          0
+        ],
+        "at": [
+          0,
+          0.18,
+          0.108
+        ],
+        "size": [
+          0.282,
+          0.14,
+          0.08
+        ],
+        "color": 0,
+        "id": "p3",
+        "name": "Guide",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.81,
+          0.115
+        ],
+        "size": [
+          0.187,
+          0.185,
+          0.11
+        ],
+        "color": "#eeb04c",
+        "id": "p4",
+        "name": "Handle pivot",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0.202,
+          0.81,
+          0.159
+        ],
+        "size": [
+          0.52,
+          0.064,
+          0.05
+        ],
+        "color": 2,
+        "id": "p5",
+        "name": "Lock lever",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.81,
+          0.182
+        ],
+        "size": [
+          0.075,
+          0.035,
+          0.075
+        ],
+        "color": 0,
+        "id": "p6",
+        "name": "Pivot pin"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Nordkai · cargo latch",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#192e43",
+      "#536e80",
+      "#ffedc5"
+    ]
+  }
+}

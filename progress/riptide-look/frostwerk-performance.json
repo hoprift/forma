@@ -1,0 +1,68 @@
+{
+  "id": "sh-frostwerk",
+  "revision": 8,
+  "estimate": {
+    "drawCalls": 19,
+    "world": 2,
+    "props": 17,
+    "triangles": 193824,
+    "materials": 18,
+    "instances": 101,
+    "textures": 0,
+    "gpuMB": 4.9
+  },
+  "measured": {
+    "drawCalls": 19,
+    "triangles": 193824,
+    "materials": 18,
+    "instances": 101,
+    "textures": 0,
+    "gpuMB": 5.4
+  },
+  "budget": [
+    "19/400",
+    "193824/400000"
+  ],
+  "top": [
+    [
+      "prop",
+      "Frostwerk case@4",
+      1,
+      48768,
+      24
+    ],
+    [
+      "prop",
+      "Frostwerk Barrier@4",
+      1,
+      25536,
+      28
+    ],
+    [
+      "prop",
+      "Frostwerk cylinders@4",
+      1,
+      19800,
+      10
+    ],
+    [
+      "prop",
+      "Frostwerk Polar Cargo@4",
+      1,
+      12800,
+      4
+    ],
+    [
+      "prop",
+      "Frostwerk marker@4",
+      1,
+      10656,
+      12
+    ]
+  ],
+  "suggestions": [],
+  "more": {
+    "top": 14,
+    "suggestions": 0
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "map": "sirocco",
+  "world": "sh-sirocco",
+  "from": 10,
+  "to": 11,
+  "head": 11,
+  "collections": {
+    "blocks": {
+      "added": [],
+      "removed": [
+        "trim-6",
+        "trim-9",
+        "trim-14",
+        "trim-17",
+        "trim-22",
+        "trim-25",
+        "+62"
+      ],
+      "changed": []
+    },
+    "props": {
+      "added": [
+        "rt-tile-1",
+        "rt-tile-2",
+        "rt-tile-3",
+        "rt-tile-4",
+        "trim-6",
+        "trim-9",
+        "+130"
+      ],
+      "removed": [],
+      "changed": []
+    }
+  },
+  "assets": [
+    "f550b710-0bbd-4e5c-8578-3eb27d767aef: new → 1",
+    "5e389e2f-d7f4-4756-ab80-a61c6e97eda3: new → 1",
+    "62b088ba-a808-46ac-be4f-058567438957: new → 1",
+    "176c9f34-9861-463f-a578-9179151caa1a: new → 1",
+    "5f8bdf3c-bfe2-4302-9753-f99f6ebb4ec6: new → 1",
+    "196fffa8-b01e-48b9-9ebb-d6f6d87db7a5: new → 1"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "manifest.json"
+    ],
+    "skipped": 6,
+    "removed": []
+  }
+}

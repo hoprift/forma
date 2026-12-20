@@ -1,0 +1,347 @@
+{
+  "id": "cea161cb-d37d-4776-a0ce-817fa141ac75",
+  "revision": 5,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.44,
+    "lodError": 0.065,
+    "parts": [
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          1.1,
+          0
+        ],
+        "size": [
+          0.046,
+          0.62,
+          0.046
+        ],
+        "color": 1,
+        "id": "string"
+      },
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.18,
+            0
+          ],
+          [
+            0.27,
+            0.12
+          ],
+          [
+            0.32,
+            0.4
+          ],
+          [
+            0.27,
+            0.68
+          ],
+          [
+            0.18,
+            0.8
+          ],
+          [
+            0,
+            0.8
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": "#ff4026",
+        "id": "paper",
+        "segments": 6
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0.69,
+          0
+        ],
+        "at": [
+          0,
+          0.055,
+          0
+        ],
+        "size": [
+          0.42,
+          0.14,
+          0.42
+        ],
+        "color": 1,
+        "id": "band",
+        "finish": "rim"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.405,
+          0
+        ],
+        "size": [
+          0.652,
+          0.038,
+          0.652
+        ],
+        "color": "#ffae4f",
+        "id": "cord"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.24,
+          0
+        ],
+        "size": [
+          0.611,
+          0.025,
+          0.611
+        ],
+        "color": "#95262a",
+        "name": "Bamboo rib"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.57,
+          0
+        ],
+        "size": [
+          0.611,
+          0.025,
+          0.611
+        ],
+        "color": "#95262a",
+        "name": "Bamboo rib"
+      },
+      {
+        "type": "cylinder",
+        "repeat": 2,
+        "step": [
+          0,
+          0.461,
+          0
+        ],
+        "at": [
+          0,
+          0.172,
+          0
+        ],
+        "size": [
+          0.603,
+          0.018,
+          0.603
+        ],
+        "color": "#ffaf3e",
+        "name": "Silk rib"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.7854,
+        "at": [
+          0,
+          0.4,
+          0.324
+        ],
+        "size": [
+          0.204,
+          0.204,
+          0.039
+        ],
+        "color": "#ffbb36",
+        "name": "Gold lozenge",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.7854,
+        "at": [
+          0,
+          0.4,
+          0.346
+        ],
+        "size": [
+          0.143,
+          0.143,
+          0.016
+        ],
+        "color": "#30243c",
+        "name": "Ink lozenge",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "sphere",
+        "mirror": true,
+        "at": [
+          0,
+          0.4,
+          0.36
+        ],
+        "size": [
+          0.083,
+          0.099,
+          0.026
+        ],
+        "color": "#fff3b1",
+        "name": "Pearl",
+        "finish": "round",
+        "mirrorAxis": "z"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.108,
+          0
+        ],
+        "size": [
+          0.443,
+          0.045,
+          0.443
+        ],
+        "color": "#ffb335",
+        "name": "Tassel knot",
+        "finish": "rim"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji light",
+    "width": 1,
+    "height": 1,
+    "depth": 0.921,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e53629",
+      "#322745",
+      "#ffbb36"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "lodError": 0.012,
+      "parts": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.1,
+            0
+          ],
+          "size": [
+            0.046,
+            0.62,
+            0.046
+          ],
+          "color": 1,
+          "id": "string"
+        },
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              0,
+              0
+            ],
+            [
+              0.18,
+              0
+            ],
+            [
+              0.27,
+              0.12
+            ],
+            [
+              0.32,
+              0.4
+            ],
+            [
+              0.27,
+              0.68
+            ],
+            [
+              0.18,
+              0.8
+            ],
+            [
+              0,
+              0.8
+            ]
+          ],
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "color": "#ff5925",
+          "id": "paper",
+          "segments": 6
+        },
+        {
+          "type": "cylinder",
+          "repeat": 2,
+          "step": [
+            0,
+            0.69,
+            0
+          ],
+          "at": [
+            0,
+            0.055,
+            0
+          ],
+          "size": [
+            0.42,
+            0.14,
+            0.42
+          ],
+          "color": 1,
+          "id": "band"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.405,
+            0
+          ],
+          "size": [
+            0.652,
+            0.038,
+            0.652
+          ],
+          "color": "#ffae4f",
+          "id": "cord"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Momiji light",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#b72f25",
+        "#1c253a",
+        "#efa949"
+      ]
+    }
+  }
+}

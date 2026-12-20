@@ -1,0 +1,64 @@
+{
+  "id": "sh-zephyr",
+  "revision": 8,
+  "estimate": {
+    "drawCalls": 23,
+    "world": 22,
+    "props": 1,
+    "triangles": 58767,
+    "materials": 4,
+    "instances": 4,
+    "textures": 0,
+    "gpuMB": 5.2
+  },
+  "measured": {
+    "drawCalls": 23,
+    "triangles": 58767,
+    "materials": 4,
+    "instances": 4,
+    "textures": 0,
+    "gpuMB": 5.2
+  },
+  "budget": [
+    "23/120",
+    "58767/400000"
+  ],
+  "top": [
+    [
+      "blocks",
+      "L0_blockout",
+      2,
+      19972
+    ],
+    [
+      "merged",
+      "batch:merged:blockout:0",
+      1,
+      13167
+    ],
+    [
+      "blocks",
+      "L0_brass",
+      1,
+      10272
+    ],
+    [
+      "prop",
+      "Lobby Luggage Trolley@2",
+      1,
+      4576,
+      4
+    ],
+    [
+      "blocks",
+      "L0_lamp",
+      1,
+      3848
+    ]
+  ],
+  "suggestions": [],
+  "more": {
+    "top": 17,
+    "suggestions": 0
+  }
+}

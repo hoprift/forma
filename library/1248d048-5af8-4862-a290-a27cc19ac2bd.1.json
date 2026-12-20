@@ -1,0 +1,125 @@
+{
+  "id": "1248d048-5af8-4862-a290-a27cc19ac2bd",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.103,
+          0
+        ],
+        "size": [
+          0.92,
+          0.084,
+          0.085
+        ],
+        "color": 1,
+        "id": "p0",
+        "name": "Pinion",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.23099999999999998,
+          0
+        ],
+        "size": [
+          1.224,
+          0.084,
+          0.085
+        ],
+        "color": 2,
+        "id": "p1",
+        "name": "Pinion",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.359,
+          0
+        ],
+        "size": [
+          1.528,
+          0.084,
+          0.085
+        ],
+        "color": 1,
+        "id": "p2",
+        "name": "Pinion",
+        "finish": "chamfer"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.244,
+          0.042
+        ],
+        "size": [
+          0.488,
+          0.123,
+          0.488
+        ],
+        "color": 0,
+        "id": "p3",
+        "name": "Roundel"
+      },
+      {
+        "type": "cylinder",
+        "pitch": 1.5707963267948966,
+        "at": [
+          0,
+          0.244,
+          0.112
+        ],
+        "size": [
+          0.385,
+          0.045,
+          0.385
+        ],
+        "color": 1,
+        "id": "p4",
+        "name": "Gilt"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          0.244,
+          0.15
+        ],
+        "size": [
+          0.19,
+          0.19,
+          0.048
+        ],
+        "color": 2,
+        "id": "p5",
+        "name": "Star"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Zephyr · winged crest",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#205156",
+      "#cb8235",
+      "#ffedc5"
+    ]
+  }
+}

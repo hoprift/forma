@@ -1,0 +1,1217 @@
+[
+  {
+    "key": "teal",
+    "name": "Sirocco · Turquoise door",
+    "asset": "176c9f34-9861-463f-a578-9179151caa1a",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 468,
+        "size": [
+          1.24,
+          2.1,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          1.24,
+          2.1,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 86,
+        "size": [
+          1.24,
+          2.1,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "cedar",
+    "name": "Sirocco · Cedar door",
+    "asset": "5f8bdf3c-bfe2-4302-9753-f99f6ebb4ec6",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 468,
+        "size": [
+          1.24,
+          2.1,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          1.24,
+          2.1,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 86,
+        "size": [
+          1.24,
+          2.1,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "window",
+    "name": "Sirocco · pierced screen",
+    "asset": "f550b710-0bbd-4e5c-8578-3eb27d767aef",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 204,
+        "size": [
+          1.08,
+          0.94,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 204,
+        "size": [
+          1.08,
+          0.94,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 204,
+        "size": [
+          1.08,
+          0.94,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "tile",
+    "name": "Sirocco · fountain frieze",
+    "asset": "62b088ba-a808-46ac-be4f-058567438957",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 328,
+        "size": [
+          1.7,
+          0.61,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 142,
+        "size": [
+          1.7,
+          0.61,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          1.7,
+          0.61,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "shutter",
+    "name": "Sirocco · cedar shutters",
+    "asset": "5e389e2f-d7f4-4756-ab80-a61c6e97eda3",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 344,
+        "size": [
+          1.04,
+          1.31,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 150,
+        "size": [
+          1.04,
+          1.31,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          1.04,
+          1.31,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "souk",
+    "name": "Sirocco · date chest",
+    "asset": "196fffa8-b01e-48b9-9ebb-d6f6d87db7a5",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 560,
+        "size": [
+          2.42,
+          1.17,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          2.42,
+          1.17,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          2.42,
+          1.17,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "locker",
+    "name": "Nordkai · cargo latch",
+    "asset": "3eec840c-2436-4e0d-903e-f25bd3bf39e3",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 392,
+        "size": [
+          0.67,
+          1.84,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 102,
+        "size": [
+          0.67,
+          1.84,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 102,
+        "size": [
+          0.67,
+          1.84,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "serial",
+    "name": "Nordkai · cargo manifest",
+    "asset": "5a29d8ff-0b4d-4aff-a7ed-a290a454760a",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 196,
+        "size": [
+          0.82,
+          0.52,
+          0.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 70,
+        "size": [
+          0.82,
+          0.52,
+          0.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 60,
+        "size": [
+          0.82,
+          0.52,
+          0.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "winch",
+    "name": "Nordkai · cable drum",
+    "asset": "c1537b69-1a8a-43fb-8c74-bed3a7627465",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 600,
+        "size": [
+          1.65,
+          1.02,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 332,
+        "size": [
+          1.65,
+          1.02,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 332,
+        "size": [
+          1.65,
+          1.02,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "net",
+    "name": "Nordkai · rope lattice",
+    "asset": "97a4e892-cb01-429a-91f9-4e0c473d71ee",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 280,
+        "size": [
+          1.65,
+          0.86,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          1.65,
+          0.86,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          1.65,
+          0.86,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "buoyplate",
+    "name": "Nordkai · quay reflector",
+    "asset": "a67eed23-2827-4b5a-b176-956916711efd",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 132,
+        "size": [
+          0.32,
+          0.43,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 36,
+        "size": [
+          0.32,
+          0.43,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 36,
+        "size": [
+          0.32,
+          0.43,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "crane",
+    "name": "Nordkai · crane cab",
+    "asset": "2be35e65-808b-4483-b892-fe521de58182",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 180,
+        "size": [
+          2.12,
+          1,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 52,
+        "size": [
+          2.12,
+          1,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 52,
+        "size": [
+          2.12,
+          1,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "vent",
+    "name": "Pelagos · intake",
+    "asset": "64520f6b-9c1c-4ec1-a7de-70561d776ad1",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 228,
+        "size": [
+          1.16,
+          0.54,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          1.16,
+          0.54,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          1.16,
+          0.54,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "lever",
+    "name": "Pelagos · breaker bank",
+    "asset": "f1356e5b-25d4-45aa-a6d2-c8f6b2a2689c",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 256,
+        "size": [
+          0.74,
+          0.37,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          0.74,
+          0.37,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          0.74,
+          0.37,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "valve",
+    "name": "Pelagos · shutoff",
+    "asset": "71e2a0ef-a12e-40e8-937d-4bb607904b98",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 264,
+        "size": [
+          0.79,
+          0.79,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 264,
+        "size": [
+          0.79,
+          0.79,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 264,
+        "size": [
+          0.79,
+          0.79,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "meter",
+    "name": "Pelagos · manometer",
+    "asset": "201f9d8e-f320-49f1-8e79-893e2bfa124e",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 256,
+        "size": [
+          0.67,
+          0.7,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.67,
+          0.7,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.67,
+          0.7,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "grip",
+    "name": "Pelagos · service rail",
+    "asset": "81e57c09-bdaa-4fa2-9677-f35493326267",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 156,
+        "size": [
+          1.05,
+          0.3,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 60,
+        "size": [
+          1.05,
+          0.3,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 60,
+        "size": [
+          1.05,
+          0.3,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "lock",
+    "name": "Zephyr · steamer clasp",
+    "asset": "d303db38-aca0-431b-be6a-78717149f639",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 308,
+        "size": [
+          0.51,
+          0.42,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          0.51,
+          0.42,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          0.51,
+          0.42,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "handle",
+    "name": "Zephyr · luggage grip",
+    "asset": "3891e874-aa5d-4846-b522-862e8c7e1101",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 256,
+        "size": [
+          1,
+          0.38,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 72,
+        "size": [
+          1,
+          0.38,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 64,
+        "size": [
+          1,
+          0.38,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "hvac",
+    "name": "Zephyr · skylight",
+    "asset": "13d261df-6f25-44d2-abf7-06d652e2639c",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 208,
+        "size": [
+          1.74,
+          1.18,
+          0.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          1.74,
+          1.18,
+          0.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          1.74,
+          1.18,
+          0.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "coupler",
+    "name": "Zephyr · tram hitch",
+    "asset": "c9a3a068-b624-4b83-9cd4-1e158850d609",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 288,
+        "size": [
+          1.07,
+          0.42,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          1.07,
+          0.42,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          1.07,
+          0.42,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "counter",
+    "name": "Zephyr · ticket slot",
+    "asset": "7a52ffce-91f4-4fb3-919c-c4095a52f6fb",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 268,
+        "size": [
+          1.55,
+          0.61,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 74,
+        "size": [
+          1.55,
+          0.61,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 64,
+        "size": [
+          1.55,
+          0.61,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "wing",
+    "name": "Zephyr · winged crest",
+    "asset": "1248d048-5af8-4862-a290-a27cc19ac2bd",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 224,
+        "size": [
+          1.53,
+          0.49,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          1.53,
+          0.49,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          1.53,
+          0.49,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "fruit",
+    "name": "Cala Sol · orange grower",
+    "asset": "b74048bd-233a-4e31-aee7-5752f67cc89b",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 220,
+        "size": [
+          1.14,
+          0.52,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          1.14,
+          0.52,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          1.14,
+          0.52,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "shoe",
+    "name": "Cala Sol · crate shoe",
+    "asset": "af73bbf9-b392-47fc-b319-0fdcdb795261",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 136,
+        "size": [
+          0.2,
+          0.26,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          0.2,
+          0.26,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 104,
+        "size": [
+          0.2,
+          0.26,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "ceramic",
+    "name": "Cala Sol · planter rosette",
+    "asset": "d675b58f-a844-4e7e-adf9-3e32cd55bccc",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 92,
+        "size": [
+          0.35,
+          0.37,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          0.35,
+          0.37,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          0.35,
+          0.37,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "key": "lamp",
+    "name": "Cala Sol · gallery lamp",
+    "asset": "44f86cb6-706d-4e9b-9bc4-c9d1ee362896",
+    "revision": 1,
+    "mode": "pinned",
+    "levels": [
+      {
+        "triangles": 180,
+        "size": [
+          0.43,
+          0.49,
+          0.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          0.43,
+          0.49,
+          0.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          0.43,
+          0.49,
+          0.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  }
+]

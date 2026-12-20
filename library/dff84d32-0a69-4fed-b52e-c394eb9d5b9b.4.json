@@ -1,0 +1,439 @@
+{
+  "id": "dff84d32-0a69-4fed-b52e-c394eb9d5b9b",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.62,
+    "bakedLight": 0.36,
+    "lodError": 0.065,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.38,
+          0
+        ],
+        "size": [
+          4.99,
+          2.52,
+          0.5
+        ],
+        "color": 0,
+        "id": "body",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.3,
+          0
+        ],
+        "size": [
+          4.96,
+          0.6,
+          0.7
+        ],
+        "color": 1,
+        "id": "foot",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.38,
+          0
+        ],
+        "size": [
+          4.97,
+          0.16,
+          0.72
+        ],
+        "color": "#f45221",
+        "id": "trim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.7,
+          0
+        ],
+        "size": [
+          4.98,
+          0.15,
+          0.7
+        ],
+        "color": 2,
+        "id": "cap",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.4,
+          0
+        ],
+        "size": [
+          0.94,
+          2.78,
+          0.94
+        ],
+        "color": 0,
+        "id": "post",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.72,
+          0
+        ],
+        "size": [
+          1,
+          0.2,
+          1
+        ],
+        "color": 1,
+        "id": "top",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.16,
+          0
+        ],
+        "size": [
+          0.97,
+          0.22,
+          0.97
+        ],
+        "color": "#ffcf69",
+        "id": "light",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.87,
+          0
+        ],
+        "size": [
+          1,
+          0.1,
+          1
+        ],
+        "color": 2,
+        "id": "snow",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.461,
+          1.438,
+          0
+        ],
+        "size": [
+          1.849,
+          1.655,
+          0.535
+        ],
+        "color": 1,
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          1.461,
+          1.438,
+          0
+        ],
+        "size": [
+          1.715,
+          1.49,
+          0.579
+        ],
+        "color": "#485e82",
+        "name": "Panel",
+        "finish": "panel"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "roll": 0.681,
+        "at": [
+          1.461,
+          1.438,
+          0
+        ],
+        "size": [
+          2.023,
+          0.119,
+          0.616
+        ],
+        "color": "#7b97b8",
+        "name": "Diagonal tie",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.347,
+          0
+        ],
+        "size": [
+          1.033,
+          0.694,
+          1
+        ],
+        "color": 1,
+        "name": "Post foot",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.544,
+          0
+        ],
+        "size": [
+          1.043,
+          0.133,
+          1.017
+        ],
+        "color": "#ffb135",
+        "name": "Warning stripe",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.019,
+          0
+        ],
+        "size": [
+          1.019,
+          0.091,
+          1.015
+        ],
+        "color": 1,
+        "name": "Lamp casing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.31,
+          0
+        ],
+        "size": [
+          1.019,
+          0.091,
+          1.015
+        ],
+        "color": 1,
+        "name": "Lamp casing",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          1.412,
+          0
+        ],
+        "size": [
+          0.597,
+          0.597,
+          0.985
+        ],
+        "color": 1,
+        "name": "Shield",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0,
+          1.412,
+          0
+        ],
+        "size": [
+          0.285,
+          0.285,
+          1.01
+        ],
+        "color": 2,
+        "name": "Ice crystal",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Frostwerk Barrier",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#304866",
+      "#1e2d4d",
+      "#e6f7ff"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "lodError": 0.012,
+      "parts": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.38,
+            0
+          ],
+          "size": [
+            4.99,
+            2.52,
+            0.5
+          ],
+          "color": 0,
+          "id": "body"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.3,
+            0
+          ],
+          "size": [
+            4.96,
+            0.6,
+            0.7
+          ],
+          "color": 1,
+          "id": "foot"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.38,
+            0
+          ],
+          "size": [
+            4.97,
+            0.16,
+            0.72
+          ],
+          "color": "#f45221",
+          "id": "trim"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.7,
+            0
+          ],
+          "size": [
+            4.98,
+            0.15,
+            0.7
+          ],
+          "color": 2,
+          "id": "cap"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.4,
+            0
+          ],
+          "size": [
+            0.94,
+            2.78,
+            0.94
+          ],
+          "color": 0,
+          "id": "post"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.72,
+            0
+          ],
+          "size": [
+            1,
+            0.2,
+            1
+          ],
+          "color": 1,
+          "id": "top"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.16,
+            0
+          ],
+          "size": [
+            0.97,
+            0.22,
+            0.97
+          ],
+          "color": "#ffcf69",
+          "id": "light"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.87,
+            0
+          ],
+          "size": [
+            1,
+            0.1,
+            1
+          ],
+          "color": 2,
+          "id": "snow"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Frostwerk Barrier",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#304866",
+        "#122239",
+        "#e6f7ff"
+      ]
+    }
+  }
+}

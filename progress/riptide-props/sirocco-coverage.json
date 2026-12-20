@@ -1,0 +1,15 @@
+{
+  "map": "sirocco",
+  "revision": 11,
+  "counts": {
+    "tile": 20,
+    "teal": 16,
+    "window": 36,
+    "cedar": 16,
+    "shutter": 32,
+    "souk": 16
+  },
+  "blocks": 118,
+  "replaced": 68,
+  "added": 136
+}

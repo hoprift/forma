@@ -1,0 +1,112 @@
+{
+  "id": "5a29d8ff-0b4d-4aff-a7ed-a290a454760a",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.26,
+          0
+        ],
+        "size": [
+          0.82,
+          0.52,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.26,
+          0.034
+        ],
+        "size": [
+          0.7215999999999999,
+          0.41600000000000004,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 7,
+        "step": [
+          0.058,
+          0,
+          0
+        ],
+        "at": [
+          -0.276,
+          0.282,
+          0.052
+        ],
+        "size": [
+          0.036,
+          0.23,
+          0.018
+        ],
+        "color": 0,
+        "id": "p2",
+        "name": "Serial bars"
+      },
+      {
+        "type": "box",
+        "at": [
+          -0.11,
+          0.132,
+          0.052
+        ],
+        "size": [
+          0.372,
+          0.032,
+          0.016
+        ],
+        "color": 0,
+        "id": "p3",
+        "name": "ID strip"
+      },
+      {
+        "type": "box",
+        "roll": 0.7854,
+        "at": [
+          0.21,
+          0.26,
+          0.055
+        ],
+        "size": [
+          0.14,
+          0.14,
+          0.019
+        ],
+        "color": "#cf4629",
+        "id": "p4",
+        "name": "Inspection seal"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Nordkai · cargo manifest",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#192e43",
+      "#f3d09a",
+      "#eeb04c"
+    ]
+  }
+}

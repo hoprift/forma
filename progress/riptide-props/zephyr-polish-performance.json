@@ -1,0 +1,65 @@
+{
+  "id": "sh-zephyr",
+  "revision": 10,
+  "estimate": {
+    "drawCalls": 29,
+    "world": 22,
+    "props": 7,
+    "triangles": 84959,
+    "materials": 10,
+    "instances": 104,
+    "textures": 0,
+    "gpuMB": 5.3
+  },
+  "measured": {
+    "drawCalls": 29,
+    "triangles": 84959,
+    "materials": 10,
+    "instances": 104,
+    "textures": 0,
+    "gpuMB": 5.4
+  },
+  "budget": [
+    "29/120",
+    "84959/400000"
+  ],
+  "top": [
+    [
+      "blocks",
+      "L0_blockout",
+      2,
+      19972
+    ],
+    [
+      "merged",
+      "batch:merged:blockout:0",
+      1,
+      13167
+    ],
+    [
+      "blocks",
+      "L0_brass",
+      1,
+      10272
+    ],
+    [
+      "prop",
+      "Zephyr · steamer clasp@1",
+      1,
+      8624,
+      28
+    ],
+    [
+      "prop",
+      "Zephyr · luggage grip@1",
+      1,
+      7168,
+      28
+    ]
+  ],
+  "suggestions": [],
+  "more": {
+    "top": 23,
+    "suggestions": 0
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "id": "9793b554-2dcc-4997-81c5-a8ad6cc5c391",
+  "revision": 4,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.44,
+    "lodError": 0.03,
+    "parts": [
+      {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.46,
+            0
+          ],
+          [
+            0.46,
+            0.16
+          ],
+          [
+            0.3,
+            0.21
+          ],
+          [
+            0.24,
+            0.4
+          ],
+          [
+            0.14,
+            0.46
+          ],
+          [
+            0.14,
+            1.14
+          ],
+          [
+            0.36,
+            1.18
+          ],
+          [
+            0.36,
+            1.3
+          ],
+          [
+            0,
+            1.3
+          ]
+        ],
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "color": "#30243c",
+        "id": "base",
+        "segments": 4
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.298,
+          0
+        ],
+        "size": [
+          0.808,
+          0.102,
+          0.808
+        ],
+        "color": "#944221",
+        "name": "Sill",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.61,
+          0
+        ],
+        "size": [
+          0.61,
+          0.585,
+          0.61
+        ],
+        "color": "#fff3b1",
+        "name": "Rice paper",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0.324,
+          1.61,
+          0.324
+        ],
+        "size": [
+          0.075,
+          0.62,
+          0.075
+        ],
+        "color": "#30243c",
+        "name": "Post",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          1.61,
+          0.311
+        ],
+        "size": [
+          0.04,
+          0.61,
+          0.039
+        ],
+        "color": "#944221",
+        "name": "Lattice"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          1.435,
+          0.31
+        ],
+        "size": [
+          0.631,
+          0.044,
+          0.045
+        ],
+        "color": "#944221",
+        "name": "Fillet"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          1.803,
+          0.31
+        ],
+        "size": [
+          0.631,
+          0.044,
+          0.045
+        ],
+        "color": "#944221",
+        "name": "Fillet"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.92,
+          0
+        ],
+        "size": [
+          0.84,
+          0.11,
+          0.84
+        ],
+        "color": "#944221",
+        "name": "Head beam",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          1.966,
+          0
+        ],
+        "size": [
+          1,
+          0.061,
+          1
+        ],
+        "color": "#ffbb36",
+        "name": "Copper trim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.025,
+          0
+        ],
+        "size": [
+          1.106,
+          0.116,
+          1.106
+        ],
+        "color": "#493553",
+        "name": "Tiles",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.118,
+          0
+        ],
+        "size": [
+          0.8730000000000001,
+          0.116,
+          0.8730000000000001
+        ],
+        "color": "#30243c",
+        "name": "Tiles",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.211,
+          0
+        ],
+        "size": [
+          0.6400000000000001,
+          0.116,
+          0.6400000000000001
+        ],
+        "color": "#493553",
+        "name": "Tiles",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          2.304,
+          0
+        ],
+        "size": [
+          0.40700000000000003,
+          0.116,
+          0.40700000000000003
+        ],
+        "color": "#30243c",
+        "name": "Tiles",
+        "finish": "chamfer"
+      },
+      {
+        "type": "sphere",
+        "at": [
+          0,
+          2.396,
+          0
+        ],
+        "size": [
+          0.199,
+          0.204,
+          0.199
+        ],
+        "color": "#ffbb36",
+        "name": "Cap",
+        "finish": "round"
+      },
+      {
+        "type": "cylinder",
+        "at": [
+          0,
+          0.48,
+          0
+        ],
+        "size": [
+          0.36,
+          0.097,
+          0.36
+        ],
+        "color": "#ffbb36",
+        "name": "Bronze shoe",
+        "finish": "rim"
+      },
+      {
+        "type": "box",
+        "repeat": 4,
+        "radial": true,
+        "at": [
+          0,
+          1.605,
+          0.317
+        ],
+        "size": [
+          0.65,
+          0.039,
+          0.045
+        ],
+        "color": "#70342a",
+        "name": "Paper rail"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Momiji lantern",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 4,
+    "seed": 42,
+    "colors": [
+      "#e53629",
+      "#322745",
+      "#ffbb36"
+    ],
+    "distanceModel": {
+      "sunlight": 0.68,
+      "lodError": 0.012,
+      "parts": [
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              0,
+              0
+            ],
+            [
+              0.46,
+              0
+            ],
+            [
+              0.46,
+              0.16
+            ],
+            [
+              0.3,
+              0.21
+            ],
+            [
+              0.24,
+              0.4
+            ],
+            [
+              0.14,
+              0.46
+            ],
+            [
+              0.14,
+              1.14
+            ],
+            [
+              0.36,
+              1.18
+            ],
+            [
+              0.36,
+              1.3
+            ],
+            [
+              0,
+              1.3
+            ]
+          ],
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "color": "#5e4d59",
+          "id": "base",
+          "segments": 4
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.57,
+            0
+          ],
+          "size": [
+            0.56,
+            0.56,
+            0.56
+          ],
+          "color": "#ffcf56",
+          "id": "light"
+        },
+        {
+          "type": "cylinder",
+          "repeat": 4,
+          "radial": true,
+          "at": [
+            0.29,
+            1.6,
+            0
+          ],
+          "size": [
+            0.07,
+            0.6,
+            0.07
+          ],
+          "color": 1,
+          "id": "frame",
+          "radialCenter": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "lathe",
+          "profile": [
+            [
+              0,
+              0
+            ],
+            [
+              0.53,
+              0
+            ],
+            [
+              0.56,
+              0.08
+            ],
+            [
+              0.28,
+              0.17
+            ],
+            [
+              0.12,
+              0.37
+            ],
+            [
+              0.06,
+              0.48
+            ],
+            [
+              0,
+              0.52
+            ]
+          ],
+          "at": [
+            0,
+            1.86,
+            0
+          ],
+          "color": 1,
+          "id": "head",
+          "segments": 4
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            2.37,
+            0
+          ],
+          "size": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "color": 2,
+          "id": "cap"
+        }
+      ],
+      "kind": "assembly",
+      "name": "Momiji lantern",
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "count": 4,
+      "seed": 42,
+      "colors": [
+        "#b72f25",
+        "#1c253a",
+        "#efa949"
+      ]
+    }
+  }
+}

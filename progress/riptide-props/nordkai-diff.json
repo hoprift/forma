@@ -1,0 +1,39 @@
+{
+  "map": "nordkai",
+  "world": "sh-nordkai",
+  "from": 12,
+  "to": 13,
+  "head": 13,
+  "collections": {
+    "props": {
+      "added": [
+        "rt-locker-1",
+        "rt-locker-2",
+        "rt-serial-1",
+        "rt-locker-3",
+        "rt-locker-4",
+        "rt-serial-2",
+        "+104"
+      ],
+      "removed": [],
+      "changed": []
+    }
+  },
+  "assets": [
+    "a67eed23-2827-4b5a-b176-956916711efd: new → 1",
+    "3eec840c-2436-4e0d-903e-f25bd3bf39e3: new → 1",
+    "97a4e892-cb01-429a-91f9-4e0c473d71ee: new → 1",
+    "5a29d8ff-0b4d-4aff-a7ed-a290a454760a: new → 1",
+    "c1537b69-1a8a-43fb-8c74-bed3a7627465: new → 1",
+    "2be35e65-808b-4483-b892-fe521de58182: new → 1"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "props.glb",
+      "manifest.json"
+    ],
+    "skipped": 7,
+    "removed": []
+  }
+}

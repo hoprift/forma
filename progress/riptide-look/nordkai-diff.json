@@ -1,0 +1,51 @@
+{
+  "map": "nordkai",
+  "world": "sh-nordkai",
+  "from": 11,
+  "to": 12,
+  "head": 12,
+  "collections": {
+    "blocks": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "sea"
+      ]
+    },
+    "props": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "beacon",
+        "cask-0--1",
+        "cask-0-1",
+        "cask-1--1",
+        "cask-1-1",
+        "cask-2--1",
+        "+19"
+      ]
+    }
+  },
+  "other": [
+    "environment",
+    "materials"
+  ],
+  "assets": [
+    "79e53ce8-9ea8-45f0-916f-f065311e1847: 5 → 7",
+    "0224144f-5440-43b8-b9fc-22f18eab8109: 4 → 6",
+    "6b6f735b-9e5f-4db3-bc15-34c516075007: 3 → 5",
+    "1993eff5-0960-4835-afee-8b609595d5b8: 3 → 4"
+  ],
+  "files": {
+    "changed": [
+      "world.json",
+      "world.glb",
+      "props.glb",
+      "forma-world.js",
+      "lights.json",
+      "manifest.json"
+    ],
+    "skipped": 4,
+    "removed": []
+  }
+}

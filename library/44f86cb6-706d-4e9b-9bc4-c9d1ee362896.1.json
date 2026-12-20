@@ -1,0 +1,108 @@
+{
+  "id": "44f86cb6-706d-4e9b-9bc4-c9d1ee362896",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.24,
+          0
+        ],
+        "size": [
+          0.344,
+          0.422,
+          0.344
+        ],
+        "color": 1,
+        "id": "p0",
+        "name": "Glass",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.173,
+          0.24,
+          -0.173
+        ],
+        "size": [
+          0.045,
+          0.448,
+          0.045
+        ],
+        "color": 0,
+        "id": "p1",
+        "name": "Frame"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.173,
+          0.24,
+          0.173
+        ],
+        "size": [
+          0.045,
+          0.448,
+          0.045
+        ],
+        "color": 0,
+        "id": "p2",
+        "name": "Frame"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.041,
+          0
+        ],
+        "size": [
+          0.431,
+          0.082,
+          0.431
+        ],
+        "color": 2,
+        "id": "p3",
+        "name": "Rim",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.447,
+          0
+        ],
+        "size": [
+          0.431,
+          0.082,
+          0.431
+        ],
+        "color": 2,
+        "id": "p4",
+        "name": "Rim",
+        "finish": "chamfer"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Cala Sol · gallery lamp",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#192e43",
+      "#ffe182",
+      "#eeb04c"
+    ]
+  }
+}

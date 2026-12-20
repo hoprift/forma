@@ -1,0 +1,133 @@
+{
+  "id": "5e389e2f-d7f4-4756-ab80-a61c6e97eda3",
+  "revision": 1,
+  "asset": {
+    "sunlight": 0.68,
+    "bakedLight": 0.38,
+    "lodError": 0.016,
+    "parts": [
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.655,
+          0
+        ],
+        "size": [
+          1.04,
+          1.31,
+          0.066
+        ],
+        "color": 0,
+        "id": "p0",
+        "name": "Backplate",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "at": [
+          0,
+          0.655,
+          0.034
+        ],
+        "size": [
+          0.9152,
+          1.048,
+          0.034
+        ],
+        "color": 1,
+        "id": "p1",
+        "name": "Inset",
+        "finish": "chamfer"
+      },
+      {
+        "type": "box",
+        "repeat": 6,
+        "step": [
+          0,
+          0.17,
+          0
+        ],
+        "pitch": -0.18,
+        "at": [
+          0,
+          0.23,
+          0.069
+        ],
+        "size": [
+          0.89,
+          0.145,
+          0.049
+        ],
+        "color": "#ca7340",
+        "id": "p2",
+        "name": "Slats"
+      },
+      {
+        "type": "box",
+        "mirror": true,
+        "at": [
+          0.432,
+          0.655,
+          0.102
+        ],
+        "size": [
+          0.072,
+          1.14,
+          0.05
+        ],
+        "color": 1,
+        "id": "p3",
+        "name": "Hinge rail"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.432,
+          0.23,
+          0.135
+        ],
+        "size": [
+          0.044,
+          0.022,
+          0.044
+        ],
+        "color": 2,
+        "id": "p4",
+        "name": "Fastener"
+      },
+      {
+        "type": "cylinder",
+        "mirror": true,
+        "pitch": 1.5707963267948966,
+        "at": [
+          0.432,
+          1.08,
+          0.135
+        ],
+        "size": [
+          0.044,
+          0.022,
+          0.044
+        ],
+        "color": 2,
+        "id": "p5",
+        "name": "Fastener"
+      }
+    ],
+    "kind": "assembly",
+    "name": "Sirocco · cedar shutters",
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "count": 8,
+    "seed": 147,
+    "colors": [
+      "#994927",
+      "#562d2b",
+      "#eeb04c"
+    ]
+  }
+}
