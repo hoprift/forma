@@ -50,6 +50,7 @@ export type MapConfig = {
     status?: "legacy" | "migrated" | string
     world?: { id: string; revision: number }
     pack?: string
+    kern?: boolean
     modules?: string[]
 }
 export type GameConfig = {

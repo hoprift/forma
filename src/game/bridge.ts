@@ -189,7 +189,7 @@ export function worldDiff(a: World, b: World) {
 
 type Built = { files: { name: string; data: Uint8Array; hash: string }[]; notes: string[] }
 async function buildFor(p: Project, m: MapConfig, w: World, runtime: boolean): Promise<Built> {
-    const { pack, notes, missing } = await buildWorldPack(w, { reproducible: true, runtime, target: { project: p.entry.id, map: m.id } })
+    const { pack, notes, missing } = await buildWorldPack(w, { reproducible: true, kern: m.kern === true, runtime, target: { project: p.entry.id, map: m.id } })
     if (missing.length) throw new FormaError("INVALID", "World " + w.id + "@" + w.revision + " references missing assets: " + first(missing, 4).join("; "))
     return { files: pack.files.map((f) => ({ name: f.name, data: f.data, hash: sha(f.data) })), notes }
 }

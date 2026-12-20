@@ -538,11 +538,34 @@ export const ground = z.object({
     visible: z.boolean().default(true),
 })
 
+// Only authored overrides are stored. KERN resolves preset defaults and quality
+// limits at render time, independently of the machine that exported the map.
+const styleColor = z.string().regex(/^#[0-9a-fA-F]{6}$/)
+const multiplier = num.min(0).max(2)
+export const environmentStyle = z.strictObject({
+    preset: z.enum(["neutral", "tropical", "golden"]),
+    sunColor: styleColor,
+    shadowColor: styleColor,
+    shallowColor: styleColor,
+    deepColor: styleColor,
+    sunIntensity: multiplier,
+    fillIntensity: multiplier,
+    haze: multiplier,
+    waveStrength: multiplier,
+    wind: multiplier,
+    exposure: multiplier,
+    saturation: multiplier,
+    contrast: multiplier,
+    bloom: num.min(0).max(1),
+}).partial()
+export type EnvironmentStyle = z.infer<typeof environmentStyle>
+
 /**
  * World environment: the scene presets plus (1.1.0) an exact background colour, fog colour/mode and the switch that
  * replaces the preset lights by world.lights.
  */
 export const worldEnvironment = environment.extend({
+    style: z.preprocess((value) => value === null ? undefined : value, environmentStyle.optional()),
     background: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
     fogColor: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
     fogMode: z.enum(["exp2", "linear"]).optional(),

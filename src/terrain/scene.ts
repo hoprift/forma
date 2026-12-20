@@ -198,6 +198,13 @@ export class TerrainScene {
     getView() {
         return this.view
     }
+    /** The editor can substitute the ocean without hiding inland lakes or rivers. */
+    previewSea(replace: boolean) {
+        for (const mesh of this.water?.children ?? []) if (mesh.userData.water === "sea") mesh.visible = !replace
+    }
+    get surfaceMaterial() {
+        return this.material
+    }
     private applyColor() {
         if (!this.chunks) return
         const d = this.state.data

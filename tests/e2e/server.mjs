@@ -10,10 +10,11 @@ import path from "node:path"
 import { fileURLToPath } from "node:url"
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
-export async function startServer(port = 5191, prepare) {
+export async function startServer(port = 5191, prepare, { emptyLibrary = false } = {}) {
     if (process.env.FORMA_CHECK_URL) return { url: process.env.FORMA_CHECK_URL.replace(/\/$/, ""), dir: undefined, close: async () => {} }
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "forma-e2e-"))
-    fs.cpSync(path.join(root, "library"), path.join(dir, "library"), { recursive: true })
+    if (emptyLibrary) fs.mkdirSync(path.join(dir, "library"))
+    else fs.cpSync(path.join(root, "library"), path.join(dir, "library"), { recursive: true })
     if (prepare) prepare(path.join(dir, "library"))
     const env = { ...process.env, FORMA_LIBRARY: path.join(dir, "library"), FORMA_WORLDS: path.join(dir,"worlds"), FORMA_SCENES: path.join(dir, "scenes"), FORMA_OUTPUT: path.join(dir, "output") }
     const vite = path.join(root, "node_modules", "vite", "bin", "vite.js")

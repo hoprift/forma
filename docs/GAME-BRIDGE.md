@@ -22,6 +22,8 @@ Ohne `path` aktiviert `game_register` nur. Alle anderen `game_*`-Ops nehmen `pro
 
 ## Status, Abhängigkeiten, Diff
 
+Für Karten mit KERN setzt `maps[].kern: true` den vollständigen KERN-Export inklusive Oberflächen und Navigation bei Diff, Sync und Reexport voraus. Ohne diese Option bleibt das bisherige Exportprofil erhalten.
+
 | Op | Antwort (kompakt) |
 | --- | --- |
 | `game_status` | je Map: `head` (neueste Weltrevision), `pinned` (Spiel), `exported` (Paket), Assets / veraltet / fehlend, `pack` (`ok`, `missing`, `modified`, `stale`, `foreign`), letzter Sync, `state` (`ok`, `update-available`, `needs-sync`, `broken`) |

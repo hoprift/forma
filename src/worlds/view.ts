@@ -23,6 +23,8 @@ import {refString} from "../scenes/schema"
 import type { Collection, Vec3, World } from "./schema"
 import { TerrainScene, type TerrainView } from "../terrain/scene"
 import { editorStore, terrainHashes } from "../terrain/client"
+import { stylePreview, type PreviewQuality } from "./style-preview"
+import type { EnvironmentStyle } from "./schema"
 
 export type TerrainMode = "off" | "brush" | "points"
 export type Hover = { point: Vec3; height: number; slope: number; material?: string; onTerrain: boolean }
@@ -81,6 +83,30 @@ export class WorldView {
     readonly orbit: OrbitControls
     readonly gizmo: TransformControls
     private env: EnvironmentRig
+    private styled?: ReturnType<typeof stylePreview>
+    private quality: PreviewQuality = "medium"
+    private pendingStyle?: EnvironmentStyle
+    private dynamicSea = false
+    previewOcean(enabled: boolean) {
+        this.dynamicSea = enabled
+        this.previewEnvironment(this.pendingStyle, this.quality)
+    }
+    private focusBox = new T.Box3()
+    previewEnvironment(style: EnvironmentStyle | undefined, level: PreviewQuality) {
+        this.quality = level
+        this.pendingStyle = style
+        if (!this.world) return
+        if (style && this.cam === this.camera && this.terrain.getView().overlay === "none") {
+            this.styled ??= stylePreview(this.scene, this.renderer, this.env, this.terrain, this.props)
+            this.styled.apply(style, level, this.dynamicSea)
+        } else if (this.styled) {
+            this.styled.dispose()
+            this.styled = undefined
+            this.env.apply(this.world.environment, this.focusBox)
+            this.applyAuthored(this.world)
+        }
+        this.invalidate()
+    }
     private grid: T.GridHelper
     private geo?: T.Group
     private colliders?: T.Group
@@ -252,7 +278,7 @@ export class WorldView {
             this.rain.material.uniforms.t.value=now/1000
             this.dirty=true
         }
-        if (!this.dirty) return
+        if (!this.dirty && !this.styled) return
         this.dirty = false
         const cam = this.cam
         this.props.update(cam)
@@ -262,7 +288,8 @@ export class WorldView {
             const distance = this.walk ? 1 : cam.position.distanceTo(this.orbit.target)
             this.scene.fog.density = Math.min(this.world.environment.fog.density, 0.45 / Math.max(1, distance))
         }
-        this.renderer.render(this.scene, cam)
+        if (this.styled) this.styled.render(this.camera, this.walk ? this.camera.position : this.orbit.target, now / 1000)
+        else this.renderer.render(this.scene, cam)
         // Performance statistics (overlay).
         const f = this.frames
         f.n++
@@ -303,6 +330,8 @@ export class WorldView {
     }
     /** Rebuild all world geometry. */
     setWorld(w: World, library: { entries: Entry[]; approved: (id: string) => number | undefined }) {
+        this.styled?.dispose()
+        this.styled = undefined
         if (this.play) this.setWalk(false)
         const first = !this.world || this.world.id !== w.id
         this.world = w
@@ -328,8 +357,10 @@ export class WorldView {
             this.rain=weatherPoints(w.atmosphere.weather,w.atmosphere.wind)
             this.scene.add(this.rain)
         }
+        this.focusBox.copy(box)
         this.env.apply(w.environment, box)
         this.applyAuthored(w)
+        this.previewEnvironment(w.environment.style, this.quality)
         this.grid.visible = !w.terrain
         this.applyView()
         if (first || (this.terrainOn && !this.framedTerrain)) (this.frame(), (this.framedTerrain = this.terrainOn))
@@ -393,7 +424,9 @@ export class WorldView {
         this.props.root.visible = !this.view.collision
     }
     setTerrainView(v: Partial<TerrainView>) {
+        if (v.overlay && this.styled) this.previewEnvironment(undefined, this.quality)
         this.terrain.setView(v)
+        if (v.overlay) this.previewEnvironment(this.world?.environment.style, this.quality)
         this.invalidate()
     }
     /** Terrain interaction mode; the brush radius drives the cursor ring. */
@@ -445,6 +478,7 @@ export class WorldView {
             this.orbit.object = this.camera
             this.orbit.enableRotate = true
         }
+        this.previewEnvironment(this.pendingStyle, this.quality)
         this.orbit.update()
         this.invalidate()
     }
@@ -826,6 +860,7 @@ export class WorldView {
     }
     dispose() {
         this.disposed=true
+        this.styled?.dispose()
         cancelAnimationFrame(this.raf)
         if (this.walk) this.setWalk(false)
         this.terrain.dispose()

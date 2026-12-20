@@ -45,6 +45,10 @@ The [Quality workspace](http://127.0.0.1:5181/#lab) checks geometry, per-class b
 - **Generators** builds parameterized [node graphs](GENERATORS.md). Preview a seed, explore variants and send a result to Model. Agents use `graph_edit` and `graph_run`.
 - **World** uses meters and Y-up coordinates. Build rooms and floors, connect modular pieces at sockets and add colliders or gameplay markers. Check scale, reachability and budgets. Start with a [template](WORLDS.md), [terrain](TERRAIN.md) or an [imported map](IMPORT.md). Agents can inspect a world with `world_outline` and edit it with `world_building`, `world_room`, `world_connect` and `world_furnish`.
 
+In **World**, choose **Light** in the toolbar to open **Environment & Lighting**. Select Neutral, Tropical or Golden, then tune the sun, shadows, haze, water, wind and colour grading. Drag a slider for a live preview and release to record one undo step. Changing presets clears the previous adjustments. **Reset adjustments** restores the selected preset and **Remove style** returns to the original world lighting. Save the world revision to include the style in its export. Preview quality and the performance readout are local to the editor.
+
+For games with their own tides, such as Castaway, leave the static sea disabled and select **Preview dynamic ocean** under **Water & wind**. This draws the ocean at the terrain's sea level in the perspective viewport without adding an exported mesh. The editor previews noon in clear weather. The game controls time, weather and tide height.
+
 ## Automation
 
 Run `npm run --silent studio -- help` for available operations. Pass options as JSON or quote an `@file` argument. For example, save this as `bench.json` in the project root.

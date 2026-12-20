@@ -1,4 +1,54 @@
 /* World workspace. Builds on the scene workspace classes (sc-*); prefix wd-. */
+.wd-env-title, .wd-env-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.wd-env-title h3 { flex: 1; margin: 0 }
+.wd-env-looks {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+    margin: 12px 0 8px;
+}
+.wd-env-looks button {
+    display: block;
+    height: auto;
+    color: var(--text);
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    border-radius: 6px;
+    padding: 3px 3px 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+.wd-env-looks span { display: block; height: 34px; border-radius: 3px; margin-bottom: 5px }
+.wd-env-looks button:hover { border-color: var(--muted) }
+.wd-env-looks button[aria-pressed=true] {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 15%, transparent);
+}
+.wd-env-field {
+    display: grid;
+    grid-template-columns: 78px minmax(0, 1fr) 52px;
+    align-items: center;
+    gap: 6px;
+    min-height: 28px;
+    font-size: 11px;
+    color: var(--muted);
+}
+.wd-env-field output { font: 11px var(--mono); color: var(--text); text-align: right }
+.wd-env-field input {
+    cursor: pointer;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    accent-color: var(--accent);
+}
+.wd-env-field input[type=color] { position: static; opacity: 1; height: 25px; background: transparent; border: 0 }
 .ws-panel {
     position:absolute; z-index:6; top:10px; left:10px; width:min(298px,90%); max-height:calc(100% - 20px);
     display:flex; flex-direction:column; background:var(--panel,#202328); color:var(--text,#e3e7ed);

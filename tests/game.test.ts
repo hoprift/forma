@@ -218,3 +218,17 @@ test("live sync: watched map is exported to output/live, served over HTTP and an
         await call("game_watch", { map: "yard", on: false })
     }
 })
+
+test("Kern maps retain navigation and surface data through the bridge", async () => {
+    const cfg = JSON.parse(fs.readFileSync(configFile, "utf8"))
+    cfg.maps[0].kern = true
+    fs.writeFileSync(configFile, JSON.stringify(cfg))
+    const revision = pin()
+    const diff = await call<{ files: { changed: string[] } }>("game_diff", { map: "yard", to: revision })
+    assert.ok(diff.files.changed.includes("surfaces.json"))
+    await call("game_sync", { map: "yard", revision, expectedPinned: revision })
+    const manifest = JSON.parse(fs.readFileSync(path.join(packDir, "manifest.json"), "utf8"))
+    assert.equal(manifest.kern.version, 1)
+    assert.ok(manifest.files.includes("surfaces.json"))
+    assert.ok((await call("game_validate", { map: "yard", reexport: true })).ok)
+})

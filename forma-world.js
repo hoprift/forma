@@ -283,6 +283,8 @@ export async function loadWorld(scene, base, options = {}) {
             return groupIndex.get(id) ?? null
         },
         lights: authored,
+        // Keep authored metadata even when the game provides its own light rig.
+        environment: env,
         spawn(kind = "spawn") {
             const m = markers.find((x) => x.kind === kind)
             return m ? { position: m.position, yaw: m.yaw } : null

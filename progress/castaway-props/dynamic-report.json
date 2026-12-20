@@ -1,0 +1,10558 @@
+[
+  {
+    "id": "foundation",
+    "group": "camp",
+    "before": {
+      "triangles": 328,
+      "size": [
+        3,
+        0.3,
+        3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1008,
+        "size": [
+          3,
+          0.31,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 302,
+        "size": [
+          3,
+          0.3,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          3,
+          0.3,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "floor",
+    "group": "camp",
+    "before": {
+      "triangles": 144,
+      "size": [
+        2.99,
+        0.1,
+        3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 784,
+        "size": [
+          3,
+          0.11,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 216,
+        "size": [
+          3,
+          0.11,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          3,
+          0.11,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "wall",
+    "group": "camp",
+    "before": {
+      "triangles": 228,
+      "size": [
+        3,
+        2.4,
+        0.16
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1240,
+        "size": [
+          3,
+          2.4,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 340,
+        "size": [
+          3,
+          2.4,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 138,
+        "size": [
+          3,
+          2.4,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "doorframe",
+    "group": "camp",
+    "before": {
+      "triangles": 156,
+      "size": [
+        3,
+        2.4,
+        0.16
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 988,
+        "size": [
+          3,
+          2.4,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 308,
+        "size": [
+          3,
+          2.4,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          3,
+          2.4,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "door",
+    "group": "camp",
+    "before": {
+      "triangles": 184,
+      "size": [
+        1.4,
+        2.2,
+        0.13
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 628,
+        "size": [
+          1.4,
+          2.2,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 304,
+        "size": [
+          1.4,
+          2.2,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 124,
+        "size": [
+          1.4,
+          2.2,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "roof",
+    "group": "camp",
+    "before": {
+      "triangles": 712,
+      "size": [
+        3,
+        1.04,
+        3.09
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 800,
+        "size": [
+          3,
+          1.04,
+          3.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 548,
+        "size": [
+          3,
+          1.04,
+          3.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 548,
+        "size": [
+          3,
+          1.04,
+          3.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "stairs",
+    "group": "camp",
+    "before": {
+      "triangles": 144,
+      "size": [
+        1.4,
+        2.4,
+        3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 264,
+        "size": [
+          1.4,
+          2.4,
+          3.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 142,
+        "size": [
+          1.4,
+          2.4,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 58,
+        "size": [
+          1.4,
+          2.4,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "campfire",
+    "group": "camp",
+    "before": {
+      "triangles": 400,
+      "size": [
+        0.96,
+        0.39,
+        1.02
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1000,
+        "size": [
+          0.96,
+          0.39,
+          1.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          0.96,
+          0.38,
+          1.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          0.96,
+          0.38,
+          1.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "workbench",
+    "group": "camp",
+    "before": {
+      "triangles": 168,
+      "size": [
+        1.6,
+        1,
+        0.8
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 696,
+        "size": [
+          1.6,
+          1,
+          0.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 202,
+        "size": [
+          1.6,
+          1,
+          0.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 82,
+        "size": [
+          1.6,
+          1,
+          0.8
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bed",
+    "group": "camp",
+    "before": {
+      "triangles": 208,
+      "size": [
+        1,
+        0.44,
+        2
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 300,
+        "size": [
+          1,
+          0.44,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          1,
+          0.44,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 58,
+        "size": [
+          1,
+          0.44,
+          2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "chest",
+    "group": "camp",
+    "before": {
+      "triangles": 96,
+      "size": [
+        0.98,
+        0.7,
+        0.61
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 584,
+        "size": [
+          0.99,
+          0.7,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 228,
+        "size": [
+          0.99,
+          0.7,
+          0.62
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          0.99,
+          0.7,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "torchholder",
+    "group": "camp",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.37,
+        1.6,
+        0.39
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 300,
+        "size": [
+          0.37,
+          1.6,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 176,
+        "size": [
+          0.37,
+          1.6,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 176,
+        "size": [
+          0.37,
+          1.6,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "sail",
+    "group": "camp",
+    "before": {
+      "triangles": 148,
+      "size": [
+        2.77,
+        2.52,
+        0.42
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 364,
+        "size": [
+          2.77,
+          2.52,
+          0.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 196,
+        "size": [
+          2.77,
+          2.52,
+          0.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          2.77,
+          2.52,
+          0.43
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "mast",
+    "group": "camp",
+    "before": {
+      "triangles": 92,
+      "size": [
+        2.92,
+        3.89,
+        0.23
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 252,
+        "size": [
+          2.92,
+          3.89,
+          0.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          2.92,
+          3.89,
+          0.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 54,
+        "size": [
+          2.92,
+          3.89,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "hull",
+    "group": "camp",
+    "before": {
+      "triangles": 488,
+      "size": [
+        2.99,
+        0.46,
+        4.02
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1368,
+        "size": [
+          2.99,
+          0.46,
+          4.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 862,
+        "size": [
+          2.99,
+          0.46,
+          4.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 856,
+        "size": [
+          2.99,
+          0.46,
+          4.03
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "raft",
+    "group": "camp",
+    "before": {
+      "triangles": 728,
+      "size": [
+        2.99,
+        3.94,
+        4.02
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1048,
+        "size": [
+          2.99,
+          3.94,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 564,
+        "size": [
+          2.99,
+          3.94,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 390,
+        "size": [
+          2.99,
+          3.94,
+          4.02
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bridge",
+    "group": "camp",
+    "before": {
+      "triangles": 216,
+      "size": [
+        2,
+        0.8,
+        6
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1096,
+        "size": [
+          2,
+          0.8,
+          6.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 328,
+        "size": [
+          2,
+          0.8,
+          6.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 328,
+        "size": [
+          2,
+          0.8,
+          6.01
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "jetty",
+    "group": "camp",
+    "before": {
+      "triangles": 760,
+      "size": [
+        3,
+        1,
+        6
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1632,
+        "size": [
+          3,
+          1,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 708,
+        "size": [
+          3,
+          1,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 328,
+        "size": [
+          3,
+          1,
+          6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "treehouse",
+    "group": "camp",
+    "before": {
+      "triangles": 856,
+      "size": [
+        4,
+        6,
+        4.16
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1704,
+        "size": [
+          4,
+          6.01,
+          4.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 488,
+        "size": [
+          4,
+          6.01,
+          4.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 410,
+        "size": [
+          4,
+          6.01,
+          4.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "tower",
+    "group": "camp",
+    "before": {
+      "triangles": 764,
+      "size": [
+        3,
+        6,
+        3.16
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1628,
+        "size": [
+          3,
+          6.01,
+          3.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 464,
+        "size": [
+          3,
+          6.01,
+          3.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 352,
+        "size": [
+          3,
+          6.01,
+          3.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "windmill",
+    "group": "camp",
+    "before": {
+      "triangles": 256,
+      "size": [
+        3.67,
+        6.01,
+        3.97
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 540,
+        "size": [
+          3.67,
+          6.01,
+          3.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 319,
+        "size": [
+          3.67,
+          6.01,
+          3.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 319,
+        "size": [
+          3.67,
+          6.01,
+          3.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "windmillWheel",
+    "group": "camp",
+    "before": {
+      "triangles": 184,
+      "size": [
+        3.99,
+        3.99,
+        0.23
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 448,
+        "size": [
+          3.99,
+          3.99,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 172,
+        "size": [
+          3.99,
+          3.99,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 70,
+        "size": [
+          3.99,
+          3.99,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "watermill",
+    "group": "camp",
+    "before": {
+      "triangles": 256,
+      "size": [
+        3.67,
+        6.01,
+        3.97
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 540,
+        "size": [
+          3.67,
+          6.01,
+          3.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 319,
+        "size": [
+          3.67,
+          6.01,
+          3.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 319,
+        "size": [
+          3.67,
+          6.01,
+          3.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "watermillWheel",
+    "group": "camp",
+    "before": {
+      "triangles": 400,
+      "size": [
+        3.17,
+        3.29,
+        0.69
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 840,
+        "size": [
+          3.17,
+          3.29,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 592,
+        "size": [
+          3.17,
+          3.29,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 592,
+        "size": [
+          3.17,
+          3.29,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "crane",
+    "group": "camp",
+    "before": {
+      "triangles": 288,
+      "size": [
+        4.03,
+        5.85,
+        3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 912,
+        "size": [
+          4.03,
+          5.85,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 428,
+        "size": [
+          4.03,
+          5.85,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 414,
+        "size": [
+          4.03,
+          5.85,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "gate",
+    "group": "camp",
+    "before": {
+      "triangles": 156,
+      "size": [
+        3,
+        2.4,
+        0.25
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1036,
+        "size": [
+          3.01,
+          2.4,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 368,
+        "size": [
+          3.01,
+          2.4,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 150,
+        "size": [
+          3.01,
+          2.4,
+          0.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fence",
+    "group": "camp",
+    "before": {
+      "triangles": 132,
+      "size": [
+        3,
+        1.3,
+        0.24
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1012,
+        "size": [
+          3.01,
+          1.3,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 356,
+        "size": [
+          3.01,
+          1.3,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          3.01,
+          1.3,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "greenhouse",
+    "group": "camp",
+    "before": {
+      "triangles": 1060,
+      "size": [
+        4,
+        3.02,
+        4.16
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1492,
+        "size": [
+          4,
+          3.03,
+          4.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 628,
+        "size": [
+          4,
+          3.03,
+          4.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 616,
+        "size": [
+          4,
+          3.03,
+          4.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "boathouse",
+    "group": "camp",
+    "before": {
+      "triangles": 728,
+      "size": [
+        5,
+        3.99,
+        6.16
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1120,
+        "size": [
+          5,
+          4,
+          6.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 570,
+        "size": [
+          5,
+          4,
+          6.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 482,
+        "size": [
+          5,
+          4,
+          6.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "trophyroom",
+    "group": "camp",
+    "before": {
+      "triangles": 920,
+      "size": [
+        4,
+        3.02,
+        4.16
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1384,
+        "size": [
+          4,
+          3.03,
+          4.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 522,
+        "size": [
+          4,
+          3.03,
+          4.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 398,
+        "size": [
+          4,
+          3.03,
+          4.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "lighthouse",
+    "group": "camp",
+    "before": {
+      "triangles": 712,
+      "size": [
+        3.8,
+        9,
+        4
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1452,
+        "size": [
+          3.8,
+          9,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1116,
+        "size": [
+          3.8,
+          9,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 1102,
+        "size": [
+          3.8,
+          9,
+          4
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "oven",
+    "group": "camp",
+    "before": {
+      "triangles": 364,
+      "size": [
+        1.86,
+        2,
+        1.97
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 572,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 328,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 328,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "forge",
+    "group": "camp",
+    "before": {
+      "triangles": 308,
+      "size": [
+        1.86,
+        2,
+        1.97
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 516,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 278,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          1.86,
+          2,
+          1.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "smelter",
+    "group": "camp",
+    "before": {
+      "triangles": 364,
+      "size": [
+        1.86,
+        2,
+        1.97
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 652,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 408,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 408,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "smoker",
+    "group": "camp",
+    "before": {
+      "triangles": 364,
+      "size": [
+        1.86,
+        2,
+        1.97
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 632,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 362,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 358,
+        "size": [
+          1.86,
+          2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "collector",
+    "group": "camp",
+    "before": {
+      "triangles": 332,
+      "size": [
+        1.49,
+        1.97,
+        1.61
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 500,
+        "size": [
+          1.49,
+          1.97,
+          1.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          1.49,
+          1.97,
+          1.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          1.49,
+          1.97,
+          1.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "filter",
+    "group": "camp",
+    "before": {
+      "triangles": 332,
+      "size": [
+        1.49,
+        1.97,
+        1.61
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 500,
+        "size": [
+          1.49,
+          1.97,
+          1.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          1.49,
+          1.97,
+          1.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          1.49,
+          1.97,
+          1.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fishtrap",
+    "group": "camp",
+    "before": {
+      "triangles": 480,
+      "size": [
+        0.95,
+        0.75,
+        0.98
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 624,
+        "size": [
+          0.95,
+          0.75,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          0.95,
+          0.75,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          0.94,
+          0.75,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "compost",
+    "group": "camp",
+    "before": {
+      "triangles": 480,
+      "size": [
+        0.95,
+        0.99,
+        0.98
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 624,
+        "size": [
+          0.95,
+          0.99,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          0.95,
+          0.99,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 194,
+        "size": [
+          0.94,
+          0.99,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "hive",
+    "group": "camp",
+    "before": {
+      "triangles": 212,
+      "size": [
+        0.93,
+        0.99,
+        0.98
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 368,
+        "size": [
+          0.94,
+          0.99,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          0.94,
+          0.99,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          0.94,
+          0.99,
+          0.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "farm",
+    "group": "camp",
+    "before": {
+      "triangles": 368,
+      "size": [
+        3,
+        0.27,
+        3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1072,
+        "size": [
+          3,
+          0.27,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          3,
+          0.27,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          3,
+          0.27,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "cellar",
+    "group": "camp",
+    "before": {
+      "triangles": 60,
+      "size": [
+        3,
+        0.98,
+        3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 260,
+        "size": [
+          3,
+          0.99,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          3,
+          0.99,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          3,
+          0.99,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "table",
+    "group": "camp",
+    "before": {
+      "triangles": 416,
+      "size": [
+        2,
+        0.99,
+        1
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 856,
+        "size": [
+          2,
+          0.99,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 424,
+        "size": [
+          2,
+          0.99,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 422,
+        "size": [
+          2,
+          0.99,
+          1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "chair",
+    "group": "camp",
+    "before": {
+      "triangles": 392,
+      "size": [
+        0.6,
+        0.99,
+        0.61
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 792,
+        "size": [
+          0.6,
+          0.99,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 424,
+        "size": [
+          0.6,
+          0.99,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 420,
+        "size": [
+          0.6,
+          0.99,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "rug",
+    "group": "camp",
+    "before": {
+      "triangles": 72,
+      "size": [
+        2,
+        0.05,
+        3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 312,
+        "size": [
+          2,
+          0.05,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          2,
+          0.05,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 68,
+        "size": [
+          2,
+          0.05,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "decor",
+    "group": "camp",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.57,
+        1.05,
+        0.6
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 220,
+        "size": [
+          0.57,
+          1.05,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          0.57,
+          1.05,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 118,
+        "size": [
+          0.57,
+          1.05,
+          0.54
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "rack",
+    "group": "camp",
+    "before": {
+      "triangles": 312,
+      "size": [
+        2,
+        2,
+        0.6
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1064,
+        "size": [
+          2,
+          2,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 470,
+        "size": [
+          2,
+          2,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 190,
+        "size": [
+          2,
+          2,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "sign",
+    "group": "camp",
+    "before": {
+      "triangles": 60,
+      "size": [
+        1,
+        1.5,
+        0.19
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 308,
+        "size": [
+          1,
+          1.5,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 130,
+        "size": [
+          1,
+          1.5,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 52,
+        "size": [
+          1,
+          1.5,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "mapwall",
+    "group": "camp",
+    "before": {
+      "triangles": 120,
+      "size": [
+        3,
+        2,
+        0.24
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 368,
+        "size": [
+          3,
+          2,
+          0.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 202,
+        "size": [
+          3,
+          2,
+          0.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          3,
+          2,
+          0.24
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "tent",
+    "group": "camp",
+    "before": {
+      "triangles": 76,
+      "size": [
+        2.97,
+        2.02,
+        3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 124,
+        "size": [
+          2.97,
+          2.02,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 65,
+        "size": [
+          2.97,
+          2.01,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 32,
+        "size": [
+          2.97,
+          2.01,
+          3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "canoe",
+    "group": "camp",
+    "before": {
+      "triangles": 108,
+      "size": [
+        1.14,
+        0.68,
+        4.31
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 252,
+        "size": [
+          1.15,
+          0.68,
+          4.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 136,
+        "size": [
+          1.15,
+          0.68,
+          4.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 84,
+        "size": [
+          1.14,
+          0.68,
+          4.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "ship",
+    "group": "camp",
+    "before": {
+      "triangles": 468,
+      "size": [
+        4.92,
+        8.61,
+        10.1
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1044,
+        "size": [
+          4.92,
+          8.61,
+          10.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 702,
+        "size": [
+          4.92,
+          8.61,
+          10.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 666,
+        "size": [
+          4.92,
+          8.61,
+          10.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "board",
+    "group": "camp",
+    "before": {
+      "triangles": 60,
+      "size": [
+        0.47,
+        0.2,
+        1.97
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 116,
+        "size": [
+          0.47,
+          0.2,
+          1.96
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 44,
+        "size": [
+          0.47,
+          0.2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 20,
+        "size": [
+          0.47,
+          0.2,
+          1.97
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "sled",
+    "group": "camp",
+    "before": {
+      "triangles": 120,
+      "size": [
+        1.38,
+        0.46,
+        3.26
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 376,
+        "size": [
+          1.38,
+          0.46,
+          3.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 202,
+        "size": [
+          1.38,
+          0.46,
+          3.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 82,
+        "size": [
+          1.38,
+          0.46,
+          3.26
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "trap",
+    "group": "camp",
+    "before": {
+      "triangles": 548,
+      "size": [
+        0.69,
+        0.73,
+        0.71
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 668,
+        "size": [
+          0.69,
+          0.73,
+          0.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          0.69,
+          0.73,
+          0.71
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 204,
+        "size": [
+          0.69,
+          0.73,
+          0.7
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "target",
+    "group": "camp",
+    "before": {
+      "triangles": 224,
+      "size": [
+        1.06,
+        1.73,
+        0.22
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 312,
+        "size": [
+          1.06,
+          1.73,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 133,
+        "size": [
+          1.06,
+          1.73,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 53,
+        "size": [
+          1.06,
+          1.12,
+          0.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "irrigation",
+    "group": "camp",
+    "before": {
+      "triangles": 172,
+      "size": [
+        1.44,
+        1.29,
+        0.49
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 364,
+        "size": [
+          1.44,
+          1.29,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 178,
+        "size": [
+          1.44,
+          1.29,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 98,
+        "size": [
+          1.44,
+          1.29,
+          0.45
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "minecart",
+    "group": "camp",
+    "before": {
+      "triangles": 244,
+      "size": [
+        1.33,
+        1.1,
+        1.97
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 636,
+        "size": [
+          1.34,
+          1.1,
+          1.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 398,
+        "size": [
+          1.34,
+          1.1,
+          1.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 396,
+        "size": [
+          1.34,
+          1.1,
+          1.98
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "axe",
+    "group": "gear",
+    "before": {
+      "triangles": 236,
+      "size": [
+        0.09,
+        0.74,
+        0.3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 820,
+        "size": [
+          0.11,
+          0.74,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 356,
+        "size": [
+          0.11,
+          0.74,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 336,
+        "size": [
+          0.11,
+          0.74,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "pickaxe",
+    "group": "gear",
+    "before": {
+      "triangles": 252,
+      "size": [
+        0.1,
+        0.83,
+        0.57
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 684,
+        "size": [
+          0.11,
+          0.83,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 352,
+        "size": [
+          0.11,
+          0.83,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          0.11,
+          0.83,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "spear",
+    "group": "gear",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.06,
+        1.77,
+        0.1
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 628,
+        "size": [
+          0.08,
+          1.77,
+          0.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 304,
+        "size": [
+          0.08,
+          1.77,
+          0.1
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 270,
+        "size": [
+          0.08,
+          1.77,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "rod",
+    "group": "gear",
+    "before": {
+      "triangles": 280,
+      "size": [
+        0.08,
+        1.7,
+        0.14
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 772,
+        "size": [
+          0.1,
+          1.7,
+          0.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 342,
+        "size": [
+          0.1,
+          1.7,
+          0.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 276,
+        "size": [
+          0.1,
+          1.7,
+          0.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "torch",
+    "group": "gear",
+    "before": {
+      "triangles": 280,
+      "size": [
+        0.16,
+        1.05,
+        0.16
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 780,
+        "size": [
+          0.16,
+          1.05,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 366,
+        "size": [
+          0.16,
+          1.05,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 338,
+        "size": [
+          0.16,
+          1.05,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "knife",
+    "group": "gear",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.06,
+        0.42,
+        0.1
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 424,
+        "size": [
+          0.08,
+          0.41,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          0.08,
+          0.41,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          0.08,
+          0.41,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "glider",
+    "group": "gear",
+    "before": {
+      "triangles": 264,
+      "size": [
+        4.93,
+        0.84,
+        1.87
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1168,
+        "size": [
+          4.93,
+          0.83,
+          1.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 250,
+        "size": [
+          4.93,
+          0.84,
+          1.87
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 158,
+        "size": [
+          4.93,
+          0.84,
+          1.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bow",
+    "group": "gear",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.09,
+        1.4,
+        0.29
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 580,
+        "size": [
+          0.11,
+          1.4,
+          0.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 313,
+        "size": [
+          0.11,
+          1.4,
+          0.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          0.11,
+          1.4,
+          0.31
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "arrow",
+    "group": "gear",
+    "before": {
+      "triangles": 72,
+      "size": [
+        0.09,
+        0.11,
+        1.12
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 188,
+        "size": [
+          0.11,
+          0.11,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 66,
+        "size": [
+          0.11,
+          0.11,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 34,
+        "size": [
+          0.11,
+          0.11,
+          1.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "shovel",
+    "group": "gear",
+    "before": {
+      "triangles": 112,
+      "size": [
+        0.29,
+        1.34,
+        0.09
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 568,
+        "size": [
+          0.29,
+          1.34,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 238,
+        "size": [
+          0.29,
+          1.34,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 230,
+        "size": [
+          0.29,
+          1.34,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "hammer",
+    "group": "gear",
+    "before": {
+      "triangles": 116,
+      "size": [
+        0.2,
+        0.71,
+        0.46
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 612,
+        "size": [
+          0.21,
+          0.71,
+          0.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 278,
+        "size": [
+          0.21,
+          0.71,
+          0.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          0.21,
+          0.71,
+          0.46
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "harpoon",
+    "group": "gear",
+    "before": {
+      "triangles": 176,
+      "size": [
+        0.22,
+        1.92,
+        0.09
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 504,
+        "size": [
+          0.22,
+          1.92,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 254,
+        "size": [
+          0.22,
+          1.92,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.22,
+          1.92,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "flint",
+    "group": "gear",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.32,
+        0.19,
+        0.32
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 364,
+        "size": [
+          0.3,
+          0.19,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 92,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "sunhat",
+    "group": "gear",
+    "before": {
+      "triangles": 120,
+      "size": [
+        0.82,
+        0.2,
+        0.84
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 324,
+        "size": [
+          0.83,
+          0.2,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 172,
+        "size": [
+          0.83,
+          0.2,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 172,
+        "size": [
+          0.83,
+          0.2,
+          0.85
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "vest",
+    "group": "gear",
+    "before": {
+      "triangles": 64,
+      "size": [
+        0.49,
+        0.42,
+        0.4
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 380,
+        "size": [
+          0.51,
+          0.42,
+          0.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.51,
+          0.42,
+          0.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.51,
+          0.42,
+          0.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "trousers",
+    "group": "gear",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.46,
+        0.32,
+        0.28
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 324,
+        "size": [
+          0.46,
+          0.33,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 196,
+        "size": [
+          0.46,
+          0.33,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 196,
+        "size": [
+          0.46,
+          0.33,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "sandals",
+    "group": "gear",
+    "before": {
+      "triangles": 24,
+      "size": [
+        0.2,
+        0.11,
+        0.32
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 220,
+        "size": [
+          0.21,
+          0.11,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 60,
+        "size": [
+          0.21,
+          0.11,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 60,
+        "size": [
+          0.21,
+          0.11,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "pack",
+    "group": "gear",
+    "before": {
+      "triangles": 36,
+      "size": [
+        0.39,
+        0.45,
+        0.2
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 396,
+        "size": [
+          0.39,
+          0.45,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 108,
+        "size": [
+          0.39,
+          0.45,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 108,
+        "size": [
+          0.39,
+          0.45,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "toolbelt",
+    "group": "gear",
+    "before": {
+      "triangles": 52,
+      "size": [
+        0.52,
+        0.12,
+        0.41
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 344,
+        "size": [
+          0.52,
+          0.12,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.52,
+          0.12,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.52,
+          0.12,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "buckler",
+    "group": "gear",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.44,
+        0.47,
+        0.12
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 540,
+        "size": [
+          0.46,
+          0.48,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.46,
+          0.48,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          0.46,
+          0.48,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "gloves",
+    "group": "gear",
+    "before": {
+      "triangles": 60,
+      "size": [
+        0.18,
+        0.22,
+        0.17
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 312,
+        "size": [
+          0.21,
+          0.22,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.21,
+          0.22,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.21,
+          0.22,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "climbingRope",
+    "group": "gear",
+    "before": {
+      "triangles": 1188,
+      "size": [
+        0.28,
+        0.13,
+        0.28
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1320,
+        "size": [
+          0.31,
+          0.13,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 660,
+        "size": [
+          0.31,
+          0.13,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 432,
+        "size": [
+          0.31,
+          0.13,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "hook",
+    "group": "gear",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.07,
+        0.32,
+        0.23
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 480,
+        "size": [
+          0.08,
+          0.32,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 366,
+        "size": [
+          0.08,
+          0.32,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 364,
+        "size": [
+          0.08,
+          0.32,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "mask",
+    "group": "gear",
+    "before": {
+      "triangles": 36,
+      "size": [
+        0.44,
+        0.16,
+        0.11
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 352,
+        "size": [
+          0.45,
+          0.16,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          0.45,
+          0.16,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 80,
+        "size": [
+          0.45,
+          0.16,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "crampons",
+    "group": "gear",
+    "before": {
+      "triangles": 92,
+      "size": [
+        0.2,
+        0.1,
+        0.33
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 256,
+        "size": [
+          0.21,
+          0.11,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.21,
+          0.11,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.21,
+          0.11,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "pan",
+    "group": "gear",
+    "before": {
+      "triangles": 92,
+      "size": [
+        0.5,
+        0.13,
+        0.83
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 332,
+        "size": [
+          0.5,
+          0.13,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          0.5,
+          0.13,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 156,
+        "size": [
+          0.5,
+          0.13,
+          0.83
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "saber",
+    "group": "gear",
+    "before": {
+      "triangles": 112,
+      "size": [
+        0.21,
+        1.01,
+        0.22
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 532,
+        "size": [
+          0.21,
+          1.02,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          0.21,
+          1.02,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          0.21,
+          1.02,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "goldenCompass",
+    "group": "gear",
+    "before": {
+      "triangles": 100,
+      "size": [
+        0.22,
+        0.23,
+        0.11
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 572,
+        "size": [
+          0.22,
+          0.23,
+          0.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          0.22,
+          0.23,
+          0.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          0.22,
+          0.23,
+          0.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "spiritMask",
+    "group": "gear",
+    "before": {
+      "triangles": 84,
+      "size": [
+        0.56,
+        0.44,
+        0.18
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 492,
+        "size": [
+          0.56,
+          0.44,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 150,
+        "size": [
+          0.56,
+          0.44,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 150,
+        "size": [
+          0.56,
+          0.44,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "sunMask",
+    "group": "gear",
+    "before": {
+      "triangles": 84,
+      "size": [
+        0.56,
+        0.44,
+        0.18
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 492,
+        "size": [
+          0.56,
+          0.44,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 150,
+        "size": [
+          0.56,
+          0.44,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 150,
+        "size": [
+          0.56,
+          0.44,
+          0.18
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fisherRing",
+    "group": "gear",
+    "before": {
+      "triangles": 488,
+      "size": [
+        0.18,
+        0.21,
+        0.08
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 628,
+        "size": [
+          0.18,
+          0.21,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 306,
+        "size": [
+          0.18,
+          0.21,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.18,
+          0.21,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "skyMantle",
+    "group": "gear",
+    "before": {
+      "triangles": 64,
+      "size": [
+        0.49,
+        0.42,
+        0.4
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 468,
+        "size": [
+          0.53,
+          0.42,
+          0.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 196,
+        "size": [
+          0.53,
+          0.42,
+          0.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 196,
+        "size": [
+          0.53,
+          0.42,
+          0.44
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "vineBoots",
+    "group": "gear",
+    "before": {
+      "triangles": 24,
+      "size": [
+        0.2,
+        0.11,
+        0.32
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 260,
+        "size": [
+          0.21,
+          0.13,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          0.21,
+          0.13,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          0.21,
+          0.13,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "makerBelt",
+    "group": "gear",
+    "before": {
+      "triangles": 52,
+      "size": [
+        0.52,
+        0.12,
+        0.41
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 344,
+        "size": [
+          0.52,
+          0.12,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.52,
+          0.12,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.52,
+          0.12,
+          0.42
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "ancientGloves",
+    "group": "gear",
+    "before": {
+      "triangles": 60,
+      "size": [
+        0.18,
+        0.22,
+        0.17
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 312,
+        "size": [
+          0.21,
+          0.22,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.21,
+          0.22,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.21,
+          0.22,
+          0.17
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "obsidianAxe",
+    "group": "gear",
+    "before": {
+      "triangles": 236,
+      "size": [
+        0.09,
+        0.74,
+        0.3
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 908,
+        "size": [
+          0.11,
+          0.74,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 368,
+        "size": [
+          0.11,
+          0.74,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          0.11,
+          0.74,
+          0.3
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "obsidianPick",
+    "group": "gear",
+    "before": {
+      "triangles": 252,
+      "size": [
+        0.1,
+        0.83,
+        0.57
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 772,
+        "size": [
+          0.11,
+          0.83,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 364,
+        "size": [
+          0.11,
+          0.83,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 328,
+        "size": [
+          0.11,
+          0.83,
+          0.57
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "paddle",
+    "group": "gear",
+    "before": {
+      "triangles": 64,
+      "size": [
+        0.28,
+        1.68,
+        0.08
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 412,
+        "size": [
+          0.28,
+          1.68,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 170,
+        "size": [
+          0.28,
+          1.68,
+          0.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 138,
+        "size": [
+          0.28,
+          1.68,
+          0.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "wood",
+    "group": "items",
+    "before": {
+      "triangles": 120,
+      "size": [
+        0.89,
+        0.25,
+        0.48
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 408,
+        "size": [
+          0.9,
+          0.25,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          0.9,
+          0.25,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          0.9,
+          0.25,
+          0.49
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "stone",
+    "group": "items",
+    "before": {
+      "triangles": 40,
+      "size": [
+        0.67,
+        0.44,
+        0.6
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 120,
+        "size": [
+          0.67,
+          0.44,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          0.67,
+          0.44,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          0.67,
+          0.44,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "ore",
+    "group": "items",
+    "before": {
+      "triangles": 120,
+      "size": [
+        0.67,
+        0.64,
+        0.6
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 240,
+        "size": [
+          0.67,
+          0.64,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 208,
+        "size": [
+          0.67,
+          0.64,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 208,
+        "size": [
+          0.67,
+          0.64,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fiber",
+    "group": "items",
+    "before": {
+      "triangles": 180,
+      "size": [
+        0.59,
+        0.47,
+        0.58
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 440,
+        "size": [
+          0.61,
+          0.5,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 236,
+        "size": [
+          0.61,
+          0.5,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          0.6,
+          0.5,
+          0.6
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "leaves",
+    "group": "items",
+    "before": {
+      "triangles": 180,
+      "size": [
+        0.6,
+        0.47,
+        0.59
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 340,
+        "size": [
+          0.61,
+          0.5,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 230,
+        "size": [
+          0.61,
+          0.5,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 230,
+        "size": [
+          0.61,
+          0.5,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "berries",
+    "group": "items",
+    "before": {
+      "triangles": 360,
+      "size": [
+        0.6,
+        0.51,
+        0.59
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 540,
+        "size": [
+          0.61,
+          0.52,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 478,
+        "size": [
+          0.61,
+          0.52,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 478,
+        "size": [
+          0.61,
+          0.52,
+          0.61
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "coconut",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.33,
+        0.34,
+        0.36
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 280,
+        "size": [
+          0.34,
+          0.36,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          0.34,
+          0.36,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          0.34,
+          0.36,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "metal",
+    "group": "items",
+    "before": {
+      "triangles": 36,
+      "size": [
+        0.61,
+        0.22,
+        0.53
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 72,
+        "size": [
+          0.61,
+          0.23,
+          0.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 40,
+        "size": [
+          0.61,
+          0.23,
+          0.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 14,
+        "size": [
+          0.61,
+          0.22,
+          0.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "cloth",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.42,
+        0.18,
+        0.19
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 264,
+        "size": [
+          0.44,
+          0.18,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 142,
+        "size": [
+          0.44,
+          0.18,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          0.44,
+          0.18,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bandage",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.42,
+        0.18,
+        0.19
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 264,
+        "size": [
+          0.44,
+          0.18,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 142,
+        "size": [
+          0.44,
+          0.18,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          0.44,
+          0.18,
+          0.19
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "meat",
+    "group": "items",
+    "before": {
+      "triangles": 60,
+      "size": [
+        0.44,
+        0.22,
+        0.21
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 176,
+        "size": [
+          0.46,
+          0.24,
+          0.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 126,
+        "size": [
+          0.46,
+          0.24,
+          0.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 126,
+        "size": [
+          0.46,
+          0.24,
+          0.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "cookedMeat",
+    "group": "items",
+    "before": {
+      "triangles": 60,
+      "size": [
+        0.44,
+        0.22,
+        0.21
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 176,
+        "size": [
+          0.46,
+          0.24,
+          0.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 126,
+        "size": [
+          0.46,
+          0.24,
+          0.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 126,
+        "size": [
+          0.46,
+          0.24,
+          0.21
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "water",
+    "group": "items",
+    "before": {
+      "triangles": 100,
+      "size": [
+        0.28,
+        0.36,
+        0.27
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 284,
+        "size": [
+          0.28,
+          0.36,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.28,
+          0.36,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.28,
+          0.36,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "flask",
+    "group": "items",
+    "before": {
+      "triangles": 100,
+      "size": [
+        0.28,
+        0.36,
+        0.27
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 284,
+        "size": [
+          0.28,
+          0.36,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.28,
+          0.36,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.28,
+          0.36,
+          0.28
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "cookedFish",
+    "group": "items",
+    "before": {
+      "triangles": 192,
+      "size": [
+        0.13,
+        0.25,
+        0.52
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 244,
+        "size": [
+          0.13,
+          0.25,
+          0.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 188,
+        "size": [
+          0.13,
+          0.25,
+          0.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 188,
+        "size": [
+          0.13,
+          0.25,
+          0.52
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "rope",
+    "group": "items",
+    "before": {
+      "triangles": 1304,
+      "size": [
+        0.49,
+        0.2,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1352,
+        "size": [
+          0.49,
+          0.2,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 730,
+        "size": [
+          0.49,
+          0.2,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 296,
+        "size": [
+          0.49,
+          0.2,
+          0.39
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "ingot",
+    "group": "items",
+    "before": {
+      "triangles": 12,
+      "size": [
+        0.35,
+        0.09,
+        0.16
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 48,
+        "size": [
+          0.35,
+          0.09,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 24,
+        "size": [
+          0.35,
+          0.09,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 12,
+        "size": [
+          0.35,
+          0.09,
+          0.16
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "plank",
+    "group": "items",
+    "before": {
+      "triangles": 12,
+      "size": [
+        1.1,
+        0.09,
+        0.22
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 140,
+        "size": [
+          1.1,
+          0.09,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 74,
+        "size": [
+          1.1,
+          0.09,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 30,
+        "size": [
+          1.1,
+          0.09,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "mushroom",
+    "group": "items",
+    "before": {
+      "triangles": 100,
+      "size": [
+        0.36,
+        0.39,
+        0.36
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.39,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          0.36,
+          0.39,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          0.36,
+          0.39,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "herb",
+    "group": "items",
+    "before": {
+      "triangles": 160,
+      "size": [
+        0.62,
+        0.59,
+        0.66
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 240,
+        "size": [
+          0.6,
+          0.59,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 174,
+        "size": [
+          0.6,
+          0.59,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 174,
+        "size": [
+          0.6,
+          0.59,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "flower",
+    "group": "items",
+    "before": {
+      "triangles": 300,
+      "size": [
+        0.62,
+        0.67,
+        0.66
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 440,
+        "size": [
+          0.6,
+          0.68,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 312,
+        "size": [
+          0.6,
+          0.68,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 312,
+        "size": [
+          0.6,
+          0.68,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "crop",
+    "group": "items",
+    "before": {
+      "triangles": 280,
+      "size": [
+        0.62,
+        0.71,
+        0.66
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 400,
+        "size": [
+          0.6,
+          0.71,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 366,
+        "size": [
+          0.6,
+          0.71,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 366,
+        "size": [
+          0.6,
+          0.71,
+          0.69
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fruitBush",
+    "group": "items",
+    "before": {
+      "triangles": 280,
+      "size": [
+        0.79,
+        0.6,
+        0.91
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 380,
+        "size": [
+          0.79,
+          0.61,
+          0.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 344,
+        "size": [
+          0.79,
+          0.61,
+          0.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 344,
+        "size": [
+          0.79,
+          0.61,
+          0.9
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "egg",
+    "group": "items",
+    "before": {
+      "triangles": 20,
+      "size": [
+        0.19,
+        0.25,
+        0.18
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 140,
+        "size": [
+          0.19,
+          0.25,
+          0.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          0.19,
+          0.25,
+          0.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          0.19,
+          0.25,
+          0.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "rubble",
+    "group": "items",
+    "before": {
+      "triangles": 160,
+      "size": [
+        3.11,
+        2.03,
+        2.09
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 240,
+        "size": [
+          3.11,
+          2.03,
+          2.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          3.11,
+          2.03,
+          2.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          3.11,
+          2.03,
+          2.14
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "log",
+    "group": "items",
+    "before": {
+      "triangles": 120,
+      "size": [
+        0.48,
+        0.51,
+        3.02
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 456,
+        "size": [
+          0.51,
+          0.51,
+          3.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 246,
+        "size": [
+          0.51,
+          0.51,
+          3.05
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 132,
+        "size": [
+          0.51,
+          0.51,
+          3.04
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "gold",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.32,
+        0.19,
+        0.32
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 128,
+        "size": [
+          0.32,
+          0.19,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          0.32,
+          0.19,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bait",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.32,
+        0.19,
+        0.32
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 160,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "frostSalt",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.32,
+        0.19,
+        0.32
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 128,
+        "size": [
+          0.32,
+          0.19,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          0.32,
+          0.19,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "seaSalt",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.32,
+        0.19,
+        0.32
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 128,
+        "size": [
+          0.32,
+          0.19,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 128,
+        "size": [
+          0.32,
+          0.19,
+          0.33
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "compostSoil",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.32,
+        0.19,
+        0.32
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 160,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 116,
+        "size": [
+          0.32,
+          0.19,
+          0.32
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "treasure",
+    "group": "items",
+    "before": {
+      "triangles": 60,
+      "size": [
+        1,
+        0.69,
+        0.67
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 596,
+        "size": [
+          1,
+          0.7,
+          0.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          1,
+          0.7,
+          0.73
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 130,
+        "size": [
+          1,
+          0.7,
+          0.72
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bottle",
+    "group": "items",
+    "before": {
+      "triangles": 160,
+      "size": [
+        0.24,
+        0.46,
+        0.25
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 344,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "antidote",
+    "group": "items",
+    "before": {
+      "triangles": 160,
+      "size": [
+        0.24,
+        0.46,
+        0.25
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 344,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "honey",
+    "group": "items",
+    "before": {
+      "triangles": 160,
+      "size": [
+        0.24,
+        0.46,
+        0.25
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 344,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "herbalSalve",
+    "group": "items",
+    "before": {
+      "triangles": 160,
+      "size": [
+        0.24,
+        0.46,
+        0.25
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 344,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 248,
+        "size": [
+          0.24,
+          0.46,
+          0.27
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "pearl",
+    "group": "items",
+    "before": {
+      "triangles": 60,
+      "size": [
+        0.13,
+        0.18,
+        0.08
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 120,
+        "size": [
+          0.14,
+          0.18,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 90,
+        "size": [
+          0.14,
+          0.18,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 90,
+        "size": [
+          0.14,
+          0.18,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "kelpHeart",
+    "group": "items",
+    "before": {
+      "triangles": 60,
+      "size": [
+        0.13,
+        0.18,
+        0.08
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 120,
+        "size": [
+          0.14,
+          0.18,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 90,
+        "size": [
+          0.14,
+          0.18,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 90,
+        "size": [
+          0.14,
+          0.18,
+          0.09
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "vine",
+    "group": "items",
+    "before": {
+      "triangles": 1188,
+      "size": [
+        0.28,
+        0.13,
+        0.28
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1256,
+        "size": [
+          0.28,
+          0.13,
+          0.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 678,
+        "size": [
+          0.28,
+          0.13,
+          0.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 276,
+        "size": [
+          0.28,
+          0.13,
+          0.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "coil",
+    "group": "items",
+    "before": {
+      "triangles": 1188,
+      "size": [
+        0.28,
+        0.13,
+        0.28
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 1236,
+        "size": [
+          0.28,
+          0.13,
+          0.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 666,
+        "size": [
+          0.28,
+          0.13,
+          0.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 271,
+        "size": [
+          0.28,
+          0.13,
+          0.29
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "cog",
+    "group": "items",
+    "before": {
+      "triangles": 216,
+      "size": [
+        1.53,
+        0.25,
+        1.53
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 536,
+        "size": [
+          1.53,
+          0.27,
+          1.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 288,
+        "size": [
+          1.53,
+          0.27,
+          1.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 274,
+        "size": [
+          1.53,
+          0.27,
+          1.53
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "emerald",
+    "group": "items",
+    "before": {
+      "triangles": 60,
+      "size": [
+        0.14,
+        0.15,
+        0.15
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 140,
+        "size": [
+          0.15,
+          0.16,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          0.15,
+          0.16,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 50,
+        "size": [
+          0.15,
+          0.16,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "ruby",
+    "group": "items",
+    "before": {
+      "triangles": 60,
+      "size": [
+        0.14,
+        0.15,
+        0.15
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 140,
+        "size": [
+          0.15,
+          0.16,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          0.15,
+          0.16,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 50,
+        "size": [
+          0.15,
+          0.16,
+          0.15
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "yam",
+    "group": "items",
+    "before": {
+      "triangles": 40,
+      "size": [
+        0.2,
+        0.34,
+        0.2
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 180,
+        "size": [
+          0.22,
+          0.34,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.22,
+          0.34,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.22,
+          0.34,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "tomato",
+    "group": "items",
+    "before": {
+      "triangles": 40,
+      "size": [
+        0.24,
+        0.26,
+        0.24
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 180,
+        "size": [
+          0.25,
+          0.26,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.25,
+          0.26,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          0.25,
+          0.26,
+          0.25
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "rice",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.3,
+        0.29,
+        0.12
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 156,
+        "size": [
+          0.3,
+          0.29,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 148,
+        "size": [
+          0.3,
+          0.29,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 112,
+        "size": [
+          0.3,
+          0.29,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "corn",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.21,
+        0.33,
+        0.12
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 380,
+        "size": [
+          0.21,
+          0.33,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          0.21,
+          0.33,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          0.21,
+          0.33,
+          0.13
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "banana",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.22,
+        0.36,
+        0.08
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 200,
+        "size": [
+          0.22,
+          0.36,
+          0.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          0.22,
+          0.36,
+          0.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          0.22,
+          0.36,
+          0.08
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bean",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.25,
+        0.23,
+        0.1
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 200,
+        "size": [
+          0.25,
+          0.23,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          0.25,
+          0.23,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          0.25,
+          0.23,
+          0.11
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "chili",
+    "group": "items",
+    "before": {
+      "triangles": 40,
+      "size": [
+        0.09,
+        0.27,
+        0.07
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 180,
+        "size": [
+          0.09,
+          0.27,
+          0.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 144,
+        "size": [
+          0.09,
+          0.27,
+          0.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 38,
+        "size": [
+          0.09,
+          0.27,
+          0.07
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "mango",
+    "group": "items",
+    "before": {
+      "triangles": 40,
+      "size": [
+        0.2,
+        0.31,
+        0.2
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 180,
+        "size": [
+          0.22,
+          0.31,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.22,
+          0.31,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.22,
+          0.31,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "ginger",
+    "group": "items",
+    "before": {
+      "triangles": 80,
+      "size": [
+        0.28,
+        0.28,
+        0.11
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 200,
+        "size": [
+          0.28,
+          0.28,
+          0.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 164,
+        "size": [
+          0.28,
+          0.28,
+          0.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 140,
+        "size": [
+          0.28,
+          0.28,
+          0.12
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "wax",
+    "group": "items",
+    "before": {
+      "triangles": 20,
+      "size": [
+        0.19,
+        0.16,
+        0.19
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 100,
+        "size": [
+          0.19,
+          0.17,
+          0.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 100,
+        "size": [
+          0.19,
+          0.17,
+          0.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 48,
+        "size": [
+          0.19,
+          0.17,
+          0.2
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "poisonMushroom",
+    "group": "items",
+    "before": {
+      "triangles": 100,
+      "size": [
+        0.36,
+        0.39,
+        0.36
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.39,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          0.36,
+          0.39,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          0.36,
+          0.39,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "edibleMushroom",
+    "group": "items",
+    "before": {
+      "triangles": 100,
+      "size": [
+        0.36,
+        0.39,
+        0.36
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.39,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          0.36,
+          0.39,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          0.36,
+          0.39,
+          0.36
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "yamMash",
+    "group": "items",
+    "before": {
+      "triangles": 180,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "congee",
+    "group": "items",
+    "before": {
+      "triangles": 200,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 300,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "tomatoSoup",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 320,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "cornSkewer",
+    "group": "items",
+    "before": {
+      "triangles": 240,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 424,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 238,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 93,
+        "size": [
+          0.36,
+          0.22,
+          0.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bananaLeaf",
+    "group": "items",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 208,
+        "size": [
+          0.36,
+          0.23,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 172,
+        "size": [
+          0.36,
+          0.23,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 120,
+        "size": [
+          0.36,
+          0.23,
+          0.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "gingerTea",
+    "group": "items",
+    "before": {
+      "triangles": 180,
+      "size": [
+        0.21,
+        0.3,
+        0.23
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 304,
+        "size": [
+          0.21,
+          0.28,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          0.21,
+          0.27,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 162,
+        "size": [
+          0.21,
+          0.27,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "honeyTea",
+    "group": "items",
+    "before": {
+      "triangles": 200,
+      "size": [
+        0.21,
+        0.3,
+        0.23
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 316,
+        "size": [
+          0.21,
+          0.28,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 232,
+        "size": [
+          0.21,
+          0.28,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 180,
+        "size": [
+          0.21,
+          0.28,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fruitPunch",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.21,
+        0.3,
+        0.23
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 316,
+        "size": [
+          0.21,
+          0.32,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          0.21,
+          0.32,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 102,
+        "size": [
+          0.21,
+          0.31,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "berryJam",
+    "group": "items",
+    "before": {
+      "triangles": 240,
+      "size": [
+        0.21,
+        0.3,
+        0.23
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 444,
+        "size": [
+          0.21,
+          0.27,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 388,
+        "size": [
+          0.21,
+          0.27,
+          0.23
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          0.21,
+          0.27,
+          0.22
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "beanPot",
+    "group": "items",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 340,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "riceFish",
+    "group": "items",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.36,
+        0.25,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 336,
+        "size": [
+          0.36,
+          0.27,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          0.36,
+          0.25,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 146,
+        "size": [
+          0.36,
+          0.25,
+          0.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fishChowder",
+    "group": "items",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.36,
+        0.25,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.28,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 244,
+        "size": [
+          0.36,
+          0.28,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          0.36,
+          0.28,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fireSkewer",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 256,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 220,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.22,
+          0.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "hunterPot",
+    "group": "items",
+    "before": {
+      "triangles": 240,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 340,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 320,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "mangoCurry",
+    "group": "items",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 340,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "honeyGinger",
+    "group": "items",
+    "before": {
+      "triangles": 180,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "coconutRice",
+    "group": "items",
+    "before": {
+      "triangles": 200,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 300,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "spiceBroth",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 320,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "herbFish",
+    "group": "items",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.36,
+        0.25,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 336,
+        "size": [
+          0.36,
+          0.27,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          0.36,
+          0.25,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 146,
+        "size": [
+          0.36,
+          0.25,
+          0.37
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "berryPorridge",
+    "group": "items",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 340,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "tropicalStew",
+    "group": "items",
+    "before": {
+      "triangles": 180,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "islandChili",
+    "group": "items",
+    "before": {
+      "triangles": 200,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 300,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 280,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "honeyGlaze",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 320,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 300,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "popcorn",
+    "group": "items",
+    "before": {
+      "triangles": 240,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 400,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 380,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "yamSoup",
+    "group": "items",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.36,
+        0.21,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 340,
+        "size": [
+          0.36,
+          0.22,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "cornBread",
+    "group": "items",
+    "before": {
+      "triangles": 180,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 256,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 184,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 72,
+        "size": [
+          0.36,
+          0.13,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bananaBread",
+    "group": "items",
+    "before": {
+      "triangles": 200,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 316,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 194,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 194,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "yamBake",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 276,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 70,
+        "size": [
+          0.36,
+          0.12,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "mangoTart",
+    "group": "items",
+    "before": {
+      "triangles": 240,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.14,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 272,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 78,
+        "size": [
+          0.36,
+          0.12,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "berryCake",
+    "group": "items",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.14,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fishParcel",
+    "group": "items",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.36,
+        0.17,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 228,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 158,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 94,
+        "size": [
+          0.36,
+          0.17,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "coconutMacaroon",
+    "group": "items",
+    "before": {
+      "triangles": 200,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 340,
+        "size": [
+          0.36,
+          0.14,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 194,
+        "size": [
+          0.36,
+          0.14,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 194,
+        "size": [
+          0.36,
+          0.14,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bakedBeans",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 400,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "stuffedTomato",
+    "group": "items",
+    "before": {
+      "triangles": 240,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 300,
+        "size": [
+          0.36,
+          0.15,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          0.36,
+          0.14,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 212,
+        "size": [
+          0.36,
+          0.14,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "fishPie",
+    "group": "items",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.36,
+        0.17,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 312,
+        "size": [
+          0.36,
+          0.18,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 224,
+        "size": [
+          0.36,
+          0.18,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 70,
+        "size": [
+          0.36,
+          0.16,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "roastFeast",
+    "group": "items",
+    "before": {
+      "triangles": 180,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 300,
+        "size": [
+          0.36,
+          0.15,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 192,
+        "size": [
+          0.36,
+          0.15,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          0.36,
+          0.15,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "ricePudding",
+    "group": "items",
+    "before": {
+      "triangles": 200,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 300,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 260,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 160,
+        "size": [
+          0.36,
+          0.09,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "flatbread",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 276,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 200,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 70,
+        "size": [
+          0.36,
+          0.12,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "gingerBiscuit",
+    "group": "items",
+    "before": {
+      "triangles": 240,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 480,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 258,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 102,
+        "size": [
+          0.36,
+          0.11,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "chiliChips",
+    "group": "items",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 640,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 345,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 282,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "smokedFish",
+    "group": "items",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.36,
+        0.17,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 336,
+        "size": [
+          0.36,
+          0.18,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "jerky",
+    "group": "items",
+    "before": {
+      "triangles": 200,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 288,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 62,
+        "size": [
+          0.36,
+          0.13,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "driedMango",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 288,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 62,
+        "size": [
+          0.36,
+          0.13,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "bananaChips",
+    "group": "items",
+    "before": {
+      "triangles": 240,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 640,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 345,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 282,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "smokedTomato",
+    "group": "items",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 640,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 345,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 282,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "spiceJerky",
+    "group": "items",
+    "before": {
+      "triangles": 180,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 288,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 62,
+        "size": [
+          0.36,
+          0.13,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "smokeSalmon",
+    "group": "items",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.36,
+        0.17,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 336,
+        "size": [
+          0.36,
+          0.18,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "trailMix",
+    "group": "items",
+    "before": {
+      "triangles": 220,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 400,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 360,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "smokedCorn",
+    "group": "items",
+    "before": {
+      "triangles": 240,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 440,
+        "size": [
+          0.36,
+          0.15,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 254,
+        "size": [
+          0.36,
+          0.15,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 96,
+        "size": [
+          0.36,
+          0.15,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "woodlandStrips",
+    "group": "items",
+    "before": {
+      "triangles": 260,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 288,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 168,
+        "size": [
+          0.36,
+          0.13,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 62,
+        "size": [
+          0.36,
+          0.13,
+          0.34
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "saltedFish",
+    "group": "items",
+    "before": {
+      "triangles": 140,
+      "size": [
+        0.36,
+        0.17,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 336,
+        "size": [
+          0.36,
+          0.18,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 240,
+        "size": [
+          0.36,
+          0.17,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  },
+  {
+    "id": "saltedCaps",
+    "group": "items",
+    "before": {
+      "triangles": 200,
+      "size": [
+        0.36,
+        0.12,
+        0.38
+      ],
+      "materials": 1,
+      "drawCalls": 1
+    },
+    "levels": [
+      {
+        "triangles": 640,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 345,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      },
+      {
+        "triangles": 282,
+        "size": [
+          0.36,
+          0.12,
+          0.38
+        ],
+        "materials": 1,
+        "drawCalls": 1,
+        "warnings": [],
+        "withinBudget": true
+      }
+    ]
+  }
+]

@@ -35,6 +35,18 @@ Die Geometrie der Welt wird aus dem Dokument abgeleitet (`src/worlds/kit.ts`). S
 
 Das genaue Format steht in [DATA-FORMATS.md](DATA-FORMATS.md#welten--worldsidrevisionjson).
 
+### Licht und Atmosphäre für KERN
+
+Ein optionales `environment.style` speichert das Farbprofil einer Welt. Für einen tropischen Strand genügt dieser Eintrag in `world_edit.edits`.
+
+```json
+{"op":"set_environment","environment":{"style":{"preset":"tropical","wind":0.8,"shallowColor":"#63f5d6"}}}
+```
+
+Jedes Feld ist optional. `preset` wählt `neutral`, `tropical` oder `golden`. `sunColor`, `shadowColor`, `shallowColor` und `deepColor` verwenden `#RRGGBB`. Die Faktoren `sunIntensity`, `fillIntensity`, `haze`, `waveStrength`, `wind`, `exposure`, `saturation` und `contrast` liegen zwischen 0 und 2, `bloom` zwischen 0 und 1.
+
+Ein neues `style` ersetzt das gesamte bisherige Profil. Mit `"style":null` löscht man es. Alle anderen Umgebungseinstellungen bleiben beim Bearbeiten des Profils erhalten. Der Export legt die Werte in `world.json` und `lights.json` ab. Auch mit `environment:false` liefert `loadWorld` die Daten als `pack.environment?.style`. Spiele mit eigener Beleuchtung lösen die Werte über `environmentProfile(pack.environment?.style, quality)` aus `@kern/runtime` für die jeweilige Grafikstufe auf. Bei älteren Welten ohne Profil können sie ihre bisherigen Einstellungen beibehalten.
+
 ## Workspace World
 
 - **Welten**: Liste, neue Welt aus Vorlage (`empty`, `arena`, `house`, `apartment`, `office`, `street`, `village`, `dungeon`), Speichern als neue Revision (`Ctrl+S`), Entwurf im Browser.

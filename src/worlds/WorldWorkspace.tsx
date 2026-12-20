@@ -40,6 +40,7 @@ import {
     Scan,
     Shield,
     Sofa,
+    Sun,
     Trash,
     TriangleAlert,
     Undo2,
@@ -88,6 +89,7 @@ import { fetchBlobs, uploadBlobs, installBrowserEnv, primeGenerators } from "../
 import terrainSource from "../../forma-terrain.js?raw"
 import worldSource from "../../forma-world.js?raw"
 import { WorldView, type Hover, type PerfStats, type Sel, type ViewState } from "./view"
+import { EnvironmentPanel, type PreviewLevel } from "./EnvironmentPanel"
 import { WorkshopPanel } from "./WorkshopPanel"
 import { implicitFloor } from "./play"
 import { Check, fmt, IB, Num, Row, Section, Select, Vec, ColorField } from "./controls"
@@ -146,6 +148,17 @@ export function WorldWorkspace(props: WorkspaceProps) {
     const [playing,setPlaying]=useState<"play"|"pause">()
     const [importOpen, setImportOpen] = useState(false)
     const [gamesOpen, setGamesOpen] = useState(false)
+    const [environmentOpen, setEnvironmentOpen] = useState(false)
+    const [quality, setQuality] = useState<PreviewLevel>("medium")
+    const [dynamicSea, setDynamicSea] = useState(false)
+    const toggleEnvironment = () => {
+        setGamesOpen(false)
+        setImportOpen(false)
+        setEnvironmentOpen(!environmentOpen)
+    }
+    useEffect(() => {
+        if (gamesOpen || importOpen || tool === "terrain") setEnvironmentOpen(false)
+    }, [gamesOpen, importOpen, tool])
     const [top, setTop] = useState(false)
     const [loaded, setLoaded] = useState<World>()
     const ready = !world.terrain || loaded === world
@@ -236,7 +249,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
             try {
                 const next = applyWorldEdits(history.current, edits)
                 const state = viewRef.current?.terrain.state
-                if (next.terrain && state && ready && [...next.props, ...next.blocks, ...next.markers, ...next.buildings].some((el) => el.ground)) {
+                if (edits.some(e => e.op !== "set_environment") && next.terrain && state && ready && [...next.props, ...next.blocks, ...next.markers, ...next.buildings].some((el) => el.ground)) {
                     state.update(next)
                     history.set(settle(next, state).world)
                 } else history.set(next)
@@ -540,7 +553,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
             else if ((e.ctrlKey || e.metaKey) && k === "d") (e.preventDefault(), duplicate())
             else if (e.ctrlKey || e.metaKey || e.altKey) return
             else if (k === "delete" || k === "backspace") remove()
-            else if (k === "escape") (setTool("select"), setSel(undefined))
+            else if (k === "escape") (setTool("select"), setSel(undefined), setEnvironmentOpen(false))
             else if (k === "w") setTool("select")
             else if (k === "e") setTool("rotate")
             else if (k === "s") setTool("scale")
@@ -954,7 +967,8 @@ export function WorldWorkspace(props: WorkspaceProps) {
                     <Num label="St" value={world.settings.player.step} step={0.05} onChange={(step) => edit([{ op: "set_settings", settings: { player: { ...world.settings.player, step } } }])} />
                 </div>
             </Row>
-            <Row label="Environment">
+            <button type="button" className="sc-btn" onClick={toggleEnvironment}><Sun size={13} /> Environment &amp; Lighting</button>
+            <Row label="Base rig">
                 <Select
                     value={world.environment.preset}
                     options={Object.keys(ENVIRONMENTS) as (keyof typeof ENVIRONMENTS)[]}
@@ -1292,6 +1306,7 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         <IB icon={view.markers ? <Eye size={15} /> : <EyeOff size={15} />} label="Markers" active={view.markers} onClick={() => setView({ ...view, markers: !view.markers })} />
                         <IB icon={<Layers size={15} />} label="Roofs and ceilings" active={view.covers} onClick={() => setView({ ...view, covers: !view.covers })} />
                         <IB icon={<Focus size={15} />} label="Frame all" onClick={() => viewRef.current?.frame()} />
+                        <IB icon={<Sun size={15} />} label="Environment & Lighting" text="Light" active={environmentOpen} disabled={terrainMode} onClick={toggleEnvironment} />
                         <IB icon={<Import size={15} />} label="Import World (Three.js map capture), report, reimport, compare" text="Import" active={importOpen} onClick={() => (setImportOpen(!importOpen), setGamesOpen(false))} />
                         <IB icon={<Gamepad2 size={15} />} label="Game projects: maps, revisions, sync, validate, rollback, Live Sync" text="Games" active={gamesOpen} onClick={() => (setGamesOpen(!gamesOpen), setImportOpen(false))} />
                         <IB icon={<Download size={15} />} label="Export game package (ZIP)" disabled={busy} onClick={exportZip} />
@@ -1358,6 +1373,24 @@ export function WorldWorkspace(props: WorkspaceProps) {
                         setTvView={setTv}
                         perf={perf}
                         setPerf={setPerf}
+                    />
+                ) : environmentOpen ? (
+                    <EnvironmentPanel
+                        key={world.id}
+                        environment={world.environment}
+                        ocean={world.terrain && !world.terrain.water.sea.enabled ? {
+                            enabled: dynamicSea, toggle: enabled => {
+                                setDynamicSea(enabled)
+                                viewRef.current?.previewOcean(enabled)
+                            }
+                        } : undefined}
+                        level={quality}
+                        setLevel={setQuality}
+                        perf={perf}
+                        setPerf={setPerf}
+                        preview={(style, level) => viewRef.current?.previewEnvironment(style, level)}
+                        commit={(environment) => edit([{ op: "set_environment", environment }])}
+                        close={toggleEnvironment}
                     />
                 ) : gamesOpen ? (
                     <GamesPanel notify={notify} open={async (id, revision) => (refreshList(), openWorld(id, revision))} />
