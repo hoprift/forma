@@ -8,12 +8,12 @@ export function interactions(world: World) {
     return world.props.flatMap(prop => {
         if (!prop.smart) return []
         if (prop.ref?.mode !== "pinned" || !prop.ref.revision) throw Error("Unpinned smart prop " + prop.id)
-        const { sockets, anchor, ...components } = prop.smart
+        const { sockets, anchor, binding, ...components } = prop.smart
         const matrix = transforms.world(prop)
         const points = Object.fromEntries(sockets.map(({ id, at }) =>
             [id, new Vector3(...at).applyMatrix4(matrix).toArray()] as const))
         return [{
-            id: prop.id, asset: prop.ref.asset, revision: prop.ref.revision, anchor, sockets: points,
+            ...(binding && { binding }), id: prop.id, asset: prop.ref.asset, revision: prop.ref.revision, anchor, sockets: points,
             entity: { position: points[anchor], ...components },
         }]
     })

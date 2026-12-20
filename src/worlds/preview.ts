@@ -28,6 +28,7 @@ export type WorldPreviewOptions = {
     pins?: number[][]
     eyeHeight?: number
     views?: string[]
+    portrait?: boolean
     cell?: number
     cols?: number
     markers?: boolean
@@ -50,7 +51,7 @@ export async function worldPreview(
     const cell = Math.max(128, Math.min(1024, Math.round(opts.cell ?? 480)))
     const cols = Math.max(1, Math.min(views.length, opts.cols ?? Math.min(3, views.length)))
     const rows = Math.ceil(views.length / cols)
-    const ch = Math.round(cell * 0.75)
+    const ch = Math.round(cell * (opts.portrait ? 16 / 9 : 0.75))
     renderer ??= new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true })
     renderer.setPixelRatio(1)
     renderer.setSize(cell, ch, false)

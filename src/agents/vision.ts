@@ -2,10 +2,10 @@ import type { Image } from "../terrain/png"
 
 export const views = ["iso_se", "top", "eye", "iso_nw"]
 // Ignore the caption strip. Each camera gets its own exposure and contrast model.
-export function features({ width, height, channels, data, bits }: Image) {
-    const W = width / 2,
-        H = height / 2
-    return views.map((view, i) => {
+export function features({ width, height, channels, data, bits }: Image, cameras = views, columns = 2) {
+    const W = width / columns,
+        H = height / Math.ceil(cameras.length / columns)
+    return cameras.map((view, i) => {
         let sum = 0,
             squares = 0,
             edges = 0,
@@ -13,7 +13,7 @@ export function features({ width, height, channels, data, bits }: Image) {
         for (let y = 36; y < H; y++) {
             let last = 0
             for (let x = 0; x < W; x++) {
-                const k = channels * ((y + Math.floor(i / 2) * H) * width + x + (i % 2) * W)
+                const k = channels * ((y + Math.floor(i / columns) * H) * width + x + (i % columns) * W)
                 const l = (0.2126 * data[k] + 0.7152 * data[k + 1] + 0.0722 * data[k + 2]) / (2 ** bits - 1)
                 sum += l
                 squares += l * l

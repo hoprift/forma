@@ -35,6 +35,13 @@ assert.ok(moduleFile)
 const { defineGame } = await import("data:text/javascript;base64," + Buffer.from(moduleFile.data).toString("base64"))
 const options = { manifest, read, id: "handoff", entities: { hero: { position: start, slots: 2 } } }
 const sim = await defineGame(kern, options)
+const { componentStore } = await load(resolve(process.argv[3] ?? "../racing/vendor/hoprift-sdk/replica.js", "../persistence.js"))
+const data = new Map<string, string>()
+const slot = componentStore({
+    key: "handoff", version: 1,
+    storage: { getItem: (key: string) => data.get(key) ?? null, setItem: (key: string, value: string) => data.set(key, value) },
+})
+const unbind = slot.bind(sim)
 const nav = sim.navigation
 const home = nav.nearest(start)
 const goal = nav.nearest(world.markers[1].position)
@@ -63,6 +70,8 @@ receive!(host.publish(3))
 assert.equal(snapshots, 2)
 assert.equal(client.sample().hero.inventory.apple, 2)
 link.dispose()
-const restored = await defineGame(kern, { ...options, save: sim.save() })
+unbind()
+assert.deepEqual(slot.read(), JSON.parse(JSON.stringify(sim.save())))
+const restored = await defineGame(kern, { ...options, save: slot.read() })
 assert.deepEqual(restored.read(), sim.read())
-console.log("Passed Forma export, Kern patrol and pickup, SDK replication and snapshot recovery")
+console.log("Passed Forma export, Kern patrol and pickup, SDK autosave, replication and snapshot recovery")

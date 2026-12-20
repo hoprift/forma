@@ -1,3 +1,6 @@
+import { compositionGenerationOps } from "./composition-generation-ops"
+import { visionOps } from "./world-vision"
+import { wireGame, wiringRule } from "../worlds/wiring"
 import { natureGenerationOps } from "./nature-generation-ops"
 import { raceGenerationOps } from "./race-generation-ops"
 import { generationOps } from "./generation-ops"
@@ -146,12 +149,27 @@ const inspect = z.object({
     max: vec2.optional(),
 })
 const match = z.object({ query: z.string().min(1).max(80), limit: take, size: z.tuple([z.number(), z.number(), z.number()]).optional() })
+const wiring = z.strictObject({ id: sid, expectedRevision: rev, dryRun: z.boolean().default(true), rules: z.array(wiringRule).min(1).max(64) })
 const shared = { mcp: true, browser: true }
 export const studioOps: Record<string, Op> = {
+    ...visionOps,
+    ...compositionGenerationOps,
     ...productionOps,
     ...generationOps,
     ...raceGenerationOps,
     ...natureGenerationOps,
+    world_wire: {
+        ...shared,
+        description: "Wire pinned props by exact asset+revision or game:<profile> tag. Profiles orchard, spring, timber, quarry, chest and forge. Existing smart props stay intact. Preview by default.",
+        input: wiring,
+        run: async (i: z.infer<typeof wiring>) => {
+            const before = base(i.id, i.expectedRevision)
+            const lib = await libraryProps(before)
+            const { world, wired } = wireGame(before, i.rules, lib.boundsOf)
+            if (!wired.length) return { id: i.id, revision: before.revision, wired: 0 }
+            return commit(before, world, i.dryRun, { wired: wired.length, examples: wired.slice(0, 8) })
+        },
+    },
     world_interactions: {
         ...shared,
         description: "Read world-space sockets and Kern entities for smart props. Without id, return the smart schema for pinned props and world_macro define asset parts.",

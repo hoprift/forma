@@ -325,7 +325,16 @@ export const FURNITURE = [
 export type Furniture = (typeof FURNITURE)[number]
 /** Placed object: built-in kit furniture (kit) or a library asset / preset (ref). position = bottom centre. */
 const componentKey = sid.refine(key => /^[A-Za-z0-9]/.test(key) && !Object.hasOwn(Object.prototype,key), "Invalid component key")
+export const gameplayBinding = z.strictObject({
+    material: componentKey,
+    prompt: z.string().trim().min(1).max(64),
+    animation: componentKey,
+    item: componentKey.optional(),
+    nutrition: z.number().int().positive().max(100).optional(),
+})
 export const smartAsset = z.strictObject({
+    binding: gameplayBinding.optional(),
+    regrow: z.strictObject({ticks:z.number().int().positive().max(8640000)}).optional(),
     sockets: z.array(z.strictObject({ id: componentKey, at: vec3 })).min(1).max(32),
     anchor: componentKey,
     interaction: z.strictObject({ action: componentKey, range: num.positive().max(1000) }).optional(),
@@ -333,6 +342,10 @@ export const smartAsset = z.strictObject({
     inventory: z.record(componentKey, z.number().int().positive().max(1000000)).optional(),
     attributes: z.record(componentKey, num.int().nonnegative()).optional(),
 }).superRefine((s, ctx) => {
+    if (s.binding && (!s.interaction || (s.binding.item && !s.inventory?.[s.binding.item]) || (s.binding.nutrition && !s.binding.item)))
+        ctx.addIssue({code:"custom",message:"Binding needs an interaction and a stocked item for nutrition"})
+    if (s.regrow && (!s.inventory || !Object.keys(s.inventory).length))
+        ctx.addIssue({code:"custom",message:"Regrowth requires initial stock"})
     const names = new Set(s.sockets.map(v => v.id))
     if (names.size !== s.sockets.length || !names.has(s.anchor))
         ctx.addIssue({code:"custom",message:"Sockets must be unique and include the anchor"})

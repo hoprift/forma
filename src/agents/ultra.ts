@@ -82,5 +82,5 @@ export function ultraDescription(names: string[]) {
         groups.get(prefix)!.push(name.slice(split))
     }
     const catalog = Array.from(groups, ([prefix, items]) => (prefix && items.length > 1 ? prefix + "{" + items.join(",") + "}" : prefix + items.join(" ")))
-    return "Forma 3D. help {op|ops:[...]}, more {h}, max tokens. x_{a,b}=x_a,x_b. " + catalog.join(" ")
+    return "Forma help{op|ops:[]} more{h} max=tokens. " + catalog.join(" ")
 }

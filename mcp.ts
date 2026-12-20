@@ -43,6 +43,15 @@ const text = (value: unknown, isError = false, max = MAX_TOKENS) => ({
     content: [{ type: "text" as const, text: JSON.stringify(isError ? value : withBudget(value, max)) }],
     ...(isError ? { isError } : {}),
 })
+function respond(name: string, result: unknown, compact = false, max = MAX_TOKENS) {
+    const reply = text(compact ? minify(result) : result, false, max)
+    if (name !== "world_vision") return reply
+    const { images } = result as { images: { file: string }[] }
+    const sheets = images.map(({ file }) => ({
+        type: "image" as const, mimeType: "image/png", data: fs.readFileSync(file).toString("base64"),
+    }))
+    return { content: [...reply.content, ...sheets] }
+}
 const detailFlag = { detail: z.boolean().optional().describe("Full answer") }
 /** Minimal answers of the original tools in compact mode. */
 function compactOriginal(op: string, r: any): unknown {
@@ -103,7 +112,7 @@ if (filter === "ultra") {
                     return text(minify(detail ? result : compactOriginal(op, result)), false, max)
                 }
                 if (!ops[op]?.mcp) throw new FormaError("NOT_FOUND", "Unknown op " + op + ". Ops: " + names.join(" "))
-                return text(minify(await call(op, a)), false, max)
+                return respond(op, await call(op, a), true, max)
             } catch (e) {
                 return text(minify(toErrorPayload(e)), true)
             }
@@ -144,7 +153,7 @@ if (filter === "ultra") {
             try {
                 const { detail, ...rest } = input as { detail?: boolean }
                 const args = hasDetail ? input : compactMode && detail && hasMode && !("mode" in rest) ? { ...rest, mode: "detail" } : rest
-                return text(await call(name, args))
+                return respond(name, await call(name, args))
             } catch (e) {
                 return text(toErrorPayload(e), true)
             }
