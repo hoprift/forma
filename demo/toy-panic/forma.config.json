@@ -1,0 +1,21 @@
+{
+  "format": "forma.project",
+  "projectId": "toy-panic",
+  "name": "Toy Panic",
+  "runtime": {
+    "supportedPackVersions": [
+      2
+    ]
+  },
+  "maps": [
+    {
+      "id": "bedroom",
+      "status": "migrated",
+      "world": {
+        "id": "toypanic-bedroom",
+        "revision": 7
+      },
+      "pack": "bedroom"
+    }
+  ]
+}

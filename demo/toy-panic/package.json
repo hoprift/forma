@@ -1,0 +1,19 @@
+{
+    "name": "toy-panic",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "kern:check": "node verify-kern.mjs",
+        "verify": "node vendor/hoprift-sdk/verify.mjs 1.10.1 && node verify-kern.mjs",
+        "prestart": "npm run --silent verify",
+        "pretest": "npm run --silent verify",
+        "start": "node server.mjs",
+        "monitor": "node monitor.mjs",
+        "test": "node --test actors.test.mjs sim.test.mjs room.test.mjs party.test.mjs sdk-server.test.mjs",
+        "smoke": "node smoke.mjs"
+    },
+    "dependencies": {
+        "@kern/runtime": "file:vendor/kern-runtime-0.50.0.tgz",
+        "ws": "^8.18.3"
+    }
+}

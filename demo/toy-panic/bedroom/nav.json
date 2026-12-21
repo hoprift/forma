@@ -1,0 +1,6 @@
+{
+ "units": "m",
+ "note": "Room graph for NPC navigation. Rooms carry their floor rectangle; edges carry the portal position.",
+ "rooms": [],
+ "edges": []
+}

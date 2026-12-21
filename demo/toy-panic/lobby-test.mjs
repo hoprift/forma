@@ -1,0 +1,96 @@
+import { chromium } from "playwright"
+import WebSocket from "ws"
+import assert from "node:assert/strict"
+const url = "http://127.0.0.1:4321"
+const browser = await chromium.launch({ channel: "msedge", args: ["--enable-unsafe-swiftshader"] })
+const connections = [],
+    errors = []
+function guest(name, kind, room) {
+    const ws = new WebSocket(url.replace("http", "ws"), { origin: url })
+    connections.push(ws)
+    ws.on("open", () => ws.send(JSON.stringify({ type: "join", mode: room ? "party" : "queue", name, kind, room })))
+    let ready = false
+    ws.on("message", (raw) => {
+        const msg = JSON.parse(raw)
+        if (!ready && msg.type === "lobby" && room) {
+            ready = true
+            ws.send(JSON.stringify({ type: "ready", ready: true }))
+        }
+    })
+    return ws
+}
+try {
+    const page = await browser.newPage({ viewport: { width: 1160, height: 690 } })
+    page.setDefaultTimeout(10000)
+    page.on("pageerror", (e) => {
+        errors.push(e.message)
+        console.log(e.message)
+    })
+    await page.goto(url)
+    await page.click("#partyMode")
+    await page.fill("#name", "Mika")
+    await page.click("#go")
+    await page.waitForSelector("#party:visible")
+    const code = await page.textContent("#partyCode")
+    const friend = await browser.newPage({ viewport: { width: 1050, height: 660 } })
+    friend.on("pageerror", (e) => errors.push(e.message))
+    await friend.goto(page.url())
+    assert.equal(await friend.inputValue("#room"), code)
+    await friend.fill("#name", "Nora")
+    await friend.click("#next")
+    await friend.click("#go")
+    await friend.waitForSelector("#ready:visible")
+    assert.equal(await friend.textContent("#skinName"), "Roboter")
+    assert.ok(await friend.isHidden("#privateStart"))
+    guest("Ben", "dino", code)
+    await page.waitForSelector("#lineupLabels>div:nth-child(3)")
+    assert.ok(await page.isDisabled("#privateStart"))
+    const last = guest("Lou", "bunny", code)
+    await friend.waitForSelector("#lineupLabels>div:nth-child(4)")
+    assert.ok(await page.isDisabled("#privateStart"))
+    await friend.click("#ready")
+    await page.bringToFront()
+    await page.waitForSelector("#privateStart:enabled")
+    await page.waitForTimeout(800)
+    await page.screenshot({ path: "media/Lobby.png" })
+    const extra = ["clown", "monkey", "car", "soldier", "teddy"].map((kind, i) => guest(["Lola", "Emil", "Finn", "Toni", "Maxi"][i], kind, code))
+    await page.waitForSelector("#lineupLabels>div:nth-child(9)")
+    await page.waitForTimeout(500)
+    await page.screenshot({ path: "media/Party9.png" })
+    extra.forEach((ws) => ws.close())
+    await page.waitForFunction(() => document.querySelector("#partyCount").textContent.startsWith("4 /"))
+    await page.click("#privateStart")
+    await page.waitForSelector("#hud:visible #mission:not(:empty)")
+    await page.waitForFunction(() => document.querySelector("#online").textContent.includes("4 online"))
+    await friend.waitForSelector("#hud:visible #mission:not(:empty)")
+    last.close()
+    await page.waitForSelector("#party:visible")
+    assert.equal(await page.locator("#lineupLabels>div").count(), 3)
+    await friend.close()
+    for (const ws of connections) ws.close()
+    await page.waitForFunction(() => document.querySelector("#partyCount").textContent.startsWith("1 /"))
+    await page.click("#skinNext")
+    await page.waitForFunction(() => document.querySelector("#skinName").textContent === "Roboter")
+    await page.click("#partySearch")
+    await page.waitForSelector("#cancelSearch:visible")
+    await page.click("#cancelSearch")
+    await page.waitForSelector("#partySearch:visible")
+    await page.click("#leaveParty")
+    await page.waitForSelector("#go:enabled")
+    await page.click("#queueMode")
+    await page.click("#go")
+    await page.waitForSelector("#cancelSearch:visible")
+    guest("Lynn", "monkey")
+    guest("Noah", "soldier")
+    await page.waitForFunction(() => document.querySelector("#partyTitle").textContent.includes("3 / 4"))
+    await page.waitForTimeout(400)
+    await page.screenshot({ path: "media/Spielsuche.png" })
+    guest("Sally", "bunny")
+    await page.waitForSelector("#hud:visible #mission:not(:empty)")
+    await page.waitForFunction(() => document.querySelector("#online").textContent.includes("4 online"))
+    assert.deepEqual(errors, [])
+    console.log("OK private lobby, four players, return, skin, cancel, public queue")
+} finally {
+    for (const ws of connections) ws.close()
+    await browser.close()
+}

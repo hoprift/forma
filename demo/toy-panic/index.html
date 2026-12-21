@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <link rel="icon" href="data:," />
+        <title>Toy Panic · Mondzimmer</title>
+        <link rel="stylesheet" href="game.css" />
+        <script type="importmap">
+            { "imports": { "@kern/runtime":"/kern/index.js", "@kern/runtime/wasm":"/kern/engine_wasm_bg.wasm", "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }
+        </script>
+    </head>
+    <body>
+        <canvas id="view"></canvas>
+        <main id="menu">
+            <form id="join">
+                <div class="eyebrow">★ &nbsp; MONDZIMMER &nbsp; / &nbsp; 4–9 SPIELER</div>
+                <h1>TOY <em>PANIC!</em></h1>
+                <p id="intro">Lade das Kinderzimmer …</p>
+                <div class="tabs" id="modes">
+                    <button type="button" id="queueMode">Öffentlich</button>
+                    <button type="button" id="partyMode">Party</button>
+                    <button type="button" id="soloMode">Solo · Debug</button>
+                </div>
+                <div class="tabs" id="soloRoles" hidden><button type="button" id="toy" class="selected">Spielzeug</button><button type="button" id="kid">Das Kind</button></div>
+                <div class="selector">
+                    <button type="button" id="prev" aria-label="Zurück">‹</button>
+                    <div><strong id="role">Teddy</strong><small id="skill"></small></div>
+                    <button type="button" id="next" aria-label="Weiter">›</button>
+                </div>
+                <div class="fields">
+                    <label>Dein Name<input id="name" maxlength="16" placeholder="Gast" autocomplete="off" /></label
+                    ><label id="codeField" hidden>Partycode<input id="room" placeholder="Neue Party" maxlength="8" pattern="[a-zA-Z0-9]{1,8}" autocomplete="off" /></label>
+                </div>
+                <button id="go" disabled>Spielen &nbsp; →</button>
+                <small id="status">Das Kind wird beim Start ausgelost.</small>
+                <button type="button" id="hopriftHome" hidden>Zurück zu Hoprift</button>
+                <small id="cloudStatus" hidden></small>
+            </form>
+        </main>
+        <div id="party" hidden>
+            <header>
+                <div><h2>TOY <em>PARTY!</em></h2><strong id="partyCount"></strong></div>
+                <div class="partyTools">
+                    <button id="invite" title="Einladungslink kopieren">Code <b id="partyCode"></b> ⧉</button>
+                    <button id="leaveParty" aria-label="Party verlassen" title="Party verlassen">×</button>
+                </div>
+            </header>
+            <div id="lineupLabels"></div>
+            <footer>
+                <div id="outfit">
+                    <button id="skinPrev" aria-label="Vorheriges Spielzeug">‹</button>
+                    <div><small>DEIN SPIELZEUG</small><strong id="skinName"></strong></div>
+                    <button id="skinNext" aria-label="Nächstes Spielzeug">›</button>
+                </div>
+                <div id="partyInfo" role="status"><strong id="partyTitle"></strong><small id="partyHint"></small></div>
+                <div id="partyActions">
+                    <button id="privateStart">Privat starten</button>
+                    <button id="partySearch">Spiel suchen</button>
+                    <button id="ready">Bereit</button>
+                    <button id="cancelSearch">Suche abbrechen</button>
+                </div>
+            </footer>
+        </div>
+        <section id="hud" hidden>
+            <div id="top">
+                <div id="mission"></div>
+                <div id="timer"></div>
+                <div id="score">
+                    <span title="Batterien"
+                        ><svg viewBox="0 0 32 36">
+                            <g transform="rotate(13 16 18)" stroke="#fffae4" stroke-width="2.3" stroke-linejoin="round">
+                                <path fill="#ffc34c" d="M12 2h8v4h5v26H7V6h5z" />
+                                <path fill="#208e89" d="M7 13h18v19H7z" />
+                                <path fill="#ffef97" stroke="none" d="m18 14-8 10h5l-1 6 8-10h-5z" />
+                            </g></svg
+                        ><b id="power">0/3</b></span
+                    >
+                    <span title="In der Kiste"
+                        ><svg viewBox="0 0 36 36" stroke="#fff9db" stroke-width="2.2" stroke-linejoin="round">
+                            <path fill="#d85349" d="M3 16h30v15H3z" />
+                            <path fill="#ec7860" d="M2 16q0-12 9-12h14q9 0 9 12z" />
+                            <path stroke="#ffcd5b" stroke-width="4" d="M8 8v21M28 8v21" />
+                            <path fill="#ffc151" d="M14 14h8v8h-8z" /></svg
+                        ><b id="caught">0/8</b></span
+                    >
+                </div>
+            </div>
+            <div id="dot"></div>
+            <div id="markers"></div>
+            <div id="notice"></div>
+            <div id="bottom">
+                <div><kbd data-key="skill">Q</kbd><span id="ability"></span></div>
+                <div id="action"></div>
+                <div id="keys"><kbd>Esc</kbd>Menü</div>
+            </div>
+            <div id="spectate" hidden>
+                Zuschauen · <span id="watchName"></span> <kbd data-key="prev">←</kbd><kbd data-key="next">→</kbd>
+            </div>
+            <aside id="pause" hidden aria-labelledby="pause-title">
+                <header>
+                    <svg class="moon-star" viewBox="0 0 72 72" aria-hidden="true">
+                        <path d="M31 9q5-10 10 0l8 14 15 3q10 2 3 10L56 47l2 15q1 8-7 5l-15-8-15 8q-8 3-7-5l2-15L5 36q-7-8 3-10l15-3Z" fill="#ffca4f" stroke="#fffdf3" stroke-width="4"/>
+                        <path d="M26 34v4m20-4v4m-15 4q5 7 10 0" fill="none" stroke="#482c49" stroke-width="3.3" stroke-linecap="round"/>
+                        <path d="M20 42h3m26 0h3" stroke="#f38263" stroke-width="4" stroke-linecap="round"/>
+                    </svg>
+                    <div><h2 id="pause-title">Spielmenü</h2><div id="online"></div></div>
+                    <strong>Runde läuft</strong>
+                </header>
+                <div class="pause-grid">
+                    <div id="help">
+                        <h3>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="5" width="22" height="14" rx="3"/><path d="M5 10h.2m4.4 0h.2m4.4 0h.2m4.4 0h.2M8 14h8"/></svg>
+                            <span class="for-toy">Spielzeug</span><span class="for-kid">Das Kind</span>
+                        </h3>
+                        <div><kbd data-key="forward left back right">WASD</kbd>Laufen</div>
+                        <div><kbd>Maus</kbd>Umsehen</div>
+                        <div><kbd data-key="jump">Leertaste</kbd>Springen</div>
+                        <div><kbd data-key="grab">Links / G</kbd>Greifen &amp; loslassen</div>
+                        <div><kbd data-key="throw">Rechts / R</kbd>Werfen</div>
+                        <div><kbd data-key="sprint">Shift</kbd>Sprint</div>
+                        <div><kbd data-key="shake">H</kbd>Schütteln</div>
+                        <div><kbd data-key="skill">Q</kbd>Fähigkeit</div>
+                        <div class="for-kid"><kbd data-key="use">E</kbd>In die Kiste stecken</div>
+                        <div class="for-kid"><kbd data-key="tear">T</kbd>Zerreißen · 1,4 s halten</div>
+                        <div class="for-toy"><kbd data-key="use">E</kbd>Batterie nehmen · befreien</div>
+                        <div class="for-toy"><kbd data-key="dead">F</kbd>Totstellen · halten</div>
+                    </div>
+                    <div class="pause-actions">
+                        <button id="resume">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 4v16l13-8Z"/></svg>
+                            Weiter <kbd>Esc</kbd>
+                        </button>
+                        <button id="mic">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v4m-3 0h6"/></svg>
+                            <span>Mikrofon aus</span><kbd data-key="mic">V</kbd>
+                        </button>
+                        <button id="sound">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3Zm13 0q3 3 0 6m3-9q6 6 0 12"/></svg>
+                            <span>Ton an</span>
+                        </button>
+                        <button id="openBindings">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg>
+                            Tasten belegen
+                        </button>
+                        <div class="for-toy tricks">
+                            <div><kbd data-key="jump">Leertaste</kbd><span>Wand- oder Doppelsprung in der Luft</span></div>
+                            <div><kbd data-key="slide">Strg</kbd><span>Rutschen</span></div>
+                            <div><kbd data-key="prev next">← →</kbd><span>Beim Zuschauen wechseln</span></div>
+                            <p>Spring zur Wand und halte die Richtung. An Kanten ziehst du dich automatisch hoch.</p>
+                        </div>
+                        <button id="exit">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3H4v18h7m-1-9h12m-5-5 5 5-5 5"/></svg>
+                            Runde verlassen
+                        </button>
+                    </div>
+                </div>
+                <div id="bindings" hidden>
+                    <div class="binding-bar">
+                        <button id="backBindings">← Zurück</button>
+                        <button id="resetBindings">↺ Standard wiederherstellen</button>
+                    </div>
+                    <div id="bindingNote" role="status"></div>
+                    <div id="bindingList"></div>
+                    <div id="listen" hidden>
+                        <div><h3 id="listenTitle"></h3>Taste oder Maustaste drücken<small>Esc bricht ab</small></div>
+                    </div>
+                </div>
+            </aside>
+        </section>
+        <div id="toast" hidden></div>
+        <script type="module" src="game.js"></script>
+    </body>
+</html>

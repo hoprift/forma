@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toy Panic · Live-Regie</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#fffaea;--sky:#a5b0c9;--line:#30374b;--green:#76e3bd;--yellow:#ffcf60}
+body{margin:0 auto;max-width:1800px;background:#101421;color:var(--ink);font:15px/1.53 system-ui,sans-serif;padding:0 3vw 60px}
+header,nav,.line,.badge,.toolbar{display:flex;align-items:center;gap:12px}
+header{padding:24px 0}
+h1{font:bold italic 33px/1 Arial Black,system-ui;letter-spacing:-.08em;margin:0;white-space:nowrap;transform:rotate(-3deg);text-shadow:1px 3px #553651}
+i{color:#ff8268}
+h2{font-size:20px;margin:0;letter-spacing:-.04em}
+header h2{border-left:1px solid var(--line);margin-left:10px;padding-left:22px}
+small,time,.badge{font:600 12px/1.45 ui-monospace,Consolas,monospace;letter-spacing:.03em;color:var(--sky)}
+.badge{color:var(--green);margin-left:auto;gap:7px}
+.badge:before,.status:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor}
+.badge:before{box-shadow:0 0 0 5px #76e3bd14}
+a,button,input{font:inherit;color:inherit;text-decoration:none;background:#1a2032;padding:8px 13px;border:1px solid transparent;border-radius:11px;cursor:pointer}
+a:hover,button:hover,input:focus{border-color:var(--sky)}
+button[aria-pressed=true],#play{background:var(--yellow);color:#141626;font-weight:700}
+nav{position:sticky;z-index:5;top:0;background:#101421;padding:10px 0 14px;overflow-x:auto;gap:8px;border-bottom:1px solid var(--line)}
+nav button{flex:1;min-width:132px;text-align:left;border:1px solid var(--line);font-size:14px;font-weight:650}
+nav small{display:block;color:inherit;opacity:.78;font-size:11px;font-weight:500;white-space:nowrap;margin-top:3px}
+nav button[aria-pressed=true]{background:#2b3249;color:var(--ink);border-color:#b1bfdb}
+.status:before{background:var(--c);margin-right:8px;vertical-align:1px}
+main{display:grid;grid-template-columns: minmax(0,1.05fr) minmax(0,1fr);gap:3vw}
+section,aside{min-width:0}
+.line{height:74px;justify-content:space-between}
+.toolbar{gap:4px;flex-wrap:wrap}
+.toolbar button{font-size:13px;font-weight:600}
+input{cursor:text;width:100%;margin-bottom:10px;border-color:var(--line);background:#121829}
+article{border-bottom:1px solid var(--line);padding:16px 0 16px 21px;position:relative;overflow-wrap:anywhere}
+article:before{content:'';position:absolute;top:23px;left:1px;width:9px;height:9px;border-radius:4px;background:var(--c)}
+article:not(:last-child):after{content:'';position:absolute;top:41px;bottom:-14px;left:5px;border-left:1px solid var(--line)}
+time{float:right}b{color:var(--c)}
+p{margin:5px 0;color:#e3e7f3}
+#files a{display:block;margin:5px 0;overflow-wrap:anywhere;font:13px/1.6 monospace}
+#media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+figure{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#1a2032}
+figure:first-child{grid-column:span 2}
+figure a{display:block;padding:0;border:0}
+img,video{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#0b0f18}
+figcaption{padding:11px 14px;font-size:13px;overflow-wrap:anywhere}
+#media:empty:after,#events:empty:after{content:'Keine passenden Einträge';color:var(--sky)}
+#media:empty:after{grid-column:span 2}
+#note{margin:10px 0;display:block}
+[hidden]{display:none!important}
+@media(min-width:1000px){#events,#files,#media{max-height:calc(100dvh - 220px);overflow-y:auto;padding-right:10px;scrollbar-color:#434d69 transparent;scrollbar-width:thin}#files{max-height:320px}}
+@media(max-width:999px){main{grid-template-columns:1fr}#events{max-height:50vh;overflow:auto}header{flex-wrap:wrap}header h2{display:none}nav button{min-width:124px}h1{font-size:26px}.line{height:auto;flex-wrap:wrap;margin:20px 0}figcaption time{display:none}#play{font-size:13px}}
+</style>
+<header><h1>TOY <i>PANIC</i></h1><h2>Live-Regie</h2><span id="live" class="badge">Verbinde …</span><a id="play" hidden href="http://127.0.0.1:4321/" target="_blank" rel="noopener">Spielen ↗</a></header>
+<nav id="agents" aria-label="Letzte Meldung je Agent"></nav>
+<main>
+<section>
+<div class="line"><h2>Aktivität</h2><div class="toolbar" id="filters"></div></div>
+<input id="search" type="search" placeholder="Meldungen, Prompts und Dateien durchsuchen" aria-label="Protokoll durchsuchen">
+<small id="note" hidden></small>
+<div id="events"></div>
+</section>
+<aside>
+<div class="line"><h2>Studio <small id="count"></small></h2><div class="toolbar" id="types"></div></div>
+<div id="media"></div>
+<div class="line"><h2>Projektdateien</h2><small>LETZTE ÄNDERUNG</small></div>
+<div id="files"></div>
+</aside>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const clock=t=>new Date(t).toLocaleTimeString('de-DE')
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const colors={Regie:'#ffcf60',Zimmer:'#8cc8ff',Simulation:'#cfabff',Figuren:'#ff947a',Objekte:'#7de6bf',Audio:'#ff9dc9',Dashboard:'#97dadf'}
+const color=name=>colors[name]||'#b9caed'
+const href=f=>'/'+encodeURIComponent(f.name)+'?'+f.t
+const isVideo=f=>/\.(webm|mp4)$/i.test(f.name)
+let agent='Alle',view='Verlauf',type='Alle',previous='',items=[],files=[],media=[]
+function tabs(id,choices,selected,change){
+  const buttons=choices.map(key=>{
+    const button=document.createElement('button')
+    button.textContent=key
+    button.setAttribute('aria-pressed',selected===key)
+    button.onclick=()=>{change(key);tabs(id,choices,key,change);$(id).children[choices.indexOf(key)].focus({preventScroll:true})}
+    return button
+  })
+  $(id).replaceChildren(...buttons)
+}
+tabs('filters',['Verlauf','Prompts','Dateien'],'Verlauf',key=>{view=key;renderFeed();$('events').scrollTop=0})
+tabs('types',['Alle','Videos','Bilder'],'Alle',key=>{type=key;renderMedia();$('media').scrollTop=0})
+$('search').oninput=renderFeed
+function updateAgents(){
+  const latest=new Map()
+  for(const entry of items)if(!entry.prompt&&!latest.has(entry.agent))latest.set(entry.agent,entry)
+  const names=['Alle',...Array.from(latest.keys()).sort((a,b)=>a==='Regie'?-1:b==='Regie'?1:a.localeCompare(b))]
+  const buttons=names.map(name=>{
+    const b=document.createElement('button'),entry=latest.get(name)
+    b.className='status'
+    b.style.setProperty('--c',color(name))
+    b.title=entry?.msg||'Alle Meldungen'
+    b.setAttribute('aria-pressed',name===agent)
+    b.innerHTML=esc(name)+'<small>'+(entry?(/^(fertig|abgeschlossen)\b/i.test(entry.msg)?'Fertig · ':'Stand ')+clock(entry.t):latest.size+' Bereiche')+'</small>'
+    b.onclick=()=>{agent=name;updateAgents();renderFeed();$('events').scrollTop=0}
+    return b
+  })
+  $('agents').replaceChildren(...buttons)
+}
+function renderFeed(){
+  const openPrompts=new Set(Array.from(document.querySelectorAll('details[open] p'),p=>p.textContent))
+  const q=$('search').value.toLowerCase()
+  const records=view==='Dateien'?files.map(f=>({...f,agent:'Datei',msg:f.name})):items
+  $('note').hidden=view==='Verlauf'
+  $('note').textContent=view==='Prompts'?'Zeitpunkt des ersten Protokolleintrags je Agent':'Alle Projektdateien unabhängig vom Agentenfilter'
+  $('events').innerHTML=records.filter(e=>(view==='Dateien'||agent==='Alle'||e.agent===agent)&&(view==='Verlauf'||!!e.prompt===(view==='Prompts'))&&(e.agent+' '+e.msg).toLowerCase().includes(q))
+    .map(e=>'<article style="--c:'+color(e.agent)+'"><time>'+clock(e.t)+'</time><b>'+esc(e.agent)+'</b>'+(e.prompt?' <small> · PROMPT</small>':'')+(view==='Dateien'?'<p><a target="_blank" rel="noopener" href="'+href(e)+'">'+esc(e.msg)+' ↗</a></p>':e.prompt&&view==='Verlauf'?'<details'+(openPrompts.has(e.msg)?' open':'')+'><summary>Auftrag anzeigen</summary><p>'+esc(e.msg)+'</p></details>':'<p>'+esc(e.msg)+'</p>')+'</article>').join('')
+}
+function renderMedia(){
+  const shown=media.filter(f=>type==='Alle'||isVideo(f)===(type==='Videos'))
+  $('count').textContent=shown.length
+  const holder=$('media')
+  const existing=new Map(Array.from(holder.children).map(el=>[el.dataset.key,el]))
+  let next=null
+  for(const f of shown.slice().reverse()){
+    const u=href(f)
+    if(existing.has(u)){next=existing.get(u);existing.delete(u);continue}
+    const el=document.createElement('figure')
+    el.dataset.key=u
+    el.innerHTML=(isVideo(f)?'<video controls playsinline preload="metadata" src="'+u+'"></video>':'<a target="_blank" rel="noopener" href="'+u+'"><img alt="'+esc(f.name).replaceAll('"','&quot;')+'" src="'+u+'"></a>')+'<figcaption><time>'+clock(f.t)+'</time>'+esc(f.name.slice(6))+'</figcaption>'
+    holder.insertBefore(el,next)
+    next=el
+  }
+  for(const el of existing.values())el.remove()
+}
+async function refresh(){
+  try{
+    const response=await fetch('/data',{signal:AbortSignal.timeout(4500)})
+    if(!response.ok)throw Error()
+    const raw=await response.text()
+    $('live').textContent='LIVE · '+clock(Date.now())
+    $('live').style.color=''
+    if(raw===previous)return
+    const data=JSON.parse(raw)
+    items=data.events.map(e=>{
+      const match=e.msg.match(/^Prompt · (.+?) · (.*)$/)
+      return match?{...e,agent:match[1],msg:match[2],prompt:true}:e
+    })
+    files=data.files.filter(f=>!f.name.startsWith('node_modules/'))
+    media=files.filter(f=>f.name.startsWith('media/')&&/\.(webm|mp4|png|jpg|webp)$/i.test(f.name))
+    $('play').hidden=!files.some(f=>f.name==='ready.txt')
+    $('files').innerHTML=files.map(f=>'<a target="_blank" rel="noopener" href="'+href(f)+'"><time>'+clock(f.t)+'</time>'+esc(f.name)+' · '+Math.ceil(f.size/1024)+' KB</a>').join('')
+    updateAgents()
+    renderFeed()
+    renderMedia()
+    previous=raw
+  }catch{
+    $('live').textContent='Verbindung unterbrochen'
+    $('live').style.color='#ff947a'
+  }finally{setTimeout(refresh,1500)}
+}
+refresh()
+</script>
+</html>
+
+

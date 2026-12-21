@@ -1,0 +1,95 @@
+{
+ "format": "forma.world.pack",
+ "version": 2,
+ "units": "m",
+ "up": "y",
+ "world": {
+  "id": "toypanic-bedroom",
+  "name": "Toy Panic • Moonbase",
+  "revision": 7
+ },
+ "target": {
+  "project": "toy-panic",
+  "map": "bedroom"
+ },
+ "source": {
+  "world": "toypanic-bedroom",
+  "revision": 7,
+  "worldHash": "bf28f68722bb2b6fd31da5dd8e3fe8bb2a43e0c75d725a0908aac5672b270239"
+ },
+ "export": {
+  "packVersion": 2,
+  "reproducible": true,
+  "props": "props.glb: LOD0, one instanced mesh per asset revision, exact matrices"
+ },
+ "bounds": {
+  "min": [
+   -9.149999999999999,
+   -0.14,
+   -8.149999999999999
+  ],
+  "max": [
+   9.149999999999999,
+   5,
+   8.149999999999999
+  ]
+ },
+ "levels": [],
+ "player": {
+  "height": 0.5,
+  "radius": 0.12,
+  "step": 0.39,
+  "slope": 40,
+  "eye": 0.3
+ },
+ "files": [
+  "world.json",
+  "world.glb",
+  "forma-terrain.js",
+  "forma-world.js",
+  "colliders.json",
+  "markers.json",
+  "lights.json",
+  "nav.json",
+  "manifest.json"
+ ],
+ "hashes": {
+  "world.json": "bf28f68722bb2b6fd31da5dd8e3fe8bb2a43e0c75d725a0908aac5672b270239",
+  "world.glb": "f4c215bdcca3a1733ef9b7bcd3f3b9cd1325f443921ef4286217e63a921d7235",
+  "forma-terrain.js": "8dffc4b22caf6103125137faa08a984d4a3ad1125c637039aa7497a32c353479",
+  "forma-world.js": "ab0b0e1ba4cc462f5631a5b32ea808de4261c333d45646153fe5e4a2131ffad3",
+  "colliders.json": "48f38d3396380040363d7693ed7840beb5e6c2800a09f2a0b7b4e63d1c187c2a",
+  "markers.json": "311e507bc0cfde1043a2a0c16f99708cfaf7b4cebd7b988968697266544b1bc8",
+  "lights.json": "c14920dff2c4f03c8a922b1c378c8a3423332028577ce6516725a23dc0f3ab45",
+  "nav.json": "c8e7c25c6acdbb883f5dfa48bbafbc009b0c1ea2be10e7fb72c94b6616f63853"
+ },
+ "stats": {
+  "triangles": 45012,
+  "drawCalls": 26,
+  "solids": 2442,
+  "colliders": 263,
+  "lights": 0,
+  "levels": [
+   0
+  ],
+  "materials": 26,
+  "libraryProps": 0
+ },
+ "dependencies": {
+  "runtime": [
+   "forma-terrain.js",
+   "forma-world.js"
+  ],
+  "assets": []
+ },
+ "colliders": {
+  "file": "colliders.json",
+  "count": 263,
+  "manual": 263,
+  "auto": 0
+ },
+ "lods": {
+  "props": "lod0",
+  "note": "Pack props use LOD0. dependencies.assets[].lods lists the triangles of LOD0/1/2 per asset revision."
+ }
+}
