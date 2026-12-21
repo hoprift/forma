@@ -2,6 +2,8 @@
 
 ## Spielbibliothek
 
+Riptide nutzt seit Kern 0.50.0 das Paket `riptide@6` auf Basis von `riptide@5`. Nur `avatar-motion.js` wurde geändert. Kerns `solveTwoBone` berechnet Ellbogen und Knie mit den bisherigen Bewegungszielen, Längen und Streckgrenzen. Die Trefferberechnung des Servers bleibt unverändert.
+
 Die Quellen liegen in `library/media-packs/<id>@<revision>/`. Die Spiele importieren lokale, fest versionierte Exporte über ES-Module. Ein Spielstart braucht keinen laufenden Forma-Server. Vite bündelt die Module und die zugehörigen Audiodateien. Jedes `forma-pack.json` nennt die Quellrevision des Spiels und die SHA-256-Prüfsumme jeder Datei. Die Dateien in den Exportordnern werden beim Sync erzeugt.
 
 | Paket | Ziel | Inhalt |
