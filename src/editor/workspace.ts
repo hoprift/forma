@@ -8,15 +8,6 @@ import type { AssetMeta } from "../core/meta"
 import type { LibraryState } from "../library/client"
 
 export type WorkspaceId = "library" | "model" | "variants" | "quality" | "scene" | "nodes" | "world"
-/** One open document tab in the shell. Unsaved changes live here, not in the workspace. */
-export type DocTab = {
-    key: string
-    asset: Asset
-    /** Saved base revision. undefined for presets and new models. */
-    entry?: Entry
-    /** True if asset differs from entry (or preset). */
-    dirty: boolean
-}
 export type WorkspaceProps = {
     /** Asset of the active tab (may contain unsaved edits). */
     asset: Asset

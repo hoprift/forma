@@ -496,7 +496,6 @@ export class SceneEngine {
     private ctx?: SceneContext
     private selection: EngineSelection = { instances: [] }
     private tool: Tool = "select"
-    private space: "local" | "world" = "world"
     private view: ViewMode = { projection: "perspective", navigation: "orbit" }
     private dragStart?: { pivot: T.Matrix4; items: { id: string; matrix: T.Matrix4 }[]; point?: { path: string; index: number } }
     private cancelled = false
@@ -628,7 +627,6 @@ export class SceneEngine {
         this.invalidate()
     }
     setSpace(space: "local" | "world") {
-        this.space = space
         this.transform.setSpace(space)
         this.refreshOverlay()
         this.invalidate()
@@ -641,10 +639,6 @@ export class SceneEngine {
     setBrush(radius: number) {
         this.brush.radius = radius
         this.brushRing.scale.setScalar(radius)
-        this.invalidate()
-    }
-    setGrid(visible: boolean) {
-        this.grid.visible = visible
         this.invalidate()
     }
 

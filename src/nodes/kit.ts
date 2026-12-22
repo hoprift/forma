@@ -53,7 +53,6 @@ export const r5 = (v: number) => +v.toFixed(5)
 export const v5 = (v: readonly number[]): Vec3 => [r5(v[0]), r5(v[1]), r5(v[2])]
 export const rad = (deg: number) => +((deg * Math.PI) / 180).toFixed(6)
 export const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v))
-export const QUARTER = rad(90)
 export const empty = (): Geo => ({ parts: [], groups: [] })
 export const geo = (...parts: (Part | false | undefined | null)[]): Geo => ({ parts: parts.filter(Boolean) as Part[], groups: [] })
 export function join(...items: Geo[]): Geo {
@@ -74,16 +73,6 @@ export function rng(seed: number, salt = ""): () => number {
 }
 export const range = (r: () => number, lo: number, hi: number) => lo + (hi - lo) * r()
 
-/** Colour helpers: shade a hex colour; slot numbers pass through unchanged. */
-export function shade(c: Color, f: number): Color {
-    if (typeof c === "number") return c
-    const col = new T.Color(c).multiplyScalar(f)
-    return "#" + col.getHexString()
-}
-export function mix(a: Color, b: string, t: number): Color {
-    if (typeof a === "number") return a
-    return "#" + new T.Color(a).lerp(new T.Color(b), t).getHexString()
-}
 
 // ---------- Part constructors (all values in metres, angles in degrees) ----------
 

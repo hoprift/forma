@@ -43,15 +43,13 @@ export function fuzzy(query: string, text: string) {
     if (!q) return 0
     const direct = t.indexOf(q)
     if (direct >= 0) return direct
-    let i = 0,
-        score = 0,
+    let score = 0,
         last = -1
     for (const ch of q) {
         const at = t.indexOf(ch, last + 1)
         if (at < 0) return -1
         score += at - last
         last = at
-        i++
     }
     return 100 + score
 }

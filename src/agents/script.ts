@@ -15,8 +15,8 @@
  * Values: numbers with simple arithmetic (.4*2), vectors 1,2,3, point lists 0,0,0/0,1,0, #rrggbb, words.
  * Lines are separated by newlines or ";". "//" starts a comment.
  */
-import type { Asset, Group, Kind } from "../../catalog"
-import { kinds, families, preset } from "../../catalog"
+import type { Asset, Group } from "../../catalog"
+import { kinds, preset } from "../../catalog"
 import { ensureIds } from "../core/parts"
 import { FormaError } from "../core/errors"
 import { BUILTINS, transformParts, userComponents, readComponent, type Part, type Vec3, type Local } from "./components"
@@ -526,4 +526,3 @@ export function scriptDoc() {
         selectors: "wheels | #id | type:box | roof* | sel | all (plural and German names work: räder beine dach)",
     }
 }
-export const generatorNames = () => [...GENERATORS].map((k) => k + ":" + families[k as Kind][0])

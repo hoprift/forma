@@ -493,9 +493,6 @@ export class WorldView {
         this.top.bottom = -s
         this.top.updateProjectionMatrix()
     }
-    get isTopView() {
-        return this.cam === this.top
-    }
     /** Camera position and target (saved cameras). */
     getCamera(): { position: Vec3; target: Vec3; top: boolean; zoom: number } {
         const c = this.cam === this.top ? this.top : this.camera
@@ -845,11 +842,6 @@ export class WorldView {
         const g = this.world?.settings.grid ?? 0.5
         if (this.view.snap) ((this.ghost.position.x = Math.round(s.point.x / g) * g), (this.ghost.position.z = Math.round(s.point.z / g) * g))
         this.cb.hover?.([s.point.x, s.point.y, s.point.z])
-        this.invalidate()
-    }
-    moveGhost(p: Vec3, yaw = 0) {
-        this.ghost.position.set(...p)
-        this.ghost.rotation.y = yaw
         this.invalidate()
     }
     private selOf(src: string): Sel {

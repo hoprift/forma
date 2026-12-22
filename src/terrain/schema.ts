@@ -258,7 +258,6 @@ export const waterBody = z.object({
     /** Lower the terrain inside to this depth below the level (0 = leave the terrain). */
     carve: num.min(0).max(200).default(0),
 })
-export type WaterBody = z.infer<typeof waterBody>
 export const water = z.object({
     sea: z.object({ enabled: z.boolean().default(false), level: num.min(-10000).max(10000).default(0) }).default({ enabled: false, level: 0 }),
     shallow: z
@@ -278,7 +277,6 @@ export const water = z.object({
     style: z.enum(["lowpoly", "smooth"]).default("lowpoly"),
     bodies: z.array(waterBody).max(256).default([]),
 })
-export type Water = z.infer<typeof water>
 
 export const foliageAsset = z.object({ ref: assetRef, weight: num.min(0).max(1000).default(1), scale: z.tuple([num.min(0.05).max(20), num.min(0.05).max(20)]).default([0.85, 1.15]) })
 export const foliageLayer = z.object({
@@ -339,7 +337,6 @@ export const region = z.object({
     center: v2.optional(),
     radius: num.min(0.1).max(100000).optional(),
 })
-export type Region = z.infer<typeof region>
 export const savedCamera = z.object({ id: tid, name: z.string().max(48), position: z.tuple([coord, coord, coord]), target: z.tuple([coord, coord, coord]), ortho: z.boolean().optional() })
 
 export const terrainSchema = z
@@ -399,7 +396,6 @@ export const terrainSchema = z
         return nx >= 2 && nz >= 2 && nx * nz <= MAX_VERTICES
     }, "Terrain needs at least one cell per axis and at most 4097 x 4097 samples")
 export type Terrain = z.infer<typeof terrainSchema>
-export type TerrainInput = z.input<typeof terrainSchema>
 
 /** Grid geometry derived from a terrain: vertex counts and the global index of the first vertex. */
 export function gridOf(t: Pick<Terrain, "size" | "cell" | "origin">) {

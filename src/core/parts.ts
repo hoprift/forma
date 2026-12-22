@@ -120,10 +120,6 @@ export function setGroupParent(a: Asset, groupId: string, parent: string | undef
     assertAcyclic(groups)
     return { ...a, groups }
 }
-export function setPartGroup(a: Asset, partIds: string[], group: string | undefined): Asset {
-    if (group && !a.groups?.some((g) => g.id === group)) throw Error("Unknown group")
-    return mapParts(a, partIds, (p) => stripUndefined({ ...p, group }))
-}
 export function updateGroup(a: Asset, groupId: string, attrs: Partial<Omit<Group, "id" | "parent">>): Asset {
     return { ...a, groups: (a.groups ?? []).map((g) => (g.id === groupId ? stripUndefined({ ...g, ...attrs }) : g)) }
 }
@@ -184,10 +180,6 @@ function setRotation(p: Part, q: T.Quaternion): Part {
     const e = new T.Euler().setFromQuaternion(q, "YXZ")
     const r = (v: number) => (Math.abs(v) < 1e-9 ? undefined : +v.toFixed(6))
     return stripUndefined({ ...p, pitch: r(e.x), yaw: r(e.y), roll: r(e.z) })
-}
-/** Point that stays fixed when the part rotates. at equals this pivot point. */
-export function pivotWorld(p: Part) {
-    return new T.Vector3(...p.at)
 }
 /** Group transform of a part's parent chain, or undefined when every ancestor has the identity transform. */
 export function parentMatrix(a: Asset, p: Part) {

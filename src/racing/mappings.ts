@@ -25,7 +25,6 @@ import { FormaError } from "../core/errors"
 export const MAPPING_STATUSES = ["imported", "reviewed", "approved", "integrated", "verified", "legacy-removed"] as const
 export const MAPPING_CLASSES = ["static", "animated", "interactive", "collision"] as const
 export const CONFIDENCE = ["high", "medium", "low"] as const
-export type MappingStatus = (typeof MAPPING_STATUSES)[number]
 
 const vec3 = z.tuple([z.number().finite(), z.number().finite(), z.number().finite()])
 export const transformSchema = z.strictObject({

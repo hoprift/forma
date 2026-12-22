@@ -49,10 +49,6 @@ export function scaleVec(s: ScaleField | undefined): Vec3 {
 /** Largest absolute scale factor (budgets, warnings). */
 export const maxScale = (s: ScaleField | undefined) => Math.max(...scaleVec(s).map(Math.abs))
 export const minScale = (s: ScaleField | undefined) => Math.min(...scaleVec(s).map(Math.abs))
-export const isUniform = (s: ScaleField | undefined) => {
-    const [x, y, z] = scaleVec(s)
-    return Math.abs(x - y) < EPS && Math.abs(y - z) < EPS
-}
 export const isMirrored = (s: ScaleField | undefined) => scaleVec(s).reduce((a, b) => a * b, 1) < 0
 
 const tmpE = new T.Euler()

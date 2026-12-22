@@ -6,7 +6,7 @@
 import fs from "node:fs"
 import path from "node:path"
 import { z } from "zod"
-import { schema, families, kinds, preset, type Asset } from "../../catalog"
+import { schema, type Asset } from "../../catalog"
 import { build, stats } from "../../model"
 import { list, save, revisionTime } from "../../library"
 import { glb } from "../../glb"
@@ -610,5 +610,3 @@ export function expandInput(input: unknown, paths: string[]): unknown {
     for (const p of paths) out = apply(out, p.split("."))
     return out
 }
-export const presetCount = () => kinds.length
-export { families }

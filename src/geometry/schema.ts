@@ -60,7 +60,6 @@ export const modifier = z.discriminatedUnion("type", [
     z.strictObject({ type: z.literal("triangulate"), ...base }),
 ])
 export type Modifier = z.infer<typeof modifier>
-export type ModifierType = Modifier["type"]
 
 export const constraint = z.discriminatedUnion("type", [
     // Copy the target's position on the given axes, plus an offset.

@@ -11,7 +11,7 @@
  */
 import { z } from "zod"
 import { FormaError } from "../core/errors"
-import { assetRef, environment, sid, type AssetRef } from "../scenes/schema"
+import { assetRef, environment, sid } from "../scenes/schema"
 import { terrainSchema } from "../terrain/schema"
 import { hierarchyIssues } from "./transform"
 
@@ -158,9 +158,7 @@ export type Opening = z.infer<typeof opening>
  * metres; align tilts library props to the surface normal. Elements without it are placed freely and never moved.
  */
 export const groundLink = z.object({ offset: num.min(-50).max(50).default(0), align: z.boolean().default(false) })
-export type GroundLink = z.infer<typeof groundLink>
 export const rect = z.object({ min: vec2, size: size2 })
-export type Rect = z.infer<typeof rect>
 
 export const room = z.object({
     id: sid,
@@ -514,7 +512,6 @@ export const connection = z.object({
     /** Elements created for this connection (rooms, openings as room:opening, modules, blocks). */
     via: z.array(z.string().max(140)).max(32).default([]),
 })
-export type Connection = z.infer<typeof connection>
 
 export const player = z.object({
     height: num.min(0.5).max(5).default(1.8),
@@ -559,7 +556,6 @@ export const settings = z.object({
         })
         .optional(),
 })
-export type Settings = z.infer<typeof settings>
 export const ground = z.object({
     size: z.tuple([num.min(1).max(20000), num.min(1).max(20000)]).default([160, 160]),
     center: vec2.default([0, 0]),
@@ -604,7 +600,6 @@ export const worldEnvironment = environment.extend({
     presetLights: z.boolean().default(true),
     exposure: num.min(0.05).max(10).optional(),
 })
-export type WorldEnvironment = z.infer<typeof worldEnvironment>
 /** One import or reimport into this world (history, newest last). */
 export const importRecord = z.object({
     id: sid,
@@ -618,7 +613,6 @@ export const importRecord = z.object({
     warnings: z.number().int().nonnegative().default(0),
     note: z.string().max(400).optional(),
 })
-export type ImportRecord = z.infer<typeof importRecord>
 
 const recipePart = z.object({
     key:sid.optional(),
@@ -842,7 +836,6 @@ function parseItem(c: Collection, item: unknown): { id: string } {
     return r.data as { id: string }
 }
 
-export type { AssetRef }
 /** Room geometry helpers shared by kit, generators and analysis. */
 export const roomRect = (r: Pick<Room, "min" | "size">) => ({ x0: r.min[0], z0: r.min[1], x1: r.min[0] + r.size[0], z1: r.min[1] + r.size[1] })
 /** Side line of a room: axis the side runs along, fixed coordinate, start and end. */
@@ -854,8 +847,6 @@ export function sideLine(r: Pick<Room, "min" | "size">, side: Side) {
     return { along: "z" as const, fixed: x1, a: z0, b: z1 }
 }
 export const sideLength = (r: Pick<Room, "size">, side: Side) => (side === "n" || side === "s" ? r.size[0] : r.size[1])
-/** Outward normal of a side on the x/z plane. */
-export const SIDE_NORMAL: Record<Side, Vec2> = { n: [0, -1], s: [0, 1], w: [-1, 0], e: [1, 0] }
 export const OPPOSITE: Record<Side, Side> = { n: "s", s: "n", e: "w", w: "e" }
 /** Round to millimetres (keeps generated files free of float noise). */
 export const mm = (v: number) => Math.round(v * 1000) / 1000

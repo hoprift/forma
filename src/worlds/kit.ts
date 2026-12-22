@@ -344,7 +344,7 @@ function stairsSolids(p: Vec3, yaw: number, size: Vec3, steps: number, mat: stri
     }
 }
 export const defaultSteps = (h: number) => Math.max(1, Math.ceil(h / 0.18 - 1e-6))
-function compileModule(w: World, m: KitModule, out: Solid[]) {
+function compileModule(m: KitModule, out: Solid[]) {
     const [W, H, D] = m.size
     const level = m.level ?? 0
     const mat = m.material ?? (m.kind === "roof" ? "roof_tile" : m.kind === "window" || m.kind === "door" ? "wood_dark" : m.kind === "railing" ? "steel_dark" : "concrete")
@@ -613,7 +613,7 @@ export function compile(w: World, opts: CompileOptions = {}): Compiled {
     compileWalls(w, solids)
     compileSlabs(w, solids)
     for (const b of w.buildings) compileRoof(w, b, solids)
-    for (const m of w.modules) compileModule(w, m, solids)
+    for (const m of w.modules) compileModule(m, solids)
     const tr = new TransformResolver(w.groups)
     for (const b of w.blocks) compileBlock(b, solids, tr)
     for (const p of w.props) compileProp(p, solids,tr)

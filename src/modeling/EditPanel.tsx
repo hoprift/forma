@@ -2,7 +2,7 @@
  * Edit mode panel (Blender: Tab). Element modes, the mesh operations of src/core/meshops.ts, proportional editing
  * and the component transform gizmo. Keyboard shortcuts follow Blender where they do not clash with the studio.
  */
-import React, { useEffect, useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import type { ModelCtx } from "./context"
 import * as P from "../core/parts"
 import { meshOp, convertPart, addMeshPart, MESH_SHAPES, type MeshOp, type MeshShape } from "../core/meshops"

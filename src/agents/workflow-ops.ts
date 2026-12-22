@@ -23,7 +23,7 @@ import { aliasOf, readMeta, writeMeta, addTags, checkAlias } from "../library/st
 import { FormaError } from "../core/errors"
 import { hashOf, memo, memoAsync, cacheStats } from "../core/cache"
 import { classify, budgetFor } from "../core/budgets"
-import { runScript, scriptDoc, RESERVED } from "./script"
+import { runScript, RESERVED } from "./script"
 import { BUILTINS, userComponents, readComponent, saveComponent, transformParts, type Part, type Vec3 } from "./components"
 import { select, unitBox, basePoint } from "./semantic"
 import { getSession, saveSession, setDraft, closeSession, listSessions, type Session, type Snapshot, type Issue } from "./session"
@@ -608,4 +608,3 @@ export const workflowOps: Record<string, Op> = {
         run: (i: { h: string; max?: number }) => more(i.h, i.max),
     },
 }
-export { scriptDoc }

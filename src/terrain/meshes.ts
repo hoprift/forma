@@ -4,7 +4,7 @@
  * Used by the editor viewport, previews and the GLB export. Everything is rebuilt from the profiles in compose.ts.
  */
 import * as T from "three"
-import { ROAD_DEFAULTS, type RoadProfile } from "./roads"
+import { ROAD_DEFAULTS } from "./roads"
 import type { TerrainState } from "./compose"
 import { polyBounds, polyDistance } from "./compose"
 import type { Terrain } from "./schema"

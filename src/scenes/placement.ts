@@ -6,7 +6,7 @@
  * instances and removes the rule.
  */
 import * as T from "three"
-import { refString, newId, type AssetRef, type Exclusion, type Instance, type PathRule, type ScatterRule, type Scene, type Vec3 } from "./schema"
+import { newId, type AssetRef, type Exclusion, type Instance, type PathRule, type ScatterRule, type Scene, type Vec3 } from "./schema"
 
 // ---------- Random numbers ----------
 
@@ -299,5 +299,3 @@ export function bake(scene: Scene, ruleIds?: string[], opts: PlacementOptions = 
         scatters: all ? [] : scene.scatters.filter((s) => !ids.has(s.id)),
     }
 }
-/** Key used for geometry caches and batching: one entry per distinct asset reference. */
-export const refKey = (r: AssetRef) => refString(r)

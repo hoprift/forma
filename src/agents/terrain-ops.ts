@@ -16,7 +16,6 @@ import { FormaError } from "../core/errors"
 import * as store from "../worlds/store"
 import { applyWorldEdits, sid, vec2, type World } from "../worlds/schema"
 import { groundEdits } from "../terrain/placement"
-import { applyPreset } from "../terrain/create"
 import type { Rect } from "../terrain/shapes"
 import { createWorld } from "../worlds/generate"
 import { base, commit, outDir, renderWorld, stamp } from "./world-ops"
@@ -25,7 +24,7 @@ import { list as libraryList } from "../../library"
 import { dropTerrainState, newTerrainState, terrainState } from "./terrain-session"
 import { blobHash } from "../terrain/tiles"
 import { nodeStore } from "../terrain/tiles-node"
-import { contactSheet, exportHeightmap, exportSplats, importHeightmap, MAP_VIEWS, renderMap, type MapView } from "../terrain/maps"
+import { contactSheet, exportHeightmap, exportSplats, MAP_VIEWS, renderMap, type MapView } from "../terrain/maps"
 import {
     importHeightmapEdit,
     area,
@@ -36,7 +35,6 @@ import {
     r1,
     r2,
     rectOut,
-    regionInfo,
     setTerrainEnv,
     step,
     validateTerrain,

@@ -5,7 +5,7 @@
 import React, { useMemo, useState } from "react"
 import { ChevronDown, ChevronRight, Eye, EyeOff, Lock, Unlock, Folder, Box, Search, X, FolderPlus, Focus, ChevronsDownUp, ChevronsUpDown } from "lucide-react"
 import * as P from "../core/parts"
-import { partId, BASE } from "../../model"
+import { BASE } from "../../model"
 import type { ModelCtx } from "./context"
 import { useContextMenu, IconButton, type MenuItem } from "../components/controls"
 
@@ -306,4 +306,3 @@ export function Outliner({ ctx }: { ctx: ModelCtx }) {
         </div>
     )
 }
-export { partId }

@@ -1,43 +1,9 @@
-.lab {
-    position: fixed;
-    inset: 0;
-    z-index: 10;
-    display: flex;
-    flex-direction: column;
-    background: #181b20;
-}
-.labhead,
-.labtools,
-.labinfo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 14px 20px;
-    flex-wrap: wrap;
-}
-.labhead strong,
-.good {
-    color: var(--accent);
-}
-.labview {
-    flex: 1;
-    position: relative;
-    min-height: 0;
-    overflow: hidden;
-}
 .labcanvas,
-.divider,
 .caption {
     position: absolute;
 }
 .labcanvas {
     inset: 0;
-}
-.divider {
-    height: 100%;
-    left: 50%;
-    border-left: 1px solid #ffffff47;
-    pointer-events: none;
 }
 .caption {
     left: 16px;
@@ -49,27 +15,6 @@
     font: 12px var(--mono);
     pointer-events: none;
 }
-.second {
-    left: calc(50% + 16px);
-    color: var(--accent);
-}
-.labtools {
-    justify-content: center;
-    gap: 8px;
-}
-.labtools input {
-    accent-color: var(--accent);
-    width: 105px;
-}
-.labinfo {
-    background: #121519;
-    color: #abb3be;
-    font: 12px var(--mono);
-    justify-content: center;
-}
-.labinfo input,
-.row select.native,
-.parts textarea,
 .vertex input {
     position: static;
     opacity: 1;
@@ -82,25 +27,6 @@
 }
 .warn {
     color: #ffb877;
-}
-.row select.native {
-    width: 60%;
-    font-size: 12px;
-}
-.parts textarea {
-    width: 100%;
-    font: 11px var(--mono);
-    resize: vertical;
-}
-.palette {
-    display: flex;
-    gap: 4px;
-    margin: 6px 0;
-}
-.palette button {
-    height: 21px;
-    flex: 1;
-    border: 1px solid #ffffff33;
 }
 .vertex {
     position: absolute;
@@ -120,9 +46,6 @@
 .vertex input {
     width: 65px;
 }
-.navlab svg {
-    color: var(--accent);
-}
 @media (max-width: 1110px) {
     nav {
         gap: 0;
@@ -136,16 +59,6 @@
     }
 }
 @media (max-width: 780px) {
-    .labtools,
-    .labhead,
-    .labinfo {
-        padding: 6px;
-        gap: 5px;
-    }
-    .labhead {
-        font-size: 11px;
-    }
-    .labhead i,
     nav button svg,
     .actions button svg {
         display: none;
@@ -153,12 +66,6 @@
     .caption {
         font-size: 10px;
         max-width: 42%;
-    }
-    .labtools label {
-        font-size: 11px;
-    }
-    .labtools input {
-        width: 64px;
     }
     .vertex input {
         width: 52px;

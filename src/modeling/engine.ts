@@ -390,9 +390,6 @@ export class ModelEngine {
         this.syncGizmoViewport()
         this.render()
     }
-    getLayout() {
-        return this.layout
-    }
     private activate(cam: ViewCam) {
         if (cam === this.camera) return
         this.targets.get(this.camera)!.copy(this.orbit.target)
@@ -590,9 +587,6 @@ export class ModelEngine {
         if (cam instanceof T.OrthographicCamera) this.scene.fog = null
         this.renderer.render(this.scene, cam)
         this.scene.fog = fog
-    }
-    get isDragging() {
-        return this.dragging
     }
     /** Escape during a gizmo drag: restore the start state. */
     cancelDrag() {

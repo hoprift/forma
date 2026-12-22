@@ -21,9 +21,6 @@ export function snapValue(v: number, step: number) {
     if (!(step > 0)) return v
     return +(Math.round(v / step) * step).toFixed(6)
 }
-export function snapVector(v: T.Vector3, step: number) {
-    return v.set(snapValue(v.x, step), snapValue(v.y, step), snapValue(v.z, step))
-}
 export function snapAngle(radians: number, degrees: number) {
     const step = (degrees * Math.PI) / 180
     return step > 0 ? Math.round(radians / step) * step : radians
@@ -54,7 +51,7 @@ export class PointIndex {
     constructor(
         private positions: ArrayLike<number>,
         private cell: number,
-        private accept: (triangle: number) => boolean = () => true
+        accept: (triangle: number) => boolean = () => true
     ) {
         for (let i = 0; i < positions.length / 3; i++) {
             if (!accept(Math.floor(i / 3))) continue

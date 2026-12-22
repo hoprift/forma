@@ -6,7 +6,7 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react"
 import { BookmarkPlus, Columns3, ExternalLink, LoaderCircle, RefreshCw, Save, Shuffle, Sparkles, Star, X } from "lucide-react"
 import type { WorkspaceProps } from "../editor/workspace"
-import { adjustable, type Asset } from "../../catalog"
+import { adjustable } from "../../catalog"
 import { describeImage, match, vector, predict, type Vote, type Descriptor } from "./director"
 import { preview } from "../../render"
 import { thumbnail, cachedThumbnail, cancelThumbnail, recipeKey } from "../library/thumbs"

@@ -11,7 +11,6 @@ export type V3 = [number, number, number]
 export type PolyMesh = { v: V3[]; f: number[][] }
 export type Edge = [number, number]
 
-export const EPS = 1e-6
 export const clone = (m: PolyMesh): PolyMesh => ({ v: m.v.map((p) => [...p] as V3), f: m.f.map((f) => [...f]) })
 export const ekey = (a: number, b: number) => (a < b ? a + "_" + b : b + "_" + a)
 export const add = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]]
@@ -81,16 +80,6 @@ export function vertexNormals(m: PolyMesh): V3[] {
         for (const v of f) n[v] = add(n[v], fn)
     }
     return n.map(norm)
-}
-export function boundaryEdges(m: PolyMesh): Edge[] {
-    const out: Edge[] = []
-    for (const f of m.f)
-        for (let i = 0; i < f.length; i++) {
-            const a = f[i],
-                b = f[(i + 1) % f.length]
-            if (!m.f.some((g) => g !== f && g.some((x, j) => x === b && g[(j + 1) % g.length] === a))) out.push([a, b])
-        }
-    return out
 }
 /** Closed (watertight) when every edge is used by exactly two faces in opposite directions. */
 export function isClosed(m: PolyMesh) {

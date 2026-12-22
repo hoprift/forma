@@ -2,7 +2,7 @@
  * Shell dialogs: save, export, version history (with diff and approval), draft recovery, settings, shortcut overview
  * and the command palette. All of them act on real data; nothing here is simulated.
  */
-import React, { useEffect, useMemo, useRef, useState } from "react"
+import { useEffect, useMemo, useRef, useState } from "react"
 import { Check, Download, RotateCcw, Search, Star } from "lucide-react"
 import { zipSync, strToU8 } from "three/addons/libs/fflate.module.js"
 import type { Asset, Entry } from "../../catalog"

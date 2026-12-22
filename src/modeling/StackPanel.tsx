@@ -2,7 +2,7 @@
  * Inspector panels for the modelling kernel: non-destructive modifier stack, constraints, group transform
  * (parent-child hierarchy) and the shape parameters of curve / sweep / loft / lathe / mesh parts.
  */
-import React, { useMemo, useState } from "react"
+import { useMemo, useState } from "react"
 import { ChevronUp, ChevronDown, Trash2, Eye, EyeOff, Check, Plus } from "lucide-react"
 import type { Asset } from "../../catalog"
 import { part as partSchema } from "../../catalog"

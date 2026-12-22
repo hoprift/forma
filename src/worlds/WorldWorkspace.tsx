@@ -30,7 +30,6 @@ import {
     Magnet,
     MapPin,
     MousePointer2,
-    Move,
     PersonStanding,
     Redo2,
     RefreshCw,

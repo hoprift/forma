@@ -7,7 +7,7 @@ import { FURNITURE_DEFS } from "./furniture"
 import { planBatches, type BatchPlan } from "./batch"
 import { compile, solidBounds, solidTriangles, buildingTop, type Compiled, type CompileOptions, type Solid } from "./kit"
 import { neighbours } from "./generate"
-import { OPPOSITE, SIDES, mm, sideLine, type Collection, type Room, type Side, type Vec2, type Vec3, type World } from "./schema"
+import { SIDES, mm, sideLine, type Collection, type Room, type Vec2, type Vec3, type World } from "./schema"
 import { TransformResolver, decompose, hierarchyIssues, isMirrored, maxScale, minScale, scaleVec, transformedBounds, SHEAR_TOLERANCE } from "./transform"
 import { meshDataBounds, meshTriangles } from "./meshdata"
 
@@ -446,5 +446,3 @@ export function statsOf(w: World, c: Compiled, opts: ValidateOptions = {}): Stat
         libraryProps: lib.length,
     }
 }
-export { OPPOSITE }
-export type { Side }

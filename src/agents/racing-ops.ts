@@ -7,7 +7,7 @@ import path from "node:path"
 import { z } from "zod"
 import type { Op } from "./ops"
 import { backfillPlan, applyBackfill } from "../library/backfill"
-import { readMappings, saveMappings, removeMappings, toCsv, MAPPING_STATUSES, MAPPING_CLASSES, CONFIDENCE, type Mapping } from "../racing/mappings"
+import { readMappings, saveMappings, removeMappings, toCsv, MAPPING_STATUSES, CONFIDENCE, type Mapping } from "../racing/mappings"
 import { importCandidates } from "../racing/import"
 import { readiness, mappingProblems } from "../racing/readiness"
 import { paginate } from "./shape"
@@ -298,4 +298,3 @@ export function readinessMarkdown(r: ReturnType<typeof readiness>) {
     }
     return lines.join("\n")
 }
-export { MAPPING_CLASSES }

@@ -8,7 +8,7 @@ import { part as partSchema } from "../../catalog"
 import * as M from "../geometry/mesh"
 import { bevelEdges } from "../geometry/bevel"
 import { subdivide } from "../geometry/surface"
-import { convertToMesh, evaluatePart, applyStack, sourceMesh, activeModifiers, kernelSupports } from "../geometry/stack"
+import { convertToMesh, evaluatePart, sourceMesh, activeModifiers, kernelSupports } from "../geometry/stack"
 import type { Modifier, Constraint } from "../geometry/schema"
 import { ensureIds, findPart, indexOf, freshId, type Part } from "./parts"
 import type { ElementMode, EditSelection } from "../modeling/meshEdit"
@@ -327,7 +327,6 @@ export function sourceFaces(p: Part) {
         return 0
     }
 }
-export { applyStack }
 
 // ---------- Constraints ----------
 

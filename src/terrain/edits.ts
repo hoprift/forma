@@ -12,7 +12,7 @@ import { resampleTiles, terrainHashes, TileEditor, newF32 } from "./tiles"
 import { applyPreset, insertLayer, LAYER_NAMES, newTerrain, nextTid } from "./create"
 import { PRESET_DEFS } from "./generate"
 import { BRUSH_SHAPES, BRUSH_TOOLS, DEFAULT_BRUSH, FALLOFFS, Stroke, type BrushSettings } from "./brush"
-import { BUILTIN_BIOMES, biomeLayers, deriveFoliage, expandShortRefs, roadProps } from "./foliage"
+import { BUILTIN_BIOMES, biomeLayers, deriveFoliage, expandShortRefs } from "./foliage"
 import { groundEdits, groundReport } from "./placement"
 import type { Rect } from "./shapes"
 import { ROAD_DEFAULTS } from "./roads"
@@ -95,7 +95,6 @@ export const needTerrain = (w: World): Terrain => {
 export const r1 = (v: number) => Math.round(v * 10) / 10
 export const r2 = (v: number) => Math.round(v * 100) / 100
 export const rectOut = (r: Rect) => [Math.floor(r.x0), Math.floor(r.z0), Math.ceil(r.x1), Math.ceil(r.z1)]
-const now = () => performance.now()
 
 // ---------- Areas ----------
 export const area = {

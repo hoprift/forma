@@ -116,8 +116,3 @@ export async function memoAsync<T>(ns: string, key: string, fn: () => Promise<T>
         throw e
     }
 }
-/** Drop one namespace (or everything) from memory. Disk entries stay valid: their keys are content hashes. */
-export function clearCache(ns?: string) {
-    if (ns) stores.delete(ns)
-    else stores.clear()
-}

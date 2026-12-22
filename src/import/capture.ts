@@ -130,7 +130,6 @@ export const captureSchema = z.object({
 })
 export type Capture = z.infer<typeof captureSchema>
 export type CaptureObject = z.infer<typeof captureObject>
-export type CaptureGeometry = z.infer<typeof captureGeometry>
 
 export function parseCapture(input: unknown): Capture {
     const r = captureSchema.safeParse(input)

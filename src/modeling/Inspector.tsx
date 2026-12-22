@@ -7,7 +7,6 @@ import * as T from "three"
 import { ChevronDown, ChevronRight, Copy, ClipboardPaste, Plus, Pipette, Shuffle, History, Star, Check, SlidersHorizontal } from "lucide-react"
 import { families, labels, adjustable, preset, part as partSchema, component, kinds, type Asset, type Entry } from "../../catalog"
 import { aliasProblem, suggestAlias } from "../core/alias"
-import { partId } from "../../model"
 import { styles, materials, sources } from "../../tools3d"
 import * as P from "../core/parts"
 import { NumberField, IconButton, Segmented } from "../components/controls"
@@ -126,7 +125,6 @@ export function Inspector(props: {
             ctx.notify((e as Error).message, "error")
         }
     }
-    const bounds = () => ctx.engine.current?.recipeBounds() ?? new Map()
     const selBox = useMemo(() => ctx.engine.current?.selectionSize(), [a, ctx.selection, ctx.engine])
 
     // ---------- Transform ----------
@@ -905,7 +903,6 @@ function PointsField({ p, onChange, notify }: { p: P.Part; onChange: (a: Partial
         </label>
     )
 }
-export { partId }
 
 /** Unique human-readable name of a saved asset. Checked here for form, uniqueness is checked by the library on save. */
 function AliasField(props: { alias?: string; suggestion: string; onSave: (alias: string | null) => void }) {

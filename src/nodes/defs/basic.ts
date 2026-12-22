@@ -12,7 +12,6 @@ import {
     type Part,
     r5,
     v5,
-    rad,
     box,
     rbox,
     cyl,
@@ -428,4 +427,3 @@ export const basicNodes: Record<string, NodeDef> = {
         run: (x) => ({ geo: x.geo ?? empty() }),
     },
 }
-export { rad }

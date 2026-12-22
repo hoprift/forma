@@ -133,12 +133,6 @@ export function workshop(input: World, commands: unknown[], opts: CompileOptions
         const a = action.parse(raw)
         const ids = usedIds(w)
         const edits: WorldEdit[] = []
-        function add(coll: "groups" | "blocks" | "modules" | "props", item: Record<string, unknown>) {
-            if (--remaining < 0) throw Error("Too many generated elements")
-            const id = nextId(ids, "ws" + coll[0] + ids.size + "_")
-            edits.push({ op: "add", coll, item: { ...item, id } })
-            return id
-        }
         function place(name: string, position: Vec3, yaw: number) {
             remaining -= checkGraph(w, name)
             if (remaining < 0) throw Error("Too many generated elements")

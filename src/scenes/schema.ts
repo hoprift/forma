@@ -181,12 +181,8 @@ export type Scene = z.infer<typeof sceneSchema>
 export type Instance = z.infer<typeof instance>
 export type PathRule = z.infer<typeof path>
 export type ScatterRule = z.infer<typeof scatter>
-export type Stamp = z.infer<typeof stamp>
 export type Camera = z.infer<typeof camera>
-export type Layer = z.infer<typeof layer>
-export type Group = z.infer<typeof group>
 export type Environment = z.infer<typeof environment>
-export type Rules = z.infer<typeof rules>
 
 /** Parse any stored or incoming scene. Newer versions are read with the fields this editor knows. */
 export function parseScene(input: unknown): Scene {
@@ -208,12 +204,6 @@ export function refString(r: AssetRef) {
     if (r.mode === "pinned") return r.asset + "@" + (r.revision ?? "?")
     if (r.mode === "approved") return r.asset + "@approved"
     return r.asset
-}
-export function refFromString(s: string): AssetRef {
-    const [asset, rev] = s.trim().split("@")
-    if (!rev || rev === "latest") return { asset, mode: "latest" }
-    if (rev === "approved") return { asset, mode: "approved" }
-    return { asset, mode: "pinned", revision: Number(rev) }
 }
 
 /** Starting points for scene_create and the "New scene" menu. Only preset generators are used, so they always resolve. */

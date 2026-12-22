@@ -54,7 +54,6 @@ export const ruleSchema = z.union([
         note: z.string().max(120).optional(),
     }),
 ])
-export type Rule = z.infer<typeof ruleSchema>
 
 export const nodeSchema = z.strictObject({
     id: nodeIdSchema,

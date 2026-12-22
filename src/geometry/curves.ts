@@ -2,7 +2,7 @@
  * Curves and profile-based generators: cubic Bezier splines, lathe, sweep (profile along a path) and loft.
  * All return polygon meshes (quads where possible) so the result can enter the modifier stack.
  */
-import { type PolyMesh, type V3, add, sub, mul, dot, cross, norm, len, dist, lerp, cleanup } from "./mesh"
+import { type PolyMesh, type V3, add, sub, mul, dot, cross, norm, dist, lerp, cleanup } from "./mesh"
 
 export type Handle = { in?: V3; out?: V3 }
 /**
@@ -233,4 +233,3 @@ export function orientOutward(m: PolyMesh): PolyMesh {
     for (const f of m.f) for (let i = 1; i + 1 < f.length; i++) vol += dot(sub(m.v[f[0]], c), cross(sub(m.v[f[i]], c), sub(m.v[f[i + 1]], c)))
     return vol < 0 ? { v: m.v, f: m.f.map((f) => [...f].reverse()) } : m
 }
-export const pathLength = (pts: V3[]) => pts.reduce((s, p, i) => (i ? s + len(sub(p, pts[i - 1])) : 0), 0)

@@ -7,7 +7,7 @@
  * costs 4 × (parts per window) instead of 20 ×.
  */
 import { BUILTINS, transformParts } from "../../agents/components"
-import { type NodeDef, type Part, type Color, r5, box, rbox, cyl, prism, tube, rep, mir, geo, empty, join, shade } from "../kit"
+import { type NodeDef, type Part, type Color, r5, box, rbox, cyl, prism, tube, rep, mir, geo, empty } from "../kit"
 
 const n = (d: number, min?: number, max?: number, doc?: string) => ({ t: "num" as const, d, min, max, doc })
 const i = (d: number, min?: number, max?: number, doc?: string) => ({ t: "int" as const, d, min, max, doc })
@@ -308,4 +308,3 @@ export const buildingNodes: Record<string, NodeDef> = {
         },
     },
 }
-export { join, shade }
